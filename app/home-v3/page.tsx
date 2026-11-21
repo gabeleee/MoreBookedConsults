@@ -294,6 +294,63 @@ export default function HomeFreeSite() {
         </div>
       </section>
 
+      {/* ---------------- Two spots on Google (from the proposals) ---------------- */}
+      <section className="hv-sec fw-two-sec">
+        <div className="wrap fw-two">
+          <div className="fw-two-copy">
+            <h2>Two Spots On Google Instead Of One</h2>
+            <p>Your current website stays exactly as it is.</p>
+            <p>Your free website is a second way for people to find you, built for the searches you don&apos;t show up for today, like Botox or lip filler in your city.</p>
+            <ul>
+              <li><LineIcon name="check" /> Two results from you means two chances to get the click</li>
+              <li><LineIcon name="check" /> Less room on the page for the spa down the street</li>
+              <li><LineIcon name="check" /> Every booking from either site still goes to you</li>
+            </ul>
+          </div>
+          <figure className="fw-serp-wrap">
+            <div className="fw-serp" aria-label="Example Google results">
+              <div className="fw-q">
+                <LineIcon name="search" />
+                botox austin tx
+              </div>
+              <div className="fw-r you">
+                <span className="fw-tag">Your current site</span>
+                <div className="fw-src">
+                  <span className="fw-fav">G</span>
+                  <span>
+                    <b>Glow Aesthetics</b>
+                    <i>glowaesthetics.com</i>
+                  </span>
+                </div>
+                <b className="fw-t">Glow Aesthetics | Med Spa in Austin, TX</b>
+              </div>
+              <div className="fw-r you">
+                <span className="fw-tag new">Your free website</span>
+                <div className="fw-src">
+                  <span className="fw-fav">G</span>
+                  <span>
+                    <b>Glow Aesthetics</b>
+                    <i>glowaesthetics-austin.com › botox-austin-tx</i>
+                  </span>
+                </div>
+                <b className="fw-t">Botox in Austin, TX: Prices and Booking | Glow Aesthetics</b>
+              </div>
+              <div className="fw-r">
+                <div className="fw-src">
+                  <span className="fw-fav other" />
+                  <span>
+                    <b>Another med spa</b>
+                    <i>competitor.com</i>
+                  </span>
+                </div>
+                <b className="fw-t">Another Med Spa in Austin</b>
+              </div>
+            </div>
+            <figcaption>Example for a made-up med spa.</figcaption>
+          </figure>
+        </div>
+      </section>
+
       {/* ---------------- Systems ---------------- */}
       <section className="hv-sec hv-systems" id="systems">
         <div className="wrap">
