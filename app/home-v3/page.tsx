@@ -277,7 +277,9 @@ export default function HomeFreeSite() {
               </div>
               <img src="/home/sample-site-d.webp" alt="A sample med spa website we built, on a computer" width={1200} height={750} />
             </a>
-            <img className="fw-phone" src="/home/sample-site-m.webp" alt="The same sample website on a phone" width={390} height={844} />
+            <a href={SAMPLE_URL} target="_blank" rel="noopener" aria-label="Open the full sample site in a new tab">
+              <img className="fw-phone" src="/home/sample-site-m.webp" alt="A sample med spa website we built, on a phone" width={390} height={844} />
+            </a>
             <figcaption>
               Sample site for a made-up med spa ·{" "}
               <a href={SAMPLE_URL} target="_blank" rel="noopener">

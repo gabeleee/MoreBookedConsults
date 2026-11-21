@@ -124,3 +124,13 @@ a.fw-browser{display:block;transition:transform .25s,box-shadow .25s}
 a.fw-browser:hover{transform:translateY(-3px);box-shadow:0 46px 90px -30px rgba(57,26,41,.5)}
 .fw-mock figcaption a{color:var(--violet-deep);text-decoration:underline;text-underline-offset:3px;text-transform:none;letter-spacing:0;font-family:var(--body);font-size:13.5px;font-weight:600}
 a.fw-browser,a.fw-browser span{text-decoration:none}
+
+/* Hero picture: the desktop site on desktop, the phone site on phones (Gabe 11-21) */
+.fw-mock{padding:0}
+@media (min-width:901px){.fw-mock{margin-right:0}.fw-phone{display:none}}
+@media (max-width:900px){
+  .fw-mock{text-align:center}
+  .fw-mock a.fw-browser{display:none}
+  .fw-phone{position:static;display:block;width:min(270px,72vw);margin:0 auto;border-width:7px;border-radius:30px}
+}
+@media (max-width:900px){.fw-mock figcaption{margin-top:14px}.fw-mock figcaption a{display:block;margin-top:4px}}
