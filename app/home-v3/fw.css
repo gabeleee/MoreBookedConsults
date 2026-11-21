@@ -89,3 +89,4 @@ h2 .fw-ast{font-size:.7em;vertical-align:super;line-height:0}
 .fw-note-card{margin:10px auto 0;text-align:center}
 .fw-note-final{margin:14px auto 0;text-align:center}
 @media (max-width:900px){.hx-copy .fw-note{margin-left:auto;margin-right:auto}}
+h1 .fw-ast{font-size:.55em;vertical-align:super;line-height:0}

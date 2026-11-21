@@ -238,12 +238,12 @@ export default function HomeFreeSite() {
               <span className="fw-offer-dot" aria-hidden="true" />
               Founding offer · first {FOUNDING_SPOTS} practices
             </p>
-            <h1 data-prism-calm="0.8">You Run The Spa. We&apos;ll Bring In New Clients.</h1>
+            <h1 data-prism-calm="0.8">Get A Free Website That Brings You New Clients<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a></h1>
             <p className="fw-sub" data-prism-calm="0.6">
-              We build and market a free website<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a> that sends new people to you. You pay {usd(PER_CLIENT)} for each new client who comes in, and nothing else.
+              We build it, market it and send new people your way. You pay {usd(PER_CLIENT)} for each new client who comes in, and nothing else.
             </p>
             <ul className="hx-bullets" data-prism-calm="0.6">
-              <li><LineIcon name="check" /> A free website for your spa, built by us</li>
+              <li><LineIcon name="check" /> Built for your spa, live in 14 days</li>
               <li><LineIcon name="check" /> We market it and bring people to it</li>
               <li><LineIcon name="check" /> You only pay for new clients it books</li>
               <li><LineIcon name="check" /> Books straight into your current software</li>
