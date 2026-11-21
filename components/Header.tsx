@@ -178,7 +178,7 @@ export default function Header() {
         <nav className="nav-links" aria-label="Primary">
           {/* 2026-11-21 preview: the pay-per-client offer leads the nav. Points at /home-v3/ until it replaces the homepage. */}
           <Link href="/home-v3/" className="nav-free">
-            Pay Per Client
+            Free Website
           </Link>
           <Link href="/pricing/">Pricing</Link>
           <div className="nav-drop">
@@ -268,12 +268,12 @@ export default function Header() {
           </div>
         </nav>
         <AuditCtaLink className="nav-cta" href="/demo/" location="nav" native>
-          <span className="cta-full">Get my second website</span>
-          <span className="cta-short">Get started</span>
+          <span className="cta-full">Get my free website</span>
+          <span className="cta-short">Free website</span>
         </AuditCtaLink>
         <MobileNav
           items={[
-            { href: "/home-v3/", label: "Pay Per Client" },
+            { href: "/home-v3/", label: "Free Website" },
             { href: "/pricing/", label: "Pricing" },
             ...SERVICES.map((s) => ({ href: s.href, label: s.title, sub: s.sub })),
             ...NAV,

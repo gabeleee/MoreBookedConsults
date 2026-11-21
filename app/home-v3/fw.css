@@ -81,3 +81,11 @@
 .fw-mock figcaption{margin-top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
 @media (max-width:900px){.fw-mock{max-width:560px;margin:28px auto 0;width:100%}.fw-phone{border-width:4px;border-radius:14px}}
 @media (min-width:901px){.hx-in:has(.fw-mock){grid-template-columns:.9fr 1.1fr;gap:36px}.fw-mock{margin-right:-40px}}
+
+/* "Free website*" footnote */
+.fw-ast{color:var(--violet-deep);text-decoration:none;font-weight:700;margin-left:1px}
+h2 .fw-ast{font-size:.7em;vertical-align:super;line-height:0}
+.fw-note{margin:16px 0 0;max-width:520px;font-size:12.5px;line-height:1.5;color:var(--soft)}
+.fw-note-card{margin:10px auto 0;text-align:center}
+.fw-note-final{margin:14px auto 0;text-align:center}
+@media (max-width:900px){.hx-copy .fw-note{margin-left:auto;margin-right:auto}}

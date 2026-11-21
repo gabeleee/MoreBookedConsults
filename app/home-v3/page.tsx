@@ -21,9 +21,9 @@ import { FastArt, KeepArt, DoneArt, MeasuredArt, GlidePathArt, SiennaArt, Second
 // plan?") so the free site reads as a special offer, not a cheap one.
 // Noindex until Gabe signs off; then it replaces app/page.tsx.
 export const metadata: Metadata = {
-  title: "A Second Website That Brings You New Clients, $50 Each",
+  title: "Free Med Spa Website, Pay Only For New Clients",
   description:
-    "Aesthetic practice marketing for med spas and plastic surgeons: we build and market a second website with six booking systems for your practice, and you pay only for the new clients it books.",
+    "Aesthetic practice marketing for med spas and plastic surgeons: we build and market a free website with six booking systems for your practice, and you pay only for the new clients it books.",
   robots: { index: false, follow: false },
 };
 
@@ -33,6 +33,9 @@ const LATER_PRICE = 75; // after the first FOUNDING_SPOTS practices
 const FOUNDING_SPOTS = 10;
 const EXAMPLE_CLIENTS = 6;
 const usd = (n: number) => "$" + n.toLocaleString("en-US");
+
+// Gabe 11-21: keep "free website" (stronger offer) with an asterisk that says plainly who owns it.
+const FREE_NOTE = `*Free to you: we build, host and market the site at our cost, on a domain we own, and you pay ${usd(PER_CLIENT)} for each new client it books. After 6 months you can buy it outright.`;
 
 const CALL = "/demo/"; // TODO: a free-website intake form (the proposals' 3-minute setup) once Gabe approves the copy
 
@@ -115,7 +118,7 @@ const SYSTEMS = [
 // from the /pricing/ ITEMS list. Crossed out, never charged.
 type Row = { mark?: Parameters<typeof ProductMark>[0]["id"]; icon?: string; name: string; d: string; value: number };
 const INCLUDED: Row[] = [
-  { icon: "monitor", name: "Signature Site", d: "A second website for your practice, fast on phones", value: 3500 },
+  { icon: "monitor", name: "Signature Site", d: "Your free website, fast on phones", value: 3500 },
   { mark: "atlas", name: "Authority Atlas", d: "New Google pages for your treatments every month", value: 6000 },
   { mark: "lift-lab", name: "Lift Lab", d: "Design tests that raise your booking rate", value: 2400 },
   { mark: "sienna", name: "Sienna AI", d: "AI receptionist, answers 24/7", value: 1800 },
@@ -166,10 +169,10 @@ const FAQ = [
   },
   {
     q: "Do I have to replace my current website?",
-    a: "No. Your current site stays as it is. The second site goes after the treatment searches you don't show up for today, so people who haven't heard of you can find you.",
+    a: "No. Your current site stays as it is. The free site goes after the treatment searches you don't show up for today, so people who haven't heard of you can find you.",
   },
   {
-    q: "Who owns the second website?",
+    q: "Who owns the free website?",
     a: "We do. It lives on a domain we own, and we pay for the hosting and marketing, which is why it costs you nothing up front. Your name, photos and bookings are always yours, and if you stop, we take the site down within 7 days and never use your name again.",
   },
   {
@@ -206,7 +209,7 @@ const FAQ = [
   },
 ];
 
-function Cta({ children = "Get my second website", className = "btn" }: { children?: React.ReactNode; className?: string }) {
+function Cta({ children = "Get my free website", className = "btn" }: { children?: React.ReactNode; className?: string }) {
   return (
     <a className={className} href={CALL}>
       {children}
@@ -237,17 +240,17 @@ export default function HomeFreeSite() {
             </p>
             <h1 data-prism-calm="0.8">You Run The Spa. We&apos;ll Bring In New Clients.</h1>
             <p className="fw-sub" data-prism-calm="0.6">
-              We build and market a second website that sends new people to you. You pay {usd(PER_CLIENT)} for each new client who comes in, and nothing else.
+              We build and market a free website<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a> that sends new people to you. You pay {usd(PER_CLIENT)} for each new client who comes in, and nothing else.
             </p>
             <ul className="hx-bullets" data-prism-calm="0.6">
-              <li><LineIcon name="check" /> A second website for your spa, built by us</li>
+              <li><LineIcon name="check" /> A free website for your spa, built by us</li>
               <li><LineIcon name="check" /> We market it and bring people to it</li>
-              <li><LineIcon name="check" /> You never pay to build or run it</li>
+              <li><LineIcon name="check" /> You only pay for new clients it books</li>
               <li><LineIcon name="check" /> Books straight into your current software</li>
             </ul>
             <div className="hx-ctas">
               <a className="btn hv-cta-hero" href={CALL}>
-                Get my second website
+                Get my free website
                 <span className="hv-cta-arrow" aria-hidden="true">→</span>
               </a>
               <a className="hx-demo" href="#pay">
@@ -255,6 +258,7 @@ export default function HomeFreeSite() {
               </a>
             </div>
             <ProofLine />
+            <p className="fw-note" id="free-note">{FREE_NOTE}</p>
           </div>
           {/* Sample site: an 11-21 proposal build with the name, phone and photos swapped (Glow Aesthetics is made up; photos are our own). */}
           <figure className="fw-mock">
@@ -291,7 +295,7 @@ export default function HomeFreeSite() {
       <section className="hv-sec hv-systems" id="systems">
         <div className="wrap">
           <div className="hv-head">
-            <h2>Your Second Website Comes With 6 Systems That Turn Visitors Into Booked Consults</h2>
+            <h2>Your Free Website Comes With 6 Systems That Turn Visitors Into Booked Consults</h2>
             <p>We build and run each system for you, and each one raises how many of your visitors book.</p>
           </div>
           <div className="hv-sys-list">
@@ -378,7 +382,7 @@ export default function HomeFreeSite() {
           <div className="pv-one fw-card">
             <div className="pv-one-l">
               <span className="pr-tag">Founding offer</span>
-              <h2 className="pr-name pv-name">Your Second Website + 6 Booking Systems</h2>
+              <h2 className="pr-name pv-name">Free Website<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a> + 6 Booking Systems</h2>
               <p className="pr-sub">Designed, built, hosted and marketed by us.</p>
               <p className="pv-was">
                 <s>{usd(TOTAL)}</s> value in year one
@@ -402,6 +406,7 @@ export default function HomeFreeSite() {
               </div>
               <Cta />
               <p className="pv-one-note">No setup fee, no contract. Stop anytime with 30 days&apos; notice.</p>
+              <p className="fw-note fw-note-card">{FREE_NOTE}</p>
             </div>
             <div className="pv-one-r">
               <p className="pv-one-k">
@@ -574,7 +579,7 @@ export default function HomeFreeSite() {
       {/* ---------------- Final CTA ---------------- */}
       <section className="hv-book" id="book">
         <div className="wrap hv-final">
-          <h2>Get Your Second Website</h2>
+          <h2>Get Your Free Website</h2>
           <p>
             We build it, run it and market it, and it&apos;s live in 14 days. You pay {usd(PER_CLIENT)} only when it books you a new client.
           </p>
@@ -584,12 +589,13 @@ export default function HomeFreeSite() {
             <li><LineIcon name="check" /> Stop anytime with 30 days&apos; notice</li>
           </ul>
           <a className="btn hv-cta-hero" href={CALL}>
-            Get my second website
+            Get my free website
             <span className="hv-cta-arrow" aria-hidden="true">→</span>
           </a>
           <p className="hv-book-alt">
             Founding price for our first {FOUNDING_SPOTS} practices. Prefer a flat plan? <Link href="/pricing/">See pricing</Link>.
           </p>
+          <p className="fw-note fw-note-final">{FREE_NOTE}</p>
         </div>
       </section>
     </main>
