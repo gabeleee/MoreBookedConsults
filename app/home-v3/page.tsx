@@ -266,7 +266,7 @@ export default function HomeFreeSite() {
           {/* Sample site: an 11-21 proposal build with the name, phone and photos swapped (Glow Aesthetics is made up; photos are our own). */}
           <figure className="fw-mock">
             <div className="fw-browser">
-              <div className="fw-bar" aria-hidden="true">
+              <div className="fw-chrome" aria-hidden="true">
                 <i />
                 <i />
                 <i />
