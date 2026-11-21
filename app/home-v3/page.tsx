@@ -13,7 +13,6 @@ import PrismBackground from "@/components/PrismBackground";
 import ProofLine from "@/components/home/ProofLine";
 import { LineIcon } from "@/components/LineIcon";
 import { ProductTitle, ProductMark, MARK_FOR } from "@/components/home/ProductMark";
-import HomeHeroArt from "@/components/home/HomeHeroArt";
 import { FastArt, KeepArt, DoneArt, MeasuredArt, GlidePathArt, SiennaArt, SecondGlanceArt, LeakFinderArt, LiftLabArt, ClearViewArt } from "@/components/home/SystemArt";
 
 // Homepage v3 PREVIEW (2026-11-21, Gabe): the free website, pay per new client
@@ -257,7 +256,20 @@ export default function HomeFreeSite() {
             </div>
             <ProofLine />
           </div>
-          <HomeHeroArt />
+          {/* Sample site: an 11-21 proposal build with the name, phone and photos swapped (Glow Aesthetics is made up; photos are our own). */}
+          <figure className="fw-mock">
+            <div className="fw-browser">
+              <div className="fw-bar" aria-hidden="true">
+                <i />
+                <i />
+                <i />
+                <span>glowaesthetics-austin.com</span>
+              </div>
+              <img src="/home/sample-site-d.webp" alt="A sample med spa website we built, on a computer" width={1200} height={750} />
+            </div>
+            <img className="fw-phone" src="/home/sample-site-m.webp" alt="The same sample website on a phone" width={390} height={844} />
+            <figcaption>Sample site for a made-up med spa</figcaption>
+          </figure>
         </div>
       </section>
 

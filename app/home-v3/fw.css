@@ -69,3 +69,15 @@
 .fw-sub{margin:0 0 18px;max-width:540px;font-size:18px;line-height:1.5;color:var(--ink)}
 @media (max-width:900px){.fw-sub{margin-left:auto;margin-right:auto;font-size:16.5px}}
 @media (max-width:900px){.hx-copy .hx-bullets{width:fit-content;margin-left:auto;margin-right:auto}.hx-copy .hx-bullets li{text-align:left}}
+
+/* Hero: sample site on a computer + phone (like the proposals) */
+.fw-mock{position:relative;margin:0;padding:0 7% 34px 0;align-self:center}
+.fw-browser{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 40px 80px -30px rgba(57,26,41,.45)}
+.fw-bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#f3eef1;border-bottom:1px solid var(--line)}
+.fw-bar i{width:9px;height:9px;border-radius:50%;background:#e2d3da}
+.fw-bar span{margin-left:10px;flex:1;max-width:260px;padding:3px 10px;border-radius:6px;background:#fff;font-size:11px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fw-browser img{display:block;width:100%;height:auto}
+.fw-phone{position:absolute;right:0;bottom:0;width:24%;height:auto;border-radius:20px;border:5px solid #20131a;background:#20131a;box-shadow:0 24px 44px -16px rgba(57,26,41,.55)}
+.fw-mock figcaption{margin-top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+@media (max-width:900px){.fw-mock{max-width:560px;margin:28px auto 0;width:100%}.fw-phone{border-width:4px;border-radius:14px}}
+@media (min-width:901px){.hx-in:has(.fw-mock){grid-template-columns:.9fr 1.1fr;gap:36px}.fw-mock{margin-right:-40px}}
