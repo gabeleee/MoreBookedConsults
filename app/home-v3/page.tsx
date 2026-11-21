@@ -36,6 +36,9 @@ const usd = (n: number) => "$" + n.toLocaleString("en-US");
 // Gabe 11-21: keep "free website" (stronger offer) with an asterisk that says plainly who owns it.
 const FREE_NOTE = `*Free to you: we build, host and market the site at our cost, on a domain we own, and you pay ${usd(PER_CLIENT)} for each new client it books. If you ever want to own it, you can buy it after 6 months. That part is optional.`;
 
+// Live sample site (mbc-client-sites, clients/glow-aesthetics). Goes live once Gabe OKs the deploy + public preview host.
+const SAMPLE_URL = "https://glow-aesthetics.morebookedconsults.com/";
+
 const CALL = "/free-website/"; // signup form with the ownership terms (app/free-website/)
 
 const SYSTEMS = [
@@ -265,7 +268,7 @@ export default function HomeFreeSite() {
           </div>
           {/* Sample site: an 11-21 proposal build with the name, phone and photos swapped (Glow Aesthetics is made up; photos are our own). */}
           <figure className="fw-mock">
-            <div className="fw-browser">
+            <a className="fw-browser" href={SAMPLE_URL} target="_blank" rel="noopener" aria-label="Open the full sample site in a new tab">
               <div className="fw-chrome" aria-hidden="true">
                 <i />
                 <i />
@@ -273,9 +276,14 @@ export default function HomeFreeSite() {
                 <span>glowaesthetics-austin.com</span>
               </div>
               <img src="/home/sample-site-d.webp" alt="A sample med spa website we built, on a computer" width={1200} height={750} />
-            </div>
+            </a>
             <img className="fw-phone" src="/home/sample-site-m.webp" alt="The same sample website on a phone" width={390} height={844} />
-            <figcaption>Sample site for a made-up med spa</figcaption>
+            <figcaption>
+              Sample site for a made-up med spa ·{" "}
+              <a href={SAMPLE_URL} target="_blank" rel="noopener">
+                See the full site →
+              </a>
+            </figcaption>
           </figure>
         </div>
       </section>

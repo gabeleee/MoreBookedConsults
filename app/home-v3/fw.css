@@ -119,3 +119,8 @@ h1 .fw-ast{font-size:.55em;vertical-align:super;line-height:0}
 .fw-r:not(.you) .fw-t{color:#5f6368}
 .fw-serp-wrap figcaption{margin-top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);text-align:center}
 @media (max-width:900px){.fw-two{grid-template-columns:1fr;gap:28px}.fw-two-copy h2{text-align:center}.fw-two-copy p{text-align:center}.fw-two-copy ul{width:fit-content;margin-left:auto;margin-right:auto}.fw-t{font-size:16px}}
+
+a.fw-browser{display:block;transition:transform .25s,box-shadow .25s}
+a.fw-browser:hover{transform:translateY(-3px);box-shadow:0 46px 90px -30px rgba(57,26,41,.5)}
+.fw-mock figcaption a{color:var(--violet-deep);text-decoration:underline;text-underline-offset:3px;text-transform:none;letter-spacing:0;font-family:var(--body);font-size:13.5px;font-weight:600}
+a.fw-browser,a.fw-browser span{text-decoration:none}
