@@ -10,7 +10,7 @@ import { LineIcon } from "@/components/LineIcon";
 // Signup page for the free website (pay per new client) offer. Every
 // "Get my free website" button on the v3 homepage preview points here.
 // Noindex until Gabe signs off.
-const PRICE = 50; // founding price; keep in step with app/home-v3/page.tsx
+const PRICE = 75; // keep in step with app/home-v3/page.tsx
 
 export const metadata: Metadata = {
   title: "Claim Your Free Website",
@@ -29,7 +29,7 @@ export default function FreeWebsitePage() {
             <p className="hv-lede">4 quick questions. We fill in the rest from your current site.</p>
             <ul>
               <li><LineIcon name="check" /> Built for your spa, live in 14 days</li>
-              <li><LineIcon name="check" /> We market it and bring people to it</li>
+              <li><LineIcon name="check" /> We market it on Google and Facebook</li>
               <li><LineIcon name="check" /> ${PRICE} for each new client it books, nothing else</li>
               <li><LineIcon name="check" /> Stop anytime with 30 days&apos; notice</li>
             </ul>

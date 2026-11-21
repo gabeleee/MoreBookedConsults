@@ -28,8 +28,7 @@ export const metadata: Metadata = {
 };
 
 // One place for the offer numbers (from the 11-21 proposals).
-const PER_CLIENT = 50; // founding price
-const LATER_PRICE = 75; // after the first FOUNDING_SPOTS practices
+const PER_CLIENT = 75; // Gabe 11-21: $75 flat (pays for Facebook ads, so clients don't wait on SEO)
 const FOUNDING_SPOTS = 10;
 const EXAMPLE_CLIENTS = 6;
 const usd = (n: number) => "$" + n.toLocaleString("en-US");
@@ -160,8 +159,12 @@ const FAQ = [
     a: `There isn't one. We only get paid when the site brings you new clients, so we're paid to get you more of them. If it books nobody in a month, you pay $0 that month.`,
   },
   {
+    q: "Do I pay for ads?",
+    a: "No. We market the site on Google, and where it makes sense we also run Facebook and Instagram ads to it, so you don't have to wait months for Google to kick in. Either way, the ad budget is ours, never yours.",
+  },
+  {
     q: "How much does it cost?",
-    a: `Nothing to build, host or market the site. You pay ${usd(PER_CLIENT)} for each new client the site books, once they come in for their first visit. That's our founding price for our first ${FOUNDING_SPOTS} practices, locked in for as long as you stay; after that it's ${usd(LATER_PRICE)}.`,
+    a: `Nothing to build, host or market the site. You pay ${usd(PER_CLIENT)} for each new client the site books, once they come in for their first visit.`,
   },
   {
     q: "What counts as a new client?",
@@ -244,7 +247,7 @@ export default function HomeFreeSite() {
             </p>
             <ul className="hx-bullets" data-prism-calm="0.6">
               <li><LineIcon name="check" /> Built for your spa, live in 14 days</li>
-              <li><LineIcon name="check" /> We market it and bring people to it</li>
+              <li><LineIcon name="check" /> We market it on Google and Facebook</li>
               <li><LineIcon name="check" /> You only pay for new clients it books</li>
               <li><LineIcon name="check" /> Books straight into your current software</li>
             </ul>
@@ -482,11 +485,9 @@ export default function HomeFreeSite() {
             </div>
           </div>
           <div className="fw-found">
-            <b>Founding price: lock in {usd(PER_CLIENT)} per new client.</b>
-            <span>
-              Only for our first {FOUNDING_SPOTS} practices, locked in for as long as you stay. After that it&apos;s {usd(LATER_PRICE)}.
-            </span>
-            <Cta className="btn fw-found-btn">Lock in my {usd(PER_CLIENT)} price →</Cta>
+            <b>Founding offer: free websites for our first {FOUNDING_SPOTS} practices.</b>
+            <span>We&apos;re starting small so every site gets our full attention.</span>
+            <Cta className="btn fw-found-btn">Claim my spot →</Cta>
           </div>
         </div>
       </section>
@@ -593,7 +594,7 @@ export default function HomeFreeSite() {
             <span className="hv-cta-arrow" aria-hidden="true">→</span>
           </a>
           <p className="hv-book-alt">
-            Founding price for our first {FOUNDING_SPOTS} practices. Prefer a flat plan? <Link href="/pricing/">See pricing</Link>.
+            Free websites for our first {FOUNDING_SPOTS} practices. Prefer a flat plan? <Link href="/pricing/">See pricing</Link>.
           </p>
           <p className="fw-note fw-note-final">{FREE_NOTE}</p>
         </div>
