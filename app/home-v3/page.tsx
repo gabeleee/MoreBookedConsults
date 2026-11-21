@@ -485,9 +485,15 @@ export default function HomeFreeSite() {
             </div>
           </div>
           <div className="fw-found">
-            <b>Founding offer: free websites for our first {FOUNDING_SPOTS} practices.</b>
-            <span>We&apos;re starting small so every site gets our full attention.</span>
-            <Cta className="btn fw-found-btn">Claim my spot →</Cta>
+            <span className="fw-found-ic" aria-hidden="true">
+              <LineIcon name="gift" />
+            </span>
+            <div className="fw-found-t">
+              <p className="fw-k">Founding offer</p>
+              <b>The first {FOUNDING_SPOTS} practices get their website built free.</b>
+              <span>We&apos;re keeping the first group small, so each site gets built and marketed with our full attention.</span>
+            </div>
+            <Cta className="btn fw-found-btn">Get my free website →</Cta>
           </div>
         </div>
       </section>
