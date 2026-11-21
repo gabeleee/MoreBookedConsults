@@ -244,7 +244,7 @@ export default function HomeFreeSite() {
               <li><LineIcon name="check" /> A second website for your spa, built by us</li>
               <li><LineIcon name="check" /> We market it and bring people to it</li>
               <li><LineIcon name="check" /> You never pay to build or run it</li>
-              <li><LineIcon name="check" /> Bookings go straight into your booking software</li>
+              <li><LineIcon name="check" /> Books straight into your current software</li>
             </ul>
             <div className="hx-ctas">
               <a className="btn hv-cta-hero" href={CALL}>
