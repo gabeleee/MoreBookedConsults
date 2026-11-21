@@ -35,9 +35,9 @@ const EXAMPLE_CLIENTS = 6;
 const usd = (n: number) => "$" + n.toLocaleString("en-US");
 
 // Gabe 11-21: keep "free website" (stronger offer) with an asterisk that says plainly who owns it.
-const FREE_NOTE = `*Free to you: we build, host and market the site at our cost, on a domain we own, and you pay ${usd(PER_CLIENT)} for each new client it books. After 6 months you can buy it outright.`;
+const FREE_NOTE = `*Free to you: we build, host and market the site at our cost, on a domain we own, and you pay ${usd(PER_CLIENT)} for each new client it books. If you ever want to own it, you can buy it after 6 months. That part is optional.`;
 
-const CALL = "/demo/"; // TODO: a free-website intake form (the proposals' 3-minute setup) once Gabe approves the copy
+const CALL = "/free-website/"; // signup form with the ownership terms (app/free-website/)
 
 const SYSTEMS = [
   {
@@ -177,7 +177,7 @@ const FAQ = [
   },
   {
     q: "Can I buy it?",
-    a: "Yes. Once it's been live for 6 months, you can buy it outright for 12 times your average monthly bill. The domain, every page and all the content move to you, and your monthly bill stops. For example, if you've averaged $300 a month, the site is yours for $3,600.",
+    a: "Yes, if you want to, but you never have to. Once it's been live for 6 months, you can buy it outright for 12 times your average monthly bill. The domain, every page and all the content move to you, and your monthly bill stops. For example, if you've averaged $300 a month, the site is yours for $3,600.",
   },
   {
     q: "Does it work with my booking software?",

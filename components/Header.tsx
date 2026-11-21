@@ -267,7 +267,7 @@ export default function Header() {
             </div>
           </div>
         </nav>
-        <AuditCtaLink className="nav-cta" href="/demo/" location="nav" native>
+        <AuditCtaLink className="nav-cta" href="/free-website/" location="nav" native>
           <span className="cta-full">Get my free website</span>
           <span className="cta-short">Free website</span>
         </AuditCtaLink>
