@@ -66,3 +66,6 @@
 }
 .fw-card .pv-hi li:last-child{font-weight:700;color:var(--ink)}
 @media (max-width:420px){.fw-offer{font-size:11px;padding:5px 12px}}
+.fw-sub{margin:0 0 18px;max-width:540px;font-size:18px;line-height:1.5;color:var(--ink)}
+@media (max-width:900px){.fw-sub{margin-left:auto;margin-right:auto;font-size:16.5px}}
+@media (max-width:900px){.hx-copy .hx-bullets{width:fit-content;margin-left:auto;margin-right:auto}.hx-copy .hx-bullets li{text-align:left}}

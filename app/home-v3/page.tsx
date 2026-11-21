@@ -22,9 +22,9 @@ import { FastArt, KeepArt, DoneArt, MeasuredArt, GlidePathArt, SiennaArt, Second
 // plan?") so the free site reads as a special offer, not a cheap one.
 // Noindex until Gabe signs off; then it replaces app/page.tsx.
 export const metadata: Metadata = {
-  title: "Free Med Spa Website, Pay Per New Client",
+  title: "A Second Website That Brings You New Clients, $50 Each",
   description:
-    "Aesthetic practice marketing for med spas and plastic surgeons: we design, build and run a website with six booking systems for free, and you only pay for the new clients it books.",
+    "Aesthetic practice marketing for med spas and plastic surgeons: we build and market a second website with six booking systems for your practice, and you pay only for the new clients it books.",
   robots: { index: false, follow: false },
 };
 
@@ -116,7 +116,7 @@ const SYSTEMS = [
 // from the /pricing/ ITEMS list. Crossed out, never charged.
 type Row = { mark?: Parameters<typeof ProductMark>[0]["id"]; icon?: string; name: string; d: string; value: number };
 const INCLUDED: Row[] = [
-  { icon: "monitor", name: "Signature Site", d: "Your new website, designed for your brand, fast on phones", value: 3500 },
+  { icon: "monitor", name: "Signature Site", d: "A second website for your practice, fast on phones", value: 3500 },
   { mark: "atlas", name: "Authority Atlas", d: "New Google pages for your treatments every month", value: 6000 },
   { mark: "lift-lab", name: "Lift Lab", d: "Design tests that raise your booking rate", value: 2400 },
   { mark: "sienna", name: "Sienna AI", d: "AI receptionist, answers 24/7", value: 1800 },
@@ -159,7 +159,7 @@ const FAQ = [
   },
   {
     q: "How much does it cost?",
-    a: `Nothing to build, host or run. You pay ${usd(PER_CLIENT)} for each new client the site books, once they come in for their first visit. That's our founding price for our first ${FOUNDING_SPOTS} practices, locked in for as long as you stay; after that it's ${usd(LATER_PRICE)}.`,
+    a: `Nothing to build, host or market the site. You pay ${usd(PER_CLIENT)} for each new client the site books, once they come in for their first visit. That's our founding price for our first ${FOUNDING_SPOTS} practices, locked in for as long as you stay; after that it's ${usd(LATER_PRICE)}.`,
   },
   {
     q: "What counts as a new client?",
@@ -167,7 +167,15 @@ const FAQ = [
   },
   {
     q: "Do I have to replace my current website?",
-    a: "No. Your current site can stay exactly as it is. The new site is a second way for people to find you on Google, built for the treatment searches you don't show up for today. Or we can make it your main site, your choice.",
+    a: "No. Your current site stays as it is. The second site goes after the treatment searches you don't show up for today, so people who haven't heard of you can find you.",
+  },
+  {
+    q: "Who owns the second website?",
+    a: "We do. It lives on a domain we own, and we pay for the hosting and marketing, which is why it costs you nothing up front. Your name, photos and bookings are always yours, and if you stop, we take the site down within 7 days and never use your name again.",
+  },
+  {
+    q: "Can I buy it?",
+    a: "Yes. Once it's been live for 6 months, you can buy it outright for 12 times your average monthly bill. The domain, every page and all the content move to you, and your monthly bill stops. For example, if you've averaged $300 a month, the site is yours for $3,600.",
   },
   {
     q: "Does it work with my booking software?",
@@ -199,7 +207,7 @@ const FAQ = [
   },
 ];
 
-function Cta({ children = "Get my free website", className = "btn" }: { children?: React.ReactNode; className?: string }) {
+function Cta({ children = "Get my second website", className = "btn" }: { children?: React.ReactNode; className?: string }) {
   return (
     <a className={className} href={CALL}>
       {children}
@@ -228,20 +236,22 @@ export default function HomeFreeSite() {
               <span className="fw-offer-dot" aria-hidden="true" />
               Founding offer · first {FOUNDING_SPOTS} practices
             </p>
-            <h1 data-prism-calm="0.8">Get Your Free Website. Pay Only For New Clients It Books.</h1>
+            <h1 data-prism-calm="0.8">You Run The Spa. We&apos;ll Bring In New Clients.</h1>
+            <p className="fw-sub" data-prism-calm="0.6">
+              We build and market a second website that sends new people to you. There&apos;s no setup fee or contract, and you pay {usd(PER_CLIENT)} for each new client who comes in.
+            </p>
             <ul className="hx-bullets" data-prism-calm="0.6">
-              <li><LineIcon name="check" /> A new website, built for you free</li>
-              <li><LineIcon name="check" /> Six booking systems built in, live in 14 days</li>
-              <li><LineIcon name="check" /> {usd(PER_CLIENT)} per new client, $0 if it books nobody</li>
-              <li><LineIcon name="check" /> No setup fee, no retainer, no contract</li>
+              <li><LineIcon name="check" /> Six booking systems, live in 14 days</li>
+              <li><LineIcon name="check" /> Books into the software you use now</li>
+              <li><LineIcon name="check" /> $0 in any month it brings you nobody</li>
             </ul>
             <div className="hx-ctas">
               <a className="btn hv-cta-hero" href={CALL}>
-                Get my free website
+                Get my second website
                 <span className="hv-cta-arrow" aria-hidden="true">→</span>
               </a>
               <a className="hx-demo" href="#pay">
-                How can it be free? <span>See how you pay</span>
+                Wondering how billing works? <span>See how you pay</span>
               </a>
             </div>
             <ProofLine />
@@ -268,8 +278,8 @@ export default function HomeFreeSite() {
       <section className="hv-sec hv-systems" id="systems">
         <div className="wrap">
           <div className="hv-head">
-            <h2>Your Free Website Comes With 6 Systems That Turn Visitors Into Booked Consults</h2>
-            <p>Not a template with a contact form. Each system is built and run for you, and each one raises how many of your visitors book.</p>
+            <h2>Your Second Website Comes With 6 Systems That Turn Visitors Into Booked Consults</h2>
+            <p>We build and run each system for you, and each one raises how many of your visitors book.</p>
           </div>
           <div className="hv-sys-list">
             {SYSTEMS.map(({ n, cat, name, tag, pts, Art }, i) => (
@@ -305,8 +315,8 @@ export default function HomeFreeSite() {
       <section className="hv-sec">
         <div className="wrap">
           <div className="hv-head">
-            <h2>Why It&apos;s Free: We Only Get Paid When You Do</h2>
-            <p>Your bill comes from new clients who walk in, so our whole job is making the site book.</p>
+            <h2>Why It Costs You Nothing Up Front</h2>
+            <p>We only get paid when a new client walks in, so our job is to make the site book.</p>
           </div>
           <div className="hv-benefits">
             {WHY_FREE.map(({ Art, ...b }) => (
@@ -342,7 +352,7 @@ export default function HomeFreeSite() {
       {/* ---------------- Proof ---------------- */}
       <LaserAwayProof
         title="We Know What Makes A Website Book"
-        lede="Every free site is built on five years of testing at one of the biggest aesthetic brands in the country."
+        lede="Every site we build uses what Gabe learned in five years of testing at one of the biggest aesthetic brands in the country."
       />
 
       {/* ---------------- Pay per new client (plan card look) ---------------- */}
@@ -350,13 +360,13 @@ export default function HomeFreeSite() {
         <div className="wrap">
           <div className="hv-head">
             <h2>$0 Up Front. You Only Pay For New Clients.</h2>
-            <p>Everything below is included free. If the site books nobody in a month, that month costs nothing.</p>
+            <p>You don&apos;t pay to build, host or market the site. If it books nobody in a month, that month costs nothing.</p>
           </div>
           <div className="pv-one fw-card">
             <div className="pv-one-l">
               <span className="pr-tag">Founding offer</span>
-              <h2 className="pr-name pv-name">Free Website + 6 Booking Systems</h2>
-              <p className="pr-sub">Designed, built, hosted and improved for you.</p>
+              <h2 className="pr-name pv-name">Your Second Website + 6 Booking Systems</h2>
+              <p className="pr-sub">Designed, built, hosted and marketed by us.</p>
               <p className="pv-was">
                 <s>{usd(TOTAL)}</s> value in year one
               </p>
@@ -551,17 +561,17 @@ export default function HomeFreeSite() {
       {/* ---------------- Final CTA ---------------- */}
       <section className="hv-book" id="book">
         <div className="wrap hv-final">
-          <h2>Get Your Free Website</h2>
+          <h2>Get Your Second Website</h2>
           <p>
-            Designed, built and run for you, live in 14 days. You pay {usd(PER_CLIENT)} only when it books you a new client.
+            We build it, run it and market it, and it&apos;s live in 14 days. You pay {usd(PER_CLIENT)} only when it books you a new client.
           </p>
           <ul>
-            <li><LineIcon name="check" /> $0 to build, host and run</li>
+            <li><LineIcon name="check" /> $0 to build, host and market</li>
             <li><LineIcon name="check" /> Six booking systems built in</li>
-            <li><LineIcon name="check" /> No contract, stop anytime</li>
+            <li><LineIcon name="check" /> Stop anytime with 30 days&apos; notice</li>
           </ul>
           <a className="btn hv-cta-hero" href={CALL}>
-            Get my free website
+            Get my second website
             <span className="hv-cta-arrow" aria-hidden="true">→</span>
           </a>
           <p className="hv-book-alt">
