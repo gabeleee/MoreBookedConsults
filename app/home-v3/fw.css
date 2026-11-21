@@ -1,0 +1,68 @@
+/* Homepage v3 preview (free website, pay per new client). Only new pieces;
+   everything else reuses home-v2.css + the pricing card styles. */
+.fw-offer{display:inline-flex;align-items:center;gap:9px;margin:0 0 16px;padding:6px 14px;border-radius:999px;
+  background:linear-gradient(90deg,rgba(195,46,132,.12),rgba(191,105,210,.12));border:1px solid rgba(195,46,132,.28);
+  font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--violet-deep);font-weight:600}
+.fw-offer-dot{width:8px;height:8px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 0 rgba(195,46,132,.5);animation:fwPulse 2s infinite}
+@keyframes fwPulse{0%{box-shadow:0 0 0 0 rgba(195,46,132,.45)}70%{box-shadow:0 0 0 9px rgba(195,46,132,0)}100%{box-shadow:0 0 0 0 rgba(195,46,132,0)}}
+@media (prefers-reduced-motion:reduce){.fw-offer-dot{animation:none}}
+.hx-copy .hv-proofline{margin:22px 0 0}
+
+/* Plan card, free-site version */
+.fw-card .pr-price{margin-bottom:0}
+.fw-then{margin:2px 0 18px;font-size:17px;color:var(--ink)}
+.fw-then b{color:var(--violet-deep);font-family:var(--display);font-size:22px;letter-spacing:-.02em}
+.fw-total{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding:14px 16px;border-radius:14px;
+  background:linear-gradient(90deg,rgba(195,46,132,.08),rgba(191,105,210,.08));border:1px solid var(--line)}
+.fw-total span{font-weight:600;color:var(--ink)}
+.fw-total b{font-family:var(--display);font-size:28px;color:var(--violet-deep);letter-spacing:-.02em}
+
+/* Example month + cost comparison */
+.fw-math{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:980px;margin:22px auto 0;text-align:left}
+.fw-ex{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px}
+.fw-k{margin:0 0 12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.fw-ex-row{display:flex;justify-content:space-between;margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.fw-ex-row b{font-family:var(--display);font-size:20px;color:var(--ink)}
+.fw-ex-tot{border-bottom:0}
+.fw-ex-tot b{color:var(--violet-deep)}
+.fw-small{margin:10px 0 0;font-size:13px;line-height:1.45;color:var(--soft)}
+.fw-small a{color:var(--violet-deep);text-decoration:underline;text-underline-offset:2px}
+.fw-bars{display:grid;gap:14px}
+.fw-bar{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;font-size:14.5px;color:var(--ink)}
+.fw-bar i{grid-column:1/2;height:12px;border-radius:999px;background:#e4d2d9}
+.fw-bar b{grid-row:1/3;grid-column:2;font-family:var(--display);font-size:24px;color:var(--soft)}
+.fw-bar.us i{background:linear-gradient(90deg,var(--violet),var(--blue))}
+.fw-bar.us b{color:var(--violet-deep)}
+.fw-found{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;max-width:980px;margin:18px auto 0;padding:18px 22px;border-radius:18px;
+  text-align:left;background:var(--deep);color:#fff}
+.fw-found b{font-family:var(--display);font-size:19px;letter-spacing:-.01em}
+.fw-found span{flex:1 1 320px;color:rgba(255,255,255,.78);font-size:15px}
+.fw-found-btn{margin-left:auto}
+
+/* How we count */
+.fw-count{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:980px;margin:0 auto}
+.fw-col{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.fw-col ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fw-col li{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:15.5px;line-height:1.45;color:var(--ink)}
+.fw-col li svg{width:20px;height:20px;margin-top:1px}
+.fw-col.yes li svg{color:var(--violet)}
+.fw-col.no li svg{color:var(--soft)}
+.fw-count-note{max-width:760px;margin:20px auto 0;text-align:center;font-size:15px;color:var(--soft)}
+
+/* Other plans */
+.fw-other{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:980px;margin:0 auto}
+.fw-o{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:20px 22px;border-radius:18px;background:#fff;
+  border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:border-color .2s,transform .2s}
+.fw-o:hover{border-color:var(--violet);transform:translateY(-2px)}
+.fw-o b{font-size:16.5px}
+.fw-o p{margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--soft)}
+.fw-o em{font-style:normal;font-family:var(--display);font-size:20px;color:var(--ink);white-space:nowrap}
+
+@media (max-width:760px){
+  .fw-math,.fw-count,.fw-other{grid-template-columns:1fr}
+  .fw-found-btn{margin-left:0;width:100%;justify-content:center}
+  .fw-o{grid-template-columns:auto 1fr}
+  .fw-o em{grid-column:2}
+}
+.fw-card .pv-hi li:last-child{font-weight:700;color:var(--ink)}
+@media (max-width:420px){.fw-offer{font-size:11px;padding:5px 12px}}
