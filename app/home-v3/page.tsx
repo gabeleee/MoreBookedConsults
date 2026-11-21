@@ -238,12 +238,13 @@ export default function HomeFreeSite() {
             </p>
             <h1 data-prism-calm="0.8">You Run The Spa. We&apos;ll Bring In New Clients.</h1>
             <p className="fw-sub" data-prism-calm="0.6">
-              We build and market a second website that sends new people to you. There&apos;s no setup fee or contract, and you pay {usd(PER_CLIENT)} for each new client who comes in.
+              We build and market a second website that sends new people to you. You pay {usd(PER_CLIENT)} for each new client who comes in, and nothing else.
             </p>
             <ul className="hx-bullets" data-prism-calm="0.6">
               <li><LineIcon name="check" /> Six booking systems, live in 14 days</li>
               <li><LineIcon name="check" /> Books into the software you use now</li>
-              <li><LineIcon name="check" /> $0 in any month it brings you nobody</li>
+              <li><LineIcon name="check" /> Pay only when a new client walks in</li>
+              <li><LineIcon name="check" /> No setup fee or contract</li>
             </ul>
             <div className="hx-ctas">
               <a className="btn hv-cta-hero" href={CALL}>
