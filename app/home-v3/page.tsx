@@ -241,10 +241,10 @@ export default function HomeFreeSite() {
               We build and market a second website that sends new people to you. You pay {usd(PER_CLIENT)} for each new client who comes in, and nothing else.
             </p>
             <ul className="hx-bullets" data-prism-calm="0.6">
-              <li><LineIcon name="check" /> Six booking systems, live in 14 days</li>
-              <li><LineIcon name="check" /> Books into the software you use now</li>
-              <li><LineIcon name="check" /> Pay only when a new client walks in</li>
-              <li><LineIcon name="check" /> No setup fee or contract</li>
+              <li><LineIcon name="check" /> A second website for your spa, built by us</li>
+              <li><LineIcon name="check" /> We market it and bring people to it</li>
+              <li><LineIcon name="check" /> You never pay to build or run it</li>
+              <li><LineIcon name="check" /> Bookings go straight into your booking software</li>
             </ul>
             <div className="hx-ctas">
               <a className="btn hv-cta-hero" href={CALL}>
