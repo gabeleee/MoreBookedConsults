@@ -293,6 +293,20 @@ export default function HomeFreeSite() {
         </div>
       </section>
 
+      {/* ---------------- Booking software band ---------------- */}
+      <section className="hv-band" aria-label="Booking software we work with">
+        <div className="wrap">
+          <p className="hv-band-l">Books straight into the software you already use</p>
+          <ul className="hv-platforms">
+            {PLATFORMS.map((p) => (
+              <li key={p.name}>
+                <img src={`/logos/booking/${p.file}`} alt={p.name} style={{ height: p.h }} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* ---------------- Pay per new client (plan card look) ---------------- */}
       <section className="hv-sec pr pv hv-pricing" id="pay">
         <div className="wrap">
@@ -403,20 +417,6 @@ export default function HomeFreeSite() {
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* ---------------- Booking software band ---------------- */}
-      <section className="hv-band" aria-label="Booking software we work with">
-        <div className="wrap">
-          <p className="hv-band-l">Books straight into the software you already use</p>
-          <ul className="hv-platforms">
-            {PLATFORMS.map((p) => (
-              <li key={p.name}>
-                <img src={`/logos/booking/${p.file}`} alt={p.name} style={{ height: p.h }} />
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 
