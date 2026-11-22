@@ -131,3 +131,11 @@
 .pdp-tile-ic{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:linear-gradient(160deg,#FFF1F3,#F5E4F2);color:var(--violet);border:1px solid rgba(195,46,132,.18)}
 .pdp-tile-ic svg{width:20px;height:20px}
 @media (max-width:560px){.pdp-tile{grid-template-columns:1fr;gap:8px}.pdp-tile-ic{width:34px;height:34px}}
+/* Six-systems list: icons as dark line art on white, no tile (Gabe 11-22) */
+.pdp-f-ic .pm-tile{background:none;box-shadow:none;width:40px;height:40px}
+.pdp-f-ic .pm-tile svg{width:92%;height:92%}
+.pdp-f-ic .pm-soft,.pdp-f-ic .pm-acc{stroke:var(--ink)}
+.pdp-f-ic .pm-faint{stroke:rgba(57,26,41,.35)}
+.pdp-f-ic .pm-dot,.pdp-f-ic .pm-acc-fill{fill:var(--ink)}
+.pdp-f-ic .pm-ink{stroke:#fff}
+.pdp-f-ic .pm-ink-fill{fill:#fff}
