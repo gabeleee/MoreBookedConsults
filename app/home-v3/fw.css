@@ -151,3 +151,7 @@ a.fw-browser,a.fw-browser span{text-decoration:none}
 
 /* Pricing sits right under the hero now: less gap */
 #pay.hv-sec{padding-top:56px}
+
+/* Logo band right under the hero: less space above, more below (Gabe 11-22) */
+.hx-hero:has(.fw-mock){padding-bottom:28px}
+.hx-hero:has(.fw-mock) + .hv-band{padding:6px 0 40px}
