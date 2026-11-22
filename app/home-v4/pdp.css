@@ -119,3 +119,15 @@
 @media (max-width:980px){.pdp-left{display:contents}.pg{order:0}.pdp-sample{order:1;margin-top:-16px}.pdp-right{order:2}.pdp-proof{order:3;margin-top:0}}
 .pdp-right h1 .fw-ast{font-size:.45em;vertical-align:super;line-height:0}
 @media (max-width:980px){.pdp-grid{grid-template-columns:minmax(0,1fr)}.pg,.pdp-proof,.pdp-sample{min-width:0}}
+/* Feature list with product icons */
+.pdp-f{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;margin:0 0 18px}
+.pdp-f-ic{display:flex;gap:6px}
+.pdp-f-ic .pm-tile{width:40px;height:40px;border-radius:11px}
+.pdp-f b{display:block;font-size:17px;color:var(--ink);margin:1px 0 3px}
+.pdp-f b sup{font-size:.55em;margin-left:1px}
+.pdp-feat .pdp-f p{margin:0;font-size:15.5px;line-height:1.5;color:var(--soft)}
+/* Trust tiles with icons */
+.pdp-tile{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.pdp-tile-ic{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:linear-gradient(160deg,#FFF1F3,#F5E4F2);color:var(--violet);border:1px solid rgba(195,46,132,.18)}
+.pdp-tile-ic svg{width:20px;height:20px}
+@media (max-width:560px){.pdp-tile{grid-template-columns:1fr;gap:8px}.pdp-tile-ic{width:34px;height:34px}}

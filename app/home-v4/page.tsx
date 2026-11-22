@@ -55,19 +55,20 @@ const PLATFORMS = [
 ];
 
 const TILES = [
-  { k: "Fast setup", v: "Live in 14 days, and you check it before it launches" },
-  { k: "No risk", v: "No setup fee, no retainer, no contract" },
-  { k: "Fair billing", v: "Existing clients and no-shows never count" },
-  { k: "Real people", v: "Gabe leads every site, by email or text" },
+  { icon: "clock", k: "Fast setup", v: "Live in 14 days, and you check it before it launches" },
+  { icon: "shield", k: "No risk", v: "No setup fee, no retainer, no contract" },
+  { icon: "dollar", k: "Fair billing", v: "Existing clients and no-shows never count" },
+  { icon: "users", k: "Real people", v: "Gabe leads every site, by email or text" },
 ];
 
-const FEATURES = [
-  { b: "Glide Path:", p: "Visitors pick what they want help with, see the real price, and land in your booking software with the right treatment already picked." },
-  { b: "Authority Atlas:", p: "New Google pages for your treatments and your city every month, so people who don't know you yet can find you." },
-  { b: "Sienna AI:", p: "Your AI receptionist answers calls while you're with a client, and texts back anyone who stops booking halfway." },
-  { b: "Second Glance:", p: "A friendly first-visit offer for visitors about to leave, so more of them book instead of disappearing." },
-  { b: "Lift Lab and Leak Finder:", p: "We watch where visitors drop off and test fixes every month, keeping whatever books more people." },
-  { b: "Clear View:", p: "Your own live dashboard: every new client the site booked, where they came from, and what we improved." },
+type MarkId = Parameters<typeof ProductMark>[0]["id"];
+const FEATURES: { marks: MarkId[]; names: string[]; p: string }[] = [
+  { marks: ["glide-path"], names: ["Glide Path"], p: "Visitors pick what they want help with, see the real price, and land in your booking software with the right treatment already picked." },
+  { marks: ["atlas"], names: ["Authority Atlas"], p: "New Google pages for your treatments and your city every month, so people who don't know you yet can find you." },
+  { marks: ["sienna"], names: ["Sienna AI"], p: "Your AI receptionist answers calls while you're with a client, and texts back anyone who stops booking halfway." },
+  { marks: ["second-glance"], names: ["Second Glance"], p: "A friendly first-visit offer for visitors about to leave, so more of them book instead of disappearing." },
+  { marks: ["lift-lab", "leak-finder"], names: ["Lift Lab", "Leak Finder"], p: "We watch where visitors drop off and test fixes every month, keeping whatever books more people." },
+  { marks: ["clear-view"], names: ["Clear View"], p: "Your own live dashboard: every new client the site booked, where they came from, and what we improved." },
 ];
 
 const FAQ = [
@@ -217,8 +218,13 @@ export default function HomePdp() {
               <div className="pdp-tiles">
                 {TILES.map((t) => (
                   <div key={t.k} className="pdp-tile">
-                    <small>{t.k}</small>
-                    <span>{t.v}</span>
+                    <span className="pdp-tile-ic" aria-hidden="true">
+                      <LineIcon name={t.icon} />
+                    </span>
+                    <div>
+                      <small>{t.k}</small>
+                      <span>{t.v}</span>
+                    </div>
                   </div>
                 ))}
               </div>
@@ -231,9 +237,25 @@ export default function HomePdp() {
               <div className="pdp-feat">
                 <h2>Six Systems That Turn Your Visitors Into Booked Consults</h2>
                 {FEATURES.map((f) => (
-                  <p key={f.b}>
-                    <b>{f.b}</b> {f.p}
-                  </p>
+                  <div key={f.names[0]} className="pdp-f">
+                    <span className="pdp-f-ic">
+                      {f.marks.map((m) => (
+                        <ProductMark key={m} id={m} />
+                      ))}
+                    </span>
+                    <div>
+                      <b>
+                        {f.names.map((n, i) => (
+                          <span key={n}>
+                            {i > 0 && " and "}
+                            {n}
+                            <sup>™</sup>
+                          </span>
+                        ))}
+                      </b>
+                      <p>{f.p}</p>
+                    </div>
+                  </div>
                 ))}
               </div>
             </div>
