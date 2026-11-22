@@ -293,6 +293,119 @@ export default function HomeFreeSite() {
         </div>
       </section>
 
+      {/* ---------------- Pay per new client (plan card look) ---------------- */}
+      <section className="hv-sec pr pv hv-pricing" id="pay">
+        <div className="wrap">
+          <div className="hv-head">
+            <h2>$0 Up Front. You Only Pay For New Clients.</h2>
+            <p>You don&apos;t pay to build, host or market the site. If it books nobody in a month, that month costs nothing.</p>
+          </div>
+          <div className="pv-one fw-card">
+            <div className="pv-one-l">
+              <span className="pr-tag">Limited-time offer</span>
+              <h2 className="pr-name pv-name">Free Website<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a></h2>
+              <p className="pr-sub">Designed, built, hosted and marketed by us.</p>
+              <p className="pv-was">
+                <s>{usd(TOTAL)}</s> value in year one
+              </p>
+              <p className="pr-price">
+                $0<span> up front</span>
+              </p>
+              <p className="fw-then">
+                Then <b>{usd(PER_CLIENT)}</b> per new client it books
+              </p>
+              <div className="pv-hi">
+                <span>What you get</span>
+                <ul>
+                  {["A custom website, built and hosted free", "Marketing on Google and Facebook, on us", "New clients booked into your calendar", "A bill only when someone new walks in"].map((h) => (
+                    <li key={h}>
+                      <LineIcon name="check" />
+                      {h}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <Cta />
+              <p className="pv-one-note">No setup fee, no contract.</p>
+              <p className="fw-note fw-note-card">{FREE_NOTE}</p>
+            </div>
+            <div className="pv-one-r">
+              <p className="pv-one-k">
+                <span>What&apos;s included</span>
+                <span>Value in year one</span>
+              </p>
+              <ul className="pv-rows pv-vrows">
+                {INCLUDED.map((r) => (
+                  <li key={r.name}>
+                    <RowIcon r={r} />
+                    <div>
+                      <span className="pv-ttl">
+                        <b className="pv-b">
+                          {r.name}
+                          {r.mark || r.name === "Signature Site" ? <sup>™</sup> : null}
+                        </b>
+                      </span>
+                      <span>{r.d}</span>
+                    </div>
+                    <s className="pv-val">{usd(r.value)}</s>
+                  </li>
+                ))}
+              </ul>
+              <div className="fw-total">
+                <span>Your cost to start</span>
+                <b>$0</b>
+              </div>
+              <OfferCountdown ends={OFFER_ENDS} label={OFFER_ENDS_LABEL} />
+            </div>
+          </div>
+
+          {/* Example month + cost comparison */}
+          <div className="fw-math">
+            <div className="fw-ex">
+              <p className="fw-k">Example month</p>
+              <p className="fw-ex-row">
+                <span>New clients booked</span>
+                <b>{EXAMPLE_CLIENTS}</b>
+              </p>
+              <p className="fw-ex-row">
+                <span>
+                  {EXAMPLE_CLIENTS} × {usd(PER_CLIENT)}
+                </span>
+                <b>{usd(EXAMPLE_CLIENTS * PER_CLIENT)}</b>
+              </p>
+              <p className="fw-ex-row fw-ex-tot">
+                <span>A month with none</span>
+                <b>$0</b>
+              </p>
+              <p className="fw-small">Illustrative. There&apos;s no monthly limit.</p>
+            </div>
+            <div className="fw-ex">
+              <p className="fw-k">What a new client usually costs</p>
+              <div className="fw-bars">
+                <div className="fw-bar">
+                  <span>Industry average</span>
+                  <i style={{ width: "100%" }} />
+                  <b>$132</b>
+                </div>
+                <div className="fw-bar us">
+                  <span>More Booked Consults</span>
+                  <i style={{ width: `${Math.round((PER_CLIENT / 132) * 100)}%` }} />
+                  <b>{usd(PER_CLIENT)}</b>
+                </div>
+              </div>
+              <p className="fw-small">
+                The average cost to bring in one new med spa client is $132, per Growth99&apos;s 2026 State of Aesthetic &amp; Elective Wellness
+                Marketing Report, as cited by{" "}
+                <a href="https://www.americanmedspa.org/" rel="noopener">
+                  AmSpa
+                </a>
+                .
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ---------------- Booking software band ---------------- */}
       <section className="hv-band" aria-label="Booking software we work with">
         <div className="wrap">
@@ -444,119 +557,6 @@ export default function HomeFreeSite() {
         title="We Know What Makes A Website Book"
         lede="Every site we build uses what Gabe learned in five years of testing at one of the biggest aesthetic brands in the country."
       />
-
-      {/* ---------------- Pay per new client (plan card look) ---------------- */}
-      <section className="hv-sec pr pv hv-pricing" id="pay">
-        <div className="wrap">
-          <div className="hv-head">
-            <h2>$0 Up Front. You Only Pay For New Clients.</h2>
-            <p>You don&apos;t pay to build, host or market the site. If it books nobody in a month, that month costs nothing.</p>
-          </div>
-          <div className="pv-one fw-card">
-            <div className="pv-one-l">
-              <span className="pr-tag">Limited-time offer</span>
-              <h2 className="pr-name pv-name">Free Website<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a> + 6 Booking Systems</h2>
-              <p className="pr-sub">Designed, built, hosted and marketed by us.</p>
-              <p className="pv-was">
-                <s>{usd(TOTAL)}</s> value in year one
-              </p>
-              <p className="pr-price">
-                $0<span> up front</span>
-              </p>
-              <p className="fw-then">
-                Then <b>{usd(PER_CLIENT)}</b> per new client it books
-              </p>
-              <div className="pv-hi">
-                <span>You never pay for</span>
-                <ul>
-                  {["Building or hosting the site", "Your existing clients", "No-shows and cancellations", "A month with no new clients"].map((h) => (
-                    <li key={h}>
-                      <LineIcon name="check" />
-                      {h}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <Cta />
-              <p className="pv-one-note">No setup fee, no contract.</p>
-              <p className="fw-note fw-note-card">{FREE_NOTE}</p>
-            </div>
-            <div className="pv-one-r">
-              <p className="pv-one-k">
-                <span>What&apos;s included</span>
-                <span>Value in year one</span>
-              </p>
-              <ul className="pv-rows pv-vrows">
-                {INCLUDED.map((r) => (
-                  <li key={r.name}>
-                    <RowIcon r={r} />
-                    <div>
-                      <span className="pv-ttl">
-                        <b className="pv-b">
-                          {r.name}
-                          {r.mark || r.name === "Signature Site" ? <sup>™</sup> : null}
-                        </b>
-                      </span>
-                      <span>{r.d}</span>
-                    </div>
-                    <s className="pv-val">{usd(r.value)}</s>
-                  </li>
-                ))}
-              </ul>
-              <div className="fw-total">
-                <span>Your cost to start</span>
-                <b>$0</b>
-              </div>
-              <OfferCountdown ends={OFFER_ENDS} label={OFFER_ENDS_LABEL} />
-            </div>
-          </div>
-
-          {/* Example month + cost comparison */}
-          <div className="fw-math">
-            <div className="fw-ex">
-              <p className="fw-k">Example month</p>
-              <p className="fw-ex-row">
-                <span>New clients booked</span>
-                <b>{EXAMPLE_CLIENTS}</b>
-              </p>
-              <p className="fw-ex-row">
-                <span>
-                  {EXAMPLE_CLIENTS} × {usd(PER_CLIENT)}
-                </span>
-                <b>{usd(EXAMPLE_CLIENTS * PER_CLIENT)}</b>
-              </p>
-              <p className="fw-ex-row fw-ex-tot">
-                <span>A month with none</span>
-                <b>$0</b>
-              </p>
-              <p className="fw-small">Illustrative. There&apos;s no monthly limit.</p>
-            </div>
-            <div className="fw-ex">
-              <p className="fw-k">What a new client usually costs</p>
-              <div className="fw-bars">
-                <div className="fw-bar">
-                  <span>Industry average</span>
-                  <i style={{ width: "100%" }} />
-                  <b>$132</b>
-                </div>
-                <div className="fw-bar us">
-                  <span>More Booked Consults</span>
-                  <i style={{ width: `${Math.round((PER_CLIENT / 132) * 100)}%` }} />
-                  <b>{usd(PER_CLIENT)}</b>
-                </div>
-              </div>
-              <p className="fw-small">
-                The average cost to bring in one new med spa client is $132, per Growth99&apos;s 2026 State of Aesthetic &amp; Elective Wellness
-                Marketing Report, as cited by{" "}
-                <a href="https://www.americanmedspa.org/" rel="noopener">
-                  AmSpa
-                </a>
-                .
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* ---------------- How we count ---------------- */}
       <section className="hv-sec fw-count-sec">
