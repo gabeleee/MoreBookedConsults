@@ -137,7 +137,7 @@ a.fw-browser,a.fw-browser span{text-decoration:none}
 
 /* Offer countdown (under "Your cost to start") */
 .fw-cd{margin-top:12px;padding:14px 16px 16px;border-radius:14px;background:linear-gradient(165deg,#FFF1F3,#FAEEF7);border:1px solid rgba(195,46,132,.22);text-align:center}
-.fw-cd-k{margin:0 0 10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--violet-deep)}
+.fw-cd-k{margin:0 0 12px;font-family:var(--display);font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:var(--ink)}
 .fw-cd-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .fw-cd-box{display:flex;flex-direction:column;align-items:center;padding:8px 0 6px;border-radius:10px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 14px -10px rgba(195,46,132,.45)}
 .fw-cd-box b{font-family:var(--display);font-size:26px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--violet-deep)}
