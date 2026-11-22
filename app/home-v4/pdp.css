@@ -139,3 +139,14 @@
 .pdp-f-ic .pm-dot,.pdp-f-ic .pm-acc-fill{fill:var(--ink)}
 .pdp-f-ic .pm-ink{stroke:#fff}
 .pdp-f-ic .pm-ink-fill{fill:#fff}
+/* More gallery slides: thumbnails scroll sideways */
+.pg-thumbs{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory}
+.pg-thumbs::-webkit-scrollbar{display:none}
+.pg-thumb{flex:0 0 58px;height:58px;scroll-snap-align:start}
+@media (max-width:560px){.pg-thumb{flex-basis:48px;height:48px}}
+/* Smaller six-systems icons (Gabe 11-22) */
+.pdp-f-ic .pm-tile{width:28px;height:28px}
+.pdp-f{gap:12px}
+/* Center the trust-tile icons (the caption span rule was overriding the box) */
+.pdp-tile .pdp-tile-ic{display:grid;place-items:center;margin:0;font-size:0;line-height:0}
+.pdp-tile .pdp-tile-ic svg{display:block;margin:0}
