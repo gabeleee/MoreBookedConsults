@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 };
 
 // One place for the offer numbers (from the 11-21 proposals).
-const PER_CLIENT = 75; // Gabe 11-21: $75 flat (pays for Facebook ads, so clients don't wait on SEO)
+const PER_CLIENT = 75; // Gabe 11-21: $75 flat. Gabe 11-22: Facebook ads are an unadvertised extra, never promised on the page.
 // Gabe 11-22: a countdown to a real end date replaces "first 10 practices". Change both lines together.
 const OFFER_ENDS = "2026-12-31T23:59:59-06:00";
 const OFFER_ENDS_LABEL = "Dec 31";
@@ -166,7 +166,7 @@ const FAQ = [
   },
   {
     q: "Do I pay for ads?",
-    a: "No. We market the site on Google, and where it makes sense we also run Facebook and Instagram ads to it, so you don't have to wait months for Google to kick in. Either way, the ad budget is ours, never yours.",
+    a: "No. Any marketing we do for the site is on us, never on your bill. You only pay for the new clients it brings in.",
   },
   {
     q: "How much does it cost?",
@@ -253,7 +253,7 @@ export default function HomeFreeSite() {
             </p>
             <ul className="hx-bullets" data-prism-calm="0.6">
               <li><LineIcon name="check" /> Built for your spa, live in 14 days</li>
-              <li><LineIcon name="check" /> We market it on Google and Facebook</li>
+              <li><LineIcon name="check" /> We market it and bring people to it</li>
               <li><LineIcon name="check" /> You only pay for new clients it books</li>
               <li><LineIcon name="check" /> Books straight into your current software</li>
             </ul>
@@ -331,7 +331,7 @@ export default function HomeFreeSite() {
               <div className="pv-hi">
                 <span>What you get</span>
                 <ul>
-                  {["A custom website, built and hosted free", "Marketing on Google and Facebook, on us", "New clients booked into your calendar", "A bill only when someone new walks in"].map((h) => (
+                  {["A custom website, built and hosted free", "Marketing to bring in new people, on us", "New clients booked into your calendar", "A bill only when someone new walks in"].map((h) => (
                     <li key={h}>
                       <LineIcon name="check" />
                       {h}
