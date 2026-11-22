@@ -11,6 +11,7 @@ import "./fw.css";
 import LaserAwayProof from "@/components/home/LaserAwayProof";
 import PrismBackground from "@/components/PrismBackground";
 import ProofLine from "@/components/home/ProofLine";
+import OfferCountdown from "@/components/home/OfferCountdown";
 import { LineIcon } from "@/components/LineIcon";
 import { ProductTitle, ProductMark, MARK_FOR } from "@/components/home/ProductMark";
 import { FastArt, KeepArt, DoneArt, MeasuredArt, GlidePathArt, SiennaArt, SecondGlanceArt, LeakFinderArt, LiftLabArt, ClearViewArt } from "@/components/home/SystemArt";
@@ -29,7 +30,9 @@ export const metadata: Metadata = {
 
 // One place for the offer numbers (from the 11-21 proposals).
 const PER_CLIENT = 75; // Gabe 11-21: $75 flat (pays for Facebook ads, so clients don't wait on SEO)
-const FOUNDING_SPOTS = 10;
+// Gabe 11-22: a countdown to a real end date replaces "first 10 practices". Change both lines together.
+const OFFER_ENDS = "2026-12-31T23:59:59-06:00";
+const OFFER_ENDS_LABEL = "Dec 31";
 const EXAMPLE_CLIENTS = 6;
 const usd = (n: number) => "$" + n.toLocaleString("en-US");
 
@@ -242,7 +245,7 @@ export default function HomeFreeSite() {
           <div className="hx-copy">
             <p className="fw-offer">
               <span className="fw-offer-dot" aria-hidden="true" />
-              Founding offer · first {FOUNDING_SPOTS} practices
+              Free website offer · ends {OFFER_ENDS_LABEL}
             </p>
             <h1 data-prism-calm="0.8">Get A Free Website That Brings You New Clients<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a></h1>
             <p className="fw-sub" data-prism-calm="0.6">
@@ -451,7 +454,7 @@ export default function HomeFreeSite() {
           </div>
           <div className="pv-one fw-card">
             <div className="pv-one-l">
-              <span className="pr-tag">Founding offer</span>
+              <span className="pr-tag">Limited-time offer</span>
               <h2 className="pr-name pv-name">Free Website<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a> + 6 Booking Systems</h2>
               <p className="pr-sub">Designed, built, hosted and marketed by us.</p>
               <p className="pv-was">
@@ -504,10 +507,11 @@ export default function HomeFreeSite() {
                 <span>Your cost to start</span>
                 <b>$0</b>
               </div>
+              <OfferCountdown ends={OFFER_ENDS} label={OFFER_ENDS_LABEL} />
             </div>
           </div>
 
-          {/* Example month + founding note */}
+          {/* Example month + cost comparison */}
           <div className="fw-math">
             <div className="fw-ex">
               <p className="fw-k">Example month</p>
@@ -550,17 +554,6 @@ export default function HomeFreeSite() {
                 .
               </p>
             </div>
-          </div>
-          <div className="fw-found">
-            <span className="fw-found-ic" aria-hidden="true">
-              <LineIcon name="gift" />
-            </span>
-            <div className="fw-found-t">
-              <p className="fw-k">Founding offer</p>
-              <b>The first {FOUNDING_SPOTS} practices get their website built free.</b>
-              <span>We&apos;re keeping the first group small, so each site gets built and marketed with our full attention.</span>
-            </div>
-            <Cta className="btn fw-found-btn">Get my free website →</Cta>
           </div>
         </div>
       </section>
@@ -667,7 +660,7 @@ export default function HomeFreeSite() {
             <span className="hv-cta-arrow" aria-hidden="true">→</span>
           </a>
           <p className="hv-book-alt">
-            Free websites for our first {FOUNDING_SPOTS} practices. Prefer a flat plan? <Link href="/pricing/">See pricing</Link>.
+            Free website offer ends {OFFER_ENDS_LABEL}. Prefer a flat plan? <Link href="/pricing/">See pricing</Link>.
           </p>
           <p className="fw-note fw-note-final">{FREE_NOTE}</p>
         </div>
