@@ -12,6 +12,7 @@ import LaserAwayProof from "@/components/home/LaserAwayProof";
 import PrismBackground from "@/components/PrismBackground";
 import ProofLine from "@/components/home/ProofLine";
 import OfferCountdown from "@/components/home/OfferCountdown";
+import { PER_CLIENT, OFFER_ENDS, OFFER_ENDS_LABEL, SIGNUP as CALL, SAMPLE_URL, usd, FREE_NOTE, INCLUDED, TOTAL, type IncludedRow as Row } from "@/lib/freeSiteOffer";
 import { LineIcon } from "@/components/LineIcon";
 import { ProductTitle, ProductMark, MARK_FOR } from "@/components/home/ProductMark";
 import { FastArt, KeepArt, DoneArt, MeasuredArt, GlidePathArt, SiennaArt, SecondGlanceArt, LeakFinderArt, LiftLabArt, ClearViewArt } from "@/components/home/SystemArt";
@@ -28,21 +29,8 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-// One place for the offer numbers (from the 11-21 proposals).
-const PER_CLIENT = 75; // Gabe 11-21: $75 flat. Gabe 11-22: Facebook ads are an unadvertised extra, never promised on the page.
-// Gabe 11-22: a countdown to a real end date replaces "first 10 practices". Change both lines together.
-const OFFER_ENDS = "2026-12-31T23:59:59-06:00";
-const OFFER_ENDS_LABEL = "Dec 31";
+
 const EXAMPLE_CLIENTS = 6;
-const usd = (n: number) => "$" + n.toLocaleString("en-US");
-
-// Gabe 11-21: keep "free website" (stronger offer) with an asterisk that says plainly who owns it.
-const FREE_NOTE = `*Free to you: we build, host and market the site at our cost, on a domain we own, and you pay ${usd(PER_CLIENT)} for each new client it books. If you ever want to own it, you can buy it after 6 months. That part is optional.`;
-
-// Live sample site (mbc-client-sites, clients/glow-aesthetics). Goes live once Gabe OKs the deploy + public preview host.
-const SAMPLE_URL = "https://glow-aesthetics.morebookedconsults.com/";
-
-const CALL = "/free-website/"; // signup form with the ownership terms (app/free-website/)
 
 const SYSTEMS = [
   {
@@ -119,21 +107,6 @@ const SYSTEMS = [
   },
 ];
 
-// Year-one values: the proposal stack (11-21) plus Lift Lab and Leak Finder
-// from the /pricing/ ITEMS list. Crossed out, never charged.
-type Row = { mark?: Parameters<typeof ProductMark>[0]["id"]; icon?: string; name: string; d: string; value: number };
-const INCLUDED: Row[] = [
-  { icon: "monitor", name: "Signature Site", d: "Your free website, fast on phones", value: 3500 },
-  { mark: "atlas", name: "Authority Atlas", d: "New Google pages for your treatments every month", value: 6000 },
-  { mark: "lift-lab", name: "Lift Lab", d: "Design tests that raise your booking rate", value: 2400 },
-  { mark: "sienna", name: "Sienna AI", d: "AI receptionist, answers 24/7", value: 1800 },
-  { mark: "glide-path", name: "Glide Path", d: "A booking flow built to convert", value: 1200 },
-  { icon: "shield", name: "Hosting and care", d: "Hosting, security, updates and small edits", value: 1200 },
-  { mark: "second-glance", name: "Second Glance", d: "Exit offer for leaving visitors", value: 400 },
-  { mark: "leak-finder", name: "Leak Finder", d: "Pinpoints where visitors drop off", value: 250 },
-  { mark: "clear-view", name: "Clear View", d: "Live dashboard of every new client", value: 250 },
-];
-const TOTAL = INCLUDED.reduce((a, r) => a + r.value, 0);
 
 const WHY_FREE = [
   { Art: FastArt, t: "Live in 14 days", p: "Your name, photos, menu and prices, on a site built to book." },

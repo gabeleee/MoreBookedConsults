@@ -5,7 +5,7 @@ import { ph as posthog } from "@/lib/ph";
 import { submitAudit } from "@/lib/submitAudit";
 import { LineIcon } from "@/components/LineIcon";
 
-// /free-website/ signup (2026-11-21 preview): practice, booking software,
+// /free-website/start/ signup (2026-11-21 preview): practice, booking software,
 // current site, then contact details plus a required "I understand" box that
 // says plainly who owns the site (Gabe: ownership is said before they commit,
 // not only in fine print). Same .form-card styles and submitAudit() path as /demo/.

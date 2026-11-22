@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 
 // Sticky buy bar for the v4 homepage: appears once the main button has scrolled
-// out of view (watches #pdp-buy). Styles: .psb-* in app/home-v4/pdp.css.
+// out of view (watches #pdp-buy). Styles: .psb-* in app/free-website/pdp.css.
 export default function PdpStickyBar({ href, was }: { href: string; was: string }) {
   const [show, setShow] = useState(false);
   useEffect(() => {

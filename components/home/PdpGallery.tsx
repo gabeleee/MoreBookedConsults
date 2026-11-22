@@ -3,7 +3,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 
 // Product-page style gallery for the v4 homepage: one big slide with a caption
 // title, a row of thumbnails, arrows. Slides are rendered on the server and
-// passed in, this only switches which one shows. Styles: .pg-* in app/home-v4/pdp.css.
+// passed in, this only switches which one shows. Styles: .pg-* in app/free-website/pdp.css.
 export type Slide = { key: string; title: string; sub: string; thumb: ReactNode; node: ReactNode };
 
 export default function PdpGallery({ slides }: { slides: Slide[] }) {
