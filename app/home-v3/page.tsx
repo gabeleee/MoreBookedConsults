@@ -12,7 +12,7 @@ import LaserAwayProof from "@/components/home/LaserAwayProof";
 import PrismBackground from "@/components/PrismBackground";
 import ProofLine from "@/components/home/ProofLine";
 import OfferCountdown from "@/components/home/OfferCountdown";
-import { PER_CLIENT, OFFER_ENDS, OFFER_ENDS_LABEL, SIGNUP as CALL, SAMPLE_URL, usd, FREE_NOTE, INCLUDED, TOTAL, type IncludedRow as Row } from "@/lib/freeSiteOffer";
+import { PER_CLIENT, OFFER_ENDS, OFFER_ENDS_LABEL, SIGNUP as CALL, SAMPLE_URL, usd, FREE_NOTE, INCLUDED, TOTAL, BUYOUT_TERMS, type IncludedRow as Row } from "@/lib/freeSiteOffer";
 import { LineIcon } from "@/components/LineIcon";
 import { ProductTitle, ProductMark, MARK_FOR } from "@/components/home/ProductMark";
 import { FastArt, KeepArt, DoneArt, MeasuredArt, GlidePathArt, SiennaArt, SecondGlanceArt, LeakFinderArt, LiftLabArt, ClearViewArt } from "@/components/home/SystemArt";
@@ -159,7 +159,7 @@ const FAQ = [
   },
   {
     q: "Can I buy it?",
-    a: "Yes, if you want to, but you never have to. Once it's been live for 6 months, you can buy it outright for 12 times your average monthly bill. The domain, every page and all the content move to you, and your monthly bill stops. For example, if you've averaged $300 a month, the site is yours for $3,600.",
+    a: `Yes, if you want to, but you never have to. ${BUYOUT_TERMS} The domain, every page and all the content move to you, and your monthly bill stops. For example, if your last 3 months averaged ${usd(6 * PER_CLIENT)}, the site is yours for ${usd(12 * 6 * PER_CLIENT)}.`,
   },
   {
     q: "Does it work with my booking software?",

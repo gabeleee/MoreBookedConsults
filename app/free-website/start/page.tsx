@@ -6,7 +6,7 @@ import "./fs.css";
 import PrismBackground from "@/components/PrismBackground";
 import FreeSiteForm from "@/components/home/FreeSiteForm";
 import { LineIcon } from "@/components/LineIcon";
-import { PER_CLIENT } from "@/lib/freeSiteOffer";
+import { PER_CLIENT, BUYOUT_TERMS } from "@/lib/freeSiteOffer";
 
 // Signup page for the free website (pay per new client) offer. Every
 // "Get my free website" button on the v3 homepage preview points here.
@@ -38,7 +38,7 @@ export default function FreeWebsitePage() {
               <b>How it works, in plain words</b>
               <p>The site is free to you: we build, host and market it at our cost.</p>
               <p>Because we pay for it, we own the site and its domain.</p>
-              <p>Want to own it? That&apos;s optional: after 6 months you can buy it for 12 times your average monthly bill, or never buy it at all.</p>
+              <p>Want to own it? That&apos;s optional, and you never have to. {BUYOUT_TERMS}</p>
             </div>
             <div className="dm-by">
               <img src="/gabe-96.webp" alt="Gabe Meierotto" width={44} height={44} />

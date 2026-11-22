@@ -11,7 +11,7 @@ import { ProductMark } from "@/components/home/ProductMark";
 import OfferCountdown from "@/components/home/OfferCountdown";
 import PdpGallery, { type Slide } from "@/components/home/PdpGallery";
 import PdpStickyBar from "@/components/home/PdpStickyBar";
-import { PER_CLIENT, OFFER_ENDS, OFFER_ENDS_LABEL, SIGNUP as CALL, SAMPLE_URL, usd, FREE_NOTE, INCLUDED, TOTAL } from "@/lib/freeSiteOffer";
+import { PER_CLIENT, OFFER_ENDS, OFFER_ENDS_LABEL, SIGNUP as CALL, SAMPLE_URL, usd, FREE_NOTE, INCLUDED, TOTAL, BUYOUT_TERMS } from "@/lib/freeSiteOffer";
 import { GlidePathArt, SiennaArt, SecondGlanceArt, ClearViewArt, LiftLabArt } from "@/components/home/SystemArt";
 
 // /free-website/ (was the v4 homepage preview, Gabe 11-22): the free website sold like a product page
@@ -58,7 +58,7 @@ const FAQ = [
   { q: "What counts as a new client?", a: "Someone who has never booked with you before, found you through the site or its phone number, and comes in for their first visit. Existing clients, repeat visits, no-shows, cancellations and spam never count. On the 1st you get the list, and you have 7 days to flag anyone who shouldn't be on it." },
   { q: "Do I have to replace my current website?", a: "No. Your current site stays as it is. The free site goes after the treatment searches you don't show up for today, so people who haven't heard of you can find you." },
   { q: "Who owns the free website?", a: "We do. It lives on a domain we own, and we pay for the hosting and marketing, which is why it costs you nothing up front. Your name, photos and bookings are always yours, and if you stop, we take the site down within 7 days." },
-  { q: "Can I buy it?", a: "Yes, if you want to, but you never have to. Once it's been live for 6 months, you can buy it outright for 12 times your average monthly bill." },
+  { q: "Can I buy it?", a: `Yes, if you want to, but you never have to. ${BUYOUT_TERMS} The domain, every page and all the content move to you.` },
   { q: "Do I pay for ads?", a: "No. Any marketing we do for the site is on us, never on your bill. You only pay for the new clients it brings in." },
 ];
 

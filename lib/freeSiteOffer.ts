@@ -19,8 +19,14 @@ export const SAMPLE_URL = "https://glow-aesthetics.morebookedconsults.com/"; // 
 
 export const usd = (n: number) => "$" + n.toLocaleString("en-US");
 
+// Buyout (Gabe 11-22): optional, after 12 months live, 12x the average monthly
+// bill over the last 3 months (so the slow ramp-up months don't count), $2,000 minimum.
+export const BUYOUT_MONTHS = 12;
+export const BUYOUT_MIN = 2000;
+export const BUYOUT_TERMS = `Once it's been live for ${BUYOUT_MONTHS} months, you can buy it outright for 12 times your average monthly bill over the last 3 months, or ${usd(BUYOUT_MIN)}, whichever is more.`;
+
 // Gabe 11-21: keep "free website" with an asterisk that says plainly who owns it.
-export const FREE_NOTE = `*Free to you: we build, host and market the site at our cost, on a domain we own, and you pay ${usd(PER_CLIENT)} for each new client it books. If you ever want to own it, you can buy it after 6 months. That part is optional.`;
+export const FREE_NOTE = `*Free to you: we build, host and market the site at our cost, on a domain we own, and you pay ${usd(PER_CLIENT)} for each new client it books. If you ever want to own it, you can buy it after ${BUYOUT_MONTHS} months. That part is optional.`;
 
 // Year-one values (the proposal stack plus Lift Lab and Leak Finder from
 // /pricing/). Shown crossed out, never charged.
