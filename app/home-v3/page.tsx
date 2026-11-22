@@ -478,7 +478,7 @@ export default function HomeFreeSite() {
                 </ul>
               </div>
               <Cta />
-              <p className="pv-one-note">No setup fee, no contract. Stop anytime with 30 days&apos; notice.</p>
+              <p className="pv-one-note">No setup fee, no contract.</p>
               <p className="fw-note fw-note-card">{FREE_NOTE}</p>
             </div>
             <div className="pv-one-r">
@@ -653,7 +653,7 @@ export default function HomeFreeSite() {
           <ul>
             <li><LineIcon name="check" /> $0 to build, host and market</li>
             <li><LineIcon name="check" /> Six booking systems built in</li>
-            <li><LineIcon name="check" /> Stop anytime with 30 days&apos; notice</li>
+            <li><LineIcon name="check" /> No setup fee or contract</li>
           </ul>
           <a className="btn hv-cta-hero" href={CALL}>
             Get my free website

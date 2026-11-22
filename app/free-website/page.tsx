@@ -31,7 +31,7 @@ export default function FreeWebsitePage() {
               <li><LineIcon name="check" /> Built for your spa, live in 14 days</li>
               <li><LineIcon name="check" /> We market it on Google and Facebook</li>
               <li><LineIcon name="check" /> ${PRICE} for each new client it books, nothing else</li>
-              <li><LineIcon name="check" /> Stop anytime with 30 days&apos; notice</li>
+              <li><LineIcon name="check" /> No setup fee or contract</li>
             </ul>
             <div className="fs-terms">
               <b>How it works, in plain words</b>
