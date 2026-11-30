@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import BookingAuditForm from "@/components/BookingAuditForm";
 
@@ -8,8 +9,8 @@ function Logo() {
   return (
     <span className="brand">
       <svg className="logo-mark" viewBox="10 2 86 94" aria-hidden="true">
-        <use href="#petalShape" fill="#CBC4F5" transform="translate(24,76) scale(0.52) rotate(-24)" />
-        <use href="#petalShape" fill="#4C8DFF" opacity="0.9" transform="translate(45,64) scale(0.74) rotate(-10)" />
+        <use href="#petalShape" fill="#F0BAC9" transform="translate(24,76) scale(0.52) rotate(-24)" />
+        <use href="#petalShape" fill="#BF69D2" opacity="0.9" transform="translate(45,64) scale(0.74) rotate(-10)" />
         <use href="#petalShape" fill="url(#logoGrad)" transform="translate(68,48) scale(0.98) rotate(6)" />
       </svg>
       <span>
@@ -152,7 +153,7 @@ function Offer() {
           <h2>Your booking rate goes up in 90 days, or we keep working free until it does.</h2>
           <ul className="ba-g-list">
             <li><Check />Your new booking form is live in 14 days, or month one is free.</li>
-            <li><Check />No contract. Cancel anytime.</li>
+            <li><Check />One plan, $499 a month, everything included.</li>
           </ul>
           <p className="ba-fine">Booking rate means booking requests divided by website visitors. We measure your starting rate in week one, before anything changes. For sites with at least 300 visitors a month.</p>
         </div>
@@ -179,7 +180,7 @@ export default function BookingAuditLanding({
   return (
     <main className="ba">
       {/* Landing page: no site header, footer or sticky CTA, so the form is the only next step. */}
-      <style>{`body>header,body>footer,.sticky-cta{display:none!important}`}</style>
+      <style>{`body>header,body>footer{display:none!important}`}</style>
 
       <section className="ba-hero">
         <div className="wrap ba-top">
@@ -201,6 +202,7 @@ export default function BookingAuditLanding({
                 width={image.width}
                 height={image.height}
                 style={image.position ? { objectPosition: image.position } : undefined}
+                sizes="(max-width: 900px) 100vw, 560px"
                 priority
               />
             </div>
@@ -247,19 +249,19 @@ export default function BookingAuditLanding({
           <h2>Your audit, in plain English.</h2>
           <div className="ba-cards">
             <div className="ba-card">
-              <Image src="/booking-audit/card-path.jpg" alt="Two phones showing a med spa website, the way a new client sees it" width={800} height={500} className="ba-card-img" />
+              <Image src="/booking-audit/card-path.jpg" alt="Two phones showing a med spa website, the way a new client sees it" width={800} height={500} sizes="(max-width: 900px) 100vw, 380px" className="ba-card-img" />
               <span className="ba-k">1</span>
               <h3>Your booking path, click by click</h3>
               <p>Every tap from your homepage to a booked time, next to the shorter path I&apos;d build.</p>
             </div>
             <div className="ba-card">
-              <Image src="/booking-audit/card-scorecard.jpg" alt="A med spa owner reviewing her booking calendar on a laptop" width={800} height={500} className="ba-card-img" />
+              <Image src="/booking-audit/card-scorecard.jpg" alt="A med spa owner reviewing her booking calendar on a laptop" width={800} height={500} sizes="(max-width: 900px) 100vw, 380px" className="ba-card-img" />
               <span className="ba-k">2</span>
               <h3>A booking scorecard</h3>
               <p>Your Book button, booking form, mobile experience and steps to book, each graded.</p>
             </div>
             <div className="ba-card">
-              <Image src="/booking-audit/card-fix.jpg" alt="A busy med spa lobby with clients checking in at the front desk" width={800} height={500} className="ba-card-img" />
+              <Image src="/booking-audit/card-fix.jpg" alt="A busy med spa lobby with clients checking in at the front desk" width={800} height={500} sizes="(max-width: 900px) 100vw, 380px" className="ba-card-img" />
               <span className="ba-k">3</span>
               <h3>What to fix first</h3>
               <p>The changes that would book the most consults, ranked.</p>
@@ -317,7 +319,7 @@ export default function BookingAuditLanding({
         <div className="wrap ba-me-in">
           <Image src="/gabe.jpg" alt="Gabe Meierotto" width={96} height={96} className="ba-me-img" />
           <div>
-            <p className="ba-me-name">Gabe Meierotto, <a href="/">More Booked Consults</a></p>
+            <p className="ba-me-name">Gabe Meierotto, <Link href="/">More Booked Consults</Link></p>
             <p>As Director of CRO at LaserAway, I helped take online conversion from 3% to 11%.</p>
             <p>Now I fix booking flows for med spas.</p>
             {offer && <p className="ba-cap">I take on 4 new med spas a month, so each one gets my full attention.</p>}
