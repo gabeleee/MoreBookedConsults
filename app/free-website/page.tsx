@@ -17,11 +17,11 @@ import { GlidePathArt, SiennaArt, SecondGlanceArt, ClearViewArt, LiftLabArt } fr
 // /free-website/ (was the v4 homepage preview, Gabe 11-22): the free website sold like a product page
 // (PDP): gallery left, product panel right, sticky buy bar. Same offer and
 // numbers as the homepage. No reviews until real ones exist: the review card's
-// slot holds Gabe's LaserAway proof instead. Noindex until Gabe signs off.
+// slot holds Gabe's LaserAway proof instead. Indexed since 2026-11-30 (Gabe).
 export const metadata: Metadata = {
   title: "Free Med Spa Website, Pay Only For New Clients",
   description: "A free website for your med spa, built and marketed by us. You pay only for the new clients it books.",
-  robots: { index: false, follow: false },
+  alternates: { canonical: "/free-website/" },
 };
 
 
