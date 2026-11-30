@@ -31,6 +31,7 @@ export default function FreeSiteForm({ price }: { price: number }) {
   const [error, setError] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [done, setDone] = useState(false);
+  const [sendFailed, setSendFailed] = useState(false);
 
   function next(n: number, stepName: string) {
     setError(false);
@@ -70,11 +71,14 @@ export default function FreeSiteForm({ price }: { price: number }) {
       source: ["free-website", ...utm].join(" "),
     });
     setSubmitting(false);
-    setDone(true);
-    if (result.ok) {
-      const w = window as unknown as { fbq?: (...args: unknown[]) => void };
-      w.fbq?.("track", "Lead", { content_name: "Free website" });
+    if (!result.ok) {
+      setSendFailed(true);
+      return;
     }
+    setSendFailed(false);
+    setDone(true);
+    const w = window as unknown as { fbq?: (...args: unknown[]) => void };
+    w.fbq?.("track", "Lead", { content_name: "Free website" });
   }
 
   const cls = (n: number) => `fstep${step === n && !done ? " active" : ""}`;
@@ -162,6 +166,9 @@ export default function FreeSiteForm({ price }: { price: number }) {
           </span>
         </label>
         <p className={`ferror${error && step === 4 ? " show" : ""}`}>Add your name, a valid email and your mobile, and tick the box above.</p>
+        <p className={`ferror${sendFailed && !error ? " show" : ""}`}>
+          That didn&apos;t send. Try again, or email hello@morebookedconsults.com.
+        </p>
         <div className="fnav">
           <button type="submit" className="btn" disabled={submitting}>
             {submitting ? "Sending…" : "Claim my free website"}
@@ -182,6 +189,7 @@ export default function FreeSiteForm({ price }: { price: number }) {
           </span>
           <h3>Got it, {name.trim().split(" ")[0] || "thanks"}. Your free website is next.</h3>
           <p>Gabe will email you to confirm your menu, prices and photos.</p>
+          <p>That email also has a secure link to put a card on file. Nothing is charged until your site books you new clients.</p>
           <p>You&apos;ll see the site before it goes live, about 14 days from now.</p>
         </div>
       )}
