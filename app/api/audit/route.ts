@@ -3,6 +3,7 @@ import { SITE } from "@/lib/site";
 import { sesConfigured, sesSend } from "@/lib/ses";
 import { captureServerEvent, posthogIdsFromRequest } from "@/lib/posthog-server";
 import type { AuditSubmission } from "@/lib/submitAudit";
+import { sendOnboarding, cardLink, type OnboardingResult } from "@/lib/freeSiteOnboarding";
 
 // Single ingest point for audit-form submissions. Fans out to the CRM webhook
 // and an email notification. Both no-op gracefully (log only) when their env
@@ -30,7 +31,11 @@ export async function POST(req: Request) {
     );
   }
 
-  const results = await Promise.allSettled([sendToCrm(data), sendEmailNotification(data)]);
+  // Free website signups get the onboarding email (card link) automatically.
+  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "unknown";
+  const onboarding = (data.source ?? "").startsWith("free-website") ? await sendOnboarding(data, ip) : null;
+
+  const results = await Promise.allSettled([sendToCrm(data), sendEmailNotification(data, onboarding)]);
   const delivered = results.some((r) => r.status === "fulfilled" && r.value);
   if (!delivered) {
     console.error("[audit] no channel delivered the lead ->", data);
@@ -72,7 +77,7 @@ async function sendToCrm(data: AuditSubmission): Promise<boolean> {
   return res.ok;
 }
 
-async function sendEmailNotification(data: AuditSubmission): Promise<boolean> {
+async function sendEmailNotification(data: AuditSubmission, onboarding: OnboardingResult | null = null): Promise<boolean> {
   const apiKey = process.env.RESEND_API_KEY;
   const from =
     process.env.AUDIT_FROM_EMAIL ||
@@ -95,7 +100,7 @@ async function sendEmailNotification(data: AuditSubmission): Promise<boolean> {
   const subject = isFreeSite
     ? `Free website signup: ${data.name || "unknown"} (${data.practice ?? "n/a"})`
     : `New audit request: ${data.name || "unknown"} (${data.practice ?? "n/a"})`;
-  const body = isFreeSite ? `${baseBody}\n\n${freeSiteOnboarding(data)}` : baseBody;
+  const body = isFreeSite ? `${baseBody}\n\n${freeSiteStatus(data, onboarding)}` : baseBody;
 
   if (sesConfigured()) {
     try {
@@ -142,33 +147,18 @@ async function sendEmailNotification(data: AuditSubmission): Promise<boolean> {
   return res.ok;
 }
 
-// Free website signups (Gabe 11-30-2026): the lead email carries a ready-to-send
-// onboarding email with the owner's prefilled card-on-file link (/free-website/card/).
-// The form doesn't ask for the practice name, so the link prefills the website
-// domain as a stand-in; the owner can fix it on the page.
-function freeSiteOnboarding(data: AuditSubmission): string {
-  const first = (data.name || "").trim().split(/\s+/)[0] || "there";
-  const domain = (data.website || "").replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "");
-  const link = `${SITE.url}/free-website/card/?${new URLSearchParams({ p: domain, n: data.name || "", e: data.email || "" })}`;
+// Free website signups (Gabe 11-30-2026): the onboarding email goes out
+// automatically (lib/freeSiteOnboarding.ts); this tells Gabe whether it did.
+function freeSiteStatus(data: AuditSubmission, onboarding: OnboardingResult | null): string {
+  const status =
+    onboarding === "sent"
+      ? "SENT automatically (menu/prices/photos ask + card link). Replies come to this inbox."
+      : onboarding === "skipped"
+        ? "NOT sent (same email or IP already got one recently). Send it yourself if this is real."
+        : "NOT sent (email send failed). Send it yourself.";
   return [
-    "---- Onboarding email (reply to this lead, edit, send) ----",
-    "",
-    "Subject: Your free website: next steps",
-    "",
-    `Hi ${first},`,
-    "",
-    "Thanks for claiming your free website. I'm starting on it now.",
-    "",
-    "Two quick things:",
-    "",
-    "1. Reply with anything you want on the site that isn't on your current one: treatments, prices, photos, team.",
-    "",
-    `2. Put a card on file here (takes a minute, nothing is charged today): ${link}`,
-    "",
-    "You're only charged on the 1st for new clients the site booked the month before, $75 each. No new clients, no charge.",
-    "",
-    "You'll see the site before it goes live, about 14 days from now.",
-    "",
-    "Gabe",
+    `Onboarding email: ${status}`,
+    `Their card link: ${cardLink(data)}`,
+    "You'll get a \"Card on file\" email when they save a card.",
   ].join("\n");
 }

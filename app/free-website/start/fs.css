@@ -9,4 +9,7 @@
 .fs-done-ic svg{width:28px;height:28px}
 .fs-done h3{margin:0 0 10px}
 .fs-done p{margin:0 0 6px;color:var(--soft)}
+.fs-done-cta{justify-content:center;margin:16px 0 10px}
+.fs-done-cta .btn{width:100%;justify-content:center;text-align:center}
+.fs-done .fs-done-later{font-size:13.5px}
 @media (max-width:900px){.fs-terms,.dm-copy ul{order:1}.dm-by{order:2}}

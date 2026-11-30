@@ -81,6 +81,8 @@ export default function FreeSiteForm({ price }: { price: number }) {
     w.fbq?.("track", "Lead", { content_name: "Free website" });
   }
 
+  const domain = website.trim().replace(/^https?:\/\//i, "").replace(/^www\./i, "").replace(/[/?#].*$/, "");
+  const cardHref = `/free-website/card/?${new URLSearchParams({ p: domain, n: name.trim(), e: email.trim() })}`;
   const cls = (n: number) => `fstep${step === n && !done ? " active" : ""}`;
   const back = (to: number) => (
     <button type="button" className="backlink" onClick={() => setStep(to)}>
@@ -187,10 +189,15 @@ export default function FreeSiteForm({ price }: { price: number }) {
           <span className="fs-done-ic" aria-hidden="true">
             <LineIcon name="check" />
           </span>
-          <h3>Got it, {name.trim().split(" ")[0] || "thanks"}. Your free website is next.</h3>
-          <p>Gabe will email you to confirm your menu, prices and photos.</p>
-          <p>That email also has a secure link to put a card on file. Nothing is charged until your site books you new clients.</p>
-          <p>You&apos;ll see the site before it goes live, about 14 days from now.</p>
+          <h3>Got it, {name.trim().split(" ")[0] || "thanks"}. One last step.</h3>
+          <p>Put a card on file so we can start building. Nothing is charged today.</p>
+          <p>You only pay ${price} on the 1st for each new client your site booked the month before.</p>
+          <div className="fnav fs-done-cta">
+            <a className="btn" href={cardHref} onClick={() => posthog.capture("free_site_card_cta_clicked")}>
+              Put my card on file
+            </a>
+          </div>
+          <p className="fs-done-later">Not now? We just emailed you this link, plus what we need for your site.</p>
         </div>
       )}
     </div>
