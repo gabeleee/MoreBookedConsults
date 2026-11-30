@@ -176,6 +176,10 @@ export default function Header() {
       <div className="wrap nav">
         <Logo href="/" />
         <nav className="nav-links" aria-label="Primary">
+          {/* 2026-11-21 preview: the free website offer leads the nav; it opens the product page, and the CTA opens the signup form. */}
+          <Link href="/free-website/" className="nav-free">
+            Free Website
+          </Link>
           <Link href="/pricing/">Pricing</Link>
           <div className="nav-drop">
             <button type="button" className="nav-drop-btn" aria-haspopup="true">
@@ -263,12 +267,13 @@ export default function Header() {
             </div>
           </div>
         </nav>
-        <AuditCtaLink className="nav-cta" href="/pricing/" location="nav" native>
-          <span className="cta-full">Get started</span>
-          <span className="cta-short">Get started</span>
+        <AuditCtaLink className="nav-cta" href="/free-website/start/" location="nav" native>
+          <span className="cta-full">Get my free website</span>
+          <span className="cta-short">Free website</span>
         </AuditCtaLink>
         <MobileNav
           items={[
+            { href: "/free-website/", label: "Free Website" },
             { href: "/pricing/", label: "Pricing" },
             ...SERVICES.map((s) => ({ href: s.href, label: s.title, sub: s.sub })),
             ...NAV,

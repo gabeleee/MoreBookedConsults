@@ -1,0 +1,166 @@
+/* Homepage v3 preview (free website, pay per new client). Only new pieces;
+   everything else reuses home-v2.css + the pricing card styles. */
+.fw-offer{display:inline-flex;align-items:center;gap:9px;margin:0 0 16px;padding:6px 14px;border-radius:999px;
+  background:linear-gradient(90deg,rgba(195,46,132,.12),rgba(191,105,210,.12));border:1px solid rgba(195,46,132,.28);
+  font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--violet-deep);font-weight:600}
+.fw-offer-dot{width:8px;height:8px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 0 rgba(195,46,132,.5);animation:fwPulse 2s infinite}
+@keyframes fwPulse{0%{box-shadow:0 0 0 0 rgba(195,46,132,.45)}70%{box-shadow:0 0 0 9px rgba(195,46,132,0)}100%{box-shadow:0 0 0 0 rgba(195,46,132,0)}}
+@media (prefers-reduced-motion:reduce){.fw-offer-dot{animation:none}}
+.hx-copy .hv-proofline{margin:22px 0 0}
+
+/* Plan card, free-site version */
+.fw-card .pr-price{margin-bottom:0}
+.fw-then{margin:2px 0 18px;font-size:17px;color:var(--ink)}
+.fw-then b{color:var(--violet-deep);font-family:var(--display);font-size:22px;letter-spacing:-.02em}
+.fw-total{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding:14px 16px;border-radius:14px;
+  background:linear-gradient(90deg,rgba(195,46,132,.08),rgba(191,105,210,.08));border:1px solid var(--line)}
+.fw-total span{font-weight:600;color:var(--ink)}
+.fw-total b{font-family:var(--display);font-size:28px;color:var(--violet-deep);letter-spacing:-.02em}
+
+/* Example month + cost comparison */
+.fw-math{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:980px;margin:22px auto 0;text-align:left}
+.fw-ex{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px}
+.fw-k{margin:0 0 12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.fw-ex-row{display:flex;justify-content:space-between;margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.fw-ex-row b{font-family:var(--display);font-size:20px;color:var(--ink)}
+.fw-ex-tot{border-bottom:0}
+.fw-ex-tot b{color:var(--violet-deep)}
+.fw-small{margin:10px 0 0;font-size:13px;line-height:1.45;color:var(--soft)}
+.fw-small a{color:var(--violet-deep);text-decoration:underline;text-underline-offset:2px}
+.fw-bars{display:grid;gap:14px}
+.fw-bar{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;font-size:14.5px;color:var(--ink)}
+.fw-bar i{grid-column:1/2;height:12px;border-radius:999px;background:#e4d2d9}
+.fw-bar b{grid-row:1/3;grid-column:2;font-family:var(--display);font-size:24px;color:var(--soft)}
+.fw-bar.us i{background:linear-gradient(90deg,var(--violet),var(--blue))}
+.fw-bar.us b{color:var(--violet-deep)}
+.fw-found{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px 22px;max-width:980px;margin:18px auto 0;padding:22px 24px;
+  border-radius:20px;text-align:left;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,var(--violet),var(--blue)) border-box;
+  border:2px solid transparent;box-shadow:0 18px 40px -24px rgba(195,46,132,.45)}
+.fw-found-ic{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:var(--lilac);color:var(--violet)}
+.fw-found-ic svg{width:26px;height:26px}
+.fw-found-t .fw-k{margin:0 0 4px;color:var(--violet-deep)}
+.fw-found-t b{display:block;font-family:var(--display);font-size:21px;letter-spacing:-.015em;line-height:1.25;color:var(--ink)}
+.fw-found-t span{display:block;margin-top:4px;font-size:15px;line-height:1.45;color:var(--soft)}
+.fw-found-btn{white-space:nowrap}
+
+/* How we count */
+.fw-count{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:980px;margin:0 auto}
+.fw-col{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.fw-col ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fw-col li{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:15.5px;line-height:1.45;color:var(--ink)}
+.fw-col li svg{width:20px;height:20px;margin-top:1px}
+.fw-col.yes li svg{color:var(--violet)}
+.fw-col.no li svg{color:var(--soft)}
+.fw-count-note{max-width:760px;margin:20px auto 0;text-align:center;font-size:15px;color:var(--soft)}
+
+/* Other plans */
+.fw-other{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:980px;margin:0 auto}
+.fw-o{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:20px 22px;border-radius:18px;background:#fff;
+  border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:border-color .2s,transform .2s}
+.fw-o:hover{border-color:var(--violet);transform:translateY(-2px)}
+.fw-o b{font-size:16.5px}
+.fw-o p{margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--soft)}
+.fw-o em{font-style:normal;font-family:var(--display);font-size:20px;color:var(--ink);white-space:nowrap}
+
+@media (max-width:760px){
+  .fw-math,.fw-count,.fw-other{grid-template-columns:1fr}
+  .fw-found{grid-template-columns:auto 1fr;align-items:start;padding:20px}.fw-found-ic{width:44px;height:44px}.fw-found-btn{grid-column:1/-1;width:100%;justify-content:center}
+  .fw-o{grid-template-columns:auto 1fr}
+  .fw-o em{grid-column:2}
+}
+.fw-card .pv-hi li:last-child{font-weight:700;color:var(--ink)}
+@media (max-width:420px){.fw-offer{font-size:11px;padding:5px 12px}}
+.fw-sub{margin:0 0 18px;max-width:540px;font-size:18px;line-height:1.5;color:var(--ink)}
+@media (max-width:900px){.fw-sub{margin-left:auto;margin-right:auto;font-size:16.5px}}
+@media (max-width:900px){.hx-copy .hx-bullets{width:fit-content;margin-left:auto;margin-right:auto}.hx-copy .hx-bullets li{text-align:left}}
+
+/* Hero: sample site on a computer + phone (like the proposals) */
+.fw-mock{position:relative;margin:0;padding:0 7% 34px 0;align-self:center}
+.fw-browser{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 40px 80px -30px rgba(57,26,41,.45)}
+.fw-chrome{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#f3eef1;border-bottom:1px solid var(--line)}
+.fw-chrome i{width:9px;height:9px;border-radius:50%;background:#e2d3da}
+.fw-chrome span{margin-left:10px;flex:1;max-width:260px;padding:3px 10px;border-radius:6px;background:#fff;font-size:11px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fw-browser img{display:block;width:100%;height:auto}
+.fw-phone{position:absolute;right:0;bottom:0;width:24%;height:auto;border-radius:20px;border:5px solid #20131a;background:#20131a;box-shadow:0 24px 44px -16px rgba(57,26,41,.55)}
+.fw-mock figcaption{margin-top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+@media (max-width:900px){.fw-mock{max-width:560px;margin:28px auto 0;width:100%}.fw-phone{border-width:4px;border-radius:14px}}
+@media (min-width:901px){.hx-in:has(.fw-mock){grid-template-columns:.9fr 1.1fr;gap:36px}.fw-mock{margin-right:-40px}}
+
+/* "Free website*" footnote */
+.fw-ast{color:var(--violet-deep);text-decoration:none;font-weight:700;margin-left:1px}
+h2 .fw-ast{font-size:.7em;vertical-align:super;line-height:0}
+.fw-note{margin:16px 0 0;max-width:540px;font-size:14px;line-height:1.5;color:var(--soft)}
+.fw-note-card{margin:10px auto 0;text-align:center}
+.fw-note-final{margin:14px auto 0;text-align:center}
+@media (max-width:900px){.hx-copy .fw-note{margin-left:auto;margin-right:auto}}
+h1 .fw-ast{font-size:.55em;vertical-align:super;line-height:0}
+
+/* Two spots on Google */
+.fw-two{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.fw-two-copy h2{margin:0 0 16px;text-align:left}
+.fw-two-copy p{margin:0 0 12px;font-size:17px;line-height:1.55;color:var(--soft)}
+.fw-two-copy ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:11px}
+.fw-two-copy li{display:flex;align-items:flex-start;gap:10px;font-weight:600;color:var(--ink);font-size:16px;line-height:1.4}
+.fw-two-copy li svg{width:20px;height:20px;flex:none;color:var(--violet);margin-top:1px}
+.fw-serp-wrap{margin:0}
+.fw-serp{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;font-family:arial,helvetica,sans-serif;box-shadow:0 30px 60px -30px rgba(57,26,41,.35)}
+.fw-q{display:flex;align-items:center;gap:10px;border:1px solid #dfe1e5;border-radius:24px;padding:10px 18px;color:#202124;font-size:15px;margin-bottom:10px}
+.fw-q svg{width:17px;height:17px;color:#70757a}
+.fw-r{position:relative;padding:13px 14px;border-radius:12px;margin-top:6px}
+.fw-r.you{background:#fdf3f8;outline:1.5px solid rgba(195,46,132,.35)}
+.fw-tag{position:absolute;top:-9px;right:12px;padding:2px 9px;border-radius:999px;background:#fff;border:1px solid rgba(195,46,132,.35);font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--violet-deep)}
+.fw-tag.new{background:linear-gradient(90deg,var(--violet),var(--blue));color:#fff;border-color:transparent}
+.fw-src{display:flex;align-items:center;gap:10px}
+.fw-src b{display:block;font-size:14px;font-weight:400;color:#202124}
+.fw-src i{display:block;font-style:normal;font-size:12px;color:#4d5156}
+.fw-fav{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#4DA9BA;color:#fff;font-size:13px;font-weight:700;flex:none}
+.fw-fav.other{background:#e8eaed}
+.fw-t{display:block;margin-top:5px;color:#1a0dab;font-weight:400;font-size:18px;line-height:1.3}
+.fw-r:not(.you) .fw-t{color:#5f6368}
+.fw-serp-wrap figcaption{margin-top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);text-align:center}
+@media (max-width:900px){.fw-two{grid-template-columns:1fr;gap:28px}.fw-two-copy h2{text-align:center}.fw-two-copy p{text-align:center}.fw-two-copy ul{width:fit-content;margin-left:auto;margin-right:auto}.fw-t{font-size:16px}}
+
+a.fw-browser{display:block;transition:transform .25s,box-shadow .25s}
+a.fw-browser:hover{transform:translateY(-3px);box-shadow:0 46px 90px -30px rgba(57,26,41,.5)}
+.fw-mock figcaption a{color:var(--violet-deep);text-decoration:underline;text-underline-offset:3px;text-transform:none;letter-spacing:0;font-family:var(--body);font-size:13.5px;font-weight:600}
+a.fw-browser,a.fw-browser span{text-decoration:none}
+
+/* Hero picture: the desktop site on desktop, the phone site on phones (Gabe 11-21) */
+.fw-mock{padding:0}
+@media (min-width:901px){.fw-mock{margin-right:0}.fw-phone{display:none}}
+@media (max-width:900px){
+  .fw-mock{text-align:center}
+  .fw-mock a.fw-browser{display:none}
+  .fw-phone{position:static;display:block;width:min(270px,72vw);margin:0 auto;border-width:7px;border-radius:30px}
+}
+@media (max-width:900px){.fw-mock figcaption{margin-top:14px}.fw-mock figcaption a{display:block;margin-top:4px}}
+
+/* Offer countdown (under "Your cost to start") */
+.fw-cd{margin-top:12px;padding:14px 16px 16px;border-radius:14px;background:linear-gradient(165deg,#FFF1F3,#FAEEF7);border:1px solid rgba(195,46,132,.22);text-align:center}
+.fw-cd-k{margin:0 0 12px;font-family:var(--display);font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:var(--ink)}
+.fw-cd-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.fw-cd-box{display:flex;flex-direction:column;align-items:center;padding:8px 0 6px;border-radius:10px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 14px -10px rgba(195,46,132,.45)}
+.fw-cd-box b{font-family:var(--display);font-size:26px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--violet-deep)}
+.fw-cd-box small{margin-top:4px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+
+/* "What you get" label: bigger and bolder (Gabe 11-22) */
+.fw-card .pv-hi > span{font-family:var(--display);font-size:19px;font-weight:700;letter-spacing:-.01em;text-transform:none;color:var(--ink);margin-bottom:8px;display:block}
+
+/* Box titles in the price section: readable, not tiny mono (Gabe 11-22) */
+.fw-ex .fw-k{font-family:var(--display);font-size:19px;font-weight:700;letter-spacing:-.01em;text-transform:none;color:var(--ink);margin-bottom:14px}
+
+/* Pricing sits right under the hero now: less gap */
+#pay.hv-sec{padding-top:56px}
+
+/* Logo band right under the hero: less space above, more below (Gabe 11-22) */
+.hx-hero:has(.fw-mock){padding-bottom:28px}
+.hx-hero:has(.fw-mock) + .hv-band{padding:6px 0 40px}
+
+/* Hero pill countdown (small, inline after "ends Dec 31"); wraps under the label on narrow screens */
+.fw-offer:has(.fw-pcd){display:inline-grid;grid-template-columns:auto auto;align-items:center;column-gap:9px;row-gap:5px;border-radius:16px;padding:7px 14px 8px}
+.fw-offer .fw-pcd{grid-column:2}
+.fw-offer-t{white-space:nowrap}
+.fw-pcd{display:inline-flex;gap:2px;font-size:11.5px;letter-spacing:0;font-variant-numeric:tabular-nums}
+.fw-pcd>span{display:inline-flex;align-items:baseline;padding:2px 4px;border-radius:5px;background:#fff;border:1px solid rgba(195,46,132,.2);color:var(--violet-deep);font-weight:700;line-height:1.15}
+.fw-pcd i{font-style:normal;font-weight:500;margin-left:1px;opacity:.65;text-transform:lowercase}
+@media (max-width:380px){.fw-offer-t{white-space:normal;text-align:center}}
