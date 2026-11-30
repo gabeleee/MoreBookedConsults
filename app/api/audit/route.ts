@@ -78,7 +78,7 @@ async function sendEmailNotification(data: AuditSubmission): Promise<boolean> {
     process.env.AUDIT_FROM_EMAIL ||
     "More Booked Consults <audits@morebookedconsults.com>";
 
-  const body = [
+  const baseBody = [
     "New free-audit request from morebookedconsults.com",
     "",
     `Name:          ${data.name}`,
@@ -91,7 +91,11 @@ async function sendEmailNotification(data: AuditSubmission): Promise<boolean> {
     `Market/city:   ${data.market ?? "n/a"}`,
     `Consult value: ${data.worth != null ? "$" + data.worth : "not provided"}`,
   ].join("\n");
-  const subject = `New audit request: ${data.name || "unknown"} (${data.practice ?? "n/a"})`;
+  const isFreeSite = (data.source ?? "").startsWith("free-website");
+  const subject = isFreeSite
+    ? `Free website signup: ${data.name || "unknown"} (${data.practice ?? "n/a"})`
+    : `New audit request: ${data.name || "unknown"} (${data.practice ?? "n/a"})`;
+  const body = isFreeSite ? `${baseBody}\n\n${freeSiteOnboarding(data)}` : baseBody;
 
   if (sesConfigured()) {
     try {
@@ -136,4 +140,35 @@ async function sendEmailNotification(data: AuditSubmission): Promise<boolean> {
     console.error("[audit] email send failed", res.status, await res.text());
   }
   return res.ok;
+}
+
+// Free website signups (Gabe 11-30-2026): the lead email carries a ready-to-send
+// onboarding email with the owner's prefilled card-on-file link (/free-website/card/).
+// The form doesn't ask for the practice name, so the link prefills the website
+// domain as a stand-in; the owner can fix it on the page.
+function freeSiteOnboarding(data: AuditSubmission): string {
+  const first = (data.name || "").trim().split(/\s+/)[0] || "there";
+  const domain = (data.website || "").replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "");
+  const link = `${SITE.url}/free-website/card/?${new URLSearchParams({ p: domain, n: data.name || "", e: data.email || "" })}`;
+  return [
+    "---- Onboarding email (reply to this lead, edit, send) ----",
+    "",
+    "Subject: Your free website: next steps",
+    "",
+    `Hi ${first},`,
+    "",
+    "Thanks for claiming your free website. I'm starting on it now.",
+    "",
+    "Two quick things:",
+    "",
+    "1. Reply with anything you want on the site that isn't on your current one: treatments, prices, photos, team.",
+    "",
+    `2. Put a card on file here (takes a minute, nothing is charged today): ${link}`,
+    "",
+    "You're only charged on the 1st for new clients the site booked the month before, $75 each. No new clients, no charge.",
+    "",
+    "You'll see the site before it goes live, about 14 days from now.",
+    "",
+    "Gabe",
+  ].join("\n");
 }
