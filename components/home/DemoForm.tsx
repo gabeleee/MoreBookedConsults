@@ -3,6 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ph as posthog } from "@/lib/ph";
 import { submitAudit } from "@/lib/submitAudit";
+import { SITE } from "@/lib/site";
 import { LineIcon } from "@/components/LineIcon";
 import AuditBooking from "@/components/AuditBooking";
 
@@ -37,6 +38,7 @@ export default function DemoForm() {
   const [phone, setPhone] = useState("");
   const [smsOk, setSmsOk] = useState(false);
   const [error, setError] = useState(false);
+  const [failed, setFailed] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [done, setDone] = useState(false);
 
@@ -64,6 +66,7 @@ export default function DemoForm() {
     setError(!ok);
     if (!ok) return;
     setSubmitting(true);
+    setFailed(false);
     const q = new URLSearchParams(window.location.search);
     const utm = ["utm_source", "utm_campaign", "utm_content"].map((k) => (q.get(k) ? `${k}=${q.get(k)}` : "")).filter(Boolean);
     const result = await submitAudit({
@@ -78,10 +81,13 @@ export default function DemoForm() {
       source: ["demo", ...utm].join(" "),
     });
     setSubmitting(false);
-    setDone(true);
     if (result.ok) {
+      setDone(true);
       const w = window as unknown as { fbq?: (...args: unknown[]) => void };
       w.fbq?.("track", "Lead", { content_name: "Free demo" });
+    } else {
+      setFailed(true);
+      posthog.capture("demo_form_submission_failed");
     }
   }
 
@@ -181,6 +187,9 @@ export default function DemoForm() {
           <span>Text me about my demo (optional)</span>
         </label>
         <p className={`ferror${error && step === 5 ? " show" : ""}`}>Add your name, a valid email and your mobile.</p>
+        <p className={`ferror${failed && step === 5 ? " show" : ""}`}>
+          Your request didn&apos;t send. Try again, or email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+        </p>
         <div className="fnav">
           <button type="submit" className="btn" disabled={submitting}>
             {submitting ? "Sending…" : "Pick my demo time"}
