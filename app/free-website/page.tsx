@@ -4,7 +4,7 @@ import Link from "next/link";
 import "../home-v2.css";
 import "../pricing/pr.css";
 import "../pricing/pv.css";
-import "../home-v3/fw.css";
+import "../fw.css";
 import "./pdp.css";
 import { LineIcon } from "@/components/LineIcon";
 import { ProductMark } from "@/components/home/ProductMark";
@@ -16,7 +16,7 @@ import { GlidePathArt, SiennaArt, SecondGlanceArt, ClearViewArt, LiftLabArt } fr
 
 // /free-website/ (was the v4 homepage preview, Gabe 11-22): the free website sold like a product page
 // (PDP): gallery left, product panel right, sticky buy bar. Same offer and
-// numbers as /home-v3/. No reviews until real ones exist: the review card's
+// numbers as the homepage. No reviews until real ones exist: the review card's
 // slot holds Gabe's LaserAway proof instead. Noindex until Gabe signs off.
 export const metadata: Metadata = {
   title: "Free Med Spa Website, Pay Only For New Clients",

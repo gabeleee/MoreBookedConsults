@@ -1,6 +1,6 @@
 import type { MarkId } from "@/components/home/ProductMark";
 
-// The free-website offer, in one place. Used by the homepage (app/home-v3),
+// The free-website offer, in one place. Used by the homepage (app/page.tsx),
 // the product page (app/free-website) and the signup page (app/free-website/start).
 // Change a number here and every page follows.
 

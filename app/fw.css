@@ -155,3 +155,12 @@ a.fw-browser,a.fw-browser span{text-decoration:none}
 /* Logo band right under the hero: less space above, more below (Gabe 11-22) */
 .hx-hero:has(.fw-mock){padding-bottom:28px}
 .hx-hero:has(.fw-mock) + .hv-band{padding:6px 0 40px}
+
+/* Hero pill countdown (small, inline after "ends Dec 31"); wraps under the label on narrow screens */
+.fw-offer:has(.fw-pcd){display:inline-grid;grid-template-columns:auto auto;align-items:center;column-gap:9px;row-gap:5px;border-radius:16px;padding:7px 14px 8px}
+.fw-offer .fw-pcd{grid-column:2}
+.fw-offer-t{white-space:nowrap}
+.fw-pcd{display:inline-flex;gap:2px;font-size:11.5px;letter-spacing:0;font-variant-numeric:tabular-nums}
+.fw-pcd>span{display:inline-flex;align-items:baseline;padding:2px 4px;border-radius:5px;background:#fff;border:1px solid rgba(195,46,132,.2);color:var(--violet-deep);font-weight:700;line-height:1.15}
+.fw-pcd i{font-style:normal;font-weight:500;margin-left:1px;opacity:.65;text-transform:lowercase}
+@media (max-width:380px){.fw-offer-t{white-space:normal;text-align:center}}

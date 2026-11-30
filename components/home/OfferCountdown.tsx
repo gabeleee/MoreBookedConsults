@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 // Countdown to the free-website offer's real end date (one fixed deadline for
 // every visitor, never a per-visitor timer that resets). The server renders the
 // end date as text; the live numbers start after hydration. Hidden once it ends.
-// Styles: .fw-cd* in app/home-v3/fw.css.
+// Styles: .fw-cd* in app/fw.css.
 export default function OfferCountdown({ ends, label }: { ends: string; label: string }) {
   const end = new Date(ends).getTime();
   const [now, setNow] = useState<number | null>(null);
