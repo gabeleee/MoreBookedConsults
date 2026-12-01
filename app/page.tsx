@@ -222,7 +222,7 @@ export default function HomeFreeSite() {
               <span className="fw-offer-t">Free website offer · ends {OFFER_ENDS_LABEL}</span>
               <PillCountdown ends={OFFER_ENDS} />
             </p>
-            <h1 data-prism-calm="0.8">Get A Free Website That Brings You New Clients<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a></h1>
+            <h1 data-prism-calm="0.8">Get A Free Med Spa Website That Brings You New Clients<a className="fw-ast" href="#free-note" aria-label="See how the free website works">*</a></h1>
             <p className="fw-sub" data-prism-calm="0.6">
               We build it, market it and send new people your way. You pay {usd(PER_CLIENT)} for each new client who comes in, and nothing else.
             </p>
