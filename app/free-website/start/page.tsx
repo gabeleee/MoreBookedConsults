@@ -29,7 +29,7 @@ export default function FreeWebsitePage() {
             <h1>Claim Your Free Website</h1>
             <p className="hv-lede">4 quick questions. We fill in the rest from your current site.</p>
             <ul>
-              <li><LineIcon name="check" /> Built for your spa, live in 14 days</li>
+              <li><LineIcon name="check" /> Built for your spa, live in 7 days</li>
               <li><LineIcon name="check" /> We market it and bring people to it</li>
               <li><LineIcon name="check" /> ${PRICE} for each new client it books, nothing else</li>
               <li><LineIcon name="check" /> No setup fee or contract</li>

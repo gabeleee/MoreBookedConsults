@@ -37,7 +37,7 @@ const PLATFORMS = [
 ];
 
 const TILES = [
-  { icon: "clock", k: "Fast setup", v: "Live in 14 days, and you check it before it launches" },
+  { icon: "clock", k: "Fast setup", v: "Live in 7 days, and you check it before it launches" },
   { icon: "shield", k: "No risk", v: "No setup fee, no retainer, no contract" },
   { icon: "dollar", k: "Fair billing", v: "Existing clients and no-shows never count" },
   { icon: "users", k: "Real people", v: "Gabe leads every site, by email or text" },
@@ -170,7 +170,7 @@ export default function HomePdp() {
               <ul className="pdp-bullets">
                 <li>A custom website for your spa, built and hosted free</li>
                 <li>New Google pages for your treatments every month</li>
-                <li>Six booking systems built in, live in 14 days</li>
+                <li>Six booking systems built in, live in 7 days</li>
                 <li>Bookings go straight into your current software</li>
                 <li>
                   Want to see one first? <a href={SAMPLE_URL} target="_blank" rel="noopener">Look around a sample site</a>.
