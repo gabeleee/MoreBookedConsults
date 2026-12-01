@@ -16,7 +16,7 @@ export default function PdpStickyBar({ href, was }: { href: string; was: string 
     <div className={`psb${show ? " on" : ""}`} aria-hidden={!show}>
       <div className="wrap psb-in">
         <p className="psb-trust">
-          Live in 14 days
+          Live in 7 days
           <br />
           No setup fee or contract
           <br />

@@ -34,7 +34,7 @@ export function onboardingEmail(d: AuditSubmission) {
   ];
   const after = [
     `You're only charged on the 1st for new clients the site booked the month before, $${PER_CLIENT} each. No new clients, no charge.`,
-    "You'll see the site before it goes live, about 14 days from now.",
+    "You'll see the site before it goes live, about 7 days from now.",
   ];
   const text = [...lines, `1. ${steps[0]}`, `2. ${steps[1]} ${link}`, ...after, "Gabe", "More Booked Consults"].join("\n\n");
   const p = (s: string) => `<p style="margin:0 0 14px">${esc(s)}</p>`;

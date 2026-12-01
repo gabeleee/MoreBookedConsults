@@ -110,7 +110,7 @@ const SYSTEMS = [
 
 
 const WHY_FREE = [
-  { Art: FastArt, t: "Live in 14 days", p: "Your name, photos, menu and prices, on a site built to book." },
+  { Art: FastArt, t: "Live in 7 days", p: "Your name, photos, menu and prices, on a site built to book." },
   { Art: KeepArt, t: "Keep your booking software", p: "Every Book button opens Boulevard, Vagaro or whatever you use now, with the right treatment picked." },
   { Art: DoneArt, t: "Done for you", p: "We write, design, build, host and improve it. You check it before it goes live." },
   { Art: MeasuredArt, t: "You see every new client", p: "Each one is on your dashboard, with how they found you." },
@@ -118,8 +118,8 @@ const WHY_FREE = [
 
 const STEPS = [
   { when: "Day 1", t: "You say yes", p: "A short setup form. We fill in your menu, prices, photos and hours for you, so you mostly confirm." },
-  { when: "Week 1", t: "We build it", p: "Your site, your Google pages and all six systems, set up for your treatments." },
-  { when: "Day 14", t: "Your site goes live", p: "You check it first. Nothing goes live without your OK." },
+  { when: "Days 2–6", t: "We build it", p: "Your site, your Google pages and all six systems, set up for your treatments." },
+  { when: "Day 7", t: "Your site goes live", p: "You check it first. Nothing goes live without your OK." },
   { when: "The 1st", t: "Your report", p: "The new clients it booked last month, and your bill, or $0." },
 ];
 
@@ -227,7 +227,7 @@ export default function HomeFreeSite() {
               We build it, market it and send new people your way. You pay {usd(PER_CLIENT)} for each new client who comes in, and nothing else.
             </p>
             <ul className="hx-bullets" data-prism-calm="0.6">
-              <li><LineIcon name="check" /> Built for your spa, live in 14 days</li>
+              <li><LineIcon name="check" /> Built for your spa, live in 7 days</li>
               <li><LineIcon name="check" /> We market it and bring people to it</li>
               <li><LineIcon name="check" /> You only pay for new clients it books</li>
               <li><LineIcon name="check" /> Books straight into your current software</li>
@@ -512,7 +512,7 @@ export default function HomeFreeSite() {
       <section className="hv-sec hv-how">
         <div className="wrap">
           <div className="hv-head">
-            <h2>From Yes To Live In 14 Days</h2>
+            <h2>From Yes To Live In 7 Days</h2>
           </div>
           <ol className="hv-steps">
             {STEPS.map((s, i) => (
@@ -623,7 +623,7 @@ export default function HomeFreeSite() {
         <div className="wrap hv-final">
           <h2>Get Your Free Website</h2>
           <p>
-            We build it, run it and market it, and it&apos;s live in 14 days. You pay {usd(PER_CLIENT)} only when it books you a new client.
+            We build it, run it and market it, and it&apos;s live in 7 days. You pay {usd(PER_CLIENT)} only when it books you a new client.
           </p>
           <ul>
             <li><LineIcon name="check" /> $0 to build, host and market</li>
