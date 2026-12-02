@@ -18,12 +18,12 @@ import SeeExample from "@/components/pricing/SeeExample";
 // conservative on purpose (Gabe 11-18: halved, AI makes everything cheaper).
 // Basis (scanned 2026-11-18): entry-level SEO ~$500/mo, AI receptionists
 // $79–$299/mo, review tools ~$50/mo; builds = half the proposal stack values.
-const CALL = "/demo/";
+const CALL = "/free-website/";
 
 // Self-serve checkout (Gabe 11-18: "give people the ability to just buy it").
 // A Stripe Payment Link for the $499/mo plan, set at build time. When set, the
-// card's main button is "Get started" (checkout) and the demo becomes the
-// secondary button; when unset, the card keeps "Get a free demo" only.
+// card's main button is "Get started" (checkout) and the free website becomes the
+// secondary button (free website); when unset, the card keeps "Get a free website" only.
 export const BUY_URL = process.env.NEXT_PUBLIC_MBC_BUY_URL || "https://buy.stripe.com/7sYbJ1cPd7tacYD4kHcs800";
 
 type MarkId = Parameters<typeof ProductMark>[0]["id"];
@@ -154,7 +154,7 @@ function ItemTitle({ i }: { i: Item }) {
   );
 }
 
-export function PlanCards({ cta = "Get a free demo" }: { cta?: string }) {
+export function PlanCards({ cta = "Get a free website" }: { cta?: string }) {
   return (
     <div className="pv-one" id="full-book">
       <div className="pv-one-l">
@@ -190,7 +190,7 @@ export function PlanCards({ cta = "Get a free demo" }: { cta?: string }) {
               Get started, $499/month
             </a>
             <a className="btn-ghost pv-demo2" href={CALL}>
-              Or get a free demo first
+              Or start with a free website
             </a>
           </>
         ) : (

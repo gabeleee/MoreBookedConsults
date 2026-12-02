@@ -5,7 +5,10 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { mdxComponents, FAQ, Related } from "@/components/mdx/MdxComponents";
-import AuditForm from "@/components/AuditForm";
+import FreeSiteForm from "@/components/home/FreeSiteForm";
+import { PER_CLIENT } from "@/lib/freeSiteOffer";
+import "@/app/demo/demo.css";
+import "@/app/free-website/start/fs.css";
 import { getBlogPost, getAllBlogPosts } from "@/lib/content";
 import { SITE } from "@/lib/site";
 import PrismBackground from "@/components/PrismBackground";
@@ -100,7 +103,7 @@ export default async function BlogPost({ params }: Params) {
               </div>
             )}
           </div>
-          <AuditForm idPrefix={slug} />
+          <FreeSiteForm price={PER_CLIENT} source={`free-website blog:${slug}`} intro />
         </div>
       </section>
       <article className="article">

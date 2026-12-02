@@ -484,7 +484,7 @@ export default function LocalSeoPage() {
         <div className="wrap">
           <div className="hv-head">
             <h2>How the first month goes</h2>
-            <p>A kickoff call and your approvals. We do the rest.</p>
+            <p>A short onboarding form and your approvals, by email. We do the rest.</p>
           </div>
           <ol className="bs-tl">
             <li>
@@ -584,7 +584,7 @@ export default function LocalSeoPage() {
         <div className="wrap hv-faq-wrap">
           <div className="hv-head left">
             <h2>Local SEO, answered</h2>
-            <p>Anything else? Email hello@morebookedconsults.com or book a <Link href="/demo/">free demo</Link>.</p>
+            <p>Anything else? Email hello@morebookedconsults.com.</p>
             <a className="btn" href={CALL}>
               Get started
             </a>

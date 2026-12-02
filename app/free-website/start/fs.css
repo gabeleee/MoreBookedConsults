@@ -13,3 +13,7 @@
 .fs-done-cta .btn{width:100%;justify-content:center;text-align:center}
 .fs-done .fs-done-later{font-size:13.5px}
 @media (max-width:900px){.fs-terms,.dm-copy ul{order:1}.dm-by{order:2}}
+/* Article and blog heroes embed the same form: keep it after the headline on mobile. */
+@media (max-width:900px){.article-hero .demo-form{order:0}}
+.fs-intro{margin:0 0 16px;padding:0 0 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.45;color:var(--soft)}
+.fs-intro b{display:block;font-family:var(--display);font-size:19px;letter-spacing:-.02em;color:var(--ink);margin-bottom:2px}

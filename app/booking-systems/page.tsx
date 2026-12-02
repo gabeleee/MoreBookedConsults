@@ -212,7 +212,7 @@ const FAQ = [
   },
   {
     q: "What do you need from me?",
-    a: "A kickoff call, access to your website and booking software, and your approval on the form, the offer and Sienna's script. We do the writing, design, building and tracking.",
+    a: "A short onboarding form, access to your website and booking software, and your approval on the form, the offer and Sienna's script. We do the writing, design, building and tracking.",
   },
   {
     q: "How do you choose what to improve each month?",
@@ -493,7 +493,7 @@ export default function BookingSystems() {
         <div className="wrap">
           <div className="hv-head">
             <h2>Live in 14 days</h2>
-            <p>A kickoff call and your approvals. We do the rest.</p>
+            <p>A short onboarding form and your approvals, by email. We do the rest.</p>
           </div>
           <ol className="bs-tl">
             <li>
@@ -568,7 +568,7 @@ export default function BookingSystems() {
         <div className="wrap hv-faq-wrap">
           <div className="hv-head left">
             <h2>Booking systems, answered</h2>
-            <p>Anything else? Email hello@morebookedconsults.com or book a <Link href="/demo/">free demo</Link>.</p>
+            <p>Anything else? Email hello@morebookedconsults.com.</p>
             <a className="btn" href={CALL}>
               Get started
             </a>

@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/pricing/" },
 };
 
-const CALL = "/demo/";
+const CALL = "/free-website/start/";
 
 type MarkId = Parameters<typeof ProductMark>[0]["id"];
 
@@ -113,7 +113,7 @@ const FAQ: { q: string; a: ReactNode }[] = [
   },
   {
     q: "Can I get just the AI receptionist?",
-    a: "The Optimized Booking System is the one plan we offer, because the website, Google pages and calls work best together. If you only need one piece, ask on the demo and we'll tell you honestly whether it makes sense.",
+    a: "The Optimized Booking System is the one plan we offer, because the website, Google pages and calls work best together. If you only need one piece, email hello@morebookedconsults.com and we'll tell you honestly whether it makes sense.",
   },
   {
     q: "What happens if I cancel?",
@@ -149,7 +149,7 @@ export default function Pricing() {
 
           <p className="pv-site">
             <LineIcon name="help" /> Just need an AI receptionist?{" "}
-            <a href={CALL}>Ask on the demo →</a>
+            <a href="mailto:hello@morebookedconsults.com?subject=AI%20receptionist">Email us →</a>
           </p>
         </div>
       </section>
@@ -213,7 +213,7 @@ export default function Pricing() {
                 </em>
               </div>
               <a className="btn" href={BUY_URL || CALL}>
-                {BUY_URL ? "Get started" : "Get a free demo"}
+                {BUY_URL ? "Get started" : "Get a free website"}
               </a>
             </div>
           </div>
@@ -297,7 +297,7 @@ export default function Pricing() {
         <div className="wrap hv-faq-wrap">
           <div className="hv-head left">
             <h2>Pricing, Answered</h2>
-            <p>Still deciding? Book a <Link href="/demo/">free demo</Link> and ask us anything.</p>
+            <p>Still deciding? Start with a <Link href="/free-website/">free website</Link>, or email hello@morebookedconsults.com with any question.</p>
             <a className="btn" href={BUY_URL || CALL}>Get started</a>
           </div>
           <div className="hv-faq">

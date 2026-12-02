@@ -385,7 +385,7 @@ export default function Results() {
         <div className="wrap hv-faq-wrap">
           <div className="hv-head left">
             <h2>Results, answered</h2>
-            <p>Anything else? Email hello@morebookedconsults.com or book a <Link href="/demo/">free demo</Link>.</p>
+            <p>Anything else? Email hello@morebookedconsults.com.</p>
             <a className="btn" href={CALL}>
               Get started
             </a>

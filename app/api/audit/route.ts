@@ -84,7 +84,7 @@ async function sendEmailNotification(data: AuditSubmission, onboarding: Onboardi
     "More Booked Consults <audits@morebookedconsults.com>";
 
   const baseBody = [
-    "New free-audit request from morebookedconsults.com",
+    "New lead from morebookedconsults.com",
     "",
     `Name:          ${data.name}`,
     `Email:         ${data.email}`,
@@ -99,7 +99,7 @@ async function sendEmailNotification(data: AuditSubmission, onboarding: Onboardi
   const isFreeSite = (data.source ?? "").startsWith("free-website");
   const subject = isFreeSite
     ? `Free website signup: ${data.name || "unknown"} (${data.practice ?? "n/a"})`
-    : `New audit request: ${data.name || "unknown"} (${data.practice ?? "n/a"})`;
+    : `New lead (${data.source || "unknown source"}): ${data.name || "unknown"} (${data.practice ?? "n/a"})`;
   const body = isFreeSite ? `${baseBody}\n\n${freeSiteStatus(data, onboarding)}` : baseBody;
 
   if (sesConfigured()) {

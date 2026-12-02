@@ -20,6 +20,14 @@ const nextConfig: NextConfig = {
   // Merged pages: the old URL passes its signals to the one page that should rank.
   async redirects() {
     return [
+      // 2026-12-01: no more sales calls, demos or free audits (Gabe). Every
+      // demo/audit page now sends people to the free-website signup; query
+      // strings (utm_*) carry over so ad clicks stay tagged.
+      ...["/demo/", "/free-audit/", "/get-leads/", "/convert-more/", "/rank-higher/", "/booking-audit/", "/more-bookings/"].map((source) => ({
+        source,
+        destination: "/free-website/start/",
+        permanent: true,
+      })),
       // 2026-11-30: the home-v3 preview became the homepage.
       { source: "/home-v3/", destination: "/", permanent: true },
       // 2026-11-18: the draft Full Book page was retired for the one plan.

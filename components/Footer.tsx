@@ -60,7 +60,7 @@ const FOOT_NAV: { head: string; links: { href: string; label: string }[] }[] = [
       { href: "/pricing/", label: "Pricing" },
       { href: "/blog/", label: "Blog" },
       { href: "/tools/", label: "Free tools" },
-      { href: "/free-audit/", label: "Free marketing audit" },
+      { href: "/free-website/", label: "Free website" },
       { href: "/privacy/", label: "Privacy policy" },
       { href: "/terms/", label: "Terms" },
     ],
