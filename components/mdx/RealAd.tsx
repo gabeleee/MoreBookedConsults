@@ -3,9 +3,9 @@ import { SITE } from "@/lib/site";
 import Reveal from "./Reveal";
 import RealAdVideo from "./RealAdVideo";
 
-// "Real example" block: the tumbleweed video ad next to the /booking-audit/
-// page it sends people to. `post` tags the link (utm_content) so blog clicks
-// stay separate from paid-ad leads. Children: a one-line lead-in for the post.
+// "Real example" block: the tumbleweed video ad next to a screenshot of the
+// /booking-audit/ page it sent people to (page retired 2026-12-01, no calls;
+// the screenshot is no longer a link). `post` is kept for callers. Children: a one-line lead-in for the post.
 // The specifics below come from the ad brief (~/mbc-ads/01-tumbleweed-brief.md)
 // and the live page; add real results only once the ad has run.
 const SCRIPT = [
@@ -31,8 +31,7 @@ const VIDEO_LD = {
   publisher: { "@type": "Organization", name: "More Booked Consults", url: SITE.url },
 };
 
-export function RealAd({ post, children }: { post: string; children?: ReactNode }) {
-  const href = `/booking-audit/?utm_source=blog&utm_medium=example&utm_content=${encodeURIComponent(post)}`;
+export function RealAd({ children }: { post: string; children?: ReactNode }) {
   return (
     <Reveal>
       <aside className="vk-realad">
@@ -57,7 +56,7 @@ export function RealAd({ post, children }: { post: string; children?: ReactNode 
             </svg>
           </span>
           <figure>
-            <a className="vk-realad-phone" href={href}>
+            <div className="vk-realad-phone">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/examples/booking-audit-page.jpg"
@@ -67,7 +66,7 @@ export function RealAd({ post, children }: { post: string; children?: ReactNode 
                 loading="lazy"
                 decoding="async"
               />
-            </a>
+            </div>
             <figcaption>The page</figcaption>
           </figure>
         </div>

@@ -22,7 +22,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/spotlight-ads/" },
 };
 
-const CALL = "/demo/";
+// 2026-12-01: no sales calls, so questions come in by email.
+const CALL = "mailto:hello@morebookedconsults.com?subject=Spotlight%20Ads";
 
 // Where each part sits in a new client's path (the hero map).
 const PATH = [
@@ -238,7 +239,7 @@ function HeroCta() {
           <path d="M9 7.5v9l7.5-4.5z" />
         </svg>
       </span>
-      Get a free demo
+      Email us about Spotlight Ads
       <span className="hv-cta-arrow" aria-hidden="true">→</span>
     </a>
   );
@@ -493,7 +494,7 @@ export default function SpotlightAdsPage() {
         <div className="wrap">
           <div className="hv-head">
             <h2>From kickoff to live ads</h2>
-            <p>A kickoff call and your approvals. We do the rest.</p>
+            <p>Your approvals, by email. We do the rest.</p>
           </div>
           <ol className="bs-tl">
             <li>
@@ -568,9 +569,9 @@ export default function SpotlightAdsPage() {
         <div className="wrap hv-faq-wrap">
           <div className="hv-head left">
             <h2>Spotlight Ads, answered</h2>
-            <p>Anything else, ask us on the demo.</p>
+            <p>Anything else, email us and we&apos;ll reply in writing.</p>
             <a className="btn" href={CALL}>
-              Get a free demo
+              Email us about Spotlight Ads
             </a>
           </div>
           <div className="hv-faq">
@@ -591,11 +592,10 @@ export default function SpotlightAdsPage() {
       <section className="hv-book">
         <div className="wrap hv-final">
           <h2>See what Spotlight Ads would look like for your spa</h2>
-          <p>A free 20-minute demo. Answer 5 quick questions, then pick your time.</p>
+          <p>Email us your top treatment and we&apos;ll reply in writing. No call needed.</p>
           <ul>
             <li><LineIcon name="check" /> The offer we&apos;d lead with for your top treatment</li>
-            <li><LineIcon name="check" /> Hear Sienna AI make a live call</li>
-            <li><LineIcon name="check" /> A flat monthly fee, no pressure</li>
+                        <li><LineIcon name="check" /> A flat monthly fee, no pressure</li>
           </ul>
           <HeroCta />
           <p className="hv-book-alt">

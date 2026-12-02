@@ -108,7 +108,7 @@ export default function OfferBuilderPage() {
           </p>
 
           <p>
-            Or start with a <Link href="/free-audit/">free marketing audit</Link> of where your site is losing consults.
+            Or get a <Link href="/free-website/">free website</Link> built to book consults: you pay only for the new clients it brings in.
           </p>
         </div>
       </section>

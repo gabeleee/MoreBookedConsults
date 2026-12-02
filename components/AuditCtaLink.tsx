@@ -14,7 +14,7 @@ type Props = Omit<ComponentPropsWithoutRef<"a">, "href"> & {
 };
 
 export default function AuditCtaLink({
-  href = "/free-audit/",
+  href = "/free-website/start/",
   location,
   ctaText,
   native,

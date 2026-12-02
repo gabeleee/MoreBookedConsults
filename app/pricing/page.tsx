@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/pricing/" },
 };
 
-const CALL = "/demo/";
+const CALL = "/free-website/start/";
 
 type MarkId = Parameters<typeof ProductMark>[0]["id"];
 
@@ -213,7 +213,7 @@ export default function Pricing() {
                 </em>
               </div>
               <a className="btn" href={BUY_URL || CALL}>
-                {BUY_URL ? "Get started" : "Get a free demo"}
+                {BUY_URL ? "Get started" : "Get a free website"}
               </a>
             </div>
           </div>
@@ -297,7 +297,7 @@ export default function Pricing() {
         <div className="wrap hv-faq-wrap">
           <div className="hv-head left">
             <h2>Pricing, Answered</h2>
-            <p>Still deciding? Book a <Link href="/demo/">free demo</Link> and ask us anything.</p>
+            <p>Still deciding? Start with a <Link href="/free-website/">free website</Link>, or email hello@morebookedconsults.com with any question.</p>
             <a className="btn" href={BUY_URL || CALL}>Get started</a>
           </div>
           <div className="hv-faq">

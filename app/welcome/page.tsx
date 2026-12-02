@@ -11,12 +11,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/welcome/" },
 };
 
-const KICKOFF = "https://cal.com/gabe-lee-42/30min?metadata[source]=welcome";
-
 const STEPS = [
   { ic: "mail", h: "Check your email", p: "Your receipt from Stripe is on its way. Keep it for your records." },
-  { ic: "calendar", h: "Book your kickoff call", p: "30 minutes to go over your treatments, your booking app and your goals." },
-  { ic: "clipboard", h: "Fill in your onboarding form", p: "We'll email it within one business day. It takes about 10 minutes." },
+  { ic: "clipboard", h: "Fill in your onboarding form", p: "We'll email it within one business day. It takes about 10 minutes, and there's no call to book." },
   { ic: "zap", h: "We get to work", p: "Your booking flow and Sienna AI go live first, then new Google pages every month." },
 ];
 
@@ -51,9 +48,6 @@ export default function Welcome() {
               </li>
             ))}
           </ol>
-          <a className="btn" href={KICKOFF}>
-            Book your kickoff call <span aria-hidden="true">→</span>
-          </a>
           <p style={{ marginTop: 16, fontSize: 14, color: "var(--soft)" }}>
             Questions? Email <a href="mailto:hello@morebookedconsults.com">hello@morebookedconsults.com</a>.
           </p>

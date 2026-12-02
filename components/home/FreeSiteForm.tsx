@@ -19,7 +19,9 @@ const PRACTICE = [
 ];
 const SOFTWARE = ["Boulevard", "Vagaro", "GlossGenius", "Aesthetic Record", "Mangomint", "Zenoti", "Something else", "Phone or email only"];
 
-export default function FreeSiteForm({ price }: { price: number }) {
+// `source` tags where the signup came from; it must start with "free-website"
+// so /api/audit sends the onboarding email.
+export default function FreeSiteForm({ price, source = "free-website" }: { price: number; source?: string }) {
   const [step, setStep] = useState(1);
   const [practice, setPractice] = useState<string | null>(null);
   const [software, setSoftware] = useState<string | null>(null);
@@ -68,7 +70,7 @@ export default function FreeSiteForm({ price }: { price: number }) {
       email: em,
       website: website.trim(),
       phone: ph,
-      source: ["free-website", ...utm].join(" "),
+      source: [source, ...utm].join(" "),
     });
     setSubmitting(false);
     if (!result.ok) {

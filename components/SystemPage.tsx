@@ -141,7 +141,7 @@ export default function SystemPage({ d }: { d: SystemPageData }) {
           <div className="hv-head left">
             <h2>{d.name}™, Answered</h2>
             <p>
-              Anything else? Email hello@morebookedconsults.com or book a <Link href="/demo/">free demo</Link>.
+              Anything else? Email hello@morebookedconsults.com.
             </p>
           </div>
           <div className="hv-faq">

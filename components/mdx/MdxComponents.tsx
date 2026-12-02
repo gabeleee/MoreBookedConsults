@@ -31,7 +31,7 @@ import { RealAd } from "./RealAd";
 
 function SmartLink({ href = "", children, ...rest }: ComponentPropsWithoutRef<"a">) {
   const internal = href.startsWith("/") || href.startsWith("#");
-  // In-prose "[free audit](/free-audit/)" links are CTAs too.
+  // In-prose "[free website](/free-website/)" links are CTAs too.
   if (isAuditHref(href)) {
     return (
       <AuditCtaLink href={href} location="blog_inline" {...rest}>
@@ -168,7 +168,7 @@ export function Related({
 // Inline CTA block (drop at ~70% scroll and at the end, per the briefs).
 function CTA({
   heading = "The fastest path to more booked consults.",
-  label = "Get a free marketing audit",
+  label = "Get a free website",
 }: {
   heading?: string;
   label?: string;
@@ -176,7 +176,7 @@ function CTA({
   return (
     <aside className="cta-block">
       <p>{heading}</p>
-      <AuditCtaLink className="btn" href="/free-audit/" location="blog">
+      <AuditCtaLink className="btn" href="/free-website/start/" location="blog">
         {label}
       </AuditCtaLink>
     </aside>
