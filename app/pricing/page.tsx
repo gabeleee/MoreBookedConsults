@@ -113,7 +113,7 @@ const FAQ: { q: string; a: ReactNode }[] = [
   },
   {
     q: "Can I get just the AI receptionist?",
-    a: "The Optimized Booking System is the one plan we offer, because the website, Google pages and calls work best together. If you only need one piece, ask on the demo and we'll tell you honestly whether it makes sense.",
+    a: "The Optimized Booking System is the one plan we offer, because the website, Google pages and calls work best together. If you only need one piece, email hello@morebookedconsults.com and we'll tell you honestly whether it makes sense.",
   },
   {
     q: "What happens if I cancel?",
@@ -149,7 +149,7 @@ export default function Pricing() {
 
           <p className="pv-site">
             <LineIcon name="help" /> Just need an AI receptionist?{" "}
-            <a href={CALL}>Ask on the demo →</a>
+            <a href="mailto:hello@morebookedconsults.com?subject=AI%20receptionist">Email us →</a>
           </p>
         </div>
       </section>

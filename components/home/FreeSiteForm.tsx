@@ -21,7 +21,9 @@ const SOFTWARE = ["Boulevard", "Vagaro", "GlossGenius", "Aesthetic Record", "Man
 
 // `source` tags where the signup came from; it must start with "free-website"
 // so /api/audit sends the onboarding email.
-export default function FreeSiteForm({ price, source = "free-website" }: { price: number; source?: string }) {
+// `intro` adds a one-line pitch at the top of the card (article heroes, where
+// the page around the form doesn't explain the offer).
+export default function FreeSiteForm({ price, source = "free-website", intro = false }: { price: number; source?: string; intro?: boolean }) {
   const [step, setStep] = useState(1);
   const [practice, setPractice] = useState<string | null>(null);
   const [software, setSoftware] = useState<string | null>(null);
@@ -94,6 +96,11 @@ export default function FreeSiteForm({ price, source = "free-website" }: { price
 
   return (
     <div className={`form-card demo-form${done ? " is-done" : ""}`} data-form id="free-site-form">
+      {intro && !done && (
+        <p className="fs-intro">
+          <b>Get a free website for your practice.</b> You pay ${price} only for each new client it books.
+        </p>
+      )}
       {!done && (
         <div className="progress">
           <span className="label">

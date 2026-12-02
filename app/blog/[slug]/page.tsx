@@ -103,7 +103,7 @@ export default async function BlogPost({ params }: Params) {
               </div>
             )}
           </div>
-          <FreeSiteForm price={PER_CLIENT} source={`free-website blog:${slug}`} />
+          <FreeSiteForm price={PER_CLIENT} source={`free-website blog:${slug}`} intro />
         </div>
       </section>
       <article className="article">

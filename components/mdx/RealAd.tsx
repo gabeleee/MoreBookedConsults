@@ -108,8 +108,8 @@ export function RealAd({ children }: { post: string; children?: ReactNode }) {
             </ul>
           </div>
         </div>
-        <a className="btn vk-realad-btn" href={href}>
-          See the live page
+        <a className="btn vk-realad-btn" href="/free-website/">
+          Get a free website
         </a>
       </aside>
     </Reveal>

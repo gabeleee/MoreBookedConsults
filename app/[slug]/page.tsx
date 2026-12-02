@@ -125,7 +125,7 @@ export default async function MoneyPage({ params }: Params) {
               </div>
             )}
           </div>
-          <FreeSiteForm price={PER_CLIENT} source={`free-website article:${slug}`} />
+          <FreeSiteForm price={PER_CLIENT} source={`free-website article:${slug}`} intro />
         </div>
       </section>
       <section className="page-section">
