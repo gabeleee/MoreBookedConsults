@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import {
   DM_Serif_Display,
-  Instrument_Sans,
+  Figtree,
+  Young_Serif,
   Spline_Sans_Mono,
 } from "next/font/google";
 import "./globals.css";
@@ -26,10 +27,19 @@ const dmSerif = DM_Serif_Display({
 });
 
 // Body (700 is used by the bold "Consults" in the wordmark)
-const instrument = Instrument_Sans({
+// Body font: Figtree, same as the static guide pages (variable name kept for existing CSS).
+const instrument = Figtree({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-instrument",
+  display: "swap",
+});
+
+// Headings: Young Serif, same as the static guide pages.
+const young = Young_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-young",
   display: "swap",
 });
 
@@ -77,7 +87,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${dmSerif.variable} ${instrument.variable} ${splineMono.variable}`}
+      className={`${dmSerif.variable} ${instrument.variable} ${young.variable} ${splineMono.variable}`}
     >
       <body>
         <OrgSchema />

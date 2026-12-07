@@ -3,7 +3,7 @@
 .gx{
   --g-ink:#2A1426;--g-accent:#6E2A5E;--g-accent-d:#561F49;--g-accent-soft:#F5E4EE;
   --g-plum:#3D1838;--g-pink:#F6B8CF;--g-pink-d:#EE9DBB;--g-bg:#F9F4F1;
-  --g-serif:"Young Serif",var(--font-dm-serif),Georgia,serif;
+  --g-serif:var(--font-young),"Young Serif",Georgia,serif;
   --g-sans:"Figtree",var(--font-instrument),system-ui,sans-serif;
   font-family:var(--g-sans);color:var(--g-ink);line-height:1.5;-webkit-font-smoothing:antialiased;
 }
