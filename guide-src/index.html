@@ -305,23 +305,22 @@ const alg = (f,n) => `<span class="lg"><img src="logos/${f}" alt="${n} logo"></s
 function renderAg(){
   document.getElementById('agFilters').innerHTML = FILTERS.map(f=>`<button class="${f===af?'on':''}">${f}</button>`).join('');
   document.querySelectorAll('#agFilters button').forEach(b=>b.onclick=()=>{af=b.textContent;renderAg();});
-  document.getElementById('agList').innerHTML = AG.filter(a=>af==="All"||a[3].includes(af)).slice(0,6).map(([k,s,d,tags,best,min,contract,works])=>`
+  document.getElementById('agList').innerHTML = AG.filter(a=>af==="All"||a[5].includes(af)).slice(0,6).map(([k,n,logo,s,d,tags,price,contract,focus])=>`
     <div class="ag">
-      <div class="ag-head">${lg(k)}
+      <div class="ag-head">${alg(logo,n)}
         <div class="ag-main">
-          <div class="ag-name"><b>${L[k].n}</b><span class="score"><i>${s.toFixed(1)}</i>Editor score</span></div>
+          <div class="ag-name"><b>${n}</b><span class="score"><i>${s.toFixed(1)}</i>Editor score</span></div>
           <p>${d}</p>
         </div>
-        <div class="ag-act"><a class="btn" href="#">Request intro</a><a class="btn-o" href="#">Read review</a></div>
+        <div class="ag-act"><a class="btn" href="#match">Request intro</a><a class="btn-o" href="${k}-review.html">Read review</a></div>
       </div>
       <dl class="ag-facts">
-        <div><dt>Best for</dt><dd>${best}</dd></div>
-        <div><dt>Starting budget</dt><dd>${min}</dd></div>
+        <div><dt>Starting price</dt><dd>${price}</dd></div>
         <div><dt>Contract</dt><dd>${contract}</dd></div>
-        <div><dt>Works with</dt><dd>${works}</dd></div>
+        <div><dt>Focus</dt><dd>${focus}</dd></div>
       </dl>
       <div class="tags">${tags.map(t=>`<span>${t}</span>`).join('')}</div>
-      <div class="ag-act ag-act-m"><a class="btn" href="#">Request intro</a><a class="btn-o" href="#">Read review</a></div>
+      <div class="ag-act ag-act-m"><a class="btn" href="#match">Request intro</a><a class="btn-o" href="${k}-review.html">Read review</a></div>
     </div>`).join('');
 }
 renderAg();
