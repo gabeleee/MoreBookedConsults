@@ -62,6 +62,11 @@ const nextConfig: NextConfig = {
       { source: "/home-v3/", destination: "/", permanent: true },
       // 2026-11-18: the draft Full Book page was retired for the one plan.
       { source: "/full-book/", destination: "/pricing/", permanent: true }, // /pricing/ is the guide pricing page now
+      // 2026-12-11: the thin old business-plan post folds into the new full guide, once the guide is live
+      // (next.config is evaluated at build; pipeline1 rebuilds MBC nightly, so this switches on by itself).
+      ...(new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date()) >= "2026-12-11"
+        ? [{ source: "/blog/medspa-business-plan-marketing/", destination: "/blog/med-spa-business-plan/", permanent: true }]
+        : []),
       // 2026-12-07 (Gabe): the long Boulevard vs Zenoti post was merged into the comparison page (in-depth sections + FAQ).
       { source: "/blog/boulevard-vs-zenoti/", destination: "/boulevard-vs-zenoti/", permanent: true },
       {

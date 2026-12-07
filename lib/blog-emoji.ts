@@ -3,6 +3,12 @@
 export const DEFAULT_EMOJI = "✨";
 
 export const BLOG_EMOJI: Record<string, string> = {
+  "what-is-a-good-faith-exam": "🩺",
+  "how-to-open-a-med-spa": "🏗️",
+  "med-spa-business-plan": "📋",
+  "med-spa-consent-forms": "✍️",
+  "med-spa-seo-cost": "🔎",
+  "med-spa-insurance-cost": "🛡️",
   "ab-testing-medspa": "🧪",
   "bbl-marketing": "🍑",
   "blepharoplasty-marketing": "👁️",
