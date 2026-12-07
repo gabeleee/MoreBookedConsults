@@ -166,19 +166,15 @@ export function Related({
 }
 
 // Inline CTA block (drop at ~70% scroll and at the end, per the briefs).
-function CTA({
-  heading = "The fastest path to more booked consults.",
-  label = "Get a free website",
-}: {
-  heading?: string;
-  label?: string;
-}) {
+// 2026-12-07: the site is a buyer's guide now, so every CTA is the free match. The old
+// per-page headings pitched agency services we no longer sell, so the heading prop is ignored.
+function CTA(_props: { heading?: string; label?: string }) {
   return (
     <aside className="cta-block">
-      <p>{heading}</p>
-      <AuditCtaLink className="btn" href="/free-website/start/" location="blog">
-        {label}
-      </AuditCtaLink>
+      <p>Not sure who to hire? Tell us what your med spa needs and we&apos;ll introduce 3 vetted options, free.</p>
+      <a className="btn" href="/#match">
+        Get matched free
+      </a>
     </aside>
   );
 }

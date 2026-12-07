@@ -10,17 +10,16 @@ export default function OrgSchema() {
     email: SITE.email,
     contactPoint: {
       "@type": "ContactPoint",
-      contactType: "sales",
+      contactType: "customer support",
       email: SITE.email,
       availableLanguage: "English",
     },
     description: SITE.description,
     knowsAbout: [
-      "Conversion rate optimization",
-      "Local SEO",
-      "Aesthetic practice marketing",
+      "Med spa software",
+      "Med spa marketing agencies",
       "Medspa marketing",
-      "Plastic surgeon marketing",
+      "Patient financing",
     ],
     founder: {
       "@type": "Person",

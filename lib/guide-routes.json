@@ -32,6 +32,10 @@
   "file": "about.html"
  },
  {
+  "url": "/pricing/",
+  "file": "pricing.html"
+ },
+ {
   "url": "/compare/",
   "file": "compare.html"
  },

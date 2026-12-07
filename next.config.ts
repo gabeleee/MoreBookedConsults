@@ -32,18 +32,36 @@ const nextConfig: NextConfig = {
     return [
       // 2026-12-07: the old agency list (MBC ranked itself #1) became the guide's agencies list.
       { source: "/best-medspa-marketing-agencies/", destination: "/best-med-spa-marketing-agencies/", permanent: true },
-      // 2026-12-01: no more sales calls, demos or free audits (Gabe). Every
-      // demo/audit page now sends people to the free-website signup; query
-      // strings (utm_*) carry over so ad clicks stay tagged.
-      ...["/demo/", "/free-audit/", "/get-leads/", "/convert-more/", "/rank-higher/", "/booking-audit/", "/more-bookings/"].map((source) => ({
+      // 2026-12-07: the site is a buyer's guide, not an agency (Gabe). Old agency service pages with
+      // no search history redirect to the closest guide page; pages that ever got clicks or real
+      // impressions keep their URL and were rewritten instead. Query strings (utm_*) carry over.
+      ...["/demo/", "/free-audit/", "/get-leads/", "/convert-more/", "/rank-higher/", "/booking-audit/", "/more-bookings/",
+        "/free-website/", "/free-website/start/", "/consult-magnet/", "/sienna-ai/", "/lift-lab/", "/rave-loop/"].map((source) => ({
         source,
-        destination: "/free-website/start/",
+        destination: "/",
         permanent: true,
       })),
+      ...([
+        ["/booking-systems/", "/best-med-spa-software/"],
+        ["/spotlight-ads/", "/best-med-spa-facebook-ads-agencies/"],
+        ["/local-seo/", "/best-med-spa-seo-companies/"],
+        ["/results/", "/about/#how-we-review"],
+        ["/fact-sheet/", "/about/"],
+        ["/medspa-facebook-ads/", "/best-med-spa-facebook-ads-agencies/"],
+        ["/dermatology-marketing/", "/best-dermatology-marketing-agencies/"],
+        ["/laser-clinic-seo/", "/laser-clinic-marketing/"],
+        ["/botox-lead-generation/", "/medspa-lead-generation/"],
+        ["/exclusive-medspa-leads/", "/medspa-lead-generation/"],
+        ["/laser-hair-removal-leads/", "/medspa-lead-generation/"],
+        ["/plastic-surgery-marketing-consultant/", "/plastic-surgery-marketing-agency/"],
+        ["/plastic-surgery-marketing-cost/", "/medspa-marketing-cost/"],
+        ["/more-booked-consults-vs-plastix-marketing/", "/plastix-marketing-review/"],
+        ["/more-booked-consults-vs-growth99/", "/growth99-review/"],
+      ] as const).map(([source, destination]) => ({ source, destination, permanent: true })),
       // 2026-11-30: the home-v3 preview became the homepage.
       { source: "/home-v3/", destination: "/", permanent: true },
       // 2026-11-18: the draft Full Book page was retired for the one plan.
-      { source: "/full-book/", destination: "/pricing/", permanent: true },
+      { source: "/full-book/", destination: "/pricing/", permanent: true }, // /pricing/ is the guide pricing page now
       {
         source: "/blog/plastic-surgery-lead-generation/",
         destination: "/plastic-surgery-lead-generation/",
