@@ -1,0 +1,16 @@
+{
+ "checked": "2026-12",
+ "sources": [
+  "https://squareup.com/us/en/appointments/pricing",
+  "https://squareup.com/us/en/appointments",
+  "https://squareup.com/legal/hipaa",
+  "Apple App Store id1023050786"
+ ],
+ "uncertain": [
+  "Pricing page was truncated in fetch; per-staff fees not seen",
+  "Memberships, packages, intake forms not verified so shown as ask",
+  "BAA applies only to HIPAA-enabled configurations per Square terms",
+  "Support rating is editorial",
+  "Logo is the Square Appointments App Store icon (full-bleed green square)"
+ ]
+}

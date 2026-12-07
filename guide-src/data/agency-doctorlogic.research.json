@@ -1,0 +1,205 @@
+{
+  "slug": "doctorlogic",
+  "name": "DoctorLogic",
+  "url": "https://doctorlogic.com/",
+  "checked": "December 2026",
+  "fit": "skip",
+  "founded": "2014",
+  "hq": "Business address in Plano, TX. Fully remote since 2020 with no public office, per DoctorLogic.",
+  "teamSize": null,
+  "focus": "Healthcare practices only, \"from single offices to multi-location groups and DSOs\": dental, orthodontics, ENT, plastic surgery, med spa and aesthetics, dermatology, ophthalmology, orthopedics, mental health and women's health.",
+  "overview": [
+    "DoctorLogic is a website and marketing platform for medical and dental practices, now branded together with Yapi, a dental practice software company.",
+    "It builds HIPAA-compliant websites on its own platform and sells SEO, content, reviews, Google Ads and AI tools on top.",
+    "Med spas are one of about ten specialties, and every case study on its site is a dental, plastic surgery or hospital client."
+  ],
+  "services": [
+    {
+      "name": "Websites",
+      "detail": "HIPAA-compliant websites on DoctorLogic's own platform, with hosting, an admin center for edits and before and after galleries."
+    },
+    {
+      "name": "SEO",
+      "detail": "On-page, local and technical SEO, Google Business Profile work and \"generative engine optimization\" for AI tools like ChatGPT."
+    },
+    {
+      "name": "Google Ads",
+      "detail": "Google Ads management as an add-on, with reporting tied to patient inquiries and booked appointments."
+    },
+    {
+      "name": "Reviews",
+      "detail": "Reputation management; reviews are collected weekly and shown on the site after the practice approves them."
+    },
+    {
+      "name": "Content marketing",
+      "detail": "Ongoing search-focused content and service page writing."
+    },
+    {
+      "name": "SmartAI",
+      "detail": "AI-assisted content and patient communication tools."
+    }
+  ],
+  "pricing": {
+    "published": true,
+    "plans": [
+      {
+        "name": "Website (single provider, single location)",
+        "price": "$11,000/yr (about $917/mo)",
+        "setup": "No separate design or setup fee",
+        "includes": [
+          "Website build",
+          "Hosting",
+          "Performance Center analytics",
+          "Admin Center site editing"
+        ],
+        "adSpend": null
+      },
+      {
+        "name": "Google Ads add-on",
+        "price": "Management fee not stated",
+        "setup": "$500 one time",
+        "includes": [
+          "Google Ads management"
+        ],
+        "adSpend": "$2,000/mo minimum"
+      }
+    ],
+    "notes": "Prices are in the FAQ on its website design page. Multi-location groups get enterprise pricing. SEO pricing \"can vary widely\" and needs a quote; services can be bundled or bought a la carte. Google Ads management fee is not stated.",
+    "source": "https://doctorlogic.com/healthcare-services/medical-website-design"
+  },
+  "contract": "Website: one-year term that renews automatically. DoctorLogic sends a reminder 60 days before renewal, and you must cancel at least 30 days before the renewal date. Google Ads add-on: three-month commitment.",
+  "ownership": "You always own your domain, and DoctorLogic gives you an export of the site content. The design and technology stay with DoctorLogic, per its website FAQ. Ad account ownership is not stated.",
+  "reporting": "Performance Center shows new patient channels. Google Ads reporting ties spend to inquiries and booked appointments, per DoctorLogic. Support responds within eight business hours.",
+  "tools": "Own website platform with Admin Center and Performance Center, SmartAI tools, and Yapi software for dental practices (connects to Dentrix, Eaglesoft and Open Dental). Google Partner badge shown.",
+  "clientsClaimed": "More than 5,000 healthcare providers in the US since 2014, per DoctorLogic.",
+  "resultsClaims": [
+    {
+      "claim": "4.8 stars on Google from 171 reviews as of November 12, 2026, per DoctorLogic's company facts page.",
+      "source": "https://doctorlogic.com/company-facts"
+    },
+    {
+      "claim": "Calls itself the \"#1 Med Spa Marketing Agency for Patient Growth\" with no data behind it.",
+      "source": "https://doctorlogic.com/specialties/medical-spa-marketing"
+    },
+    {
+      "claim": "SEO results may start in about 30 days, with clearer changes in 3 to 6 months, per DoctorLogic.",
+      "source": "https://doctorlogic.com/healthcare-services/medical-seo-search-engine-optimization"
+    },
+    {
+      "claim": "Most websites launch in about 60 days, or about 45 days with fast content approval.",
+      "source": "https://doctorlogic.com/healthcare-services/medical-website-design"
+    }
+  ],
+  "caseStudies": [
+    {
+      "client": "MINT Dentistry (dental group)",
+      "result": "1,100% increase in keyword rankings across more than 100 location sites, per DoctorLogic.",
+      "source": "https://doctorlogic.com/case-studies"
+    },
+    {
+      "client": "Emigh Dental Care (California)",
+      "result": "375% growth in website pages and a 21% lift in website conversions after a redesign, per DoctorLogic.",
+      "source": "https://doctorlogic.com/healthcare-services/medical-website-design"
+    },
+    {
+      "client": "VIP Plastic Surgery (Las Vegas)",
+      "result": "102% increase in website visits, per DoctorLogic.",
+      "source": "https://doctorlogic.com/case-studies"
+    },
+    {
+      "client": "Texas Center for Cosmetic Dentistry",
+      "result": "852% jump in keywords, per DoctorLogic.",
+      "source": "https://doctorlogic.com/case-studies"
+    },
+    {
+      "client": "Smile Doctors (orthodontics)",
+      "result": "Rolled out Yapi + DoctorLogic across nearly 600 locations, per a DoctorLogic blog post.",
+      "source": "https://doctorlogic.com/"
+    }
+  ],
+  "process": [
+    "Book a 20-minute demo to cover goals, growth ideas and a custom plan.",
+    "Sign a one-year website agreement; DoctorLogic builds the site, with 301 redirects from your old pages.",
+    "Launch in about 60 days (about 45 with fast approvals).",
+    "Add SEO, content, reviews, Google Ads or SmartAI as needed, bundled or a la carte."
+  ],
+  "guarantees": null,
+  "notable": [
+    "One of the few vendors here that prints a real price: $11,000 a year for a single-provider website, with no setup fee.",
+    "Signs a Business Associate Agreement for HIPAA-compliant forms.",
+    "Founder Stuart Lloyd sits on the board; DJ Chhabra is President and CEO.",
+    "Med spa client sites shown include Nirvana Med Spa, Nuance Med Spa, Level Up Med Spa and JEM Medspa."
+  ],
+  "caveats": [
+    "Skip reason: DoctorLogic is a general healthcare platform, now paired with dental software company Yapi. Med spas are one of about ten specialties, the med spa page sits under a Resources menu, and none of its six case studies is a med spa.",
+    "No Meta (Facebook and Instagram) ads; its ads page covers Google Ads only.",
+    "One-year auto-renewing contract with a 30-day cancel window before renewal.",
+    "You keep your domain and a content export if you leave, but not the design or the platform.",
+    "Google Ads needs a $2,000 monthly minimum ad spend, a $500 setup fee and a three-month commitment, on top of the website fee."
+  ],
+  "faq": [
+    [
+      "How much does DoctorLogic cost?",
+      "Per DoctorLogic, websites start at $11,000 a year for one provider at one location, with hosting and reporting included and no setup fee."
+    ],
+    [
+      "How long is the DoctorLogic contract?",
+      "One year, renewing automatically. Cancel at least 30 days before the renewal date."
+    ],
+    [
+      "Do I own my DoctorLogic website?",
+      "You own your domain and get a content export. The design and technology stay with DoctorLogic."
+    ],
+    [
+      "Does DoctorLogic run Facebook ads?",
+      "Its ads page covers Google Ads only."
+    ],
+    [
+      "Is DoctorLogic built for med spas?",
+      "It serves many specialties, mostly dental. Med spas are one of about ten."
+    ]
+  ],
+  "sources": [
+    "https://doctorlogic.com/",
+    "https://doctorlogic.com/company-facts",
+    "https://doctorlogic.com/specialties/medical-spa-marketing",
+    "https://doctorlogic.com/case-studies",
+    "https://doctorlogic.com/healthcare-services/medical-website-design",
+    "https://doctorlogic.com/healthcare-services/medical-seo-search-engine-optimization",
+    "https://doctorlogic.com/healthcare-services/medical-google-ads"
+  ],
+  "listEntry": {
+    "slug": "doctorlogic",
+    "name": "DoctorLogic",
+    "url": "https://doctorlogic.com/",
+    "logo": "doctorlogic.png",
+    "score": null,
+    "price": "$917/mo",
+    "priceNum": 917,
+    "contract": "1 year, auto-renews, 30-day notice",
+    "mtm": false,
+    "focus": "Dental and general healthcare",
+    "hq": "Plano, TX (remote)",
+    "services": [
+      "Websites",
+      "SEO",
+      "Google Ads",
+      "Reviews"
+    ],
+    "oneLiner": "A website and SEO platform for healthcare practices, mostly dental, with a published starting price.",
+    "bestFor": "Practices that want a managed, HIPAA-ready website on a fixed yearly fee and can live without Meta ads.",
+    "pros": [
+      "Published price with no setup fee",
+      "HIPAA forms with a signed BAA",
+      "More than 5,000 providers since 2014"
+    ],
+    "cons": [
+      "Mostly dental; no med spa case studies",
+      "One-year auto-renewing contract",
+      "No Meta ads; you don't keep the site design"
+    ],
+    "claim": "More than 5,000 healthcare providers since 2014.",
+    "priceNote": "Billed $11,000 a year for one provider at one location, including hosting and reporting. Google Ads add-on: $500 setup, $2,000/mo minimum ad spend, 3-month term.",
+    "badge": ""
+  }
+}

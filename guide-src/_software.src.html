@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Best Med Spa Software</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Serif+Display&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.crumbs{font-size:14px;color:var(--faint);padding-top:18px}
+.crumbs a:hover{color:var(--accent)}
+.crumbs span{margin:0 7px}
+
+/* page hero */
+.ph{padding:26px 0 0}
+.ph-box{background:#F2E6EA;border-radius:32px;padding:52px 52px 40px;position:relative;overflow:hidden}
+.ph-box::after{content:"";position:absolute;width:460px;height:460px;right:-140px;top:-220px;border-radius:50%;background:radial-gradient(circle,rgba(246,184,207,.6),transparent 65%)}
+.ph-in{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:end}
+.ph h1{font-size:clamp(36px,4.4vw,56px);line-height:1.06}
+.ph h1 span{color:var(--accent)}
+.ph-sub{color:var(--soft);font-size:18px;margin:16px 0 22px;max-width:34em}
+.by{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--soft)}
+.by img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;border:2px solid #fff;box-shadow:0 4px 12px -4px rgba(61,24,56,.4)}
+.by b{color:var(--ink)}
+.ph-side{background:var(--card);border-radius:22px;padding:20px 22px}
+.ph-side b{font-family:var(--serif);font-weight:400;font-size:18px;display:block;margin-bottom:10px}
+.ph-side ol{list-style:none;display:flex;flex-direction:column;gap:8px;counter-reset:j}
+.ph-side li a{display:flex;gap:10px;font-size:15px;font-weight:600}
+.ph-side li a:hover{color:var(--accent)}
+.ph-side li a::before{counter-increment:j;content:counter(j);width:22px;height:22px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+.subcats{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;position:relative;z-index:1}
+.subcats a{background:#fff;border-radius:999px;padding:8px 16px;font-size:14.5px;font-weight:600;color:var(--soft)}
+.subcats a.on{background:var(--accent);color:#fff}
+
+/* top picks */
+.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pick{background:var(--card);border-radius:24px;padding:22px;box-shadow:0 24px 40px -36px rgba(61,24,56,.55);display:flex;flex-direction:column;gap:12px}
+.pick .badge{align-self:flex-start}
+.pick-top{display:flex;gap:12px;align-items:center}
+.pick-top b{font-family:var(--serif);font-weight:400;font-size:20px;display:block}
+.pick-meta{display:flex;flex-direction:column;gap:2px;font-size:14px;color:var(--soft);padding:10px 0;border-top:1px solid #EFE5E5;border-bottom:1px solid #EFE5E5}
+.pick-meta b{color:var(--ink)}
+.pick p{font-size:14.5px;color:var(--soft);flex:1}
+.pick .btn-o{padding:9px 14px;font-size:14px}
+
+/* list layout */
+.lay{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}
+.filters{position:sticky;top:92px;background:var(--card);border-radius:24px;padding:22px}
+.filters h3{font-size:20px;margin-bottom:4px}
+.f-group{padding:16px 0;border-bottom:1px solid #EFE5E5}
+.f-group:last-of-type{border-bottom:0}
+.f-group b{display:block;font-size:14px;margin-bottom:10px}
+.f-group label{display:flex;align-items:center;gap:10px;font-size:14.5px;color:var(--soft);padding:4px 0;cursor:pointer}
+.f-group input{accent-color:var(--accent);width:16px;height:16px}
+.f-clear{background:none;border:0;color:var(--accent);font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.l-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.l-head p{font-size:15px;color:var(--soft)}
+.l-head p b{color:var(--ink)}
+.l-head select{font-family:inherit;font-size:14.5px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:9px 14px;background:#fff;color:var(--ink)}
+.mfilter{display:none}
+
+/* product rows */
+.prods{display:flex;flex-direction:column;gap:18px}
+.prod{background:var(--card);border-radius:28px;padding:26px;box-shadow:0 24px 40px -36px rgba(61,24,56,.55)}
+.p-top{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:16px;align-items:center}
+.rank{font-family:var(--serif);font-size:30px;color:#D6BFCB;width:34px;text-align:center}
+.prod .lg{width:60px;height:60px;border-radius:16px}
+.p-name{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.p-name b{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1}
+.p-sub{font-size:14.5px;color:var(--soft);margin-top:4px}
+.p-score{text-align:center;background:var(--plum);color:#fff;border-radius:18px;padding:10px 16px;min-width:88px}
+.p-score b{display:block;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1}
+.p-score span{font-size:11.5px;color:#D9C3D2}
+.p-body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:22px}
+.verdict{font-size:15.5px;color:var(--ink)}
+.verdict b{font-weight:700}
+.pc2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.pc2 h4{font-size:13.5px;font-weight:700;margin-bottom:6px}
+.pc2 ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.pc2 li{display:flex;gap:8px;font-size:14px;color:var(--soft)}
+.pc2 li svg{width:15px;height:15px;flex:none;margin-top:3px}
+.pros svg{color:var(--good)}.cons svg{color:var(--bad)}
+.subs{display:flex;flex-direction:column;gap:10px;background:#F7EFF1;border-radius:18px;padding:16px}
+.subs .met{grid-template-columns:1fr 30px 90px}
+.p-facts{display:flex;justify-content:space-between;font-size:14px;color:var(--soft);padding-top:10px;margin-top:2px;border-top:1px solid #EADCE1}
+.p-facts b{color:var(--ink)}
+.feats{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.feats span{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;border-radius:999px;padding:4px 10px}
+.feats .y{background:#E7F3EC;color:#24704A}
+.feats .n{background:#F3ECEE;color:#9A8796;text-decoration:line-through}
+.feats svg{width:12px;height:12px}
+.p-act{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid #EFE5E5;flex-wrap:wrap}
+.p-act .btn,.p-act .btn-o{padding:10px 18px;font-size:14.5px}
+.cmpbox{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:var(--soft);cursor:pointer}
+.cmpbox input{accent-color:var(--accent);width:17px;height:17px}
+.mid-cta{display:flex;align-items:center;gap:22px;background:var(--plum);color:#FBF2F5;border-radius:26px;padding:24px 28px;position:relative;overflow:hidden}
+.mid-cta::after{content:"";position:absolute;width:300px;height:300px;right:-80px;top:-150px;border-radius:50%;background:radial-gradient(circle,rgba(246,184,207,.45),transparent 65%)}
+.mid-cta div{flex:1;position:relative}
+.mid-cta b{font-family:var(--serif);font-weight:400;font-size:23px;display:block}
+.mid-cta p{color:#D9C3D2;font-size:15px}
+.mid-cta .btn{position:relative}
+.empty{background:var(--card);border-radius:24px;padding:30px;text-align:center;color:var(--soft)}
+
+/* compare tray */
+.tray{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);transition:transform .25s;z-index:40;display:flex;align-items:center;gap:14px;background:var(--plum);color:#fff;border-radius:999px;padding:8px 8px 8px 18px;box-shadow:0 20px 40px -14px rgba(0,0,0,.5)}
+.tray{visibility:hidden}
+.tray.show{transform:translate(-50%,0);visibility:visible}
+.tray .stack{display:flex}
+.tray .lg{width:34px;height:34px;border-radius:50%;margin-left:-8px;border:2px solid var(--plum)}
+.tray .lg:first-child{margin-left:0}
+.tray span{font-size:14.5px;font-weight:600;white-space:nowrap}
+
+/* table */
+.tbl-wrap{overflow-x:auto;background:var(--card);border-radius:26px;padding:8px}
+table{width:100%;border-collapse:collapse;min-width:760px}
+th,td{padding:13px 14px;text-align:left;font-size:14.5px;border-bottom:1px solid #EFE5E5}
+thead th{vertical-align:bottom}
+thead th .lg{width:40px;height:40px;margin-bottom:6px}
+thead th b{display:block;font-family:var(--serif);font-weight:400;font-size:16px}
+tbody th{font-weight:600;color:var(--soft);width:170px}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+td .y{color:var(--good);font-weight:700}
+td .n{color:#C9B6C0}
+
+/* method + guide */
+.method{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.method h2{font-size:clamp(28px,3.2vw,40px);line-height:1.12}
+.method > div > p{color:var(--soft);font-size:16.5px;margin-top:14px}
+.weights{display:flex;flex-direction:column;gap:12px}
+.w{background:var(--card);border-radius:20px;padding:16px 18px;display:grid;grid-template-columns:62px 1fr;gap:14px;align-items:center}
+.w b{font-family:var(--serif);font-weight:400;font-size:26px;color:var(--accent)}
+.w strong{display:block;font-size:15.5px}
+.w span{font-size:14px;color:var(--soft)}
+.guide{max-width:780px;margin:0 auto}
+.guide h2{font-size:clamp(28px,3.2vw,40px);text-align:center;margin-bottom:26px}
+.g-item{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.g-item i{width:44px;height:44px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-style:normal;font-family:var(--serif);font-size:18px}
+.g-item b{font-size:17.5px;display:block;margin-bottom:4px}
+.g-item p{color:var(--soft);font-size:15.5px}
+.g-item p + p{margin-top:8px}
+.faq{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.faq details{background:var(--card);border-radius:18px;padding:0 20px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0;font-weight:700;font-size:16.5px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--accent);font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--soft);font-size:15.5px;padding-bottom:18px}
+
+@media (max-width:1050px){
+  .picks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lay{grid-template-columns:minmax(0,1fr)}
+  .filters{position:static;display:none}
+  .filters.open{display:block}
+  .mfilter{display:inline-flex}
+  .method{grid-template-columns:1fr}
+  .ph-in{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:640px){
+  .ph-box{padding:34px 20px 28px;border-radius:24px}
+  .picks{grid-template-columns:minmax(0,1fr)}
+  .prod{padding:20px}
+  .p-top{grid-template-columns:auto minmax(0,1fr) auto;gap:12px}
+  .rank{display:none}
+  .prod .lg{width:50px;height:50px}
+  .p-name b{font-size:22px}
+  .p-score{min-width:0;padding:8px 12px}
+  .p-score b{font-size:23px}
+  .p-body{grid-template-columns:minmax(0,1fr);gap:18px}
+  .pc2{grid-template-columns:1fr}
+  .cmpbox{margin-left:0;width:100%}
+  .mid-cta{flex-direction:column;align-items:flex-start}
+  .tray{width:calc(100% - 24px);justify-content:space-between}
+}
+</style>
+</head>
+<body>
+{{HEADER}}
+
+<div class="wrap crumbs"><a href="index.html">Home</a><span>›</span><a href="index.html#software">Software</a><span>›</span>Booking software</div>
+
+<section class="ph">
+  <div class="wrap">
+    <div class="ph-box">
+      <div class="ph-in">
+        <div>
+          <h1>Best med spa software <span>for 2026</span></h1>
+          <p class="ph-sub">We compared the booking platforms med spas use most on memberships, packages, deposits, charting, ease of use and price.</p>
+          <div class="by"><img src="gabe.webp" alt="Gabe Meierotto" width="44" height="44"><span>Reviewed by <b>Gabe Meierotto</b>, former Director of CRO at LaserAway</span></div>
+        </div>
+        <div class="ph-side">
+          <b>On this page</b>
+          <ol>
+            <li><a href="#picks">Our top picks</a></li>
+            <li><a href="#list">All med spa software, ranked</a></li>
+            <li><a href="#table">Side-by-side features</a></li>
+            <li><a href="#method">How we pick</a></li>
+            <li><a href="#guide">How to choose</a></li>
+          </ol>
+        </div>
+      </div>
+      <div class="subcats">
+        <a class="on" href="#">Booking software</a>
+        <a href="#">EMR and charting</a>
+        <a href="#">Patient financing</a>
+        <a href="#">Phones and AI receptionists</a>
+        <a href="#">Memberships</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOP PICKS -->
+<section class="sec" id="picks" style="padding-top:64px">
+  <div class="wrap">
+    <div class="sec-h"><h2>Our top picks</h2><p>The short answer, if you only have a minute.</p></div>
+    <p class="sec-note"><span class="sample">Sample scores and prices</span></p>
+    <div class="picks" id="picksEl"></div>
+  </div>
+</section>
+
+<!-- LIST -->
+<section class="sec" id="list" style="padding-top:80px">
+  <div class="wrap">
+    <div class="sec-h"><h2>All med spa software, ranked</h2><p>Filter by your team size, budget and the features you can't live without.</p></div>
+    <div class="lay">
+      <aside class="filters" id="filters">
+        <h3>Filter</h3>
+        <div class="f-group"><b>Team size</b>
+          <label><input type="checkbox" name="size" value="solo">Just me</label>
+          <label><input type="checkbox" name="size" value="small">2 to 10 providers</label>
+          <label><input type="checkbox" name="size" value="multi">Multiple locations</label>
+        </div>
+        <div class="f-group"><b>Starting price</b>
+          <label><input type="radio" name="price" value="any" checked>Any price</label>
+          <label><input type="radio" name="price" value="100">Under $100/mo</label>
+          <label><input type="radio" name="price" value="200">Under $200/mo</label>
+        </div>
+        <div class="f-group"><b>Must have</b>
+          <label><input type="checkbox" name="feat" value="Memberships">Memberships</label>
+          <label><input type="checkbox" name="feat" value="Packages">Packages</label>
+          <label><input type="checkbox" name="feat" value="Deposits">Deposits</label>
+          <label><input type="checkbox" name="feat" value="Charting">Charting</label>
+          <label><input type="checkbox" name="feat" value="Text reminders">Text reminders</label>
+          <label><input type="checkbox" name="feat" value="Payroll">Payroll</label>
+        </div>
+        <button class="f-clear" id="fclear">Clear filters</button>
+      </aside>
+      <div>
+        <div class="l-head">
+          <p id="count"></p>
+          <div style="display:flex;gap:10px">
+            <button class="btn-o mfilter" id="mfilter" style="padding:8px 16px;font-size:14px">Filters</button>
+            <select id="sort"><option value="rank">Sort: Our ranking</option><option value="score">Sort: Highest score</option><option value="price">Sort: Lowest price</option></select>
+          </div>
+        </div>
+        <p class="sec-note" style="text-align:left"><span class="sample">Sample scores, prices and features</span></p>
+        <div class="prods" id="prods"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TABLE -->
+<section class="sec" id="table" style="padding-top:90px">
+  <div class="wrap">
+    <div class="sec-h"><h2>Side-by-side features</h2><p>Every product on the same checklist.</p></div>
+    <p class="sec-note"><span class="sample">Sample data</span></p>
+    <div class="tbl-wrap"><table id="tbl"></table></div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="sec" id="method" style="padding-top:90px">
+  <div class="wrap method">
+    <div>
+      <h2>How we pick</h2>
+      <p>Every product gets the same checklist, built around how a med spa actually runs.</p>
+      <p>The editor score is the weighted total, and each review shows every part of it.</p>
+      <p>Vendors can pay to be introduced to owners who ask, but paying never changes a score or a ranking.</p>
+    </div>
+    <div class="weights">
+      <div class="w"><b>30%</b><div><strong>Booking and client experience</strong><span>How easy it is for a client to book, pay a deposit and come back.</span></div></div>
+      <div class="w"><b>25%</b><div><strong>Memberships and packages</strong><span>How well it sells and tracks memberships, packages and credits.</span></div></div>
+      <div class="w"><b>20%</b><div><strong>Ease of use</strong><span>How fast a new front desk hire can learn it.</span></div></div>
+      <div class="w"><b>15%</b><div><strong>Support</strong><span>How quickly real people help when something breaks.</span></div></div>
+      <div class="w"><b>10%</b><div><strong>Price</strong><span>What a typical med spa pays each month, all in.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDE -->
+<section class="sec" id="guide" style="padding-top:90px">
+  <div class="wrap guide">
+    <h2>How to choose med spa software</h2>
+    <div class="g-item"><i>1</i><div><b>Start with how clients book</b><p>Most of your new clients will book on a phone, so try each booking page on yours first.</p><p>If it takes more than a minute, you will lose bookings.</p></div></div>
+    <div class="g-item"><i>2</i><div><b>Make sure it handles memberships and packages</b><p>Memberships are where med spas make steady money.</p><p>Check that the software can auto-bill members and track banked credits without a spreadsheet.</p></div></div>
+    <div class="g-item"><i>3</i><div><b>Decide if you need charting in the same place</b><p>Some spas want booking and charting in one system.</p><p>Others keep a separate EMR, so check that the two connect.</p></div></div>
+    <div class="g-item"><i>4</i><div><b>Ask what switching costs</b><p>Ask every vendor who moves your client list, history and memberships, and what it costs.</p><p>A free trial means little if moving your data takes a month.</p></div></div>
+    <div class="g-item"><i>5</i><div><b>Price the whole bill, not the starting price</b><p>Add per-provider fees, text message fees and payment processing.</p><p>The cheapest starting price is often not the cheapest bill.</p></div></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" style="padding-top:90px">
+  <div class="wrap">
+    <div class="sec-h"><h2>Questions owners ask</h2></div>
+    <div class="faq">
+      <details><summary>What is the best software for a med spa?</summary><p>For most growing med spas, our top pick is the one that handles memberships, packages and online booking best. Small teams and solo injectors often do better with a simpler, cheaper option. Use the filters above to match your size and budget.</p></details>
+      <details><summary>How much does med spa software cost?</summary><p>Starting prices range from about $25 a month for simple booking apps to several hundred a month for all-in-one platforms. Per-provider fees, text fees and payment processing add to the bill.</p></details>
+      <details><summary>Do I need a separate EMR?</summary><p>Not always. Some booking platforms include basic charting, while injector-heavy spas often prefer a dedicated EMR for injection mapping and photos.</p></details>
+      <details><summary>How do you make money?</summary><p>Reading reviews and getting matched is free for owners. Vendors pay us when we introduce them to an owner who asked, and some links are affiliate links. None of it changes a score.</p></details>
+      <details><summary>Can you help me choose?</summary><p>Yes. Answer a few questions and we'll introduce up to 3 options that fit your spa, for free.</p></details>
+    </div>
+  </div>
+</section>
+
+{{FOOTER}}
+
+<div class="tray" id="tray"><span class="stack" id="trayStack"></span><span id="trayTxt"></span><a class="btn btn-pink" href="#table">Compare</a></div>
+
+<script>
+const L = {
+  boulevard:{n:"Boulevard",f:"boulevard.png",full:1}, mangomint:{n:"Mangomint",f:"mangomint.png"},
+  zenoti:{n:"Zenoti",f:"zenoti.png"}, vagaro:{n:"Vagaro",f:"vagaro.png"},
+  glossgenius:{n:"GlossGenius",f:"glossgenius.jpg",full:1}, moxie:{n:"Moxie",f:"moxie.png"},
+  jane:{n:"Jane",f:"jane.jpg",full:1}, "square-appointments":{n:"Square Appointments",f:"square-appointments.jpg",full:1},
+  mindbody:{n:"Mindbody",f:"mindbody.jpg",full:1}, acuity:{n:"Acuity",f:"acuity.jpg",full:1}
+};
+const lg = k => `<span class="lg${L[k].full?' full':''}"><img src="logos/${L[k].f}" alt="${L[k].n} logo"></span>`;
+const ck = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+const xx = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>';
+const FEATS = ["Memberships","Packages","Deposits","Charting","Text reminders","Payroll","Free trial"];
+
+const URLS = {"prosper-healthcare": "https://www.prosper.com/personal-loans/healthcare-financing/providers", "aestheticspro": "https://www.aestheticspro.com/", "zenoti": "https://www.zenoti.com/", "carecredit": "https://www.carecredit.com/providers/", "cherry": "https://withcherry.com/", "moxie": "https://joinmoxie.com/", "glossgenius": "https://glossgenius.com/", "square-appointments": "https://squareup.com/us/en/appointments", "symplast": "https://symplast.com/", "optimantra": "https://optimantra.com/", "pabau": "https://pabau.com/", "sunbit": "https://sunbit.com/merchant-benefits/healthcare/", "mindbody": "https://www.mindbodyonline.com/business", "patientfi": "https://patientfi.com/aesthetics/", "alphaeon": "https://www.myalphaeoncredit.com/", "boulevard": "https://www.joinblvd.com/", "jane": "https://jane.app/", "acuity": "https://acuityscheduling.com/", "aesthetic-record": "https://www.aestheticrecord.com/", "patientnow": "https://www.patientnow.com/", "vagaro": "https://www.vagaro.com/", "united-credit": "https://www.unitedcredit.com/", "mangomint": "https://www.mangomint.com/", "nextech": "https://www.nextech.com/"};
+// ALL SAMPLE DATA until real reviews are done.
+const P = [
+  {k:"boulevard",rank:1,badge:"Best overall",score:4.7,price:143,priceTxt:"$143/mo",best:"Spas with 5+ providers",sizes:["small","multi"],
+   verdict:"<b>The most polished all-around platform for a growing med spa.</b> Memberships, packages and the client booking flow are the strongest we reviewed.",
+   pros:["Beautiful client booking flow","Strong memberships and packages","Good reporting"],cons:["Costs more than simple apps","Charting is basic"],
+   subs:{"Booking":4.8,"Memberships":4.8,"Ease of use":4.5,"Support":4.4},feats:{Memberships:1,Packages:1,Deposits:1,Charting:1,"Text reminders":1,Payroll:0,"Free trial":0}},
+  {k:"mangomint",rank:2,badge:"Best for small teams",score:4.6,price:120,priceTxt:"$120/mo",best:"Small, growing teams",sizes:["solo","small"],
+   verdict:"<b>The easiest platform for a small team to learn.</b> Clean, fast and friendly, with strong memberships for the price.",
+   pros:["Easiest to learn","Great support","Strong memberships"],cons:["Lighter on multi-location tools","Fewer integrations"],
+   subs:{"Booking":4.6,"Memberships":4.5,"Ease of use":4.8,"Support":4.7},feats:{Memberships:1,Packages:1,Deposits:1,Charting:1,"Text reminders":1,Payroll:0,"Free trial":1}},
+  {k:"zenoti",rank:3,badge:"Best for chains",score:4.3,price:400,priceTxt:"Quote",best:"3 or more locations",sizes:["multi"],
+   verdict:"<b>Built for groups with several locations.</b> Deep reporting and controls, but heavier to set up than most spas need.",
+   pros:["Multi-location reporting","Lots of features","Marketing tools built in"],cons:["Long setup","Harder to learn"],
+   subs:{"Booking":4.3,"Memberships":4.4,"Ease of use":3.9,"Support":4.0},feats:{Memberships:1,Packages:1,Deposits:1,Charting:1,"Text reminders":1,Payroll:1,"Free trial":0}},
+  {k:"glossgenius",rank:4,badge:"Best budget pick",score:4.4,price:24,priceTxt:"$24/mo",best:"Solo injectors",sizes:["solo"],
+   verdict:"<b>The best value for solo injectors and new spas.</b> A gorgeous booking page and simple payments for very little money.",
+   pros:["Very low price","Beautiful booking page","Fast setup"],cons:["Basic memberships","No charting"],
+   subs:{"Booking":4.5,"Memberships":3.9,"Ease of use":4.7,"Support":4.3},feats:{Memberships:1,Packages:0,Deposits:1,Charting:0,"Text reminders":1,Payroll:0,"Free trial":1}},
+  {k:"vagaro",rank:5,badge:"Best value for money",score:4.2,price:30,priceTxt:"$30/mo",best:"Spas that sell retail",sizes:["solo","small"],
+   verdict:"<b>Lots of features for a low monthly price.</b> A good fit if you also sell retail, though it feels less tailored to med spas.",
+   pros:["Low price","Retail and inventory","Payroll included"],cons:["Busy interface","Less med spa focused"],
+   subs:{"Booking":4.2,"Memberships":4.1,"Ease of use":4.0,"Support":4.1},feats:{Memberships:1,Packages:1,Deposits:1,Charting:1,"Text reminders":1,Payroll:1,"Free trial":1}},
+  {k:"moxie",rank:6,badge:"Best all-in-one",score:4.1,price:400,priceTxt:"Quote",best:"Brand new spas",sizes:["solo","small"],
+   verdict:"<b>Software plus help opening your spa.</b> Pairs booking with business coaching and medical director matching.",
+   pros:["Help opening a spa","Medical director matching","Coaching included"],cons:["Higher monthly price","Less flexible software"],
+   subs:{"Booking":4.1,"Memberships":4.2,"Ease of use":4.2,"Support":4.5},feats:{Memberships:1,Packages:1,Deposits:1,Charting:1,"Text reminders":1,Payroll:0,"Free trial":0}},
+  {k:"jane",rank:7,badge:"Best for clinical charting",score:4.0,price:59,priceTxt:"$59/mo",best:"Wellness and medical clinics",sizes:["solo","small"],
+   verdict:"<b>Strong charting and booking for clinics.</b> Built for health clinics rather than med spas, so memberships and packages are lighter.",
+   pros:["Strong clinical charting","Low starting price","Clean online booking"],cons:["Not built for med spas","Lighter memberships"],
+   subs:{"Booking":4.2,"Memberships":3.6,"Ease of use":4.4,"Support":4.4},feats:{Memberships:0,Packages:1,Deposits:1,Charting:1,"Text reminders":1,Payroll:0,"Free trial":1}},
+  {k:"square-appointments",rank:8,badge:"Best free option",score:4.0,price:0,priceTxt:"$0/mo",best:"Brand new solo spas",sizes:["solo"],
+   verdict:"<b>The easiest way to start taking bookings and payments for free.</b> Outgrown fast once you need charting and memberships.",
+   pros:["Free plan","Simple setup","Payments built in"],cons:["No charting","Basic memberships"],
+   subs:{"Booking":4.1,"Memberships":3.4,"Ease of use":4.6,"Support":3.9},feats:{Memberships:0,Packages:0,Deposits:1,Charting:0,"Text reminders":1,Payroll:1,"Free trial":1}},
+  {k:"mindbody",rank:9,badge:"",score:3.9,price:79,priceTxt:"$79/mo",best:"Spas that want marketplace bookings",sizes:["small","multi"],
+   verdict:"<b>A big, well-known platform with a client marketplace.</b> Pricing is quote only and it was built for fitness and wellness first.",
+   pros:["Client marketplace","Lots of features","Multi-location"],cons:["Quote-only pricing","Fitness-first design"],
+   subs:{"Booking":4.0,"Memberships":4.1,"Ease of use":3.7,"Support":3.7},feats:{Memberships:1,Packages:1,Deposits:1,Charting:0,"Text reminders":1,Payroll:1,"Free trial":0}},
+  {k:"acuity",rank:10,badge:"",score:3.8,price:16,priceTxt:"$16/mo",best:"Solo providers who just need scheduling",sizes:["solo"],
+   verdict:"<b>A cheap, tidy scheduler.</b> Fine for booking, but there's no charting and few med spa tools.",
+   pros:["Very low price","Simple booking page","BAA on top plan"],cons:["No charting","Few med spa tools"],
+   subs:{"Booking":4.0,"Memberships":3.3,"Ease of use":4.5,"Support":3.8},feats:{Memberships:1,Packages:1,Deposits:1,Charting:0,"Text reminders":1,Payroll:0,"Free trial":1}}
+];
+
+// top picks
+document.getElementById('picksEl').innerHTML = P.slice(0,4).map(p=>`
+  <div class="pick"><span class="badge">${p.badge}</span>
+    <div class="pick-top">${lg(p.k)}<div><b>${L[p.k].n}</b><span class="score"><i>${p.score.toFixed(1)}</i>Editor score</span></div></div>
+    <div class="pick-meta"><span>From <b>${p.priceTxt}</b></span><span>${p.best}</span></div>
+    <p>${p.verdict.replace(/<\/?b>/g,'').split('.')[0]}.</p>
+    <a class="btn-o" href="#p-${p.k}">Jump to review</a>
+  </div>`).join('');
+
+// list
+const chosen = new Set();
+function card(p){
+  return `<article class="prod" id="p-${p.k}">
+    <div class="p-top"><span class="rank">${p.rank}</span>${lg(p.k)}
+      <div><div class="p-name"><b>${L[p.k].n}</b><span class="badge">${p.badge}</span></div><p class="p-sub">Best for ${p.best.toLowerCase()} · from ${p.priceTxt}</p></div>
+      <div class="p-score"><b>${p.score.toFixed(1)}</b><span>Editor score</span></div>
+    </div>
+    <div class="p-body">
+      <div>
+        <p class="verdict">${p.verdict}</p>
+        <div class="pc2">
+          <div class="pros"><h4>What we like</h4><ul>${p.pros.map(x=>`<li>${ck}${x}</li>`).join('')}</ul></div>
+          <div class="cons"><h4>Watch out for</h4><ul>${p.cons.map(x=>`<li>${xx}${x}</li>`).join('')}</ul></div>
+        </div>
+      </div>
+      <div class="subs">
+        ${Object.entries(p.subs).map(([n,v])=>`<div class="met${v>=4.6?' top':''}"><span>${n}</span><b>${v.toFixed(1)}</b><span class="t"><i style="width:${v/5*100}%"></i></span></div>`).join('')}
+        <div class="p-facts"><span>Starting price</span><b>${p.priceTxt}</b></div>
+      </div>
+    </div>
+    <div class="feats">${FEATS.map(f=>`<span class="${p.feats[f]?'y':'n'}">${p.feats[f]?ck:''}${f}</span>`).join('')}</div>
+    <div class="p-act">
+      <a class="btn" href="${URLS[p.k]}" target="_blank" rel="nofollow sponsored noopener">Visit website ↗</a>
+      <a class="btn-o" href="${p.k}.html">Read full review</a>
+      <label class="cmpbox"><input type="checkbox" data-k="${p.k}" ${chosen.has(p.k)?'checked':''}>Compare</label>
+    </div>
+  </article>`;
+}
+const MID = `<div class="mid-cta"><div><b>Not sure which one fits?</b><p>Answer 5 quick questions and we'll introduce 3 that fit your spa, free.</p></div><a class="btn btn-pink" href="index.html#match">Get matched free</a></div>`;
+function renderList(){
+  const sizes=[...document.querySelectorAll('input[name=size]:checked')].map(i=>i.value);
+  const price=document.querySelector('input[name=price]:checked').value;
+  const feats=[...document.querySelectorAll('input[name=feat]:checked')].map(i=>i.value);
+  let list=P.filter(p=>(!sizes.length||sizes.some(s=>p.sizes.includes(s)))&&(price==='any'||p.price<+price)&&feats.every(f=>p.feats[f]));
+  const sort=document.getElementById('sort').value;
+  list.sort((a,b)=>sort==='score'?b.score-a.score:sort==='price'?a.price-b.price:a.rank-b.rank);
+  document.getElementById('count').innerHTML=`Showing <b>${list.length}</b> of ${P.length} products`;
+  let html=list.map(card);
+  if(html.length>2) html.splice(3,0,MID); else html.push(MID);
+  document.getElementById('prods').innerHTML = list.length ? html.join('') : `<div class="empty">No products match all of those filters. Try removing one.</div>${MID}`;
+  document.querySelectorAll('.cmpbox input').forEach(i=>i.onchange=()=>{i.checked?chosen.add(i.dataset.k):chosen.delete(i.dataset.k);renderTray();});
+}
+function renderTray(){
+  const t=document.getElementById('tray');
+  t.classList.toggle('show',chosen.size>0);
+  document.getElementById('trayStack').innerHTML=[...chosen].map(lg).join('');
+  document.getElementById('trayTxt').textContent=`${chosen.size} selected`;
+}
+document.querySelectorAll('#filters input, #sort').forEach(i=>i.onchange=renderList);
+document.getElementById('fclear').onclick=()=>{document.querySelectorAll('#filters input[type=checkbox]').forEach(i=>i.checked=false);document.querySelector('input[name=price][value=any]').checked=true;renderList();};
+document.getElementById('mfilter').onclick=()=>document.getElementById('filters').classList.toggle('open');
+renderList();
+
+// table
+const rows=[["Editor score",p=>`<b>${p.score.toFixed(1)}</b>`],["Starting price",p=>p.priceTxt],["Best for",p=>p.best],...FEATS.map(f=>[f,p=>p.feats[f]?'<span class="y">✓</span>':'<span class="n">–</span>'])];
+document.getElementById('tbl').innerHTML=`<thead><tr><th></th>${P.map(p=>`<th>${lg(p.k)}<b>${L[p.k].n}</b></th>`).join('')}</tr></thead><tbody>${rows.map(([n,f])=>`<tr><th>${n}</th>${P.map(p=>`<td>${f(p)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+</script>
+</body>
+</html>

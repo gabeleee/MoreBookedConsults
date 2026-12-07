@@ -1,0 +1,282 @@
+{
+ "name": "Mangomint",
+ "url": "https://www.mangomint.com/",
+ "by": "Booking, payments and med spa charting software by",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our Mangomint review for med spa owners: real pricing, charting and injection markup, pros and cons, and alternatives.",
+ "badge": "Best for small teams",
+ "tags": [
+  "Booking software",
+  "Charting",
+  "No contracts"
+ ],
+ "score": 4.6,
+ "take": "The easiest platform for a small team to learn.",
+ "takeRest": "Clean and fast, with memberships, charting and injection markup in one simple plan.",
+ "facts": [
+  [
+   "Starting price",
+   "$120/mo"
+  ],
+  [
+   "Pricing",
+   "Per location + $10/user"
+  ],
+  [
+   "Contract",
+   "None"
+  ],
+  [
+   "Free trial",
+   "Yes, with demo data"
+  ],
+  [
+   "Onboarding",
+   "Free, includes data transfer"
+  ],
+  [
+   "Best for",
+   "Small, growing teams"
+  ],
+  [
+   "HIPAA",
+   "Yes, with a signed BAA"
+  ]
+ ],
+ "factsNote": "Prices from Mangomint's pricing page, checked December 2026.",
+ "overview": [
+  "Mangomint is booking, payments and client software for salons, spas and med spas.",
+  "For med spas it has intake forms, SOAP notes, image markup for injection sites and before and after photo tracking.",
+  "Mangomint offers HIPAA compliance under a signed BAA, and every plan includes free onboarding and data transfer with no contract."
+ ],
+ "shots": [
+  {
+   "src": "img/mangomint/shot-1.webp",
+   "cap": "Calendar on desktop, tablet and phone"
+  },
+  {
+   "src": "img/mangomint/shot-2.webp",
+   "cap": "Injection markup on a client photo"
+  },
+  {
+   "src": "img/mangomint/shot-3.webp",
+   "cap": "SOAP notes with before and after photos"
+  },
+  {
+   "src": "img/mangomint/shot-4.webp",
+   "cap": "Memberships dashboard"
+  },
+  {
+   "src": "img/mangomint/shot-5.webp",
+   "cap": "Online booking"
+  },
+  {
+   "src": "img/mangomint/shot-6.webp",
+   "cap": "Intake form builder"
+  },
+  {
+   "src": "img/mangomint/shot-7.webp",
+   "cap": "Two-way texting in the app"
+  }
+ ],
+ "shotCredit": "Mangomint",
+ "whoFor": [
+  "Mangomint fits small and growing med spas that want software the whole team can learn in a day.",
+  "It handles a few locations well, but large groups may want the deeper controls in Zenoti or Boulevard.",
+  "Injectors who prescribe should note that e-prescribing isn't listed."
+ ],
+ "verdict": "Mangomint is the one I'd hand a small team that hates complicated software. Count your users before you compare prices, since every staff profile adds $10 a month.",
+ "rank": "Ranked #2 of 6",
+ "ratings": {
+  "Client booking": 4.6,
+  "Charting": 4.3,
+  "Ease of use": 4.8,
+  "Customer support": 4.7,
+  "Value for money": 4.5,
+  "Reporting": 4.4
+ },
+ "pros": [
+  "Very easy to learn",
+  "One simple plan with no contract",
+  "Image markup for injection sites",
+  "Unlimited text and email reminders included",
+  "Free onboarding and data transfer"
+ ],
+ "cons": [
+  "$10 per user adds up for bigger teams",
+  "E-prescribing isn't listed",
+  "Deposits and Express Booking need Mangomint Payments",
+  "Phone, marketing and payroll are paid add-ons"
+ ],
+ "pricing": {
+  "lead": "One plan with every core feature, priced per location plus a small fee per user.",
+  "plans": [
+   {
+    "n": "Mangomint",
+    "d": "Every core feature in one plan",
+    "m": 120,
+    "unit": "per location",
+    "pop": 1,
+    "popTxt": "Only plan",
+    "inc": [
+     "Plus $10/mo per user",
+     "Calendar, online booking and payments",
+     "Memberships, packages, forms and charting",
+     "Unlimited text and email reminders",
+     "Free onboarding and data transfer"
+    ]
+   },
+   {
+    "n": "Add-ons",
+    "d": "Optional extras",
+    "priceTxt": "From $30",
+    "unitTxt": "/mo each",
+    "inc": [
+     "Phone: $70/mo per line",
+     "Marketing: from $30/mo",
+     "Payroll: $50/mo plus $8 per worker"
+    ],
+    "cta": "See add-ons \u2197"
+   },
+   {
+    "n": "Example: 5 staff",
+    "d": "1 location with 5 users",
+    "priceTxt": "$170",
+    "unitTxt": "/mo before add-ons",
+    "inc": [
+     "$120 for the location",
+     "$50 for 5 users",
+     "Card fees: 2.45% + 15\u00a2 in person"
+    ],
+    "cta": "Price your spa \u2197"
+   }
+  ],
+  "src": "Source: Mangomint's pricing page (mangomint.com/pricing), checked December 2026. Anyone with a profile counts as a user. Card processing is 2.45% + 15\u00a2 in person and 2.90% + 30\u00a2 virtual. No annual discount is published. Confirm with Mangomint before you buy."
+ },
+ "features": {
+  "Booking and payments": [
+   "Calendar and scheduling",
+   "Login-free online booking",
+   "Express Booking",
+   "Payments and point of sale",
+   "Deposits, cards on file and self checkout",
+   "Virtual waiting room",
+   "iOS and Android apps"
+  ],
+  "Clients and charting": [
+   "Client profiles and timeline",
+   "Forms and charting",
+   "SOAP notes",
+   "Image markup for injection sites",
+   "Before and after photos",
+   "Memberships and packages",
+   "Gift cards"
+  ],
+  "Marketing": [
+   "Automated flows",
+   "Campaigns",
+   "Offers and discounts",
+   "Unlimited reminders",
+   "Mira AI receptionist for calls and texts"
+  ],
+  "Management": [
+   "Retail and inventory",
+   "Staff management",
+   "Reporting",
+   "Multi-location",
+   "Payroll (add-on)",
+   "Integrations like QuickBooks and Mailchimp"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "yes",
+   "Yes, with Mangomint Payments"
+  ],
+  [
+   "Charting and SOAP notes",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Injection mapping",
+   "yes",
+   "Yes, image markup"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "ask",
+   "Not listed"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ],
+  [
+   "HIPAA",
+   "yes",
+   "Yes, with a BAA"
+  ]
+ ],
+ "alts": [
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "More polish and room to grow past one location."
+  ],
+  [
+   "glossgenius",
+   4.4,
+   "$24/mo",
+   "Cheaper for solo injectors."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Lots of features for less money."
+  ],
+  [
+   "zenoti",
+   4.3,
+   "Quote",
+   "Built for 3 or more locations."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Mangomint cost?",
+   "Mangomint is $120 a month per location plus $10 a month per user. A spa with one location and 5 staff pays about $170 a month before add-ons."
+  ],
+  [
+   "Does Mangomint have a contract?",
+   "No. Mangomint has no contracts, and you can cancel any time and take your data with you."
+  ],
+  [
+   "Is Mangomint HIPAA compliant?",
+   "Mangomint offers HIPAA compliance for med spas with a signed BAA. Contact its support team to turn it on."
+  ],
+  [
+   "Can Mangomint chart injections?",
+   "Yes. Mangomint has SOAP notes, image markup to mark injection sites and before and after photo tracking. E-prescribing isn't listed."
+  ],
+  [
+   "Mangomint or Boulevard?",
+   "Mangomint is easier to learn and costs less for small teams. Boulevard pulls ahead on polish, memberships and growing past one location."
+  ]
+ ]
+}

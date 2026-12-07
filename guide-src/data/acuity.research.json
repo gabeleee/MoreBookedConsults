@@ -1,0 +1,14 @@
+{
+ "checked": "2026-12",
+ "sources": [
+  "https://acuityscheduling.com/pricing",
+  "https://acuityscheduling.com/features",
+  "Apple App Store id1179146771"
+ ],
+ "uncertain": [
+  "Page did not state a contract; says cancel any time",
+  "Memberships term exists for subscriptions on Standard per pricing page",
+  "Logo is Acuity App Store icon (gradient with two dots, full-bleed)",
+  "Booking pages screenshots are Acuity marketing samples, not med spa"
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "name": "GlossGenius",
+ "url": "https://glossgenius.com",
+ "oneLiner": "GlossGenius is all-in-one booking, payments, marketing and client-management software for beauty, wellness and aesthetic businesses, with a med spa EMR tier.",
+ "overview": [
+  "GlossGenius bundles a booking website, calendar, payments, memberships and packages, marketing and reporting under flat monthly plans.",
+  "Its Medspa and Aesthetics plans add EMR charting, photo markup, before/after comparison and medical director sign-off.",
+  "GlossGenius also sells AI agents (Growth Analyst, Marketer, Reception) and says 130,000+ businesses use it."
+ ],
+ "pricing": {
+  "published": true,
+  "model": "Flat monthly subscription per business (Beauty and Wellness tiers or Medspa and Aesthetics tiers); quote for multiple locations",
+  "annualDiscount": "Up to 14% (12% on Platinum and Practice Advanced)",
+  "freeTrial": "14-day free trial on any plan, no credit card required",
+  "plans": [
+   {
+    "name": "Standard (Beauty & Wellness)",
+    "price": 24,
+    "was": 28,
+    "unit": "/mo billed annually ($28/mo monthly)",
+    "desc": "Essential tools for businesses just starting out.",
+    "includes": [
+     "Custom booking website",
+     "Unlimited client notifications",
+     "Email and text marketing",
+     "Inventory and retail management",
+     "Packages and memberships"
+    ],
+    "popular": false
+   },
+   {
+    "name": "Gold (Beauty & Wellness)",
+    "price": 48,
+    "was": 56,
+    "unit": "/mo billed annually ($56/mo monthly)",
+    "desc": "Up to 9 staff.",
+    "includes": [
+     "Everything in Standard",
+     "Forms and waivers",
+     "Google booking and reviews",
+     "Automated waitlist",
+     "Time tracking",
+     "Room and resource management"
+    ],
+    "popular": true
+   },
+   {
+    "name": "Platinum (Beauty & Wellness)",
+    "price": 148,
+    "was": 168,
+    "unit": "/mo billed annually ($168/mo monthly)",
+    "desc": "Established businesses and teams of 10+.",
+    "includes": [
+     "Everything in Gold and Standard",
+     "Team goal setting and analytics",
+     "Customizable commissions",
+     "Google marketing analytics"
+    ],
+    "popular": false
+   },
+   {
+    "name": "Practice Essentials (Medspa & Aesthetics)",
+    "price": 148,
+    "was": 168,
+    "unit": "/mo billed annually ($168/mo monthly)",
+    "desc": "Grow an aesthetics practice and stay compliant with essential EMR tools.",
+    "includes": [
+     "EMR: charting, photo markup, medical director sign-off",
+     "Client photos with auto-sort (50 GB)",
+     "Memberships, packages, forms and HIPAA compliance",
+     "Booking, POS and reporting"
+    ],
+    "popular": true
+   },
+   {
+    "name": "Practice Advanced (Medspa & Aesthetics)",
+    "price": 248,
+    "was": 298,
+    "unit": "/mo billed annually ($298/mo monthly)",
+    "desc": "Unlimited providers with the full AI clinical suite.",
+    "includes": [
+     "Everything in Practice Essentials",
+     "100 GB photo storage",
+     "2,500 text credits and premium customer support",
+     "Dedicated onboarding specialist"
+    ],
+    "popular": false
+   }
+  ],
+  "source": "https://www.glossgenius.com/pricing",
+  "notes": "Medspa feature split between Essentials and Advanced is inferred from the comparison table (storage 50 vs 100 GB, 500 vs 2,500 text credits); feature bullets for the medspa cards were not itemized on the cards themselves. Processing: 2.4% + $0.15 tap/dip/swipe, 2.9% + $0.30 invoices, 3.4% + $0.15 card-on-file/online/key-in. Instant payouts +1.8% fee; free same-business-day payouts. Add-ons: Payroll $40/mo + $6/seat; Reception by GlossGenius (AI) $50/mo. Additional locations charged the plan price at a 15% discount. Free data transfer included. The older FAQ on the pricing page says HIPAA is a free add-on and an advanced medspa package is separate; the current plan table lists HIPAA compliance in the plans."
+ },
+ "features": {
+  "Booking and scheduling": [
+   "Custom booking website and builder",
+   "Login-free online booking",
+   "Drag and drop calendar",
+   "Built-in deposits and cancellation/no-show policies",
+   "Card-on-file policies",
+   "Waitlist",
+   "Google booking",
+   "Room and resource management"
+  ],
+  "Clinical (EMR)": [
+   "Charting and SOAP notes",
+   "Photo markup",
+   "Medical director sign-off",
+   "Client photos with auto-sort",
+   "Before and after comparisons",
+   "Forms and waivers",
+   "HIPAA compliance",
+   "Before and after photo reminders"
+  ],
+  "Payments and revenue": [
+   "Integrated POS and card readers",
+   "Tap to Pay on iPhone and Android",
+   "Memberships and packages",
+   "Gift cards and invoices",
+   "Buy Now Pay Later (Affirm, Afterpay, Klarna)",
+   "Instant and same-day payouts",
+   "100% chargeback protection (as listed)"
+  ],
+  "Marketing, AI and operations": [
+   "Email and text marketing",
+   "Growth Analyst AI",
+   "Marketing assistant (Genius AI)",
+   "Reception AI answering calls and texts (add-on)",
+   "Review management",
+   "Reports including staff performance and retention",
+   "Inventory and low-stock alerts",
+   "Payroll (add-on) and time tracking"
+  ]
+ },
+ "medspaFit": {
+  "memberships": "yes",
+  "packages": "yes",
+  "deposits": "yes - built-in deposits plus cancellation and card-on-file policies",
+  "charting": "yes - EMR charting and SOAP notes on Medspa plans",
+  "ePrescribe": "not listed on pages read",
+  "injectionMapping": "partial - photo markup to map injection points and note units; no separate injection-site chart module described",
+  "beforeAfterPhotos": "yes - bulk upload, auto-sort and comparison",
+  "multiLocation": "yes - multi-location support, extra locations at 15% off plan price",
+  "hipaa": "Vendor says it supports HIPAA compliance across charting, photos and client communications; details/BAA not stated on pages read."
+ },
+ "facts": {
+  "founded": null,
+  "hq": null,
+  "locations or customers claimed": "130,000+ businesses; 5,000+ aesthetic practices (med spa page)",
+  "integrations": "Google Reserve, Affirm, Afterpay, Klarna; QuickBooks not verified"
+ },
+ "faqFacts": [
+  "14-day free trial on any plan, no credit card needed; no permanent free plan.",
+  "Annual billing saves up to 14%; medspa plans listed at $148 and $248/mo billed annually.",
+  "Processing is 2.4% + $0.15 for in-person payments with no add-on fees for Tap to Pay.",
+  "Free data transfer service moves appointments and client info from your old system.",
+  "Medical director sign-off is built in at no separate portal or cost, per the med spa page.",
+  "Instant payouts cost an extra 1.8%; same-business-day payouts Monday-Thursday are free."
+ ],
+ "screenshots": [
+  {
+   "file": "img/glossgenius/raw/glossgenius-appstore-ipa-1.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "pageUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "shows": "Mobile/tablet calendar and POS marketing composite"
+  },
+  {
+   "file": "img/glossgenius/raw/glossgenius-appstore-scr-1.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "pageUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "shows": "Phone: monthly calendar with appointments"
+  },
+  {
+   "file": "img/glossgenius/raw/glossgenius-appstore-scr-4.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "pageUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "shows": "Phone: appointment detail with automatic reminders toggle"
+  },
+  {
+   "file": "img/glossgenius/raw/glossgenius-appstore-scr-6.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "pageUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "shows": "Phone: Growth Analyst revenue opportunities"
+  },
+  {
+   "file": "img/glossgenius/raw/glossgenius-appstore-scr-8.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "pageUrl": "https://apps.apple.com/us/app/glossgenius-booking-payments/id1081286979",
+   "shows": "Phone: analytics and projected revenue"
+  },
+  {
+   "file": "img/glossgenius/raw/gg-chart-frame-b.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/6292053974c40677f3ec8971/69e9051ec015b05fb02d77d0_Frame%202147235936.webp",
+   "pageUrl": "https://www.glossgenius.com/charting",
+   "shows": "SOAP note with provider signature sign-off"
+  },
+  {
+   "file": "img/glossgenius/raw/gg-chart-frame-c.png",
+   "sourceUrl": "https://cdn.prod.website-files.com/6292053974c40677f3ec8971/69e906838c25e5a5d3816075_Frame%202147235937.png",
+   "pageUrl": "https://www.glossgenius.com/charting",
+   "shows": "Neurotoxin SOAP note with signature"
+  },
+  {
+   "file": "img/glossgenius/raw/gg-medspa-frame-d.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/6292053974c40677f3ec8971/69e60cc2f60ffe9b161a2960_Frame%202147235941.webp",
+   "pageUrl": "https://www.glossgenius.com/customers/medical-spa-software",
+   "shows": "Client chart entries with treatment history"
+  },
+  {
+   "file": "img/glossgenius/raw/gg-medspa-frame-f.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/6292053974c40677f3ec8971/69e60de5cc0d89aeb6d3d1b0_Frame%202147235943.webp",
+   "pageUrl": "https://www.glossgenius.com/customers/medical-spa-software",
+   "shows": "Before and after comparison view"
+  },
+  {
+   "file": "img/glossgenius/raw/gg-photo-frame-a.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/6292053974c40677f3ec8971/69e79d236c4a3c4e03681a54_Frame%202147230467.webp",
+   "pageUrl": "https://www.glossgenius.com/photo-management",
+   "shows": "Auto-sorted client photo cards by appointment"
+  },
+  {
+   "file": "img/glossgenius/raw/gg-mem-addtocart.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/6292053974c40677f3ec8971/68ff96a8d61c2a8125d99023_Glos_Product-Graphics_Memberships-%26-Packages_Add-to-cart_4-3.webp",
+   "pageUrl": "https://www.glossgenius.com/memberships-packages",
+   "shows": "Memberships list in add-to-cart"
+  },
+  {
+   "file": "img/glossgenius/raw/gg-mem-hero.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/6292053974c40677f3ec8971/68ff9431e1f03b9d997a91d2_Website%20hero.webp",
+   "pageUrl": "https://www.glossgenius.com/memberships-packages",
+   "shows": "Membership details screen"
+  },
+  {
+   "file": "img/glossgenius/raw/gg-medspa-frame-a.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/6292053974c40677f3ec8971/69e6075e5203fd8ff824cdf1_Frame%202147230467.webp",
+   "pageUrl": "https://www.glossgenius.com/customers/medical-spa-software",
+   "shows": "Med spa booking website (mobile and desktop)"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+  "the-medspa-society": {
+    "seoPage": "https://themedspasociety.com/full-service-medspa-marketing-agency",
+    "seoOnly": false,
+    "price": null,
+    "priceNum": null,
+    "minTerm": null,
+    "includes": {
+      "localSeo": null,
+      "googleBusinessProfile": null,
+      "treatmentPages": null,
+      "blogContent": null,
+      "linkBuilding": null,
+      "technicalSeo": null,
+      "aiSearch": null,
+      "citations": null,
+      "reviewsForSeo": null
+    },
+    "reporting": null,
+    "approach": "There is no SEO service page. Per The MedSpa Society, SEO shows up as keyword research and on-site SEO during a website build, plus 'SEO strategy' and 'online listings' inside its Brand-to-Growth system.",
+    "result": null,
+    "watchOut": "Ask whether any ongoing SEO work happens after the website launches, and what it includes each month, since none is described.",
+    "sources": [
+      "https://themedspasociety.com/full-service-medspa-marketing-agency",
+      "https://themedspasociety.com/services",
+      "https://themedspasociety.com/medspa-website-design"
+    ]
+  },
+  "diamond-accelerator": {
+    "seoPage": "https://diamondaccelerator.com/seo-for-med-spas/",
+    "seoOnly": true,
+    "price": null,
+    "priceNum": null,
+    "minTerm": null,
+    "includes": {
+      "localSeo": true,
+      "googleBusinessProfile": true,
+      "treatmentPages": true,
+      "blogContent": true,
+      "linkBuilding": true,
+      "technicalSeo": true,
+      "aiSearch": null,
+      "citations": true,
+      "reviewsForSeo": true
+    },
+    "reporting": "Monthly reports on keyword rankings, traffic, conversions and lead quality, plus competitor monitoring and ROI tracking, per Diamond Accelerator.",
+    "approach": "Per Diamond Accelerator, it starts with an SEO audit, then works treatment keywords (Botox, filler, weight loss), Google Business Profile, schema, content and local link building. It recommends topic clusters of 4 to 5 pieces per treatment instead of random blog posts.",
+    "result": {
+      "claim": "Laguna Med Spa (Parker, CO): 136% traffic growth and #1 rankings in 6 months, per Diamond Accelerator. It also cites Body Elite Aesthetics at #1 for 'head spa' with 144% traffic growth in 3 months.",
+      "source": "https://diamondaccelerator.com/case-studies/seo-success-story-laguna-med-spa-parker-co/"
+    },
+    "watchOut": "No price or blog cadence is published, so ask how many pages, posts and links you get each month for the fee.",
+    "sources": [
+      "https://diamondaccelerator.com/seo-for-med-spas/",
+      "https://diamondaccelerator.com/med-spa-google-business-profile-optimization/",
+      "https://diamondaccelerator.com/case-studies/seo-success-story-laguna-med-spa-parker-co/",
+      "https://diamondaccelerator.com/faqs/"
+    ]
+  },
+  "growth99": {
+    "seoPage": "https://growth99.com/search-engine-optimization/",
+    "seoOnly": false,
+    "price": null,
+    "priceNum": null,
+    "minTerm": "1 year, auto-renews unless you give 60 days' notice (Growth99's general terms; SEO comes in the Elite plan)",
+    "includes": {
+      "localSeo": true,
+      "googleBusinessProfile": true,
+      "treatmentPages": null,
+      "blogContent": "1 post/mo",
+      "linkBuilding": true,
+      "technicalSeo": true,
+      "aiSearch": true,
+      "citations": true,
+      "reviewsForSeo": true
+    },
+    "reporting": "Live Looker Studio report with clicks, impressions, click-through rates, conversions and Google Business Profile interactions, plus quarterly analytics sessions, per Growth99.",
+    "approach": "Per Growth99, full SEO lives only in its Elite plan: a 'hyperlocal' approach aimed at your zip codes and neighborhoods, monthly backlinks, monthly GBP posts, AI search (GEO) work and one blog post a month. Multi-location pages are a paid add-on.",
+    "result": {
+      "claim": "GFace MD (Wellesley, MA): #1 organic rankings for core services and 'significant' traffic growth on the Elite plan, per Growth99. No numbers given.",
+      "source": "https://growth99.com/success-stories/gfacemd-seo-number-one-rankings/"
+    },
+    "watchOut": "You can't buy the SEO alone: it comes only with the Elite plan, which is on a 1-year auto-renewing contract, so price the whole plan.",
+    "sources": [
+      "https://growth99.com/search-engine-optimization/",
+      "https://growth99.com/pricing/",
+      "https://growth99.com/success-stories/gfacemd-seo-number-one-rankings/",
+      "https://growth99.com/terms-and-conditions/"
+    ]
+  },
+  "salt-marketing": {
+    "seoPage": "https://saltmarketing.co/local-search-seo/",
+    "seoOnly": false,
+    "price": null,
+    "priceNum": null,
+    "minTerm": null,
+    "includes": {
+      "localSeo": true,
+      "googleBusinessProfile": true,
+      "treatmentPages": null,
+      "blogContent": true,
+      "linkBuilding": null,
+      "technicalSeo": null,
+      "aiSearch": true,
+      "citations": true,
+      "reviewsForSeo": null
+    },
+    "reporting": "The sprint ends with training on reading Search, Keap and Thryv metrics, per Salt. The full-service plan includes 'leadership reporting' on inquiries, bookings and revenue.",
+    "approach": "Per Salt, its SEO page sells a one-time $3,500 'Foundation First' 30-day sprint that bundles Thryv local SEO and directory setup with a Keap CRM setup, a website refresh, social posts and coaching calls. Ongoing SEO and AEO sit inside its full-service plan from $2,750/mo, and it says it takes one practice per market.",
+    "result": {
+      "claim": "Skora Skin Aesthetics: the owner says a new client found her as 'the #1 recommendation on ChatGPT for a med spa in her area' after about 4 months, per Salt.",
+      "source": "https://saltmarketing.co/success-stories/"
+    },
+    "watchOut": "The sprint also needs paid Keap and Thryv subscriptions, so ask what those cost and what ongoing SEO work happens after the 30 days.",
+    "sources": [
+      "https://saltmarketing.co/local-search-seo/",
+      "https://saltmarketing.co/growth-accelerator/",
+      "https://saltmarketing.co/success-stories/"
+    ]
+  },
+  "the-med-spa-agency": {
+    "seoPage": "https://themedspaagency.com/digital-marketing/seo/",
+    "seoOnly": true,
+    "price": null,
+    "priceNum": null,
+    "minTerm": null,
+    "includes": {
+      "localSeo": true,
+      "googleBusinessProfile": true,
+      "treatmentPages": true,
+      "blogContent": true,
+      "linkBuilding": true,
+      "technicalSeo": true,
+      "aiSearch": true,
+      "citations": true,
+      "reviewsForSeo": true
+    },
+    "reporting": "Tracks organic traffic, keyword rankings, conversion rates and patient inquiries with 'regular reporting', plus heatmaps and conversion analytics, per The Med Spa Agency.",
+    "approach": "Per The Med Spa Agency, it does SEO only for med spas: keyword research, on-page work, GBP, blogs and service pages, backlinks and technical fixes, run alongside its ads and email. AEO and GEO (AI search) are sold as their own services.",
+    "result": {
+      "claim": "Pure Med Spa (Bay City, MI): #1 rankings for 'Botox Bay City' and 'Lip Filler Bay City' within months, per The Med Spa Agency. No traffic or lead numbers given.",
+      "source": "https://themedspaagency.com/med-spa-marketing/injectables/"
+    },
+    "watchOut": "Its blog says most med spas spend $2,200 to $6,500 a month on SEO, but it publishes no price of its own, so get the monthly fee and deliverables in writing.",
+    "sources": [
+      "https://themedspaagency.com/digital-marketing/seo/",
+      "https://themedspaagency.com/med-spa-seo-pricing/",
+      "https://themedspaagency.com/med-spa-marketing/injectables/"
+    ]
+  },
+  "clinicgrower": {
+    "seoPage": "https://clinicgrower.com/services-seo/",
+    "seoOnly": false,
+    "price": null,
+    "priceNum": null,
+    "minTerm": null,
+    "includes": {
+      "localSeo": true,
+      "googleBusinessProfile": null,
+      "treatmentPages": null,
+      "blogContent": null,
+      "linkBuilding": null,
+      "technicalSeo": null,
+      "aiSearch": null,
+      "citations": null,
+      "reviewsForSeo": null
+    },
+    "reporting": null,
+    "approach": "Per ClinicGrower, its SEO aims at local visibility and Google Maps rankings using a 'Heatmap SEO Strategy' that it does not explain. Its SEO page lists no deliverables and sells SEO inside custom 'Practice Growth Plans'.",
+    "result": {
+      "claim": "Forever 30 Med Spa (Prosper, TX): from 'obscurity on Google Maps' to #1 for searches like 'Best MedSpa' and 'Best Botox' in under 90 days, per ClinicGrower. The work also included sales training, and no traffic or lead numbers are given.",
+      "source": "https://go.clinicgrower.co/casestudy-forever30-shreya-patel"
+    },
+    "watchOut": "The SEO page lists no deliverables, so ask what the 'Heatmap Strategy' actually does each month and what you get for the fee.",
+    "sources": [
+      "https://clinicgrower.com/services-seo/",
+      "https://clinicgrower.com/what-we-do/",
+      "https://go.clinicgrower.co/casestudy-forever30-shreya-patel"
+    ]
+  },
+  "patientgain": {
+    "seoPage": "https://www.patientgain.com/medical-seo-doctors",
+    "seoOnly": true,
+    "price": "$500 to $800/mo (local SEO on its own)",
+    "priceNum": 500,
+    "minTerm": null,
+    "includes": {
+      "localSeo": true,
+      "googleBusinessProfile": true,
+      "treatmentPages": null,
+      "blogContent": true,
+      "linkBuilding": null,
+      "technicalSeo": null,
+      "aiSearch": true,
+      "citations": null,
+      "reviewsForSeo": true
+    },
+    "reporting": "A live performance dashboard with HIPAA-compliant analytics, plus monthly Zoom meetings with a project manager and technical lead, per PatientGain.",
+    "approach": "Per PatientGain, local SEO is sold alone from $500 to $800/mo, or bundled: 10 GBP posts a month on its $800 Foundation plan, 'Advanced Local SEO + AI SEO' and monthly SEO content on its $1,600 Growth plan, and digital PR on its $4,000 plan. It is a general healthcare company (doctors, dentists, urgent care), not med spa only.",
+    "result": null,
+    "watchOut": "Its pages list conflicting prices and both a 12-month contract and month-to-month options, so get the exact SEO price, term and monthly deliverables in writing.",
+    "sources": [
+      "https://www.patientgain.com/all-pricing",
+      "https://www.patientgain.com/medical-seo-doctors",
+      "https://www.patientgain.com/pricing"
+    ]
+  },
+  "digital-med-spa": {
+    "seoPage": "https://www.digitalmedspa.net/seo-local-search",
+    "seoOnly": true,
+    "price": null,
+    "priceNum": null,
+    "minTerm": "Not a contract term, but its SEO page says campaigns 'benefit from a 6 to 9 month commitment'",
+    "includes": {
+      "localSeo": true,
+      "googleBusinessProfile": true,
+      "treatmentPages": true,
+      "blogContent": "1 post/mo (2 on SEO Plus)",
+      "linkBuilding": true,
+      "technicalSeo": true,
+      "aiSearch": true,
+      "citations": true,
+      "reviewsForSeo": null
+    },
+    "reporting": "Live executive dashboard (GA4, Search Console, listings, 10 tracked keywords updated weekly), a plain-English monthly PDF summary and a monthly 30-minute call, per Digital Med Spa.",
+    "approach": "Per Digital Med Spa, SEO Standard covers 10 tracked keywords, 1 GEO-SEO blog post and 5 pages optimized a month, 10 backlinks a month from month 3, and Google, Bing and Apple listings. SEO Plus doubles keywords and pages, adds a second blog and 15 backlinks, and the listings and reporting tools run on Vendasta white-label products like Local SEO Pro.",
+    "result": {
+      "claim": "Activated Beauty and Wellness: +148% organic search and +46% new website visitors, shown on Digital Med Spa's homepage. Its case study page gives different numbers for the same client.",
+      "source": "https://www.digitalmedspa.net/"
+    },
+    "watchOut": "Ask for the price of SEO Standard and SEO Plus, and who does the backlinks and listings, since parts run on white-label Vendasta tools.",
+    "sources": [
+      "https://www.digitalmedspa.net/seo-local-search",
+      "https://www.digitalmedspa.net/",
+      "https://www.digitalmedspa.net/casestudy-activatedbeautyandwellness"
+    ]
+  },
+  "medspa-marketing-guys": {
+    "seoPage": "https://medspamarketingguys.com/seo-for-med-spas/",
+    "seoOnly": true,
+    "price": "From $487/mo",
+    "priceNum": 487,
+    "minTerm": null,
+    "includes": {
+      "localSeo": true,
+      "googleBusinessProfile": true,
+      "treatmentPages": true,
+      "blogContent": true,
+      "linkBuilding": true,
+      "technicalSeo": true,
+      "aiSearch": true,
+      "citations": true,
+      "reviewsForSeo": true
+    },
+    "reporting": "Dashboards showing leads, consultations and patients from SEO, with tracking of calls, forms and online bookings, per Med Spa Marketing Guys. No cadence or sample report is published.",
+    "approach": "Per Med Spa Marketing Guys, its 'Med Spa Search and AI Visibility' plan from $487/mo covers keyword research, on-page SEO, local SEO and GBP, and AI search work for AI Overviews and ChatGPT. It fixes the profile, site and booking path first, then moves to technical SEO and content.",
+    "result": null,
+    "watchOut": "The $487 is a 'from' price with no stated page, blog or link counts and no contract terms, so ask exactly what that tier delivers each month.",
+    "sources": [
+      "https://medspamarketingguys.com/",
+      "https://medspamarketingguys.com/seo-for-med-spas/",
+      "https://medspamarketingguys.com/free-audit/"
+    ]
+  }
+}

@@ -1,0 +1,327 @@
+{
+ "metaDesc": "We compared {n} med spa SEO companies on what their SEO includes, what it costs, how long you're locked in and the results they can show.",
+ "sub": "We compared {n} SEO companies and agencies that work with med spas on what their SEO actually includes, what it costs, how long they lock you in and the results they can prove.",
+ "order": [
+  {
+   "slug": "etna-interactive",
+   "score": 4.5,
+   "badge": "Best for established practices",
+   "verdict": "Etna sells SEO on its own, with link building and AI search, and its best result is named: a surgeon's site that tripled traffic and consult requests. It is built for bigger budgets and publishes no price, and most of its SEO proof comes from surgeons."
+  },
+  {
+   "slug": "aesthera",
+   "score": 4.4,
+   "badge": "Best SEO you can buy alone",
+   "verdict": "Aesthera sells med spa SEO on its own for a published $2,000 a month, built around your Google Business Profile, a page per treatment and AI search. Ask whether link building and technical fixes are included, since its SEO page doesn't list them.",
+   "price": "$2,000/mo"
+  },
+  {
+   "slug": "pronk",
+   "score": 4.3,
+   "badge": "Most complete local SEO",
+   "verdict": "Pronk lists the most complete local plan we found: treatment-by-city pages, weekly Google Business Profile work and 50+ directory listings, with one med spa per city. SEO only comes inside programs from $2,000 a month with a 6-month first term.",
+   "price": "In programs from $2,000/mo",
+   "term": "6 months, then monthly"
+  },
+  {
+   "slug": "plastix-marketing",
+   "score": 4.3,
+   "badge": "",
+   "verdict": "Plastix builds SEO around how patients research each treatment and has one of the strongest named results here, from about 4,000 to 30,000+ monthly visits in two years. That client is a surgeon, and the SEO page doesn't mention Google Business Profile or links."
+  },
+  {
+   "slug": "studio-3-marketing",
+   "score": 4.2,
+   "badge": "Best for multi-location brands",
+   "verdict": "Studio 3 runs SEO with a dozen-plus in-house specialists and gives each location its own homepage, which is why its results come from big groups. Single-location spas should ask for results from spas their size."
+  },
+  {
+   "slug": "influx-marketing",
+   "score": 4.2,
+   "badge": "",
+   "verdict": "Influx covers nearly every SEO item on our list, with in-house writers and developers who protect rankings during redesigns. It shows only unnamed averages, so ask for a named med spa's numbers."
+  },
+  {
+   "slug": "incredible-marketing",
+   "score": 4.1,
+   "badge": "",
+   "verdict": "Incredible Marketing publishes an SEO range of $1,500 to $3,500 a month with no fixed term. Its only SEO case study is a plastic surgery practice from 2014 to 2016, so ask for recent med spa results.",
+   "price": "$1,500 to $3,500/mo",
+   "term": "None, 60-day notice"
+  },
+  {
+   "slug": "med-spa-seo-agency",
+   "score": 4.1,
+   "badge": "Best budget specialist",
+   "verdict": "Med Spa SEO Agency does only SEO, only for med spas, at a published $950 to $1,499 a month, month to month, with a named client whose search clicks more than quadrupled. It looks like a one-person shop and its prices vary by page, so get the plan in writing."
+  },
+  {
+   "slug": "diamond-accelerator",
+   "score": 4.0,
+   "badge": "",
+   "verdict": "Diamond Accelerator sells a full local SEO program on its own, and names a spa that grew traffic 136% in six months. It publishes no price or monthly deliverables."
+  },
+  {
+   "slug": "the-med-spa-agency",
+   "score": 3.9,
+   "badge": "",
+   "verdict": "The Med Spa Agency sells SEO on its own and lists every item on our checklist, with named #1 rankings for a Michigan spa. It publishes no price and no traffic or lead numbers."
+  },
+  {
+   "slug": "aesthetix-media",
+   "score": 3.9,
+   "badge": "",
+   "verdict": "Aesthetix Media publishes three SEO tiers from $1,500 a month, month to month, but content, technical SEO and links only start at $3,500. We couldn't verify the spa in its headline SEO result.",
+   "price": "$1,500 to $5,500/mo",
+   "term": "Month to month"
+  },
+  {
+   "slug": "digital-med-spa",
+   "score": 3.9,
+   "badge": "",
+   "verdict": "Digital Med Spa lists the clearest monthly deliverables, including pages optimized, posts and backlinks. It publishes no price, parts run on white-label tools and its own pages give two sets of numbers for the same client.",
+   "term": "6 to 9 months suggested"
+  },
+  {
+   "slug": "electiv",
+   "score": 3.8,
+   "badge": "",
+   "verdict": "Electiv does only SEO, for aesthetic practices, but its minimum is $8,000 a month and it names no med spa clients. Its site still shows template testimonials, so ask for current references."
+  },
+  {
+   "slug": "medical-spa-seo-agency",
+   "score": 3.8,
+   "badge": "",
+   "verdict": "Medical Spa SEO Agency publishes one clear plan at $1,499 a month, month to month, with a long list of deliverables. It is young, its proof is thin, and its headline result doesn't match its own case study."
+  },
+  {
+   "slug": "medstar-media",
+   "score": 3.8,
+   "badge": "",
+   "verdict": "MedStar Media's monthly SEO package lists two articles and up to two hours of on-site work, on a 6-month minimum. Its homepage says month to month, so read the terms.",
+   "term": "6 months"
+  },
+  {
+   "slug": "growth99",
+   "score": 3.7,
+   "badge": "",
+   "verdict": "Growth99 includes SEO only in its Elite plan, with one blog post and backlinks each month, on a 1-year contract that renews automatically. Price the whole plan, not just the SEO.",
+   "term": "1 year, auto-renews"
+  },
+  {
+   "slug": "medspa-marketing-guys",
+   "score": 3.7,
+   "badge": "",
+   "verdict": "Med Spa Marketing Guys sells SEO from $487 a month, the lowest price here, including AI search work. It lists no monthly deliverables, contract terms or SEO results.",
+   "price": "From $487/mo"
+  },
+  {
+   "slug": "patientgain",
+   "score": 3.6,
+   "badge": "",
+   "verdict": "PatientGain sells local SEO alone for $500 to $800 a month. It serves all of healthcare, its prices differ by page and it publishes no SEO results.",
+   "price": "$500 to $800/mo"
+  },
+  {
+   "slug": "salt-marketing",
+   "score": 3.5,
+   "badge": "",
+   "verdict": "Salt's SEO page sells a one-time $3,500 sprint that also needs paid Keap and Thryv subscriptions. Ongoing SEO sits inside its $2,750 a month plan."
+  },
+  {
+   "slug": "clinicgrower",
+   "score": 3.5,
+   "badge": "",
+   "verdict": "ClinicGrower's SEO page lists no deliverables beyond an unexplained “Heatmap” strategy. It names a spa that reached #1 in Google Maps in under 90 days, but ask what you get each month."
+  }
+ ],
+ "picks": [
+  {
+   "slug": "etna-interactive",
+   "badge": "Best for established practices",
+   "why": "Sold on its own with links and AI search, and a named result that tripled consult requests."
+  },
+  {
+   "slug": "aesthera",
+   "badge": "Best SEO you can buy alone",
+   "why": "Med spa SEO on its own for a published $2,000 a month."
+  },
+  {
+   "slug": "pronk",
+   "badge": "Most complete local SEO",
+   "why": "Treatment-by-city pages, weekly Google Business Profile work and one med spa per city."
+  },
+  {
+   "slug": "med-spa-seo-agency",
+   "badge": "Best budget specialist",
+   "why": "SEO only, med spas only, $950 to $1,499 a month, month to month."
+  }
+ ],
+ "specialistVsFull": {
+  "intro": "The biggest decision comes before the shortlist.",
+  "a": {
+   "title": "Hire an SEO specialist",
+   "lead": "Your website is worth keeping, and the gap is showing up in search.",
+   "points": [
+    "You want treatment-by-city pages and a stronger Google Business Profile",
+    "You want to pay for SEO alone, often at a lower monthly price",
+    "You already have someone for ads, social and email"
+   ]
+  },
+  "b": {
+   "title": "Hire a full-service agency",
+   "lead": "You need more than SEO, and one team running every channel matters to you.",
+   "points": [
+    "You also need a new website, Google Ads or social",
+    "You want one report that covers every channel",
+    "You're fine with a bigger monthly fee and a bundle"
+   ]
+  }
+ },
+ "goodSeo": [
+  [
+   "A page for every treatment, in every city you serve",
+   "Patients search “lip filler” or “laser hair removal” plus their city, not “med spa.” Good SEO gives each treatment its own page and links them so Google sees you cover the whole subject."
+  ],
+  [
+   "A complete Google Business Profile",
+   "Most local visibility starts in the map pack. Check that the company sets the right category, lists every treatment as a service and posts and answers reviews."
+  ],
+  [
+   "Consistent listings",
+   "An old address or phone number on directories splits your signal. Ask how the company finds and fixes those listings."
+  ],
+  [
+   "Technical basics before advanced tactics",
+   "A slow, hard-to-crawl site holds back every page on it. Speed, mobile layout and clean structure come first."
+  ],
+  [
+   "Showing up in AI answers",
+   "More patients ask ChatGPT and Google's AI for a recommendation. Ask what the company does so AI tools find and cite your spa."
+  ],
+  [
+   "Reporting that reaches consults",
+   "Rankings and traffic are inputs. A good report shows map position, calls and clicks from your profile, and consult requests by page."
+  ]
+ ],
+ "costIntro": "Most companies quote after a call. The ones that publish an SEO price start between $487 and $2,000 a month, and one specialist starts at $8,000.",
+ "costNotes": [
+  [
+   "Check what the tier includes",
+   "Cheaper tiers often leave out content, technical fixes and links. Aesthetix Media's $1,500 plan, for example, doesn't include them."
+  ],
+  [
+   "SEO takes months",
+   "Most companies say results build over 6 to 12 months, and some set a 6-month minimum. Ask what you should see at 90 days."
+  ],
+  [
+   "Bundles hide the SEO price",
+   "Some agencies only sell SEO inside a bigger plan, so price the whole bundle."
+  ],
+  [
+   "Watch extra software fees",
+   "Some plans need paid tools on top, like Salt's Keap and Thryv subscriptions."
+  ]
+ ],
+ "questions": [
+  [
+   "What will you do for me each month?",
+   "Ask for a written list: pages, posts, profile updates, listings and links, with numbers."
+  ],
+  [
+   "Who owns the content and the website?",
+   "Everything you pay for should stay with you if you leave."
+  ],
+  [
+   "What should I see at 90 days and at 6 months?",
+   "A good company sets milestones, not just “SEO takes time.”"
+  ],
+  [
+   "How do you report results?",
+   "Ask to see a sample report that tracks calls and consult requests, not just rankings."
+  ],
+  [
+   "Do you work with other spas near me?",
+   "Some companies take one spa per city, so they don't compete with themselves."
+  ],
+  [
+   "Can I talk to two med spa clients?",
+   "Ask for spas like yours, not plastic surgeons or dentists."
+  ]
+ ],
+ "redFlags": [
+  [
+   "Guaranteed #1 rankings.",
+   "Nobody controls Google. Ask exactly what happens if they miss."
+  ],
+  [
+   "No monthly deliverables in writing.",
+   "If they can't say what they'll do, you can't check if they did it."
+  ],
+  [
+   "Reports with rankings but no calls or consults.",
+   "Traffic only matters if it books patients."
+  ],
+  [
+   "Long lock-in on day one.",
+   "A 12-month contract before they've proven anything puts the risk on you."
+  ],
+  [
+   "They keep the content or the site.",
+   "If you leave, you could lose the pages you paid for."
+  ],
+  [
+   "Results only from other industries.",
+   "Med spa SEO is local and treatment-based, so ask for med spa examples."
+  ]
+ ],
+ "weights": [
+  [
+   "30%",
+   "What the SEO includes",
+   "Treatment pages, Google Business Profile, listings, content, technical work, links and AI search."
+  ],
+  [
+   "25%",
+   "Med spa proof",
+   "Named med spa results with real numbers."
+  ],
+  [
+   "20%",
+   "Price and terms",
+   "A published price and a short or no minimum term."
+  ],
+  [
+   "15%",
+   "Med spa focus",
+   "How much of their SEO work is for med spas."
+  ],
+  [
+   "10%",
+   "Reporting",
+   "Whether reports reach calls and consults, not just rankings."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does med spa SEO cost?",
+   "Companies that publish a price start between $487 and $2,000 a month. Full-service agencies often fold SEO into plans of $2,000 to $5,000 a month or more, and one SEO specialist starts at $8,000."
+  ],
+  [
+   "How long does med spa SEO take to work?",
+   "Most companies say results build over 6 to 12 months. Map-pack gains from Google Business Profile work can show up sooner."
+  ],
+  [
+   "Is SEO or Google Ads better for a med spa?",
+   "Ads bring patients right away and stop when you stop paying. SEO takes longer but keeps working, so many spas use ads while SEO grows."
+  ],
+  [
+   "Should I hire an SEO specialist or a full-service agency?",
+   "Hire a specialist if your website is fine and you only need search. Hire a full-service agency if you also need a website, ads or social."
+  ],
+  [
+   "What is AI search optimization?",
+   "It's work to help ChatGPT, Google's AI answers and similar tools find and recommend your spa. Many companies here now include it."
+  ]
+ ]
+}

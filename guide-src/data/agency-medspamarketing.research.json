@@ -1,0 +1,101 @@
+{
+  "slug": "medspamarketing",
+  "name": "MedSpaMarketing.com",
+  "url": "https://medspamarketing.com/",
+  "checked": "December 2026",
+  "founded": "2019 (per its Clutch profile; the agency's own site gives no year)",
+  "hq": "Boca Raton, FL. Address on site: 1900 Glades Rd, 4th Floor, Boca Raton, FL 33431. Legal name in its privacy policy: Med Spa Marketing LLC.",
+  "teamSize": "14 people listed on its About page (account, project, design, paid media and campaign roles plus co-founder William D.). Clutch lists 2-9 employees.",
+  "focus": "Med spas. In its words: \"We Only Advertise For Medical Spas.\" Its About page says the team previously spent years in the dental industry.",
+  "overview": [
+    "MedSpaMarketing.com is a Boca Raton agency that runs paid ads and landing-page funnels for med spas.",
+    "Its \"5-C Method\" covers custom photography, intent-based ads, procedure landing pages, weekly ad testing and lead follow-up with online booking and reminders.",
+    "It stands out for a written lead guarantee (30 leads a month after 90 days or a free month plus covered ad spend) and, on unlisted pages, a $497 a month offer with a 30-day free trial and no contract."
+  ],
+  "services": [
+    {"name": "Google Ads", "detail": "Google search campaigns built around patient intent (for example \"double chin\" rather than \"Kybella\"); says it manages \"millions of dollars in Google Ad spend\", per MedSpaMarketing.com."},
+    {"name": "Meta ads", "detail": "Facebook and Instagram ad campaigns with ads tested weekly, per MedSpaMarketing.com."},
+    {"name": "TikTok ads", "detail": "TikTok ad campaigns are listed on its case study pages, per MedSpaMarketing.com."},
+    {"name": "Websites", "detail": "Procedure-specific landing pages and sales funnels with A/B testing, heatmaps and session recordings; client reviews also mention full website builds, per MedSpaMarketing.com."},
+    {"name": "Photo and video", "detail": "Connects each client with a professional photographer for an on-site shoot using its med spa shot list, per MedSpaMarketing.com."},
+    {"name": "Lead follow-up", "detail": "Online booking tool that it says integrates with most EMRs, plus email and SMS appointment reminders, per MedSpaMarketing.com."},
+    {"name": "Reviews", "detail": "A reputation management tool and patient communication software (check-in, digital consent, follow-up and review requests), per MedSpaMarketing.com."},
+    {"name": "Branding", "detail": "Rebrand work shown in its RejuveenMD case study (new name, logo and design in 60 days), per MedSpaMarketing.com."}
+  ],
+  "pricing": {
+    "published": true,
+    "plans": [
+      {"name": "30-day free trial offer (unlisted /free-trial page)", "price": "$497/mo after a 30-day free trial", "setup": null, "includes": ["Custom landing page", "Custom social media ads", "Dedicated account manager", "Real-time reporting", "\"1-click\" paid ads tool", "ChatGPT AI content assistant"], "adSpend": "Separate (not included; page calls $497 a \"fixed management fee\")"},
+      {"name": "Sinclair partner offer (unlisted /sinclair page)", "price": "$997/mo (regular price stated as $1,250/mo)", "setup": null, "includes": ["5-C Method marketing program"], "adSpend": "Not stated"}
+    ],
+    "notes": "Pricing is not shown on the main navigation pages; the main site uses a waitlist and \"Get a Proposal\" form that asks your monthly ad budget (under $1K up to $25K+). Two unlisted pages in its sitemap show prices: $497/mo after a 30-day free trial (card charged after 30 days unless you cancel), and $997/mo for Sinclair customers vs a stated regular $1,250/mo. These two prices conflict and may be for different packages. Confirm the current price and what it includes.",
+    "source": "https://www.medspamarketing.com/free-trial ; https://www.medspamarketing.com/sinclair"
+  },
+  "contract": "The free-trial page says \"No contracts | No Commitment\" and contrasts itself with agencies that use 6+ month contracts and cancellation penalties. The main pages do not state contract terms.",
+  "ownership": null,
+  "reporting": "Real-time reporting and a PPC dashboard (mentioned on the free-trial page and in a client review), plus dedicated account managers who share campaign performance, per MedSpaMarketing.com. Uses Pastel software so clients can comment on designs.",
+  "tools": "Facebook Marketing Partner badge (per MedSpaMarketing.com; not checked in Meta's partner directory). Uses Pastel for design feedback, heatmap and session-recording software, and an online booking and reminder tool it does not name. Its staff are described as HIPAA certified.",
+  "clientsClaimed": "No client count. Footer claims reviews \"On 50+ Customer Reviews\" (rating not shown in text; earlier notes recorded 4.9 stars) and the homepage calls it the \"#1 Med Spa Marketers\". Clutch showed no reviews when checked.",
+  "resultsClaims": [
+    {"claim": "\"Get 30 new Patients Each Month Guaranteed,\" per MedSpaMarketing.com (the written terms count leads, not patients).", "source": "https://www.medspamarketing.com/"},
+    {"claim": "\"Get a 63% ROI Increase In Your First Three Months\", described as the average result from its case studies, per MedSpaMarketing.com.", "source": "https://www.medspamarketing.com/case-studies"},
+    {"claim": "Says it manages \"millions of dollars in Google Ad spend\", per MedSpaMarketing.com.", "source": "https://www.medspamarketing.com/case-studies/skin-revive-md-spa"}
+  ],
+  "caseStudies": [
+    {"client": "Skin Revive MD Spa (Oak Lawn, IL)", "result": "Per MedSpaMarketing.com: 763 patient leads at $4.23 per lead and 91 inbound calls in 90 days from Google Ads plus a new website.", "source": "https://www.medspamarketing.com/case-studies/skin-revive-md-spa"},
+    {"client": "Esteem Cosmetics (Georgetown, TX)", "result": "Per MedSpaMarketing.com: 109 leads at $11.32 per lead and 63 calls; conversions and traffic up 143% in 60 days.", "source": "https://www.medspamarketing.com/case-studies/esteem-cosmetics-usa"},
+    {"client": "The Skin Studio (Knoxville, TN)", "result": "Per MedSpaMarketing.com: case study page shows 148 leads at $7.21 per lead over 90 days; the index page says 48 Tox leads in 30 days.", "source": "https://www.medspamarketing.com/case-studies/the-skin-studio"},
+    {"client": "Allura Medspa + Wellness", "result": "Per MedSpaMarketing.com: 26 CoolSculpting leads; cost per lead shown as $19.85 on the index and $18.95 on the case page.", "source": "https://www.medspamarketing.com/case-studies/allura-medspa-wellness"},
+    {"client": "Luxury Med Spa", "result": "Per MedSpaMarketing.com: 29 treatment leads at $12.39 per lead from Google Ads.", "source": "https://www.medspamarketing.com/case-studies/luxury-med-spa"},
+    {"client": "RejuveenMD", "result": "Per MedSpaMarketing.com: full rebrand (name, logo, design) in 60 days. No lead numbers.", "source": "https://www.medspamarketing.com/case-studies/rejuveenmd"}
+  ],
+  "process": [
+    "Join the waitlist or request a proposal through a 5-question form (website age, rating, monthly appointments, ad budget, contact details).",
+    "Free marketing analysis to see if you are a fit for the 5-C Method.",
+    "On-site photo shoot, then landing pages, ads and automation go live; the guarantee clock starts 90 days after go-live.",
+    "Ongoing weekly ad testing with a dedicated account manager (all per MedSpaMarketing.com)."
+  ],
+  "guarantees": "\"If after 90 days of going live with your site, funnels and automation you haven't averaged 30 leads per month, we'll not only give you a free month of our marketing services, but we'll also cover your ad spend and manage your marketing,\" per MedSpaMarketing.com. The guarantee counts leads, not booked or paying patients.",
+  "notable": [
+    "Co-founder William Donato tells the agency's origin story on its About page: his mother's Botox treatment and his team's past work in dental marketing.",
+    "Has a partner discount page for Sinclair customers (Sinclair is not described on the page)."
+  ],
+  "caveats": [
+    "Pricing changed vs. our earlier notes: unlisted pages show $497/mo (with 30-day free trial, no contract) and $997/mo for Sinclair customers vs a $1,250 regular price. Earlier research said no pricing was published. Confirm which price applies.",
+    "The headline says \"30 new Patients\" guaranteed, but the written terms count leads. A lead is not a booked patient.",
+    "Ownership of landing pages, website, ad accounts and creative if you leave is not stated.",
+    "Site looks lightly maintained: blog posts on the homepage are years old (iOS 14, telehealth), and the careers page mentions working \"anywhere in Oz\", which suggests reused template copy.",
+    "Case study numbers conflict between the case study index and the individual pages (Skin Studio 48 vs 148 leads; Allura $19.85 vs $18.95). Most results are lead counts and cost per lead, not booked patients or revenue.",
+    "Claims \"#1\" and 50+ reviews without naming the review source; its Clutch profile showed no reviews when checked.",
+    "Narrower service mix: mainly paid ads, landing pages and follow-up. SEO is not offered as a named service.",
+    "Its Skin Revive MD testimonial (\"Our sales have doubled... A lot have booked their 2nd appointments too\") is very close in wording to an unnamed testimonial on The Med Spa Agency's homepage."
+  ],
+  "faq": [
+    ["How much does MedSpaMarketing.com cost?", "Main pages give no price. An unlisted page offers $497/mo after a 30-day free trial with no contract, and another lists $997/mo (regular $1,250) for Sinclair customers. Ad spend is separate. Ask which applies."],
+    ["What is the guarantee?", "If you average under 30 leads a month 90 days after your site, funnels and automation go live, it gives a free month of service and covers your ad spend, per the agency."],
+    ["Is there a contract?", "Its free-trial page says no contracts and no commitment. Main pages do not state terms."],
+    ["Does it do SEO?", "SEO is not listed as a service. It focuses on Google, Facebook, Instagram and TikTok ads with landing pages."],
+    ["Who runs it?", "Co-founder William Donato. The About page lists 14 team members; Clutch lists 2-9 employees."]
+  ],
+  "sources": [
+    "https://www.medspamarketing.com/",
+    "https://www.medspamarketing.com/about",
+    "https://www.medspamarketing.com/services",
+    "https://www.medspamarketing.com/case-studies",
+    "https://www.medspamarketing.com/case-studies/skin-revive-md-spa",
+    "https://www.medspamarketing.com/case-studies/esteem-cosmetics-usa",
+    "https://www.medspamarketing.com/case-studies/the-skin-studio",
+    "https://www.medspamarketing.com/case-studies/allura-medspa-wellness",
+    "https://www.medspamarketing.com/case-studies/luxury-med-spa",
+    "https://www.medspamarketing.com/case-studies/rejuveenmd",
+    "https://www.medspamarketing.com/reviews",
+    "https://www.medspamarketing.com/free-trial",
+    "https://www.medspamarketing.com/sinclair",
+    "https://www.medspamarketing.com/landing/free-evaluation",
+    "https://www.medspamarketing.com/buyers-guide",
+    "https://www.medspamarketing.com/careers",
+    "https://www.medspamarketing.com/contact",
+    "https://www.medspamarketing.com/privacy-policy",
+    "https://clutch.co/profile/med-spa-marketing"
+  ]
+}

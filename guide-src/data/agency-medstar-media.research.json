@@ -1,0 +1,120 @@
+{
+  "slug": "medstar-media",
+  "name": "MedStar Media",
+  "url": "https://medstarmedia.com/",
+  "checked": "December 2026",
+  "fit": "add",
+  "founded": "2012, per BuiltIn. Its own site says both \"15+ years focused exclusively on aesthetic medicine\" and \"over 12 years\", and that the founders have worked in digital marketing since 2005.",
+  "hq": "10808 S. River Front Parkway, Suite 3020, South Jordan, UT 84095",
+  "teamSize": "15 employees, per BuiltIn. Its site says success managers, paid media and SEO specialists are US based.",
+  "focus": "\"Digital Marketing for Doctors, Dentists, and Medical Spas\": med spas, cosmetic surgeons, fertility clinics, dentists and wellness clinics (IV therapy, hormones, weight loss).",
+  "overview": [
+    "MedStar Media is a family-owned agency in South Jordan, Utah, run by husband and wife Chris Zelig (CEO) and Ivonne Ackerman (COO), that markets mostly med spas and aesthetic practices.",
+    "It sells one all-in bundle of Google and Meta ads, SEO, websites, text and email follow-up, review management and staff sales training, plus its own lead app that clients get free.",
+    "Its big pitch is converting leads, not just getting them: it trains front desk teams, secret shops your calls and watches how staff follow up."
+  ],
+  "services": [
+    {"name": "Websites", "detail": "WordPress web design and development, copywriting and e-commerce."},
+    {"name": "SEO", "detail": "Local, technical and off-page SEO plus generative engine optimization (GEO) for AI search."},
+    {"name": "Google Ads", "detail": "Google search ads, pay per click and YouTube ads."},
+    {"name": "Meta ads", "detail": "Facebook and Instagram advertising."},
+    {"name": "Social media", "detail": "Social media consulting and organic posts, listed in its bundle."},
+    {"name": "Email and text", "detail": "SMS and email campaigns with offers and branded graphics, run through its lead app."},
+    {"name": "Lead follow-up", "detail": "Automated follow-up, front desk sales training by video call, recorded secret shopper calls and ongoing front desk monitoring."},
+    {"name": "Reviews", "detail": "Review management is listed in its all-inclusive bundle."},
+    {"name": "Photo and video", "detail": "Unlimited video editing and graphic design are listed in its bundle; produced video and photos belong to the client once paid."},
+    {"name": "Treatment marketing", "detail": "Campaign pages for Botox, filler, laser hair removal, CoolSculpting, Emsculpt NEO, Morpheus8, Hydrafacial and other devices."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices on the site. The homepage says the bundle comes \"at affordable prices\" with \"Transparent Billing\". Its terms say ad spend is separate from management fees, credit card payments over $2,500 carry a 2.9% fee, late payments accrue 1.5% a month, and prices can change on 60 days' notice.",
+    "source": "https://medstarmedia.com/terms/"
+  },
+  "contract": "Homepage says \"Month-to-Month Agreements\". Its Terms of Use say ads and digital marketing have a 4-month minimum and SEO a 6-month minimum, then month to month. Cancel with 30 days' written notice through medstarmedia.com/cancel. Leave early and the rest of the minimum term is due at once. No refunds on amounts already paid.",
+  "ownership": "Per its terms: you own ad accounts, analytics and domains, even ones MedStar creates. You own the website design, code and content once paid in full. You own your CRM data and final photo and video files. MedStar keeps ad creative, landing pages, funnels and CRM automations; it may leave landing pages up for 30 days after you leave.",
+  "reporting": "A real-time ROI tracker is listed in the bundle, and the Medstar App shows lead pipeline, follow-up speed and contact rates. Report frequency is not stated.",
+  "tools": "Medstar App (free to clients): texts, emails and calls in one inbox, automations, pipeline and follow-up stats. Also CRM and EMR integration, online booking and membership and loyalty tools, per its bundle list.",
+  "clientsClaimed": null,
+  "resultsClaims": [
+    {"claim": "\"$2.5 Billion In Tracked Revenue Generated\", per MedStar.", "source": "https://medstarmedia.com/"},
+    {"claim": "\"650% Average ROI Across Active Campaigns\", per MedStar, with no method given.", "source": "https://medstarmedia.com/"},
+    {"claim": "\"18,500+ Targeted Leads Generated Per Month\", per MedStar.", "source": "https://medstarmedia.com/"},
+    {"claim": "\"10+ Multi Location Practices Consistently Generating $500K to $1M Per Month\", per MedStar.", "source": "https://medstarmedia.com/"},
+    {"claim": "Lists clients it calls #1 in their markets, including Skinney Medspa (NYC), Haus of Aesthetics (Utah), Emana Medical (Beverly Hills) and Concierge Medspa (Chicago). These rankings are its own.", "source": "https://medstarmedia.com/"}
+  ],
+  "caseStudies": [
+    {"client": "Skinney Medspa (New York City)", "result": "Monthly revenue grew from $15K to over $1 million and leads from 100 to over 2,000 a month, per MedStar. No time frame given.", "source": "https://medstarmedia.com/case-studies/"},
+    {"client": "Vitalyc Medspa (Texas)", "result": "62% lower patient acquisition cost within 90 days and booked consults up from 180 to 420 a month, per MedStar.", "source": "https://medstarmedia.com/case-studies/"},
+    {"client": "Haus of Aesthetics (Utah)", "result": "481% return on ad spend ($1,017 spent, nearly $4,900 in revenue) and more than 1 in 3 leads became customers, per MedStar.", "source": "https://medstarmedia.com/case-studies/"}
+  ],
+  "process": [
+    "Free strategy session: an audit of your current website and a custom marketing plan.",
+    "Review your marketing and set goals and KPIs.",
+    "Run the bundle: ads, SEO, website, social, text and email.",
+    "Train your front desk on lead handling, then secret shop and monitor follow-up.",
+    "Track results and adjust campaigns."
+  ],
+  "guarantees": "None. Its terms say it does not guarantee rankings, leads, traffic, revenue or ad returns.",
+  "notable": [
+    "One of the few agencies here that trains staff and secret shops calls as part of the service.",
+    "Its terms clearly give you your ad accounts, analytics, domain and paid-for website.",
+    "CEO Chris Zelig started in Google Ads in 2003 and says he helped Skinney Medspa become a global leader in CoolSculpting and Emsculpt sales since 2017, per MedStar.",
+    "All 10 Google reviews shown on its reviews page are 5 stars and praise named success managers; none give numbers."
+  ],
+  "caveats": [
+    "\"Month-to-Month\" on the homepage conflicts with its terms, which set a 4-month minimum for ads and 6 months for SEO, with the rest of the term due if you leave early.",
+    "No refunds, and you lose landing pages, funnels and CRM automations when you leave.",
+    "Years in business are worded three ways on its own site (15+ years, over 12 years, over a decade).",
+    "The big homepage numbers ($2.5 billion tracked revenue, 650% ROI) come with no method.",
+    "Its homepage client list labels one client's ranking a \"barter deal-lol\", which reads as unpolished.",
+    "No pricing is published."
+  ],
+  "faq": [
+    ["How much does MedStar Media cost?", "It does not publish prices. Ad spend is billed separately from its fees."],
+    ["Is MedStar Media month to month?", "After a minimum term. Its terms set 4 months for ads and 6 months for SEO, then month to month with 30 days' notice."],
+    ["Do I own my ad accounts and website?", "Per its terms, yes: ad accounts, analytics, domain and the paid-for website are yours. Landing pages, funnels and CRM automations stay with MedStar."],
+    ["Does MedStar train my front desk?", "Yes. It runs sales training, secret shopper calls and ongoing follow-up monitoring."],
+    ["Does MedStar guarantee results?", "No. Its terms rule out guarantees on leads, revenue or rankings."]
+  ],
+  "sources": [
+    "https://medstarmedia.com/",
+    "https://medstarmedia.com/medspa-marketing/",
+    "https://medstarmedia.com/case-studies/",
+    "https://medstarmedia.com/team/",
+    "https://medstarmedia.com/reviews/",
+    "https://medstarmedia.com/lead-conversion-training/",
+    "https://medstarmedia.com/terms/",
+    "https://builtin.com/company/medstar-media",
+    "https://www.trustpilot.com/review/medstarmedia.com"
+  ],
+  "listEntry": {
+    "slug": "medstar-media",
+    "name": "MedStar Media",
+    "url": "https://medstarmedia.com/",
+    "logo": "medstar-media.png",
+    "score": null,
+    "price": "Quote",
+    "priceNum": null,
+    "contract": "4 months (ads) or 6 months (SEO), then month to month",
+    "mtm": false,
+    "focus": "Med spas and aesthetic practices",
+    "hq": "South Jordan, UT",
+    "services": ["Websites", "SEO", "Google Ads", "Meta ads", "Social media", "Email and text", "Lead follow-up", "Photo and video", "Reviews"],
+    "oneLiner": "A family-owned Utah agency that pairs med spa ads and SEO with front desk sales training and secret shopping.",
+    "bestFor": "Med spas that get leads but struggle to turn them into booked visits.",
+    "pros": [
+      "Trains staff and secret shops calls",
+      "Free lead app for follow-up",
+      "You own ad accounts and paid-for site"
+    ],
+    "cons": [
+      "\"Month to month\" only after a 4 to 6 month minimum",
+      "No refunds; funnels stay with MedStar",
+      "No published pricing"
+    ],
+    "claim": "650% average ROI across active campaigns.",
+    "priceNote": "",
+    "badge": ""
+  }
+}

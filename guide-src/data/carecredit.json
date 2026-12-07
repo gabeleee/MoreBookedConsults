@@ -1,0 +1,257 @@
+{
+ "name": "CareCredit",
+ "url": "https://www.carecredit.com/providers/",
+ "by": "Healthcare credit card and patient financing by",
+ "cat": "Patient financing",
+ "catHref": "financing.html",
+ "compareHref": "index.html#software",
+ "metaDesc": "Our CareCredit review for med spa owners: merchant fees, deferred interest, how funding works, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "Patient financing",
+  "Healthcare credit card",
+  "Non-recourse"
+ ],
+ "score": 4.2,
+ "take": "The financing name patients already know.",
+ "takeRest": "A healthcare credit card from Synchrony, with fast funding and no risk to your spa if a patient doesn't pay.",
+ "facts": [
+  [
+   "Merchant fee",
+   "As low as 1.9%"
+  ],
+  [
+   "Annual fee",
+   "None, per CareCredit"
+  ],
+  [
+   "Credit check",
+   "Prequalify with no score impact"
+  ],
+  [
+   "Promo plans",
+   "6 to 24 months"
+  ],
+  [
+   "Standard APR",
+   "32.99%"
+  ],
+  [
+   "You get paid",
+   "Within 2 business days"
+  ],
+  [
+   "Locations",
+   "290,000+"
+  ]
+ ],
+ "factsNote": "From CareCredit's provider pages, checked December 2026.",
+ "overview": [
+  "CareCredit is a healthcare credit card from Synchrony, plus a one-time Pay Later loan, that patients can use at your spa.",
+  "Patients prequalify on their phone from your link or QR code and can use approved credit right away.",
+  "CareCredit pays your spa within two business days, minus its fee, and carries the risk if a patient doesn't pay."
+ ],
+ "shots": [
+  {
+   "src": "img/carecredit/shot-1.webp",
+   "cap": "Patient applying on a phone"
+  },
+  {
+   "src": "img/carecredit/shot-2.webp",
+   "cap": "Scan-to-apply signage in the office"
+  },
+  {
+   "src": "img/carecredit/shot-3.webp",
+   "cap": "Cardholder account in the app"
+  },
+  {
+   "src": "img/carecredit/shot-4.webp",
+   "cap": "Promotional purchase details"
+  },
+  {
+   "src": "img/carecredit/shot-5.webp",
+   "cap": "Making a payment"
+  },
+  {
+   "src": "img/carecredit/shot-6.webp",
+   "cap": "Provider enrollment"
+  }
+ ],
+ "shotCredit": "CareCredit (App Store and carecredit.com)",
+ "whoFor": [
+  "CareCredit fits spas whose patients already carry the card from dentists, vets or eye doctors.",
+  "Spas that want simple, no-surprise plans for patients may prefer Cherry or PatientFi, since CareCredit's short promos use deferred interest."
+ ],
+ "verdict": "Offer CareCredit because many patients already have it, but don't make it your only option. Deferred interest can surprise patients who miss the payoff date.",
+ "rank": "",
+ "ratings": {
+  "Approval odds": 4.2,
+  "Patient experience": 3.9,
+  "Practice fees": 4.4,
+  "Funding speed": 4.6,
+  "Ease of use": 4.3,
+  "Support": 4.1
+ },
+ "pros": [
+  "Many patients already have the card",
+  "Merchant fees as low as 1.9%",
+  "Paid within 2 business days",
+  "Non-recourse: you're paid even if the patient defaults",
+  "Works at 290,000+ locations, so patients reuse it"
+ ],
+ "cons": [
+  "Short promos use deferred interest",
+  "High standard APR of 32.99%",
+  "Monthly and setup fees aren't published",
+  "Fewer med spa booking integrations"
+ ],
+ "pricing": {
+  "title": "What CareCredit costs your spa",
+  "lead": "Your spa pays a merchant fee on each sale, tied to the financing options you offer.",
+  "plans": [
+   {
+    "n": "Short-term promo",
+    "d": "No interest if paid in full in time",
+    "priceTxt": "6 to 24 mo",
+    "unitTxt": "on $200+ purchases",
+    "inc": [
+     "Deferred interest",
+     "Interest from purchase date if not paid off",
+     "Spas must offer at least 6 months"
+    ],
+    "cta": "Visit CareCredit ↗"
+   },
+   {
+    "n": "Long-term reduced APR",
+    "d": "Fixed payments for bigger plans",
+    "priceTxt": "17.90% to 20.90%",
+    "unitTxt": "APR for patients",
+    "inc": [
+     "24 to 60 months",
+     "$1,000+ for 24 to 48 months",
+     "$2,500+ for 60 months"
+    ],
+    "cta": "Visit CareCredit ↗"
+   },
+   {
+    "n": "Pay Later loan",
+    "d": "One-time installment loan",
+    "priceTxt": "$500+",
+    "unitTxt": "purchases",
+    "inc": [
+     "Fixed APR and term",
+     "Same application as the card",
+     "Closes once paid off"
+    ],
+    "cta": "Visit CareCredit ↗"
+   }
+  ],
+  "src": "Source: CareCredit's provider pages and FAQ (carecredit.com/providers), checked December 2026. Merchant fees are listed as 'as low as 1.9%' and depend on the plans you offer. Standard purchase APR for new accounts is 32.99%. Confirm with CareCredit before you enroll."
+ },
+ "featuresLead": "What CareCredit offers patients and your spa, from its provider pages.",
+ "features": {
+  "For patients": [
+   "One application for the card, the Pay Later loan or both",
+   "Reusable card at 290,000+ locations",
+   "CareCredit Mobile app",
+   "Payment calculator"
+  ],
+  "For your spa": [
+   "Paid within 2 business days",
+   "Non-recourse if a patient defaults",
+   "Provider Center to manage promotions",
+   "Custom apply link and QR code"
+  ],
+  "Integrations": [
+   "Shown on CareCredit's site: PatientNow, Nextech, Meevo, Clover and more",
+   "Confirm with your software company"
+  ],
+  "Marketing materials": [
+   "QR signage and banners",
+   "Email and social templates",
+   "Financing page for your website",
+   "Payment calculator widget"
+  ]
+ },
+ "fitTitle": "How CareCredit works for a med spa",
+ "fit": [
+  [
+   "Merchant fee",
+   "yes",
+   "As low as 1.9%"
+  ],
+  [
+   "Prequalify without hurting credit",
+   "yes",
+   "Yes"
+  ],
+  [
+   "0% options",
+   "ask",
+   "Deferred interest"
+  ],
+  [
+   "You get paid",
+   "yes",
+   "Within 2 business days"
+  ],
+  [
+   "Risk if patient defaults",
+   "yes",
+   "None, non-recourse"
+  ],
+  [
+   "Booking or EMR integration",
+   "ask",
+   "Some, check yours"
+  ]
+ ],
+ "alts": [
+  [
+   "cherry",
+   4.6,
+   "No monthly fee",
+   "Soft checks and no deferred interest."
+  ],
+  [
+   "patientfi",
+   4.3,
+   "No monthly fee",
+   "Reusable approvals at your spa."
+  ],
+  [
+   "patientnow",
+   4.3,
+   "Quote",
+   "EMR with CareCredit built in."
+  ],
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Has buy now, pay later built in."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does CareCredit cost a med spa?",
+   "CareCredit lists merchant fees as low as 1.9%, depending on the financing options you offer. Ask for exact rates when you enroll."
+  ],
+  [
+   "Is CareCredit deferred interest?",
+   "Its short-term promos are. If a patient doesn't pay the full balance before the promo ends, interest is charged from the purchase date."
+  ],
+  [
+   "How fast does CareCredit pay my spa?",
+   "CareCredit says it pays within two business days, and you keep the money even if the patient doesn't pay."
+  ],
+  [
+   "Does applying hurt a patient's credit?",
+   "Patients can prequalify with no impact to their credit score. The full application is subject to credit approval."
+  ],
+  [
+   "Which software works with CareCredit?",
+   "CareCredit's provider page shows software like PatientNow, Nextech and Meevo. Check with your booking or EMR company."
+  ]
+ ]
+}

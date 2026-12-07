@@ -1,0 +1,208 @@
+{
+ "by": "Patient loan marketplace by",
+ "cat": "Patient financing",
+ "catHref": "financing.html",
+ "compareHref": "index.html#software",
+ "badge": "",
+ "rank": "",
+ "name": "United Credit",
+ "url": "https://www.unitedcredit.com/",
+ "metaDesc": "Our United Credit review for med spa owners: how the loan network works, amounts, credit checks, provider terms, pros and cons, and alternatives.",
+ "tags": [
+  "Patient financing",
+  "Lender network",
+  "Soft credit check"
+ ],
+ "score": 3.8,
+ "take": "A loan network that sends patients to outside lenders.",
+ "takeRest": "Now called United Credit, it offers cosmetic loans from $500 to $25,000 for patients across a range of credit scores.",
+ "facts": [
+  [
+   "Monthly fee",
+   "Not published"
+  ],
+  [
+   "Merchant fee",
+   "Not published"
+  ],
+  [
+   "Credit check",
+   "Soft pull first, lender may run hard"
+  ],
+  [
+   "Loan size",
+   "$500 to $25,000"
+  ],
+  [
+   "Patient APR",
+   "Not published"
+  ],
+  [
+   "Plan lengths",
+   "Set by the lender"
+  ],
+  [
+   "You get paid",
+   "Not published"
+  ]
+ ],
+ "factsNote": "From United Credit's website, checked December 2026. United Credit was renamed United Credit in 2022 and the old domain redirects.",
+ "overview": [
+  "United Credit, formerly United Credit, is a gateway to installment loans, not a credit card.",
+  "Patients apply once online and the application goes to a network of lenders, with a response often the same business day.",
+  "Surgeons, plastic surgeons and med spas can enroll, but fees and funding terms aren't described on its site."
+ ],
+ "shots": [],
+ "shotCredit": "",
+ "whoFor": [
+  "United Credit fits med spas that want an option for patients with a wider range of credit scores.",
+  "It's a weaker fit if you want published fees, set plan terms or fast funding promises, since the lender sets those."
+ ],
+ "verdict": "United Credit is a backup option for patients other programs decline. Get the merchant fee, funding timing and recourse terms in writing before you enroll.",
+ "ratings": {
+  "Approval odds": 4.1,
+  "Patient experience": 3.7,
+  "Practice fees": 3.4,
+  "Funding speed": 3.4,
+  "Ease of use": 3.8,
+  "Support": 3.7
+ },
+ "pros": [
+  "Names med spas and non-surgical treatments like Botox and fillers",
+  "Loans from $500 to $25,000",
+  "Serves a wide range of credit scores",
+  "Initial check is a soft inquiry",
+  "No prepayment penalty, per United Credit"
+ ],
+ "cons": [
+  "Merchant fees and provider terms aren't published",
+  "Rates, terms and funding set by each lender",
+  "A lender may run a hard credit check",
+  "No named booking or EMR integrations"
+ ],
+ "pricing": {
+  "title": "What United Credit costs your spa",
+  "lead": "United Credit doesn't describe what providers pay. Patients get loans from partner lenders.",
+  "plans": [
+   {
+    "n": "Cosmetic procedure loans",
+    "d": "Installment loans from partner lenders",
+    "priceTxt": "Quote",
+    "unitTxt": "provider terms not published",
+    "inc": [
+     "$500 to $25,000",
+     "Monthly payments",
+     "No prepayment penalty"
+    ],
+    "cta": "Visit United Credit ↗"
+   }
+  ],
+  "src": "Source: unitedcredit.com and its cosmetic and plastic surgery financing page, checked December 2026. The site lists no APRs, term lengths or provider fees. Rates and terms are set by the lender. Confirm with United Credit before you enroll."
+ },
+ "featuresLead": "What United Credit offers, from its website.",
+ "features": {
+  "For patients": [
+   "One online application",
+   "Soft inquiry for the first check",
+   "Response from lenders, often the same business day",
+   "Pay your lender directly"
+  ],
+  "For your spa": [
+   "Enroll online or via merchant portal",
+   "Med spas named as partners",
+   "Covers surgical and non-surgical treatments"
+  ],
+  "Treatments listed": [
+   "Botox and fillers",
+   "Laser hair removal",
+   "CoolSculpting",
+   "Surgical procedures"
+  ]
+ },
+ "fitTitle": "How United Credit works for a med spa",
+ "fit": [
+  [
+   "Med spas named",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Soft credit check first",
+   "yes",
+   "Yes, lender may run hard"
+  ],
+  [
+   "Wide credit range",
+   "yes",
+   "Per United Credit"
+  ],
+  [
+   "0% or deferred interest",
+   "ask",
+   "Not published"
+  ],
+  [
+   "You get paid",
+   "ask",
+   "Not published"
+  ],
+  [
+   "Risk if patient defaults",
+   "ask",
+   "Not stated"
+  ],
+  [
+   "Merchant fee",
+   "ask",
+   "Not published"
+  ]
+ ],
+ "alts": [
+  [
+   "cherry",
+   4.6,
+   "No monthly fee",
+   "Soft credit check and no deferred interest."
+  ],
+  [
+   "patientfi",
+   4.3,
+   "No monthly fee",
+   "Reusable approvals and a practice portal."
+  ],
+  [
+   "carecredit",
+   4.2,
+   "As low as 1.9%",
+   "The healthcare card patients already know."
+  ],
+  [
+   "prosper-healthcare",
+   3.9,
+   "No provider fees",
+   "Fixed-rate personal loans from WebBank."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does United Credit cost a med spa?",
+   "United Credit doesn't publish provider fees. Ask for the merchant fee and any enrollment terms in writing."
+  ],
+  [
+   "Is United Credit the same as United Credit?",
+   "Yes. It was founded in 2011 as United Credit and renamed United Credit in 2022."
+  ],
+  [
+   "Does it do a hard credit check?",
+   "United Credit says the initial check is a soft inquiry. An individual lender may run a hard check that affects the patient's score."
+  ],
+  [
+   "How fast does my spa get paid?",
+   "Applicants hear back from the lender network the same business day. The site doesn't say when providers are paid, so ask."
+  ],
+  [
+   "Does United Credit finance Botox and fillers?",
+   "Yes. Its cosmetic page lists non-surgical treatments like Botox, fillers, laser hair removal and CoolSculpting, and names med spas as partner providers."
+  ]
+ ]
+}

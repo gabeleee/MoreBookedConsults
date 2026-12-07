@@ -1,0 +1,170 @@
+{
+  "name": "Aesthetic Record",
+  "url": "https://www.aestheticrecord.com/",
+  "oneLiner": "Aesthetic Record is a cloud EMR and practice platform for med spas that combines charting, scheduling, payments, memberships and photos.",
+  "overview": [
+    "Aesthetic Record bundles charting, booking, inventory, photo management, point of sale and eCommerce into one subscription.",
+    "Providers chart on an iOS app with draw tools, injection points and dosages marked on patient photos.",
+    "Pricing is published per user per month with no monthly contract, plus add-ons for eRx, AI charting and AR Pay."
+  ],
+  "pricing": {
+    "published": true,
+    "model": "per user (provider/staff), monthly; Enterprise by quote",
+    "annualDiscount": "Annual billing is 20% off on the e-prescribing add-on; no annual discount stated for the main plans",
+    "freeTrial": "14-day risk-free trial (stated in the site footer banner)",
+    "plans": [
+      {
+        "name": "Essentials",
+        "price": 15,
+        "was": null,
+        "unit": "/mo per user",
+        "desc": "Core EMR, booking, memberships and POS for a single practice",
+        "includes": [
+          "High-res photo management and procedure charting",
+          "Medical director oversight and automated reminders",
+          "Multiple memberships, packages and discounts, patient portal and wallet",
+          "Online booking and eCommerce, inventory management, reputation management",
+          "2 GB storage, 250 SMS and 300 emails per user per month"
+        ],
+        "popular": false
+      },
+      {
+        "name": "Accelerator",
+        "price": 19,
+        "was": null,
+        "unit": "/mo per user",
+        "desc": "Everything in Essentials plus integrations, dashboards and video",
+        "includes": [
+          "Dynamic before-and-after videos",
+          "Advanced KPI dashboards and employee time tracking",
+          "Integrations: RepeatMD, TouchMD, JOYA, PatientFi, ASPIRE Galderma Rewards",
+          "CRM integrations: Constant Contact, ActiveCampaign, MailChimp, Zoho, HubSpot",
+          "4 GB storage, 400 SMS and 600 emails per user per month"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Enterprise",
+        "price": null,
+        "was": null,
+        "unit": "quote",
+        "desc": "Multi-location groups and franchises",
+        "includes": [
+          "Enterprise management portal",
+          "Franchise and multi-location dashboards",
+          "Account cloning across locations",
+          "Strategic account manager and dedicated support plans",
+          "Onsite setup and train-the-trainer (travel billed separately)"
+        ],
+        "popular": false
+      }
+    ],
+    "source": "https://www.aestheticrecord.com/pricing/",
+    "notes": "Essentials and Accelerator each carry a one-time $399 Startup & Onboarding Investment (90-day guided onboarding). Add-ons listed on the same page: Cloud eRx $31 to $40 per prescriber per month (annual vs 6-month billing) and eRx with EPCS $40 to $45 per prescriber; ChartSmart AI $30/$50/$75 per month (50/100/unlimited charts, first 5 charts free); LeadAR Start $97. Some items (AR Pay, 2-way texting, eFax) are marked as additional cost. Exact per-prescriber eRx price per billing term inferred from the page's 6-month and Annual tabs (6-month: $45 EPCS / $40 standard; Annual: $40 EPCS / $31 standard)."
+  },
+  "features": {
+    "Clinical": [
+      "Procedure charting and tracking",
+      "Customizable templates and predictive dot phrases",
+      "Draw tools, injection points and dosages on patient photos",
+      "ChartSmart AI dictation/ambient charting (add-on)",
+      "Chart sign-off and medical director auditing",
+      "Cloud eRx and EPCS (add-on)",
+      "Telehealth and Qualiphy integration",
+      "eFax",
+      "Document expiration (e.g. Good Faith Exams)",
+      "Blurred images and procedure locks"
+    ],
+    "Photos": [
+      "High-res before/after photo and video",
+      "SmartMatch ghost alignment",
+      "Side-by-side comparisons",
+      "Dynamic video before/afters",
+      "Photo and video consent forms",
+      "Export for marketing"
+    ],
+    "Payments & booking": [
+      "Chart-to-Cart checkout",
+      "AR Pay with card on file",
+      "Text2Pay, eGift cards, patient financing",
+      "Patient wallet",
+      "Cancellation fees and service deposits",
+      "Online booking and eCommerce",
+      "Smart scheduling and waitlist",
+      "Memberships and loyalty programs",
+      "Automated reminders"
+    ],
+    "Business": [
+      "Business Insights reports",
+      "Inventory with lot tracing and real-time deductions",
+      "Employee performance and time tracking",
+      "2-way texting, surveys and reviews",
+      "LeadAR lead management",
+      "Patient portal"
+    ]
+  },
+  "medspaFit": {
+    "memberships": "yes - multiple tiers, automated recurring billing, member pricing, minimum commitments and cancellation fees",
+    "packages": "yes - discounts and package creation on Essentials",
+    "deposits": "yes - service deposits and card-on-file cancellation fees via AR Pay",
+    "charting": "yes - procedure charting with templates, draw tools, chart audits and medical director sign-off",
+    "ePrescribe": "yes - cloud eRx and EPCS add-on on the Surescripts network, from $31/prescriber/mo",
+    "injectionMapping": "yes - injection points, units and product marked on face images (iOS provider app)",
+    "beforeAfterPhotos": "yes - SmartMatch alignment, side-by-side, video before/afters, consent forms",
+    "multiLocation": "yes - Enterprise tier with multi-location dashboards and account cloning",
+    "onlineBooking": "yes - online booking and eCommerce on all plans",
+    "hipaa": "Vendor states the platform is HIPAA and PIPEDA compliant with end-to-end encryption, two-factor authentication and audit logs"
+  },
+  "facts": {
+    "founded": "null - not stated; About page says it was founded by Justin Harper, MD",
+    "hq": null,
+    "customers claimed": null,
+    "integrations": "RepeatMD, TouchMD, JOYA, PatientFi, ASPIRE Galderma Rewards, Constant Contact, ActiveCampaign, MailChimp, Zoho, HubSpot, Qualiphy, Shopify (inventory sales), Surescripts"
+  },
+  "faqFacts": [
+    "The site advertises a 14-day risk-free trial.",
+    "Plans are billed per user per month with no monthly contract.",
+    "Essentials and Accelerator each have a one-time $399 onboarding fee with a 90-day guided onboarding.",
+    "The vendor states the platform is HIPAA and PIPEDA compliant with two-factor authentication.",
+    "Payouts are stated as two business days via AR Pay; Instant Payout is a separate feature.",
+    "Support includes live chat 7 days a week and daily office hours."
+  ],
+  "screenshots": [
+    {
+      "file": "injection-mapping-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/0a/cb/860acbcb-821f-73ca-cc4f-f165b63d3c3c/02c36adc-0cc8-46fc-aee9-9d6ed222fd4e_Untitled_design_-_3.png/576x768bb.png",
+      "pageUrl": "https://apps.apple.com/us/app/id1228049519",
+      "shows": "Injection mapping with units per point and product totals (iPad)"
+    },
+    {
+      "file": "calendar-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/76/6c/19766c3a-f2b8-1f24-4641-eeccb33c6748/2e5bbd2e-cf8a-4535-90fc-ee4888b47389_Untitled_design_-_2.png/576x768bb.png",
+      "pageUrl": "https://apps.apple.com/us/app/id1228049519",
+      "shows": "Month calendar with upcoming appointments (iPad)"
+    },
+    {
+      "file": "patient-chart-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/33/03/ab3303d4-d0c0-81cf-04e9-5c88937e480b/4591cb88-bc3d-4ab9-849a-65e7abcb1465_Untitled_design_-_4.png/576x768bb.png",
+      "pageUrl": "https://apps.apple.com/us/app/id1228049519",
+      "shows": "Patient profile, procedure with photos and treatment summary (iPad)"
+    },
+    {
+      "file": "injection-mapping-iphone.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/57/bc/3d57bc3c-346e-08d4-7646-a136ffa97644/mzl.eliudghd.png/392x696bb.png",
+      "pageUrl": "https://apps.apple.com/us/app/id1228049519",
+      "shows": "Face map with injection points on iPhone"
+    },
+    {
+      "file": "checkout-payment-iphone.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/02/a4/c502a451-cfcb-d442-d5f5-a27e5fb03f7a/mzl.pzfiqqmu.png/392x696bb.png",
+      "pageUrl": "https://apps.apple.com/us/app/id1228049519",
+      "shows": "Take a payment screen (iPhone)"
+    },
+    {
+      "file": "patient-profile-ar-one-iphone.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/bc/84/4cbc849d-f691-aa11-7442-a7bb69f34cd9/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-08-24_at_11.05.43.png/320x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id6760456824",
+      "shows": "AR ONE app patient profile with procedures timeline (iPhone)"
+    }
+  ]
+}

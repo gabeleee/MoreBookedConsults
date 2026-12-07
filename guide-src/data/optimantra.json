@@ -1,0 +1,257 @@
+{
+ "name": "OptiMantra",
+ "url": "https://optimantra.com/",
+ "by": "EHR and practice software by",
+ "cat": "EMR & charting",
+ "catHref": "emr.html",
+ "metaDesc": "Our OptiMantra review for med spa owners: real pricing from $99 a month, charting, e-prescribing, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "EMR and charting",
+  "Integrative and wellness",
+  "Low entry price"
+ ],
+ "score": 4.0,
+ "take": "A low-cost EHR for IV, wellness and injectable clinics.",
+ "takeRest": "SOAP charting, intake forms, booking, payments and inventory from $99 a month, with no long contract.",
+ "facts": [
+  [
+   "Starting price",
+   "$99/mo first practitioner"
+  ],
+  [
+   "Extra practitioner",
+   "$49/mo"
+  ],
+  [
+   "Clinical staff",
+   "$25/mo each"
+  ],
+  [
+   "Contract",
+   "None, 30 days' notice"
+  ],
+  [
+   "Free trial",
+   "Yes, length not stated"
+  ],
+  [
+   "E-prescribe",
+   "Add-on, $38/mo"
+  ],
+  [
+   "HIPAA",
+   "Yes, per OptiMantra"
+  ]
+ ],
+ "factsNote": "Prices from OptiMantra's pricing page, checked December 2026.",
+ "overview": [
+  "OptiMantra is online practice management and EHR software for integrative, wellness and aesthetic clinics.",
+  "It covers charting, intake forms, scheduling, a patient portal, payments and inventory.",
+  "The site has a track for med spas, IVs and aesthetics, and a mobile app for providers and patients."
+ ],
+ "shots": [
+  {
+   "src": "img/optimantra/shot-1.webp",
+   "cap": "Booking an appointment"
+  },
+  {
+   "src": "img/optimantra/shot-2.webp",
+   "cap": "Patient info on mobile"
+  },
+  {
+   "src": "img/optimantra/shot-3.webp",
+   "cap": "Scheduling on mobile"
+  },
+  {
+   "src": "img/optimantra/shot-4.webp",
+   "cap": "Patient messaging"
+  }
+ ],
+ "shotCredit": "OptiMantra (App Store)",
+ "whoFor": [
+  "OptiMantra fits small IV, wellness and injectable practices that want real medical charting at a low monthly price.",
+  "Spas that want injection mapping and before and after photos at the center should compare Aesthetic Record."
+ ],
+ "verdict": "A budget-friendly medical record system that works well for wellness-style clinics. It is lighter on aesthetic tools like photo comparison, so check a demo before you commit.",
+ "rank": "",
+ "ratings": {
+  "Charting": 4.2,
+  "Injection mapping": 3.2,
+  "Photos": 3.3,
+  "Ease of use": 4.0,
+  "Customer support": 4.2,
+  "Value for money": 4.5
+ },
+ "pros": [
+  "Clear published pricing from $99 a month",
+  "No long-term contract",
+  "Clerical staff are free",
+  "Customizable SOAP templates and intake forms",
+  "Lab ordering and EPCS e-prescribing available"
+ ],
+ "cons": [
+  "Photos and injection diagrams are not described on the site",
+  "Two-way texting is $75/mo extra",
+  "E-prescribing is an add-on at $38/mo",
+  "Memberships are not clearly described"
+ ],
+ "pricing": {
+  "lead": "Pay per practitioner and per clinical staff member, with no setup fee listed.",
+  "plans": [
+   {
+    "n": "Solo",
+    "d": "First practitioner",
+    "m": 99,
+    "unit": "first practitioner",
+    "inc": [
+     "Online booking and reminders",
+     "Charting, templates and questionnaires",
+     "Patient portal and telehealth",
+     "Point of sale and integrated payments",
+     "Superbills, memberships and packages",
+     "Email and phone support"
+    ]
+   },
+   {
+    "n": "Add a team",
+    "d": "Per person each month",
+    "priceTxt": "$49",
+    "unitTxt": "/mo per extra practitioner",
+    "inc": [
+     "Clinical staff: $25/mo each",
+     "Clerical staff: free",
+     "No long-term contract",
+     "30 days' notice to cancel"
+    ]
+   },
+   {
+    "n": "Add-ons",
+    "d": "Optional extras",
+    "priceTxt": "From $19",
+    "unitTxt": "/mo each",
+    "inc": [
+     "eRx with EPCS: $38/mo",
+     "Two-way texting: $75/mo, group texting: $100/mo",
+     "AI Scribe: $19/mo",
+     "Insurance billing: $0.25 per claim"
+    ],
+    "cta": "See pricing ↗"
+   }
+  ],
+  "src": "Source: OptiMantra's pricing page (optimantra.com/pricing), checked December 2026. Fax numbers start at $25 per month. The free trial length is not stated. Confirm with OptiMantra before you buy."
+ },
+ "features": {
+  "Charting": [
+   "Customizable SOAP templates",
+   "Custom questionnaires and intakes",
+   "Telehealth video chat",
+   "Custom compounding, IV and tincture support",
+   "E-prescribing with EPCS (add-on)",
+   "Online lab ordering and results"
+  ],
+  "Booking and payments": [
+   "Online booking",
+   "Automated text and email reminders",
+   "Point of sale and integrated payments",
+   "Superbills, memberships and packages",
+   "Gift cards"
+  ],
+  "Practice": [
+   "Inventory and purchase orders",
+   "Patient portal and messaging",
+   "Multi-practitioner and multi-location scheduling",
+   "Data import and onboarding help"
+  ]
+ },
+ "fit": [
+  [
+   "Injection mapping",
+   "ask",
+   "Not listed, ask"
+  ],
+  [
+   "Before and after photos",
+   "ask",
+   "Not listed, ask"
+  ],
+  [
+   "Charting and sign-off",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Yes, add-on"
+  ],
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Online booking",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Telehealth",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ]
+ ],
+ "alts": [
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user/mo",
+   "Built around injection charting and photos."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Cheaper, with site marks and eRx."
+  ],
+  [
+   "symplast",
+   4.2,
+   "Quote",
+   "Mobile EHR made for plastic surgery."
+  ],
+  [
+   "patientnow",
+   4.3,
+   "Quote",
+   "EMR-first, with strong photo tools."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does OptiMantra cost?",
+   "The first practitioner is $99 per month. Each additional practitioner is $49 per month and each clinical staff member is $25 per month. Clerical staff are free."
+  ],
+  [
+   "Does OptiMantra have a free trial?",
+   "Yes, OptiMantra offers a free trial and a free demo. The trial length is not stated on the pricing page."
+  ],
+  [
+   "Does OptiMantra do e-prescribing?",
+   "Yes, as an add-on. An eRx license with EPCS for controlled substances is $38 per month."
+  ],
+  [
+   "Is OptiMantra HIPAA compliant?",
+   "OptiMantra says it is HIPAA and PHIPA compliant and links a business associate agreement page on its site. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Is there a contract?",
+   "OptiMantra says there is no long-term contract and cancellation needs 30 days' notice."
+  ]
+ ]
+}

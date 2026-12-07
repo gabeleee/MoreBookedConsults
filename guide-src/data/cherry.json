@@ -1,0 +1,264 @@
+{
+ "name": "Cherry",
+ "url": "https://withcherry.com/",
+ "by": "Patient payment plans by",
+ "cat": "Patient financing",
+ "catHref": "financing.html",
+ "compareHref": "index.html#software",
+ "metaDesc": "Our Cherry review for med spa owners: practice fees, patient APRs and terms, how funding works, pros and cons, and alternatives.",
+ "badge": "Best approvals",
+ "tags": [
+  "Patient financing",
+  "Soft credit check",
+  "No monthly fee"
+ ],
+ "score": 4.6,
+ "take": "The easiest payment plans to offer at a med spa.",
+ "takeRest": "Soft credit checks, plans from 6 weeks to 60 months and no monthly fee for your spa.",
+ "facts": [
+  [
+   "Monthly fee",
+   "None"
+  ],
+  [
+   "Setup fee",
+   "None"
+  ],
+  [
+   "Merchant fee",
+   "Varies, not published"
+  ],
+  [
+   "Credit check",
+   "Soft pull only"
+  ],
+  [
+   "Patient APR",
+   "0% to 35.99%"
+  ],
+  [
+   "Plan lengths",
+   "6 weeks to 60 months"
+  ],
+  [
+   "You get paid",
+   "2 to 3 business days"
+  ]
+ ],
+ "factsNote": "From Cherry's website and help center, checked December 2026.",
+ "overview": [
+  "Cherry is a buy now, pay later service that lets med spa patients split a treatment into payments.",
+  "Patients apply by text link or in your office with a soft credit check and get an instant decision.",
+  "Cherry pays your spa the full amount, minus its fee, in 2 to 3 business days and collects from the patient."
+ ],
+ "shots": [
+  {
+   "src": "img/cherry/shot-1.webp",
+   "cap": "Choosing a payment plan at checkout"
+  },
+  {
+   "src": "img/cherry/shot-2.webp",
+   "cap": "Instant approval in the provider app"
+  },
+  {
+   "src": "img/cherry/shot-3.webp",
+   "cap": "Monthly price examples for patients"
+  },
+  {
+   "src": "img/cherry/shot-4.webp",
+   "cap": "Starting a new payment plan"
+  },
+  {
+   "src": "img/cherry/shot-5.webp",
+   "cap": "Patients track what they've paid"
+  },
+  {
+   "src": "img/cherry/shot-6.webp",
+   "cap": "Applying with no hard credit check"
+  }
+ ],
+ "shotCredit": "Cherry (App Store and withcherry.com)",
+ "whoFor": [
+  "Cherry fits med spas that sell packages, laser series or higher-ticket injectables and want more patients to say yes.",
+  "It's especially useful if you offer Allergan treatments, since Allē Payment Plans run on Cherry."
+ ],
+ "verdict": "Cherry is the payment plan I'd set up first at a med spa. Ask for your merchant fee on each plan length in writing, since that's where the real cost is.",
+ "rank": "Ranked #1 for financing",
+ "ratings": {
+  "Approval odds": 4.8,
+  "Patient experience": 4.7,
+  "Practice fees": 4.3,
+  "Funding speed": 4.6,
+  "Ease of use": 4.7,
+  "Support": 4.4
+ },
+ "pros": [
+  "Soft credit check only, so patients aren't scared off",
+  "No setup or monthly fee for your spa",
+  "Interest-free Pay-in-4 for smaller treatments",
+  "No deferred interest for patients",
+  "Free marketing kit and Allē integration"
+ ],
+ "cons": [
+  "Merchant fees aren't published and vary by plan",
+  "Longer plans can carry high APRs for patients",
+  "Booking and EMR integrations aren't listed",
+  "Practice count claims vary across Cherry's pages"
+ ],
+ "pricing": {
+  "title": "What Cherry costs your spa",
+  "lead": "Your spa pays no monthly fee. Cherry takes a fee on each sale, and the patient picks a plan.",
+  "plans": [
+   {
+    "n": "Pay-in-4",
+    "d": "Short plan for smaller treatments",
+    "priceTxt": "0% APR",
+    "unitTxt": "for patients",
+    "inc": [
+     "4 payments every 2 weeks",
+     "Always interest-free",
+     "First payment due at checkout"
+    ],
+    "cta": "Visit Cherry ↗"
+   },
+   {
+    "n": "Monthly plans",
+    "d": "Packages and higher-ticket treatments",
+    "priceTxt": "0% to 35.99%",
+    "unitTxt": "APR for patients",
+    "inc": [
+     "Up to 60 months",
+     "0% APR for qualifying patients",
+     "No prepayment penalty",
+     "Approvals up to $50,000 for med spas"
+    ],
+    "cta": "Visit Cherry ↗"
+   },
+   {
+    "n": "Allē Payment Plans",
+    "d": "For Allergan Aesthetics treatments",
+    "priceTxt": "0% for 6 mo",
+    "unitTxt": "at no cost to your spa",
+    "inc": [
+     "Eligible Allergan treatments",
+     "Patients apply in the Allē app",
+     "Patients still earn Allē points"
+    ],
+    "cta": "Visit Cherry ↗"
+   }
+  ],
+  "src": "Source: withcherry.com and Cherry's help center for providers, checked December 2026. Cherry says there is no setup or monthly fee and practices pay a per-transaction fee that depends on pricing settings. Cherry does not publish a rate card. Confirm with Cherry before you sign up."
+ },
+ "featuresLead": "What Cherry offers patients and your spa, from its website.",
+ "features": {
+  "For patients": [
+   "Application in about a minute",
+   "Instant decision, soft credit check",
+   "Patient portal to track and pay",
+   "Approval good at your spa for at least 30 days"
+  ],
+  "For your spa": [
+   "Free sign up, no monthly fee",
+   "Paid up front in 2 to 3 business days",
+   "Cherry handles repayment and collections",
+   "Provider portal to send applications"
+  ],
+  "Apps and integrations": [
+   "Cherry for Providers iOS app",
+   "Allē (Allergan) integration",
+   "Text-to-apply links"
+  ],
+  "Marketing materials": [
+   "Free marketing kit",
+   "Social posts, emails and signage",
+   "'As low as' monthly price graphics",
+   "Referral program"
+  ]
+ },
+ "fitTitle": "How Cherry works for a med spa",
+ "fit": [
+  [
+   "Monthly fee",
+   "yes",
+   "None"
+  ],
+  [
+   "Soft credit check",
+   "yes",
+   "Yes"
+  ],
+  [
+   "0% APR options",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deferred interest",
+   "yes",
+   "No"
+  ],
+  [
+   "You get paid",
+   "yes",
+   "2 to 3 business days"
+  ],
+  [
+   "Merchant fee",
+   "ask",
+   "Ask Cherry"
+  ],
+  [
+   "Booking or EMR integration",
+   "ask",
+   "Not listed"
+  ]
+ ],
+ "alts": [
+  [
+   "patientfi",
+   4.3,
+   "No monthly fee",
+   "Reusable approvals and a practice portal."
+  ],
+  [
+   "carecredit",
+   4.2,
+   "No monthly fee",
+   "The name patients already know."
+  ],
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Has buy now, pay later built in."
+  ],
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user",
+   "EMR with patient financing at checkout."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Cherry cost a med spa?",
+   "Cherry says there is no setup fee and no monthly fee. Your spa pays a fee on each sale that depends on your pricing settings, so ask Cherry for its rates by plan length."
+  ],
+  [
+   "Does Cherry do a hard credit check?",
+   "No. Cherry says it only runs a soft credit check, so applying doesn't hurt a patient's credit score."
+  ],
+  [
+   "How fast does my spa get paid?",
+   "Cherry pays the full amount, minus its fee, in 2 to 3 business days, then collects from the patient."
+  ],
+  [
+   "What APR do patients pay?",
+   "Cherry lists APRs from 0% to 35.99%, with plans from 6 weeks to 60 months. Pay-in-4 is always interest-free."
+  ],
+  [
+   "What are Allē Payment Plans?",
+   "They are Allergan's payment plans powered by Cherry, with 6 months at 0% APR for eligible Allergan treatments at no cost to your spa."
+  ]
+ ]
+}

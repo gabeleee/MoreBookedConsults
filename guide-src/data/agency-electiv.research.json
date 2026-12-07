@@ -1,0 +1,192 @@
+{
+  "slug": "electiv",
+  "name": "Electiv",
+  "url": "https://electiv.co/",
+  "checked": "December 2026",
+  "fit": "add",
+  "founded": "2014 (\"company started 2014\" on its about page)",
+  "hq": "34 13th Avenue Northeast, Suite 104B, Minneapolis, MN 55413. Phone 612-987-0938.",
+  "teamSize": "Not stated. The about page names a leadership team of AJ Silber (Managing Partner), Kirk McCamish (COO), Sam Calcagno (Creative Director), Jennifer Holly (Head of Content Strategy), Chelsea Hoglund (Lead Developer) and \"Ace\" (HR Coordinator).",
+  "focus": "SEO only, for plastic surgeons, med spas and dermatology practices. In its words: \"We specialize in helping plastic surgeons and medical spas\" and \"SEO is all we do.\"",
+  "overview": [
+    "Electiv is a Minneapolis SEO agency, started in 2014, that says it only does SEO and only for elective aesthetic practices: plastic surgeons, med spas and dermatologists.",
+    "Its med spa service covers content, on-site SEO, local SEO, link building and SEO-led web design.",
+    "What stands out is the high floor: its own FAQ says its minimum is $8,000 a month, which puts it at the top end of what med spas pay for SEO."
+  ],
+  "services": [
+    {
+      "name": "Content creation",
+      "detail": "Treatment and patient content written by what it calls content specialists experienced in the med spa industry, per Electiv."
+    },
+    {
+      "name": "On-site SEO",
+      "detail": "Keyword targeting, site speed and on-page fixes, per Electiv."
+    },
+    {
+      "name": "Local SEO",
+      "detail": "Local keywords, Google Business Profile work and NAP citations for \"near me\" searches, per Electiv."
+    },
+    {
+      "name": "Link building",
+      "detail": "Says it has an industry link-building network and relationships with publications, per Electiv."
+    },
+    {
+      "name": "Web design",
+      "detail": "SEO-led website design built with its SEO team, per Electiv."
+    },
+    {
+      "name": "Proprietary SEO software",
+      "detail": "Says it built its own SEO software and ran \"over 1,000 scientific experiments on Google\" to build its \"recipe to rank\", per Electiv. No detail given."
+    }
+  ],
+  "pricing": {
+    "published": true,
+    "plans": [
+      {
+        "name": "Custom SEO retainer",
+        "price": "$8,000+/mo",
+        "setup": null,
+        "includes": [
+          "Content",
+          "On-site SEO",
+          "Local SEO",
+          "Link building"
+        ],
+        "adSpend": null
+      }
+    ],
+    "notes": "No plan list. Its med spa page FAQ says \"our minimum is $8,000/month\". The same page shows three example monthly SEO investments of $8,000, $12,000 and $24,000 next to claimed monthly \"organic traffic value\" of $51,000, $57,700 and $240,000 (clients not named).",
+    "source": "https://electiv.co/medical-spas/"
+  },
+  "contract": null,
+  "ownership": null,
+  "reporting": "Not described in detail. The about page says clients can contact the team \"day or night\" and will always know what is happening.",
+  "tools": "Says it uses proprietary SEO software. No third-party tools named.",
+  "clientsClaimed": null,
+  "resultsClaims": [
+    {
+      "claim": "Med spa page says clients see an average 300% increase in patient inquiries, 8X return on SEO spend, 250% organic traffic increase and 500+ first-page keywords.",
+      "source": "https://electiv.co/medical-spas/"
+    },
+    {
+      "claim": "Three unnamed examples: $8,000 a month in SEO producing $51,000 a month in organic traffic value, $24,000 producing $240,000, and $12,000 producing $57,700.",
+      "source": "https://electiv.co/medical-spas/"
+    }
+  ],
+  "caseStudies": [],
+  "process": [
+    "Get in touch through the contact form.",
+    "Electiv says it runs a selective process: \"You vet us, we vet you,\" and it only takes practices serious about growth.",
+    "No onboarding or reporting steps are published."
+  ],
+  "guarantees": null,
+  "notable": [
+    "SEO-only agency, which is rare among aesthetic marketing firms.",
+    "Ranked #1 in Web Tonic's 2026 list of med spa SEO agencies.",
+    "Named leadership team and a Minneapolis street address.",
+    "Says the content is written by an industry veteran and that it hires only experienced specialists."
+  ],
+  "caveats": [
+    "Its own minimum is $8,000 a month, out of reach for most single-location med spas.",
+    "No named med spa clients or case studies. Results are averages and unnamed examples.",
+    "The homepage and med spa page still show template placeholder testimonials (stock text and generic names such as \"Mike hardson\"), and one even recommends \"Guerrilla\" instead of Electiv.",
+    "The testimonials page reviews mention home business websites, social media and video production, not med spa SEO.",
+    "The blog has 8 posts, most last updated in 2021. The site looks lightly maintained, so confirm the team is current.",
+    "Plastic surgeons appear to be the main focus. Med spas share the spotlight with plastic surgery and dermatology.",
+    "No contract terms, reporting details or account ownership policy published."
+  ],
+  "faq": [
+    [
+      "How much does Electiv cost?",
+      "Its med spa page says its minimum is $8,000 a month. Larger examples on the same page run $12,000 to $24,000 a month."
+    ],
+    [
+      "Does Electiv do ads or social media?",
+      "Its site says SEO is all it does. Web design is offered as part of SEO work."
+    ],
+    [
+      "Who does Electiv work with?",
+      "Plastic surgeons, med spas and dermatology practices, and it says it only takes elite practices serious about growth."
+    ],
+    [
+      "Where is Electiv based?",
+      "Minneapolis, Minnesota."
+    ],
+    [
+      "Is there a contract or guarantee?",
+      "Not published. Ask before you sign."
+    ]
+  ],
+  "sources": [
+    "https://electiv.co/",
+    "https://electiv.co/about/",
+    "https://electiv.co/medical-spas/",
+    "https://electiv.co/services/med-spa-seo/",
+    "https://electiv.co/testimonials/",
+    "https://electiv.co/team-members/",
+    "https://electiv.co/contact/",
+    "https://electiv.co/post-sitemap.xml"
+  ],
+  "listEntry": {
+    "slug": "electiv",
+    "name": "Electiv",
+    "url": "https://electiv.co/",
+    "logo": "electiv.png",
+    "score": null,
+    "price": "$8,000+/mo",
+    "priceNum": 8000,
+    "contract": "Not stated",
+    "mtm": false,
+    "focus": "SEO only for plastic surgery, med spas and derm",
+    "hq": "Minneapolis, MN",
+    "services": [
+      "SEO",
+      "Websites"
+    ],
+    "oneLiner": "An SEO-only agency for plastic surgeons and med spas with an $8,000 a month minimum.",
+    "bestFor": "Large or multi-location med spas in competitive cities that want a pure SEO specialist and have a big budget.",
+    "pros": [
+      "Does only SEO, only for aesthetic practices",
+      "Named leaders and a real office in Minneapolis",
+      "Clear about its minimum budget"
+    ],
+    "cons": [
+      "$8,000 a month minimum",
+      "No named med spa clients or case studies",
+      "Site still shows placeholder testimonials and old blog posts"
+    ],
+    "claim": "Claims an average 300% increase in patient inquiries for med spa clients.",
+    "priceNote": "Minimum stated in its med spa FAQ.",
+    "badge": ""
+  },
+  "seo": {
+    "seoPage": "https://electiv.co/medical-spas/",
+    "seoOnly": true,
+    "price": "$8,000+/mo",
+    "priceNum": 8000,
+    "minTerm": null,
+    "includes": {
+      "localSeo": true,
+      "googleBusinessProfile": true,
+      "treatmentPages": null,
+      "blogContent": true,
+      "linkBuilding": true,
+      "technicalSeo": true,
+      "aiSearch": null,
+      "citations": true,
+      "reviewsForSeo": null
+    },
+    "reporting": null,
+    "approach": "Content, on-site SEO, local SEO and link building, driven by what it calls a \"recipe to rank\" built from its own Google experiments and software.",
+    "result": {
+      "claim": "Claims clients average 300% more patient inquiries, 250% more organic traffic and 8X return on SEO spend (unnamed clients).",
+      "source": "https://electiv.co/medical-spas/"
+    },
+    "watchOut": "High minimum and no named med spa results. Ask for med spa references and current case studies before paying $8,000 a month.",
+    "sources": [
+      "https://electiv.co/medical-spas/",
+      "https://electiv.co/about/",
+      "https://electiv.co/"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "salt-marketing",
+  "name": "Salt Marketing",
+  "url": "https://saltmarketing.co/",
+  "checked": "December 2026",
+  "founded": "2023, per a creator profile bio for Jennifer Orechwa (app.thejuicehq.com). Not stated on Salt's own site.",
+  "hq": "No office address. Salt's terms say the team is 'remote and located across the country'. Legal name is Salt Marketing, Inc.",
+  "teamSize": "Not stated. The About page names the founder plus five team members.",
+  "focus": "Per Salt, 'med spas and wellness practices'. Its success stories also include functional medicine, massage, CrossFit and psychiatry clients.",
+  "overview": [
+    "Salt Marketing is a small, remote agency founded by Jennifer Orechwa that helps med spas and wellness practices grow mostly through organic channels.",
+    "It builds StoryBrand-style messaging, WordPress websites, local SEO, content, social media and Keap email automation, and sells a $297 per month do-it-yourself membership.",
+    "What stands out is its organic-first approach with no paid ads service shown, a stated one-practice-per-market policy, and a published starting price of $2,750 per month."
+  ],
+  "services": [
+    {"name": "Messaging", "detail": "StoryBrand-based 'Million-Dollar Messaging': a brand script turned into homepage copy, a one-liner, social bio, email templates and a brand personality guide."},
+    {"name": "Websites", "detail": "Custom WordPress sites with SEO copy, Google Analytics and Search Console setup, booking and Keap CRM integration, and an easy-to-update backend."},
+    {"name": "SEO", "detail": "Local SEO and AEO, Google Business Profile optimization and directory listings via Thryv, plus original content."},
+    {"name": "Social media", "detail": "Social media strategy and custom content; team includes a photographer and social media managers."},
+    {"name": "Email and text", "detail": "Custom email campaigns and pre-built and custom automations, mainly on Keap."},
+    {"name": "Lead follow-up", "detail": "Lead generation funnels and lead magnets connected to CRM automation."},
+    {"name": "Reviews", "detail": "Reviews and referrals are listed in the stated scope of the full-service program."},
+    {"name": "Photo and video", "detail": "Original content creation and video production are listed as services."},
+    {"name": "Podcast and courses", "detail": "Podcast creation and distribution, online courses and membership sites (Memberium)."},
+    {"name": "Fractional CMO", "detail": "'Fractional CMO-level strategy' with monthly, quarterly and annual planning in the Growth Accelerator."}
+  ],
+  "pricing": {
+    "published": true,
+    "plans": [
+      {"name": "Growth Accelerator (full service)", "price": "from $2,750/mo", "setup": null, "includes": ["Fractional CMO-level strategy", "Messaging and differentiation", "Website strategy and conversion work (SEO and AEO)", "Annual and quarterly planning", "Custom blog and social media strategy", "Pre-built and custom automations", "Setup of needed systems and software"], "adSpend": "No paid ads service described"},
+      {"name": "Foundation First Sprint", "price": "$3,500 one-time", "setup": null, "includes": ["Local SEO and Thryv setup", "Website, social and automation work", "Week 4 training on reading Search, Keap and Thryv metrics"], "adSpend": "Requires separate Keap CRM and Thryv subscriptions (costs not listed)"},
+      {"name": "The Salted Edge (DIY membership)", "price": "$297/mo", "setup": "$1 first month if you qualify via a 5-question quiz", "includes": ["Five training modules", "AI Content Lab, templates, automation library", "Weekly coaching sessions with the Salt team", "Community"], "adSpend": "n/a"}
+    ],
+    "notes": "Full-service 'Engagements Begin at $2,750 Per Month' (Growth Accelerator page); the site does not say what raises the price. The Salted Edge says 'Join anytime, cancel any time' but 'we don't issue refunds'.",
+    "source": "https://saltmarketing.co/growth-accelerator/"
+  },
+  "contract": "Not stated for full-service work. The Salted Edge membership is cancel-anytime with no refunds. Salt's general terms cover programs and courses (60-day refund window, auto-renewing payment plans), not agency retainers.",
+  "ownership": null,
+  "reporting": "Growth Accelerator includes 'leadership reporting' on inquiries, bookings, conversions, retention and revenue, per Salt. Google reviews on the homepage mention monthly analytics reports.",
+  "tools": "Keap Certified Partner (badge on About page). Named tools: Keap, Thryv, Repeat MD, Keragon, Growthstack, Podium, Memberium. AmSpa Platinum Vendor Affiliate since December 2025 (AmSpa announcement). Founder is a StoryBrand Certified Guide, per AmSpa's April 2026 book announcement.",
+  "clientsClaimed": null,
+  "resultsClaims": [
+    {"claim": "A multi-location med spa saw 33% new patient growth and 2x booked appointments year over year with '$0 Paid Ad Spend', and grew from 1 to 3 locations, per Salt", "source": "https://saltmarketing.co/"},
+    {"claim": "'We partner with only one practice per market', per Salt", "source": "https://saltmarketing.co/"},
+    {"claim": "5.0 stars across 12 Google reviews, shown on Salt's homepage", "source": "https://saltmarketing.co/"}
+  ],
+  "caseStudies": [
+    {"client": "Foundation Health & Wellness (Albuquerque, NM; wellness, hormones, weight loss and aesthetics)", "result": "Appointments went from 252 in 2024 to '500+' in 2025 with no paid ads, per Salt's case study PDF. The PDF headline says the practice 'Grew 147% in One Year', which does not match its own chart (about double).", "source": "https://saltmarketing.co/wp-content/uploads/2025/11/Salt-Marketing-Case-Study-Foundation-HW.pdf"},
+    {"client": "JAG Medical Spa (Lowcountry, SC, multiple locations)", "result": "Listed as a 'Two-Year Case Study' with an organic-first local strategy; no figures given, per Salt.", "source": "https://saltmarketing.co/success-stories/"},
+    {"client": "Skora Skin Aesthetics", "result": "Owner says a new client found her as 'the #1 recommendation on ChatGPT for a med spa in her area' after about 4 months of work, per Salt.", "source": "https://saltmarketing.co/success-stories/"},
+    {"client": "All About You Wellness & Aesthetics", "result": "15.7K Google search appearances, per Salt.", "source": "https://saltmarketing.co/success-stories/"}
+  ],
+  "process": [
+    "Book a Growth Acceleration call (855-586-0968) or fill out a pre-qualify form.",
+    "Step 1: personalized strategy session to build a growth system plan.",
+    "Step 2: choose a level of support, from DIY membership to full service.",
+    "First 30 days set priorities; first 90 days focus on messaging, measurement and a 90-day growth plan, per Salt."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Founder Jennifer Orechwa wrote 'Get Found, Get Booked', a marketing book for med spas and wellness practices (AmSpa announcement, April 2026).",
+    "Joined AmSpa as a Platinum Vendor Affiliate in December 2025 (AmSpa announcement).",
+    "Jennifer Orechwa is described as a StoryBrand Certified Guide and Keap Certified Partner (AmSpa announcement).",
+    "Runs a podcast called Worth Your Salt (saltmarketing.co/worthyoursalt/)."
+  ],
+  "caveats": [
+    "No Google or Meta ads service is described. If you need paid ads, you would need another vendor.",
+    "Young and small: founded around 2023 per a founder bio; team of about six named people; fully remote.",
+    "Mixed niche: success stories include CrossFit, massage, psychiatry and functional medicine as well as med spas.",
+    "Contract length, cancellation terms and site, domain and content ownership for full-service clients are not published. Ask before signing.",
+    "Starting price is $2,750 per month, but the site does not say what raises it. The Foundation sprint also needs paid Keap and Thryv subscriptions.",
+    "Results are self-reported and some do not line up, such as the '147%' headline vs about 2x in the same case study.",
+    "Builds on Keap and Thryv. Ask who owns those accounts and your contact list if you leave."
+  ],
+  "faq": [
+    ["How much does Salt Marketing cost?", "Full-service work starts at $2,750 per month. A one-time Foundation sprint is $3,500. The DIY membership is $297 per month."],
+    ["Does Salt run Google or Facebook ads?", "Its site does not describe a paid ads service. It focuses on organic growth: messaging, SEO, website, content and email."],
+    ["Will they work with my competitor?", "Salt says it partners with only one practice per market."],
+    ["Is there a contract?", "Not stated for full service. The DIY membership can be cancelled anytime, with no refunds."],
+    ["What platform are the websites on?", "WordPress, per Salt."],
+    ["What tools will I need to pay for?", "The Foundation sprint requires Keap CRM and Thryv subscriptions on top of Salt's fee, per Salt."],
+    ["Is Salt connected to AmSpa?", "Yes. It became an AmSpa Platinum Vendor Affiliate in December 2025."]
+  ],
+  "sources": [
+    "https://saltmarketing.co/",
+    "https://saltmarketing.co/about/",
+    "https://saltmarketing.co/growth-accelerator/",
+    "https://saltmarketing.co/services/",
+    "https://saltmarketing.co/edge/",
+    "https://saltmarketing.co/success-stories/",
+    "https://saltmarketing.co/website-design/",
+    "https://saltmarketing.co/local-search-seo/",
+    "https://saltmarketing.co/story-brand-messaging/",
+    "https://saltmarketing.co/terms-conditions",
+    "https://saltmarketing.co/wp-content/uploads/2025/11/Salt-Marketing-Case-Study-Foundation-HW.pdf",
+    "https://www.americanmedspa.org/news/salt-marketing-becomes-platinum-vendor-affiliate-with-the-american-med-spa-association/",
+    "https://www.americanmedspa.org/news/new-book-get-found-get-booked-reveals-a-smarter-ethical-approach-to-marketing-for-med-spas-and-wellness-practices/",
+    "https://app.thejuicehq.com/creators/jennifer-orechwa"
+  ]
+}

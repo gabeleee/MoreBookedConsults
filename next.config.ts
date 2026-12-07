@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import guideRoutes from "./lib/guide-routes.json";
 
 const nextConfig: NextConfig = {
   // Every URL in the SEO topical map uses a trailing slash
@@ -17,9 +18,20 @@ const nextConfig: NextConfig = {
       { source: "/:file(.*\\.(?:jpg|jpeg|png|webp|avif|svg|gif))", headers: long },
     ];
   },
+  // Buyer's guide (2026-12-07): static pages built in ~/mbc-planning/guide-v4 (export_live.py)
+  // live in public/guide/pages/ and are served at clean URLs. beforeFiles so "/" beats app/page.tsx.
+  async rewrites() {
+    return {
+      beforeFiles: guideRoutes.map((r) => ({ source: r.url, destination: `/guide/pages/${r.file}` })),
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   // Merged pages: the old URL passes its signals to the one page that should rank.
   async redirects() {
     return [
+      // 2026-12-07: the old agency list (MBC ranked itself #1) became the guide's agencies list.
+      { source: "/best-medspa-marketing-agencies/", destination: "/best-med-spa-marketing-agencies/", permanent: true },
       // 2026-12-01: no more sales calls, demos or free audits (Gabe). Every
       // demo/audit page now sends people to the free-website signup; query
       // strings (utm_*) carry over so ad clicks stay tagged.

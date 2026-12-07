@@ -1,0 +1,263 @@
+{
+ "name": "PatientNow",
+ "url": "https://www.patientnow.com/",
+ "by": "EMR and practice management software by",
+ "cat": "EMR & charting",
+ "catHref": "emr.html",
+ "metaDesc": "Our PatientNow review for med spa owners: plans, EMR and RxPhoto features, pricing, pros and cons, and alternatives.",
+ "badge": "Best for surgeons",
+ "tags": [
+  "EMR and charting",
+  "Photos (RxPhoto)",
+  "Surgical practices"
+ ],
+ "score": 4.3,
+ "take": "A full EMR for med spas and surgical practices.",
+ "takeRest": "Charting, photos, payments and marketing in one system, priced by quote.",
+ "facts": [
+  [
+   "Starting price",
+   "Quote only"
+  ],
+  [
+   "Plans",
+   "Standard, Amplify, Catalyst"
+  ],
+  [
+   "Founded",
+   "2004"
+  ],
+  [
+   "Locations",
+   "5,000+, per PatientNow"
+  ],
+  [
+   "E-prescribe",
+   "Yes, add-on on lower plans"
+  ],
+  [
+   "Best for",
+   "Surgical and multi-provider practices"
+  ],
+  [
+   "Free trial",
+   "Demo only"
+  ]
+ ],
+ "factsNote": "From PatientNow's website, checked December 2026. PatientNow does not publish prices.",
+ "overview": [
+  "PatientNow is an EMR and practice management platform for med spas, plastic surgery and wellness practices.",
+  "Its EMR has an AI Scribe, digital intake, e-prescribing, lab ordering and telehealth, and RxPhoto handles guided before and after photos.",
+  "PatientNow says it has more than 5,000 active locations."
+ ],
+ "shots": [
+  {
+   "src": "img/patientnow/shot-1.webp",
+   "cap": "Calendar on iPad"
+  },
+  {
+   "src": "img/patientnow/shot-2.webp",
+   "cap": "Scheduling on iPhone"
+  },
+  {
+   "src": "img/patientnow/shot-3.webp",
+   "cap": "Patient profile"
+  },
+  {
+   "src": "img/patientnow/shot-4.webp",
+   "cap": "Tap to pay on iPhone"
+  }
+ ],
+ "shotCredit": "PatientNow (App Store)",
+ "whoFor": [
+  "PatientNow fits plastic surgery practices and larger med spas that want a true EMR with photos, labs and marketing in one place.",
+  "Small spas that mostly need booking and memberships will find simpler, cheaper tools."
+ ],
+ "verdict": "If you run a surgical practice or a large medical spa, PatientNow covers more clinical ground than booking-first tools. Get the quote in writing and ask which features are add-ons on your plan.",
+ "rank": "Ranked #2 for charting",
+ "ratings": {
+  "Charting": 4.5,
+  "Injection mapping": 4.3,
+  "Photos": 4.6,
+  "Ease of use": 3.9,
+  "Customer support": 4.1,
+  "Value for money": 3.9
+ },
+ "pros": [
+  "Full EMR with AI Scribe, labs and telehealth",
+  "RxPhoto guided photos with injection site marks",
+  "Deposits, memberships and packages built in",
+  "Multi-location Command Center",
+  "Marketing and reputation tools"
+ ],
+ "cons": [
+  "No published pricing",
+  "Some clinical tools are add-ons on lower plans",
+  "More than a small spa needs",
+  "Steeper learning curve"
+ ],
+ "pricing": {
+  "lead": "Three plans, all priced by quote.",
+  "plans": [
+   {
+    "n": "Standard",
+    "d": "Run and grow your practice",
+    "priceTxt": "Quote",
+    "inc": [
+     "AI Scribe, EMR and practice management",
+     "Online booking and patient portal",
+     "Before and after photos",
+     "Memberships, payments and reports"
+    ],
+    "cta": "Get a quote ↗"
+   },
+   {
+    "n": "Amplify",
+    "d": "Advanced marketing and automation",
+    "priceTxt": "Quote",
+    "inc": [
+     "Everything in Standard",
+     "More users and marketing limits",
+     "Advanced booking and deposit workflows",
+     "Drip campaigns and lead nurturing"
+    ],
+    "cta": "Get a quote ↗"
+   },
+   {
+    "n": "Catalyst",
+    "d": "High-growth practices",
+    "priceTxt": "Quote",
+    "inc": [
+     "Everything in Amplify",
+     "AI business insights",
+     "Telehealth and e-prescribing",
+     "Reputation, labs and insurance billing"
+    ],
+    "cta": "Get a quote ↗"
+   }
+  ],
+  "src": "Source: PatientNow's pricing page (patientnow.com/pricing), checked December 2026. Price depends on plan, practice size, locations and add-ons. Confirm with PatientNow before you buy."
+ },
+ "features": {
+  "Clinical": [
+   "AI Scribe visit notes",
+   "Aesthetic charting templates",
+   "Digital intake and consents",
+   "E-prescribing and lab ordering",
+   "Telehealth",
+   "Treatment timeline"
+  ],
+  "Photos (RxPhoto)": [
+   "Guided capture with ghosting",
+   "Side-by-side and slider comparisons",
+   "Injection sites and units on photos",
+   "Photo consent tracking",
+   "Website galleries"
+  ],
+  "Payments and booking": [
+   "Online booking, waitlist and rebooking",
+   "Deposits and no-show fees",
+   "Memberships, packages and prepaid treatments",
+   "Next-day funding",
+   "CareCredit financing"
+  ],
+  "Growth and operations": [
+   "Email and text campaigns",
+   "Reviews and reputation",
+   "Recura AI front desk",
+   "Reports by provider or service",
+   "Inventory and QuickBooks sync",
+   "Multi-location Command Center"
+  ]
+ },
+ "fit": [
+  [
+   "Charting and AI Scribe",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Injection mapping",
+   "yes",
+   "Yes, in RxPhoto"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Yes, add-on on lower plans"
+  ],
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Online booking",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ]
+ ],
+ "alts": [
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user",
+   "Published pricing, built for injectors."
+  ],
+  [
+   "symplast",
+   4.2,
+   "Quote",
+   "Mobile EHR for plastic surgery."
+  ],
+  [
+   "nextech",
+   4.1,
+   "Quote",
+   "Multi-specialty EHR with TouchMD."
+  ],
+  [
+   "zenoti",
+   4.3,
+   "Quote",
+   "Booking-first with charting, for chains."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does PatientNow cost?",
+   "PatientNow doesn't publish prices. Its Standard, Amplify and Catalyst plans are quoted based on practice size, locations and add-ons."
+  ],
+  [
+   "Does PatientNow have e-prescribing?",
+   "Yes. E-prescribing is included on the Catalyst plan and available as an add-on on lower plans."
+  ],
+  [
+   "Is PatientNow HIPAA compliant?",
+   "PatientNow says it is HIPAA compliant, with audit logs and role-based access. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "What is RxPhoto?",
+   "RxPhoto is PatientNow's photo tool, with guided capture, comparisons and the ability to mark injection sites and units on the photo."
+  ],
+  [
+   "Does PatientNow offer patient financing?",
+   "PatientNow lists CareCredit financing in its payment tools."
+  ]
+ ]
+}

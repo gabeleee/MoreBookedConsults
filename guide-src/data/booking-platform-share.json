@@ -1,0 +1,197 @@
+{
+ "collected": "2026-10-16",
+ "sites": 509,
+ "withBooking": 349,
+ "platforms": [
+  {
+   "name": "Aesthetic Record",
+   "sites": 49,
+   "pctOfBooking": 14.0,
+   "pctOfAll": 9.6,
+   "ci95": [
+    10.4,
+    17.7
+   ]
+  },
+  {
+   "name": "Boulevard",
+   "sites": 41,
+   "pctOfBooking": 11.7,
+   "pctOfAll": 8.1,
+   "ci95": [
+    8.4,
+    15.1
+   ]
+  },
+  {
+   "name": "Other or custom",
+   "sites": 39,
+   "pctOfBooking": 11.2,
+   "pctOfAll": 7.7,
+   "ci95": [
+    7.9,
+    14.5
+   ]
+  },
+  {
+   "name": "Vagaro",
+   "sites": 33,
+   "pctOfBooking": 9.5,
+   "pctOfAll": 6.5,
+   "ci95": [
+    6.4,
+    12.5
+   ]
+  },
+  {
+   "name": "Square Appointments",
+   "sites": 28,
+   "pctOfBooking": 8.0,
+   "pctOfAll": 5.5,
+   "ci95": [
+    5.2,
+    10.9
+   ]
+  },
+  {
+   "name": "Jane",
+   "sites": 25,
+   "pctOfBooking": 7.2,
+   "pctOfAll": 4.9,
+   "ci95": [
+    4.5,
+    9.9
+   ]
+  },
+  {
+   "name": "Moxie",
+   "sites": 22,
+   "pctOfBooking": 6.3,
+   "pctOfAll": 4.3,
+   "ci95": [
+    3.8,
+    8.9
+   ]
+  },
+  {
+   "name": "Zenoti",
+   "sites": 19,
+   "pctOfBooking": 5.4,
+   "pctOfAll": 3.7,
+   "ci95": [
+    3.1,
+    7.8
+   ]
+  },
+  {
+   "name": "Acuity",
+   "sites": 14,
+   "pctOfBooking": 4.0,
+   "pctOfAll": 2.8,
+   "ci95": [
+    2.0,
+    6.1
+   ]
+  },
+  {
+   "name": "AestheticsPro",
+   "sites": 13,
+   "pctOfBooking": 3.7,
+   "pctOfAll": 2.6,
+   "ci95": [
+    1.7,
+    5.7
+   ]
+  },
+  {
+   "name": "Website builder tools",
+   "sites": 12,
+   "pctOfBooking": 3.4,
+   "pctOfAll": 2.4,
+   "ci95": [
+    1.5,
+    5.4
+   ]
+  },
+  {
+   "name": "Mangomint",
+   "sites": 9,
+   "pctOfBooking": 2.6,
+   "pctOfAll": 1.8,
+   "ci95": [
+    0.9,
+    4.2
+   ]
+  },
+  {
+   "name": "PatientNow",
+   "sites": 9,
+   "pctOfBooking": 2.6,
+   "pctOfAll": 1.8,
+   "ci95": [
+    0.9,
+    4.2
+   ]
+  },
+  {
+   "name": "Mindbody",
+   "sites": 9,
+   "pctOfBooking": 2.6,
+   "pctOfAll": 1.8,
+   "ci95": [
+    0.9,
+    4.2
+   ]
+  },
+  {
+   "name": "GlossGenius",
+   "sites": 7,
+   "pctOfBooking": 2.0,
+   "pctOfAll": 1.4,
+   "ci95": [
+    0.5,
+    3.5
+   ]
+  },
+  {
+   "name": "HighLevel",
+   "sites": 7,
+   "pctOfBooking": 2.0,
+   "pctOfAll": 1.4,
+   "ci95": [
+    0.5,
+    3.5
+   ]
+  },
+  {
+   "name": "OptiMantra",
+   "sites": 7,
+   "pctOfBooking": 2.0,
+   "pctOfAll": 1.4,
+   "ci95": [
+    0.5,
+    3.5
+   ]
+  },
+  {
+   "name": "Meevo",
+   "sites": 3,
+   "pctOfBooking": 0.9,
+   "pctOfAll": 0.6,
+   "ci95": [
+    0,
+    1.8
+   ]
+  },
+  {
+   "name": "Fresha",
+   "sites": 3,
+   "pctOfBooking": 0.9,
+   "pctOfAll": 0.6,
+   "ci95": [
+    0,
+    1.8
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "name": "PatientFi",
+ "url": "https://patientfi.com",
+ "providerUrl": "https://patientfi.com/aesthetics/",
+ "oneLiner": "PatientFi is a patient financing platform where approved patients get a reusable digital wallet and monthly payment plans at your practice, funded by partner banks.",
+ "overview": [
+  "Patients apply from your custom link, a text or a QR code, get a soft-pull offer in minutes and pick a monthly plan.",
+  "Your practice creates a transaction in the practice portal and the patient accepts it, then funds are requested to your bank account.",
+  "PatientFi is not a bank; its partner banks and credit unions make the loans and PatientFi provides the technology."
+ ],
+ "costToPractice": {
+  "monthlyFee": "None published.",
+  "merchantFees": "No current rate card is published; PatientFi's FAQ says to contact them for current rates, and a support article says providers pay a service fee on each processed transaction set during underwriting. A Galderma program document (effective Oct 1, 2024) lists standard merchant discount fees by term: 3 mo 1.80%, 6 mo 2.70%, 9 mo 4.80%, 12 mo 6.50%, 18 mo 9.80%, 24 mo 11.70%, 12-36 mo fixed rate 2.80%, 48+ mo fixed rate 3.80%, with 0% or a 3% discount for qualifying Galderma purchases. PatientFi also claims 'up to 40% lower practice fees' and up to 3.5% cash back on its comparison page (self-reported). The Galderma table is one program document, not a confirmed universal schedule.",
+  "setup": "No setup fee published. There are no fees to the practice if a patient misses a payment (FAQ).",
+  "source": "https://patientfi.com/learn-more/"
+ },
+ "patientTerms": {
+  "aprRange": "Advertised 'APRs as low as 6.99%' (assumes excellent credit and recurring payments). PatientFi's lending-partners page gives a sample 12-month $1,000 loan APR range of 6.99% to 32.99%.",
+  "promoOptions": "'Zero-interest offers on 100% of approvals': 3, 6, 9, 12, 18 and 24 month promo plans are illustrated in disclosures, but not every term is offered at every practice. Interest is waived only if the balance is paid in full before the promo period ends. No compounding interest.",
+  "termLengths": "Promo plans of 3-24 months plus fixed-rate longer terms (12-36 and 48+ months appear in the fee table).",
+  "approvalAmounts": "$200 to $60,000 (provider FAQ).",
+  "creditCheck": "Soft credit check only to provide an offer; no hard pull when applying or selecting an offer. No fee to apply.",
+  "source": "https://patientfi.com/learn-more/"
+ },
+ "options": [
+  {
+   "name": "Zero-interest promotional plans",
+   "desc": "Short promo plans offered to approved patients.",
+   "includes": [
+    "3, 6 and 12 month plans on PatientFi's comparison page; disclosures also show 9, 18 and 24 months",
+    "Interest waived only if paid in full within the promo period",
+    "Not every promo is offered by every practice",
+    "No prepayment penalties"
+   ]
+  },
+  {
+   "name": "Fixed-rate monthly plans",
+   "desc": "Longer plans for higher-ticket treatment packages.",
+   "includes": [
+    "Fixed monthly payments at a set rate and term",
+    "APRs as low as 6.99% for top credit; sample range 6.99% to 32.99%",
+    "Approvals up to $60,000"
+   ]
+  },
+  {
+   "name": "Reusable digital wallet",
+   "desc": "Approval stays in a patient wallet tied to your practice.",
+   "includes": [
+    "Patients reuse their approval without reapplying",
+    "Approvals are exclusive to your practice",
+    "Balance can be reloaded for new treatments"
+   ]
+  }
+ ],
+ "features": {
+  "For patients": [
+   "Soft-pull prequalification in minutes with no hard credit check",
+   "Instant offers and plan selection on a phone",
+   "Reusable approval and digital line of credit",
+   "No compounding interest"
+  ],
+  "For the practice": [
+   "Practice portal to send application links, run the payment calculator and create transactions",
+   "View application progress, loan status and funding status; CSV reporting",
+   "Paid in full up front; no practice fees or recourse if a patient misses a payment",
+   "Dedicated Practice Success Manager and staff training"
+  ],
+  "Integrations": [
+   "Native or in-workflow: Nextech, PatientNow, ModMed, 4D EMR (May 2026), Aesthetic Record (per search coverage and PatientFi announcements)",
+   "ASPIRE Galderma Rewards integration",
+   "Boulevard and Zenoti integrations were not found"
+  ],
+  "Marketing materials": [
+   "Custom-branded in-office QR 'scan to apply' signs, tabletop displays, brochures and screen displays",
+   "Email templates, social assets and plug-and-play text templates",
+   "Website banners/buttons and practice-specific landing pages, with PatientFi covering the cost per its site"
+  ]
+ },
+ "facts": {
+  "founded": "2017 (PatientFi investment announcement)",
+  "hq": "Irvine, California (site footer)",
+  "practices claimed": "'Nearly 13,000 practices nationwide' (PatientFi LinkedIn update; not on the provider pages). The site also claims 2,000+ verified 5-star Google reviews.",
+  "funding speed": "Site marketing says 'paid in full the next day'; the provider FAQ says funds typically appear within 1-3 business days of request (requestable weeks in advance); a support article says up to 10 business days depending on your bank.",
+  "integrations": "Nextech, PatientNow, ModMed, 4D EMR, Aesthetic Record, ASPIRE Galderma Rewards; Symplast redirect (per search coverage)."
+ },
+ "faqFacts": [
+  "PatientFi uses only a soft credit check to give an offer, and there is no fee to apply.",
+  "Approved plans range from $200 to $60,000.",
+  "Funding takes 1-3 business days after you request it per the FAQ, though marketing says next day and a support article says up to 10 business days.",
+  "PatientFi reports an 85%+ approval rate and 78% patient conversion, both self-reported, and says some third-party claims of ~40% approval are inaccurate.",
+  "Providers pay a service fee on each processed transaction; exact rates are not published and are set in underwriting.",
+  "PatientFi is not a bank; partner banks and credit unions originate the loans.",
+  "Its advertised 0% offers are deferred-interest style: interest is waived only if the balance is paid in full within the promo period."
+ ],
+ "screenshots": [
+  {
+   "file": "site-phone-signup-and-provider-dashboard.webp",
+   "sourceUrl": "https://patientfi.com/wp-content/uploads/2026/02/healthcare-financing.webp",
+   "pageUrl": "https://patientfi.com/learn-more/",
+   "shows": "Patient phone sign-up screen beside the practice portal Navigation Hub (send link, payment calculator, applications list) (sample data)"
+  },
+  {
+   "file": "site-phone-signup-and-applications-list.webp",
+   "sourceUrl": "https://patientfi.com/wp-content/uploads/2026/02/friendly-way-to-pay.webp",
+   "pageUrl": "https://patientfi.com/learn-more/",
+   "shows": "Patient sign-up phone and applications list with approved/incomplete/denied statuses (sample data)"
+  },
+  {
+   "file": "site-phone-plan-selection.png",
+   "sourceUrl": "https://patientfi.com/wp-content/uploads/2025/06/Container-1-1-scaled.png",
+   "pageUrl": "https://patientfi.com/how-it-works/",
+   "shows": "Patient phone: approved $50,000 spending limit and 12-month plan selection (sample data)"
+  },
+  {
+   "file": "resource-center-transaction-guide.png",
+   "sourceUrl": "https://d3qggyb9sna5oe.cloudfront.net/Screenshot_2024_09_12_at_12_45_02_PM_d40f9de09d.png",
+   "pageUrl": "https://patientfi.com/marketing-resources/",
+   "shows": "Practice portal transaction guide: applications list, enter amount, confirm and submit"
+  },
+  {
+   "file": "site-marketing-qr-scan-to-apply-sign.png",
+   "sourceUrl": "https://patientfi.com/wp-content/uploads/2025/06/marketing_inoffice_2-1.png",
+   "pageUrl": "https://patientfi.com/aesthetics/",
+   "shows": "In-office QR 'scan to apply' sign"
+  },
+  {
+   "file": "site-marketing-text-to-apply.png",
+   "sourceUrl": "https://patientfi.com/wp-content/uploads/2025/06/marketing_text.png",
+   "pageUrl": "https://patientfi.com/aesthetics/",
+   "shows": "Text-to-apply message template"
+  },
+  {
+   "file": "site-marketing-website-banner.png",
+   "sourceUrl": "https://patientfi.com/wp-content/uploads/2025/06/marketing_website.png",
+   "pageUrl": "https://patientfi.com/aesthetics/",
+   "shows": "Practice website financing page and phone plan mockup"
+  }
+ ]
+}

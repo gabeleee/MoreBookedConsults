@@ -1,0 +1,121 @@
+{
+ "name": "Boulevard",
+ "url": "https://www.joinblvd.com/",
+ "oneLiner": "Boulevard is booking, payments and client management software for salons, spas and med spas.",
+ "overview": [
+  "Boulevard covers self-booking, Precision Scheduling, payments, client profiles, forms, memberships and packages, marketing and reporting in one subscription.",
+  "For med spas it lists HIPAA-enabled charting, digital intake and consents, photo capture and markup, AI Scribe, medical director sign-off and e-prescribing.",
+  "It also offers an AI receptionist named Beau that answers calls and captures leads."
+ ],
+ "pricing": {
+  "published": true,
+  "model": "per location",
+  "annualDiscount": "10% (per existing boulevard.json)",
+  "freeTrial": "Demo first",
+  "plans": [],
+  "source": "https://www.joinblvd.com/pricing",
+  "notes": "Pricing already done in /data/boulevard.json (Essentials $143, Premier $234, Prestige $328, Enterprise custom); not re-verified here."
+ },
+ "features": {
+  "Booking and scheduling": [
+   "Self-booking for website and social",
+   "Precision Scheduling algorithm",
+   "AI Receptionist (Beau)",
+   "Buy now pay later",
+   "Payments (native payfac)"
+  ],
+  "Clinical (med spa)": [
+   "Customizable charts and clinical notes",
+   "AI Scribe",
+   "Digital intake and consent forms",
+   "Photo capture and markup",
+   "Medical director sign-off",
+   "e-prescribing (controlled and noncontrolled, refills)",
+   "Patient timeline",
+   "Secure messaging"
+  ],
+  "Retention and management": [
+   "Client profiles",
+   "Memberships and packages",
+   "Loyalty and offers",
+   "Marketing (email and text campaigns, referrals)",
+   "Reporting dashboards",
+   "Multi-location",
+   "API and integrations"
+  ]
+ },
+ "medspaFit": {
+  "memberships": "yes",
+  "packages": "yes",
+  "deposits": "yes - one checkout for deposits, memberships and payments",
+  "charting": "yes",
+  "ePrescribe": "yes",
+  "injectionMapping": "photo markup of treatment areas",
+  "beforeAfterPhotos": "yes",
+  "multiLocation": "yes",
+  "hipaa": "Says it offers HIPAA-enabled functionality with additional safeguards for PHI"
+ },
+ "facts": {
+  "founded": "2016",
+  "hq": "Originally founded in LA; now fully remote",
+  "locations or customers claimed": null,
+  "integrations": "See joinblvd.com/integrations"
+ },
+ "faqFacts": [
+  "Boulevard says it launched in 2016 and is now fully remote.",
+  "Med spa page claims 30% more revenue, 175% more membership sales, 28% more online booking after 12 months (vendor figures).",
+  "Offers HIPAA-enabled functionality and secure messaging for PHI.",
+  "Payments run through Boulevard's native payfac."
+ ],
+ "screenshots": [
+  {
+   "file": "calendar.png",
+   "sourceUrl": "https://assets.joinblvd.com/content-assets/3krav2aZDIaZVX943V1cNa/",
+   "pageUrl": "https://www.joinblvd.com/features/scheduling",
+   "shows": "Day calendar with colour-coded appointments on desktop"
+  },
+  {
+   "file": "checkin-board.png",
+   "sourceUrl": "",
+   "pageUrl": "https://www.joinblvd.com/features/scheduling",
+   "shows": "Check-in board: unconfirmed, confirmed, arrived, completed"
+  },
+  {
+   "file": "client-profile.png",
+   "sourceUrl": "",
+   "pageUrl": "https://www.joinblvd.com/features/client-management",
+   "shows": "Client profile overview"
+  },
+  {
+   "file": "intake-form-phone.png",
+   "sourceUrl": "",
+   "pageUrl": "https://www.joinblvd.com/features/forms",
+   "shows": "Medical history intake form on phone"
+  },
+  {
+   "file": "new-client-intake-desktop.png",
+   "sourceUrl": "",
+   "pageUrl": "https://www.joinblvd.com/features/forms",
+   "shows": "New client intake form on desktop"
+  },
+  {
+   "file": "prescriptions-desktop.png",
+   "sourceUrl": "",
+   "pageUrl": "https://www.joinblvd.com/features/prescriptions",
+   "shows": "Prescriptions panel in client profile"
+  },
+  {
+   "file": "prescriptions-phone.png",
+   "sourceUrl": "",
+   "pageUrl": "https://www.joinblvd.com/features/prescriptions",
+   "shows": "Phone prescriptions with represcribe"
+  },
+  {
+   "file": "online-booking-phone.png",
+   "sourceUrl": "",
+   "pageUrl": "https://www.joinblvd.com/features/self-booking",
+   "shows": "Self-booking payment step on phone"
+  }
+ ],
+ "screenshotsNote": "Source CDN: assets.joinblvd.com/content-assets; files are the 'Stacking card' graphics from each features page."
+}

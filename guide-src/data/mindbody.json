@@ -1,0 +1,264 @@
+{
+ "name": "Mindbody",
+ "url": "https://www.mindbodyonline.com/business",
+ "by": "Booking, payments and marketing software for wellness businesses by",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our Mindbody review for med spa owners: pricing, booking and marketplace, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "Booking software",
+  "Marketplace",
+  "Quote only"
+ ],
+ "score": 3.9,
+ "take": "A big, well-known platform with a client marketplace, but pricing is quote only.",
+ "takeRest": "Mindbody offers booking, payments, memberships and marketing for wellness businesses, with only light med spa charting.",
+ "facts": [
+  [
+   "Starting price",
+   "From $79/mo per location"
+  ],
+  [
+   "Pricing",
+   "Quote only"
+  ],
+  [
+   "Contract",
+   "Varies by plan"
+  ],
+  [
+   "Free trial",
+   "Not listed"
+  ],
+  [
+   "Users",
+   "Unlimited per location"
+  ],
+  [
+   "Best for",
+   "Multi-service wellness spas"
+  ],
+  [
+   "HIPAA",
+   "Claims yes, ask for a BAA"
+  ]
+ ],
+ "factsNote": "Mindbody lists a starting price of $79 a month per location but does not publish plan prices, checked December 2026.",
+ "overview": [
+  "Mindbody is software for fitness, wellness and beauty businesses that combines booking, payments, memberships, marketing and reporting.",
+  "Its med spa page lists intake forms, SOAP notes in client profiles and membership tools, and says the platform is HIPAA compliant.",
+  "Mindbody also owns Booker, a separate booking platform for spas and salons, and both sit under its parent company Playlist."
+ ],
+ "shots": [
+  {
+   "src": "img/mindbody/shot-1.webp",
+   "cap": "Staff schedule on iPad"
+  },
+  {
+   "src": "img/mindbody/shot-2.webp",
+   "cap": "Client check-in"
+  },
+  {
+   "src": "img/mindbody/shot-3.webp",
+   "cap": "Checkout and payment"
+  },
+  {
+   "src": "img/mindbody/shot-4.webp",
+   "cap": "Multi-location accounts"
+  }
+ ],
+ "shotCredit": "Mindbody",
+ "whoFor": [
+  "Mindbody fits med spas that also run a day spa, massage or wellness menu and want a client marketplace to find new clients.",
+  "It suits groups that want one system for booking, memberships, marketing and reporting across locations.",
+  "Injection-focused practices that need injection mapping or photo charting should look at Mangomint, Aesthetic Record or Boulevard."
+ ],
+ "verdict": "Mindbody makes sense for a broader wellness spa that wants its marketplace and marketing tools. Get the full price in writing, including text and marketing fees, before you sign.",
+ "rank": "",
+ "ratings": {
+  "Client booking": 4.3,
+  "Charting": 3.2,
+  "Ease of use": 3.7,
+  "Customer support": 3.6,
+  "Value for money": 3.5,
+  "Reporting": 4.3
+ },
+ "pros": [
+  "Consumer marketplace for finding new clients",
+  "Unlimited users per location",
+  "Memberships, packages and contracts in one point of sale",
+  "Strong reporting and multi-location tools",
+  "AI Concierge for missed calls and messages"
+ ],
+ "cons": [
+  "Plan prices are not published",
+  "Contract terms vary and may need advance notice to cancel",
+  "Charting is light and injection mapping is not listed",
+  "Data transfer and premium setup can cost extra"
+ ],
+ "pricing": {
+  "lead": "Mindbody lists a starting price but sells plans by quote.",
+  "nopub": "<b>Quote only.</b> Mindbody says plans start at $79 a month per location, but Starter, Accelerate and Ultimate prices are not published. Ask for the full monthly total, including text, marketing, and data transfer fees, in writing.",
+  "plans": [
+   {
+    "n": "Starter",
+    "d": "Core booking and payments",
+    "priceTxt": "Quote",
+    "unitTxt": "from $79/mo",
+    "inc": [
+     "Booking and branded widgets",
+     "Integrated payments",
+     "Business website and app listing",
+     "Essential reporting",
+     "Unlimited users"
+    ]
+   },
+   {
+    "n": "Accelerate",
+    "d": "Adds analytics and resources",
+    "priceTxt": "Quote",
+    "unitTxt": "ask Mindbody",
+    "inc": [
+     "Everything in Starter",
+     "Advanced analytics",
+     "Room and resource management",
+     "Promo codes",
+     "Access to premium add-ons"
+    ]
+   },
+   {
+    "n": "Ultimate",
+    "d": "Adds marketing and AI",
+    "priceTxt": "Quote",
+    "unitTxt": "ask Mindbody",
+    "inc": [
+     "Everything in Accelerate",
+     "Email and text campaigns",
+     "AI Concierge included",
+     "Built-in lead pipeline",
+     "Monthly text bundle"
+    ]
+   }
+  ],
+  "src": "Source: Mindbody's pricing page (mindbodyonline.com/business/pricing), checked December 2026. Mindbody Payments has no monthly fee and a $0.10 to $0.30 fixed fee per transaction, and rates are not listed. Enterprise plans are custom. Confirm with Mindbody before you buy."
+ },
+ "features": {
+  "Booking and payments": [
+   "Booking through app, web tools and branded app",
+   "Mindbody Payments powered by Stripe",
+   "Memberships and contracts",
+   "Point of sale",
+   "Autopay tracking"
+  ],
+  "Clients and forms": [
+   "SOAP notes in client profiles",
+   "Intake forms",
+   "Assessment templates",
+   "Mindbody marketplace app",
+   "Lead tracking"
+  ],
+  "Marketing": [
+   "Email and text campaigns",
+   "Sales pipeline",
+   "Google Ads and Meta Ads integrations",
+   "AI Concierge (add-on on Accelerate)"
+  ],
+  "Management": [
+   "Reporting dashboards",
+   "Multi-location tools",
+   "Staff scheduling and payroll integration",
+   "Mindbody Business app for staff"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "ask",
+   "Ask Mindbody"
+  ],
+  [
+   "Charting and SOAP notes",
+   "yes",
+   "SOAP notes in client profiles"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "Not listed"
+  ],
+  [
+   "Before and after photos",
+   "ask",
+   "Not listed"
+  ],
+  [
+   "ePrescribe",
+   "ask",
+   "Not listed"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ],
+  [
+   "HIPAA",
+   "yes",
+   "Claims yes, ask for a BAA"
+  ]
+ ],
+ "alts": [
+  [
+   "mangomint",
+   4.6,
+   "$120/mo",
+   "Simpler, with injection markup and no marketplace."
+  ],
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "More polish for med spas and growing groups."
+  ],
+  [
+   "zenoti",
+   4.3,
+   "Quote",
+   "Built for 3 or more locations."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Marketplace and marketing for far less."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Mindbody cost?",
+   "Mindbody lists a starting price of $79 a month per location but does not publish plan prices. Plans are by quote, so ask for the full monthly total."
+  ],
+  [
+   "Does Mindbody have a contract?",
+   "Contract terms depend on your plan, billing terms and promotions, and canceling may need advance notice. Get the terms in writing."
+  ],
+  [
+   "Is Mindbody HIPAA compliant?",
+   "Mindbody's med spa page says the platform is HIPAA compliant. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "What is Booker?",
+   "Booker is a booking platform for salons and spas that Mindbody bought in 2018, and it now sits with Mindbody under Playlist."
+  ],
+  [
+   "Mindbody or Mangomint?",
+   "Mindbody has a marketplace and broader marketing tools but quote-only pricing. Mangomint is simpler, lists its price and adds injection markup for med spas."
+  ]
+ ]
+}

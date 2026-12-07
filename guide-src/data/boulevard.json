@@ -1,0 +1,285 @@
+{
+ "name": "Boulevard",
+ "url": "https://www.joinblvd.com/",
+ "by": "Booking, payments and client software by",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our Boulevard review for med spa owners: pricing, features, pros and cons, and the best alternatives.",
+ "badge": "Best overall",
+ "tags": [
+  "Booking software",
+  "Memberships",
+  "Med spa ready"
+ ],
+ "score": 4.7,
+ "take": "Our top pick for growing med spas.",
+ "takeRest": "The best client booking experience and memberships we reviewed, at a higher price than simple apps.",
+ "facts": [
+  [
+   "Starting price",
+   "$143/mo"
+  ],
+  [
+   "Pricing",
+   "Per location"
+  ],
+  [
+   "Annual billing",
+   "Save 10%"
+  ],
+  [
+   "Free trial",
+   "Demo first"
+  ],
+  [
+   "Best for",
+   "Spas with 5+ providers"
+  ],
+  [
+   "HIPAA",
+   "Yes, per Boulevard"
+  ],
+  [
+   "Locations",
+   "1 to many"
+  ]
+ ],
+ "factsNote": "Prices from Boulevard's pricing page, checked December 2026.",
+ "overview": [
+  "Boulevard is booking and business software for appointment-based beauty and wellness businesses, including med spas.",
+  "It handles online booking, scheduling, payments, client profiles, memberships, marketing and reports in one place, and Boulevard says its med spa platform is HIPAA compliant.",
+  "Newer tools include an AI receptionist that answers calls and books clients, and a buy now, pay later option at checkout."
+ ],
+ "shots": [
+  {
+   "src": "img/boulevard/shot-1.webp",
+   "cap": "Calendar"
+  },
+  {
+   "src": "img/boulevard/shot-2.webp",
+   "cap": "Client profile"
+  },
+  {
+   "src": "img/boulevard/shot-3.webp",
+   "cap": "Prescriptions on the phone"
+  },
+  {
+   "src": "img/boulevard/shot-4.webp",
+   "cap": "Medical history intake form"
+  },
+  {
+   "src": "img/boulevard/shot-5.webp",
+   "cap": "Client booking checkout"
+  },
+  {
+   "src": "img/boulevard/shot-6.webp",
+   "cap": "Check-in board"
+  }
+ ],
+ "whoFor": [
+  "Boulevard fits med spas with several providers that sell memberships and packages and care about a polished booking experience.",
+  "Solo injectors and brand new spas can usually get by with something simpler and cheaper."
+ ],
+ "verdict": "If your spa is growing and memberships matter to you, Boulevard is the one to beat. If you are a team of one or two, start with Mangomint or GlossGenius instead.",
+ "rank": "Ranked #1 of 6",
+ "ratings": {
+  "Client booking": 4.8,
+  "Memberships": 4.8,
+  "Ease of use": 4.5,
+  "Customer support": 4.4,
+  "Value for money": 4.2,
+  "Reporting": 4.6
+ },
+ "pros": [
+  "A beautiful, fast booking flow for clients",
+  "Strong memberships, packages and credits",
+  "Payments, forms and marketing in one place",
+  "Grows from one location to many"
+ ],
+ "cons": [
+  "Costs more than simple booking apps",
+  "Text and email limits on lower plans",
+  "Demo first, so you can't just sign up and try it",
+  "Charting is lighter than a dedicated EMR"
+ ],
+ "pricing": {
+  "lead": "Four plans, priced per location. Prices below are what Boulevard lists for new customers.",
+  "annual": 0.9,
+  "annualLabel": "Annually (save 10%)",
+  "plans": [
+   {
+    "n": "Essentials",
+    "d": "Small teams with one location",
+    "m": 143,
+    "unit": "for 1 location",
+    "inc": [
+     "Up to 5 providers",
+     "250 free texts",
+     "1,000 free email blasts",
+     "50 GB storage"
+    ]
+   },
+   {
+    "n": "Premier",
+    "d": "Growing spas with 1 or more locations",
+    "m": 234,
+    "was": 293,
+    "unit": "per location",
+    "inc": [
+     "Everything in Essentials",
+     "Unlimited providers",
+     "250 free texts",
+     "1,000 free email blasts"
+    ]
+   },
+   {
+    "n": "Prestige",
+    "d": "Busy spas that want more bundled in",
+    "m": 328,
+    "was": 410,
+    "unit": "per location",
+    "pop": 1,
+    "inc": [
+     "Everything in Premier",
+     "Forms add-on included",
+     "2,500 free texts",
+     "10,000 free email blasts",
+     "100 GB storage"
+    ]
+   },
+   {
+    "n": "Enterprise",
+    "d": "Large groups and franchises",
+    "m": null,
+    "inc": [
+     "Custom plan",
+     "Built for complex operations",
+     "Talk to Boulevard"
+    ],
+    "cta": "Contact Boulevard"
+   }
+  ],
+  "src": "Source: Boulevard's pricing page (joinblvd.com/pricing), checked December 2026. Premier and Prestige show limited-time prices for new customers. Annual prices are estimated at 10% off. Confirm with Boulevard before you buy."
+ },
+ "featuresLead": "Every feature Boulevard lists on its website, grouped by what it helps you do.",
+ "features": {
+  "Client experience": [
+   "Online self-booking",
+   "Client profiles",
+   "Loyalty program",
+   "Memberships",
+   "Payments and card terminal",
+   "Buy now, pay later"
+  ],
+  "Front desk": [
+   "Scheduling",
+   "AI receptionist that answers calls",
+   "Two-way messages",
+   "Forms and charts",
+   "ePrescribe"
+  ],
+  "Growth": [
+   "Email and text marketing",
+   "Reports",
+   "Boulevard AI",
+   "Business funding (Capital)"
+  ],
+  "Tech and security": [
+   "Open APIs",
+   "Integrations",
+   "Data security",
+   "HIPAA-compliant med spa platform"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and auto-billing",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Packages and banked credits",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Intake forms and charting",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "Before and after photos",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ]
+ ],
+ "alts": [
+  [
+   "mangomint",
+   4.6,
+   "$120/mo",
+   "Easier for small teams and a little cheaper."
+  ],
+  [
+   "zenoti",
+   4.3,
+   "Quote",
+   "Deeper tools for 3 or more locations."
+  ],
+  [
+   "glossgenius",
+   4.4,
+   "$24/mo",
+   "The budget pick for solo injectors."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Lots of features for a low price, plus retail."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Boulevard cost?",
+   "Boulevard lists four plans: Essentials from $143 a month for one location, Premier and Prestige priced per location, and a custom Enterprise plan. Paying annually saves about 10%."
+  ],
+  [
+   "Is Boulevard HIPAA compliant?",
+   "Boulevard describes its med spa platform as HIPAA compliant. Ask for a signed business associate agreement before you store client health information."
+  ],
+  [
+   "Does Boulevard have charting?",
+   "Yes. Boulevard includes forms and charts, and lists ePrescribe as a feature. Injector-heavy spas should check injection mapping and photo tools in a demo."
+  ],
+  [
+   "Does Boulevard offer a free trial?",
+   "Boulevard's website leads with a demo rather than a free trial. Ask the sales team whether a trial is available for your spa."
+  ],
+  [
+   "Boulevard or Mangomint?",
+   "Mangomint is easier for small teams and costs a bit less. Boulevard pulls ahead on memberships, polish and growing past one location."
+  ]
+ ],
+ "shotCredit": "Boulevard"
+}

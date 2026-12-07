@@ -1,0 +1,273 @@
+{
+ "etna-interactive": {
+  "seoPage": "https://www.etnainteractive.com/services/search-engine-optimization/",
+  "seoOnly": true,
+  "price": null,
+  "priceNum": null,
+  "minTerm": null,
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": null,
+   "treatmentPages": null,
+   "blogContent": true,
+   "linkBuilding": true,
+   "technicalSeo": true,
+   "aiSearch": true,
+   "citations": true,
+   "reviewsForSeo": true
+  },
+  "reporting": "Metrics shared monthly by a dedicated account executive, with the plan adjusted on results, per Etna. Its AEO service also tracks AI citations by procedure, market and competitor, and ties them to patient inquiries.",
+  "approach": "Per Etna, each plan mixes content refreshes, blog posts, link building from high-value sites and keyword research on local demand, rather than a fixed checklist. Local search and AI search (AEO) are sold as separate services, and group practices can use its SILO for WordPress site structure.",
+  "result": {
+   "claim": "Dr. Mark Jewell: triple the website traffic and monthly consult requests after an SEO overhaul, per Etna.",
+   "source": "https://www.etnainteractive.com/spotlights/"
+  },
+  "watchOut": "Ask which SEO pieces (local, AEO, content, links) are in your quote and which are separate add-ons, since no price or term is published.",
+  "sources": [
+   "https://www.etnainteractive.com/services/search-engine-optimization/",
+   "https://www.etnainteractive.com/services/local-mobile-optimization/",
+   "https://www.etnainteractive.com/services/answer-engine-optimization-aeo-for-medical-aesthetic-practices/",
+   "https://www.etnainteractive.com/spotlights/"
+  ]
+ },
+ "aesthera": {
+  "seoPage": "https://aestheramarketing.com/services/seo",
+  "seoOnly": true,
+  "price": "$2,000/mo for SEO alone; also included in Complete (from $3,000/mo) and Growth (from $5,000/mo)",
+  "priceNum": 2000,
+  "minTerm": null,
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": true,
+   "treatmentPages": true,
+   "blogContent": true,
+   "linkBuilding": null,
+   "technicalSeo": null,
+   "aiSearch": true,
+   "citations": null,
+   "reviewsForSeo": true
+  },
+  "reporting": "The SEO page does not describe SEO reporting. Its plans list a monthly report and monthly strategy call, per Aesthera.",
+  "approach": "Med spa only, built in four layers: Google Business Profile with a review system, one page per treatment with schema, local educational content, and AI search visibility, per Aesthera. It argues a single 'Treatments' page will not rank.",
+  "result": {
+   "claim": "Unnamed NYC med spa: website traffic up 229%, search impressions up 356% and organic traffic value up 331% in year one, per Aesthera.",
+   "source": "https://aestheramarketing.com/work/medspa-nyc"
+  },
+  "watchOut": "Ask whether link building and technical SEO are included, since the SEO page does not list them, and confirm the month-to-month terms (stated on its ads page) also apply to SEO.",
+  "sources": [
+   "https://aestheramarketing.com/services/seo",
+   "https://aestheramarketing.com/services",
+   "https://aestheramarketing.com/work/medspa-nyc",
+   "https://aestheramarketing.com/services/paid-ads"
+  ]
+ },
+ "studio-3-marketing": {
+  "seoPage": "https://www.studio3marketing.com/med-spa/services/seo/",
+  "seoOnly": null,
+  "price": null,
+  "priceNum": null,
+  "minTerm": null,
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": true,
+   "treatmentPages": null,
+   "blogContent": null,
+   "linkBuilding": null,
+   "technicalSeo": true,
+   "aiSearch": true,
+   "citations": null,
+   "reviewsForSeo": null
+  },
+  "reporting": "No SEO report cadence is stated. Its AI search service reports AI citations, share of voice against competitors and sentiment, per Studio 3.",
+  "approach": "'People-first' SEO that starts with brand clarity, run by 'over a dozen SEO technicians' trained in-house, per Studio 3. Its own multi-location technology gives each location its own homepage and navigation.",
+  "result": {
+   "claim": "Genesis Lifestyle Medicine (42 locations): 63k monthly organic visits, 226% yearly web traffic growth and 42 location homepages, per Studio 3.",
+   "source": "https://www.studio3marketing.com/our-work/genesis-lifestyle-medicine/"
+  },
+  "watchOut": "Ask for SEO results from a single-location med spa, since its showcased SEO wins are multi-location brands and plastic surgeons, and ask what the monthly SEO deliverables are.",
+  "sources": [
+   "https://www.studio3marketing.com/med-spa/services/seo/",
+   "https://www.studio3marketing.com/med-spa/services/ai-search-optimization/",
+   "https://www.studio3marketing.com/our-work/genesis-lifestyle-medicine/"
+  ]
+ },
+ "influx-marketing": {
+  "seoPage": "https://www.influxmarketing.com/medspa-marketing/seo/",
+  "seoOnly": true,
+  "price": null,
+  "priceNum": null,
+  "minTerm": null,
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": true,
+   "treatmentPages": true,
+   "blogContent": null,
+   "linkBuilding": true,
+   "technicalSeo": true,
+   "aiSearch": true,
+   "citations": true,
+   "reviewsForSeo": true
+  },
+  "reporting": "Uses Google Analytics, Search Console, call tracking and booking data to tie rankings to calls, bookings and first appointments, with reviews covering gains, setbacks and data gaps, per Influx. Cadence is set in each proposal; multi-location clients get reports by location.",
+  "approach": "In-house SEO, content and developers fix technical issues, write treatment content with injector input and protect rankings during redesigns, per Influx. It says no agency can guarantee rankings or AI citations.",
+  "result": null,
+  "watchOut": "Ask for a named client's SEO numbers, since the site only shows unnamed averages (200% more organic traffic, 250% more leads) and testimonials.",
+  "sources": [
+   "https://www.influxmarketing.com/medspa-marketing/seo/",
+   "https://www.influxmarketing.com/services/seo-search-engine-optimization/",
+   "https://www.influxmarketing.com/services/local-seo-agency/",
+   "https://www.influxmarketing.com/medspa-marketing/"
+  ]
+ },
+ "incredible-marketing": {
+  "seoPage": "https://www.incrediblemarketing.com/services/seo/",
+  "seoOnly": true,
+  "price": "$1,500 to $3,500/mo, depending on location and growth goals, per Incredible Marketing",
+  "priceNum": 1500,
+  "minTerm": "No fixed term; cancel with 60 days' notice",
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": true,
+   "treatmentPages": null,
+   "blogContent": null,
+   "linkBuilding": null,
+   "technicalSeo": true,
+   "aiSearch": null,
+   "citations": true,
+   "reviewsForSeo": true
+  },
+  "reporting": "Monthly analytics, judged on leads, consultations and revenue rather than rankings alone, per Incredible Marketing. The first three months come with a week-by-week plan.",
+  "approach": "A 'patients first, then Google' approach: discovery and audit, a plan with quarterly priorities, then technical, local and listings work plus reputation management, per Incredible Marketing. It says SEO can take 6 to 12 months to affect revenue.",
+  "result": {
+   "claim": "New York Group for Plastic Surgery: organic traffic up 417% from 2014 to 2016, monthly form submissions from 12.5 to 72, and #1 for 'liposuction new york' (from #23), per Incredible Marketing.",
+   "source": "https://www.incrediblemarketing.com/case-studies/seo-case-study/"
+  },
+  "watchOut": "Ask for recent med spa SEO results, since its published SEO case study is a plastic surgery practice from 2014 to 2016.",
+  "sources": [
+   "https://www.incrediblemarketing.com/services/seo/",
+   "https://www.incrediblemarketing.com/case-studies/seo-case-study/",
+   "https://www.incrediblemarketing.com/"
+  ]
+ },
+ "pronk": {
+  "seoPage": "https://pronkmedspamarketing.com/med-spa-seo/",
+  "seoOnly": false,
+  "price": "Included in programs from $2,000/mo (Accelerate); no separate SEO retainer",
+  "priceNum": 2000,
+  "minTerm": "6-month initial commitment on Accelerate and up, then month to month",
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": true,
+   "treatmentPages": true,
+   "blogContent": true,
+   "linkBuilding": true,
+   "technicalSeo": true,
+   "aiSearch": true,
+   "citations": true,
+   "reviewsForSeo": true
+  },
+  "reporting": "Monthly ranking reports, organic traffic and Search Console data, call and form tracking, Google Business Profile insights and AI search citation tracking, per Pronk.",
+  "approach": "Treatment-by-city landing pages, weekly Google Business Profile work, citations on 50+ directories and a 12-month phased roadmap, per Pronk. It takes only one med spa per city.",
+  "result": {
+   "claim": "Unnamed multi-location med spa in Daytona Beach, FL: 202% organic traffic increase and #1 local rankings for 12 keywords, per Pronk.",
+   "source": "https://pronkmedspamarketing.com/results/"
+  },
+  "watchOut": "AI search is an extra cost on Accelerate (included from Dominate at $3,500/mo), and its pages disagree on whether Mira (Google Business Profile) is included or +$499/mo on Accelerate, so get both in writing.",
+  "sources": [
+   "https://pronkmedspamarketing.com/med-spa-seo/",
+   "https://pronkmedspamarketing.com/programs/",
+   "https://pronkmedspamarketing.com/results/",
+   "https://pronkmedspamarketing.com/"
+  ]
+ },
+ "medstar-media": {
+  "seoPage": "https://medstarmedia.com/seo/",
+  "seoOnly": true,
+  "price": null,
+  "priceNum": null,
+  "minTerm": "6 months for SEO, then 30 days' written notice; leaving early makes the rest of the 6 months due at once",
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": true,
+   "treatmentPages": null,
+   "blogContent": "2 treatment articles in its monthly SEO and content package",
+   "linkBuilding": null,
+   "technicalSeo": true,
+   "aiSearch": true,
+   "citations": true,
+   "reviewsForSeo": null
+  },
+  "reporting": "Not stated for SEO.",
+  "approach": "A 'Monthly SEO and Content Generation' package: keyword research, two treatment-related articles, website and landing page updates, Search Console management and up to 2 hours of on-site SEO, per MedStar. Its terms describe SEO as technical, on-page, content, citation, link and Google Business Profile work, and GEO (AI search) has its own page.",
+  "result": {
+   "claim": "Laser Doc MD 'ranks higher than his competitors both in organic listings and maps', per MedStar. No numbers given.",
+   "source": "https://medstarmedia.com/seo/"
+  },
+  "watchOut": "The homepage says 'Month-to-Month Agreements' but its terms set a 6-month SEO minimum, and the package lists only 2 articles and up to 2 hours of on-site work a month, so ask what else you get for the fee.",
+  "sources": [
+   "https://medstarmedia.com/seo/",
+   "https://medstarmedia.com/medspa-marketing/seo/",
+   "https://medstarmedia.com/terms/",
+   "https://medstarmedia.com/"
+  ]
+ },
+ "plastix-marketing": {
+  "seoPage": "https://plastixmarketing.com/seo/",
+  "seoOnly": null,
+  "price": null,
+  "priceNum": null,
+  "minTerm": null,
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": null,
+   "treatmentPages": true,
+   "blogContent": true,
+   "linkBuilding": null,
+   "technicalSeo": true,
+   "aiSearch": true,
+   "citations": null,
+   "reviewsForSeo": null
+  },
+  "reporting": "Monthly SEO ranking report tracking up to 500+ keywords, plus quarterly strategy planning and a client portal, per Plastix. It says each procedure page and blog post is tracked 'from publish to consultation'.",
+  "approach": "Aesthetics only, with keyword clusters built around how patients research each procedure, plus schema aimed at FAQs, featured snippets, review stars and the map pack, per Plastix. AI search (AEO and GEO) is a separate service.",
+  "result": {
+   "claim": "Buckhead Plastic Surgery (Dr. Alan Larsen): monthly visits grew from about 4,000 to over 30,000 in 24 months, per Plastix.",
+   "source": "https://plastixmarketing.com/seo/"
+  },
+  "watchOut": "Ask whether Google Business Profile, citations and link building are included, since the SEO page does not list them, and note its budget form starts at 'under $5,000' a month.",
+  "sources": [
+   "https://plastixmarketing.com/seo/",
+   "https://plastixmarketing.com/",
+   "https://plastixmarketing.com/portfolio/buckhead-plastic-surgery-case-study/"
+  ]
+ },
+ "aesthetix-media": {
+  "seoPage": "https://aesthetixmedia.com/solutions/med-spa-seo",
+  "seoOnly": true,
+  "price": "$1,500/mo (Essentials), $3,500/mo (Growth), $5,500/mo (Pro)",
+  "priceNum": 1500,
+  "minTerm": "Month to month with 30 days' notice (company-wide terms; no SEO-specific term stated)",
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": true,
+   "treatmentPages": true,
+   "blogContent": "4 to 8 content pieces a month (Growth plan and up)",
+   "linkBuilding": true,
+   "technicalSeo": true,
+   "aiSearch": null,
+   "citations": true,
+   "reviewsForSeo": true
+  },
+  "reporting": "Monthly reports on Essentials, bi-weekly on Growth and weekly on Pro, plus a real-time dashboard and monthly strategy calls, per Aesthetix Media.",
+  "approach": "Tiered SEO plans: the $1,500 tier covers local and on-page SEO and Google Business Profile, while blog content, technical SEO and link building start at the $3,500 tier, per Aesthetix Media. It says it does treatment-plus-city pillar pages, 80+ directory citations and no spam links or PBNs.",
+  "result": {
+   "claim": "Velvet Glow Medspa (Seattle, WA): #1 for 'medspa Seattle' in 4 months, per Aesthetix Media. We could not find a Seattle med spa by this name online, and other figures on the page are labeled projections.",
+   "source": "https://aesthetixmedia.com/solutions/med-spa-seo"
+  },
+  "watchOut": "Check which tier you are quoted, since content, technical SEO and link building are not in the $1,500 plan, and its FAQ gives a different $2,000 to $8,000/mo range.",
+  "sources": [
+   "https://aesthetixmedia.com/solutions/med-spa-seo",
+   "https://aesthetixmedia.com/pricing"
+  ]
+ }
+}

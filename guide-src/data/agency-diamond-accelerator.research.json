@@ -1,0 +1,121 @@
+{
+  "slug": "diamond-accelerator",
+  "name": "Diamond Accelerator",
+  "url": "https://diamondaccelerator.com/",
+  "checked": "December 2026",
+  "fit": "add",
+  "founded": "Its site says it has worked with med spas \"Since 2012\". No formal founding year is given.",
+  "hq": null,
+  "teamSize": null,
+  "focus": "\"Built exclusively for the medical aesthetic and wellness industry\": med spa and aesthetic practice owners, from startups to seven-figure practices.",
+  "overview": [
+    "Diamond Accelerator is a med spa consulting and marketing firm led by founder and CEO Katlin Cauffman.",
+    "It sells business coaching (systems, sales training, KPIs, memberships, events) alongside marketing: Google and Facebook ads, SEO, websites, branding, social media and lead follow-up with scheduling.",
+    "It also runs a med spa job board and recruiting service, so it reads more like a growth consultant that also runs ads than a pure ad agency."
+  ],
+  "services": [
+    {"name": "Google Ads", "detail": "Google Ads campaigns for med spa treatments, with daily monitoring per Diamond Accelerator."},
+    {"name": "Meta ads", "detail": "Facebook and Instagram ads and retargeting, with offer and funnel building."},
+    {"name": "Lead follow-up", "detail": "Lead generation with virtual scheduling support that follows up on every lead, per Diamond Accelerator."},
+    {"name": "SEO", "detail": "Med spa SEO, Google Business Profile optimization and a free video SEO website audit."},
+    {"name": "Websites", "detail": "Custom med spa websites with hosting, backups and basic SEO, launched in about 6 to 8 weeks."},
+    {"name": "Branding", "detail": "Logo design and branding for med spas."},
+    {"name": "Social media", "detail": "Organic social media content, listed as its own service."},
+    {"name": "Consulting", "detail": "Its \"Systems to Scale\" coaching on operations, sales training, KPIs, finances, memberships and events, with group coaching and on-site consulting."},
+    {"name": "Recruiting", "detail": "A med spa job board and help hiring staff and medical directors."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices on the site. Its FAQ says cost depends on the services chosen and is set to fit your goals, timeline and budget. Pricing is discussed on a free strategy session. Its web design page mentions financing options.",
+    "source": "https://diamondaccelerator.com/faqs/"
+  },
+  "contract": "\"We don't hand-cuff clients to long term contracts\", per Diamond Accelerator. Exact term and notice period are not stated.",
+  "ownership": null,
+  "reporting": "Reports on leads, booked appointments and revenue, per its marketing page. Clients get a Client Portal login. Tools and frequency are not named.",
+  "tools": "Client Portal (app.diamondaccelerator.com). Shows logos of device and product brands such as Allergan, Candela, Cynosure, InMode and Cherry, without saying what the tie is.",
+  "clientsClaimed": "\"Hundreds of med spas and aesthetic practices\", per Diamond Accelerator.",
+  "resultsClaims": [
+    {"claim": "More than $5 million in ad spend managed and more than $15 million in booked treatments generated, per Diamond Accelerator.", "source": "https://diamondaccelerator.com/marketing/"},
+    {"claim": "Multiple clients saw 3x to 5x returns on ad spend within 90 days, per Diamond Accelerator.", "source": "https://diamondaccelerator.com/marketing/"},
+    {"claim": "A Texas med spa generated over $250,000 in six months, and a Florida practice cut lead costs in half and doubled new patient bookings, per Diamond Accelerator.", "source": "https://diamondaccelerator.com/marketing/"},
+    {"claim": "Calls itself the \"#1 Med Spa Digital Marketing Agency\" with no data behind it.", "source": "https://diamondaccelerator.com/"}
+  ],
+  "caseStudies": [
+    {"client": "RevIVe Med Spa", "result": "Monthly revenue from $35K to $110K in under 90 days after a two-year plateau, through pay and consult changes, per Diamond Accelerator.", "source": "https://diamondaccelerator.com/case-study/"},
+    {"client": "Vermont med spa (unnamed)", "result": "Net profit from $2.64M to $4.4M, up 66.7% year over year, through KPI tracking, inventory control and sales processes, per Diamond Accelerator.", "source": "https://diamondaccelerator.com/case-study/"},
+    {"client": "Jewell Med Spa", "result": "Monthly revenue from $90K to $120K+ in 90 days, with $75K from its first event and 200 members in 30 days, per Diamond Accelerator.", "source": "https://diamondaccelerator.com/case-study/"},
+    {"client": "Luxe Medspa (Huron, SD)", "result": "Revenue up 70% and new patient flow nearly quadrupled in 90 days, per Diamond Accelerator.", "source": "https://diamondaccelerator.com/case-study/"},
+    {"client": "LXRY Aesthetics", "result": "Monthly revenue from $30K to $103K+, per Diamond Accelerator.", "source": "https://diamondaccelerator.com/case-study/"}
+  ],
+  "process": [
+    "Free strategy session to find gaps and missing systems and lay out a growth path.",
+    "Discovery: review your services, market and competition, then build a custom plan.",
+    "Build ad funnels, targeting and creative, then launch and optimize.",
+    "Scheduling support follows up on every lead.",
+    "Onboarding instructions and a Client Portal login, then reporting on leads, bookings and revenue."
+  ],
+  "guarantees": null,
+  "notable": [
+    "One of the few firms here that pairs ads with business coaching, staff hiring and a med spa job board.",
+    "Posts more than 20 case studies, though most are coaching wins (revenue, memberships, events) rather than ad results.",
+    "Free resources include a \"99 Revenue-Generating Activities for Med Spas\" guide and a free video SEO audit.",
+    "Shows a Fox News \"As Seen On\" logo."
+  ],
+  "caveats": [
+    "No address or city on its site; only a phone number and email.",
+    "No prices, and contract length and notice period are not spelled out beyond \"no long-term contracts\".",
+    "Ownership of ad accounts, website and content is not stated.",
+    "Most case studies credit consulting work (pay plans, events, memberships), not marketing alone.",
+    "Brand logos (Allergan, Candela, Cynosure and others) appear with no explanation of the relationship.",
+    "Team size and staff names other than the founder are not listed."
+  ],
+  "faq": [
+    ["How much does Diamond Accelerator cost?", "It does not publish prices. Cost depends on the services you pick and is quoted after a free strategy session."],
+    ["Does Diamond Accelerator have long contracts?", "Per its FAQ, it does not use long-term contracts. Ask for the exact notice period."],
+    ["Is Diamond Accelerator an agency or a consultant?", "Both. It runs ads, SEO and websites, and also coaches owners on systems, sales and hiring."],
+    ["Who follows up on my leads?", "Its scheduling support follows up on leads, per Diamond Accelerator. Hours and speed are not stated."],
+    ["How long does a website take?", "About 6 to 8 weeks, per its web design FAQ."]
+  ],
+  "sources": [
+    "https://diamondaccelerator.com/",
+    "https://diamondaccelerator.com/faqs/",
+    "https://diamondaccelerator.com/about-us/",
+    "https://diamondaccelerator.com/case-study/",
+    "https://diamondaccelerator.com/marketing/",
+    "https://diamondaccelerator.com/consulting/",
+    "https://diamondaccelerator.com/med-spa-lead-generation-and-scheduling/",
+    "https://diamondaccelerator.com/med-spa-website-design/",
+    "https://diamondaccelerator.com/reviews/",
+    "https://diamondaccelerator.com/contact-us/"
+  ],
+  "listEntry": {
+    "slug": "diamond-accelerator",
+    "name": "Diamond Accelerator",
+    "url": "https://diamondaccelerator.com/",
+    "logo": "diamond-accelerator.png",
+    "score": null,
+    "price": "Quote",
+    "priceNum": null,
+    "contract": "No long-term contract",
+    "mtm": false,
+    "focus": "Med spas and aesthetic practices only",
+    "hq": "Not stated",
+    "services": ["Websites", "SEO", "Google Ads", "Meta ads", "Social media", "Lead follow-up", "Branding"],
+    "oneLiner": "A med spa-only consulting and marketing firm that pairs ads and lead follow-up with business coaching and hiring help.",
+    "bestFor": "Owners who want help fixing sales, staffing and systems along with their ads.",
+    "pros": [
+      "Works only with aesthetic practices",
+      "Coaching, hiring and marketing in one place",
+      "No long-term contracts, per its FAQ"
+    ],
+    "cons": [
+      "No pricing or ownership terms",
+      "Most case studies are coaching wins, not ads",
+      "Team size and HQ not stated"
+    ],
+    "claim": "More than $15 million in booked treatments from $5 million in ad spend.",
+    "priceNote": "",
+    "badge": ""
+  }
+}

@@ -1,0 +1,278 @@
+{
+ "name": "Acuity Scheduling",
+ "url": "https://acuityscheduling.com/",
+ "by": "Online appointment scheduling software from Squarespace, called",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our Acuity Scheduling review for med spa owners: real pricing, booking and forms, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "Booking software",
+  "Low cost",
+  "Scheduling only"
+ ],
+ "score": 3.8,
+ "take": "A cheap, tidy scheduler with a BAA on the top plan, but no charting.",
+ "takeRest": "Acuity does booking, forms, packages and payments well, and it leaves medical records to another tool.",
+ "facts": [
+  [
+   "Starting price",
+   "$16/mo billed annually"
+  ],
+  [
+   "Pricing",
+   "Per plan, by calendars"
+  ],
+  [
+   "Contract",
+   "None, cancel any time"
+  ],
+  [
+   "Free trial",
+   "7 days, no card"
+  ],
+  [
+   "Setup fees",
+   "None"
+  ],
+  [
+   "Best for",
+   "Solo providers"
+  ],
+  [
+   "HIPAA",
+   "Premium plan includes a BAA"
+  ]
+ ],
+ "factsNote": "Prices from Acuity's pricing page, checked December 2026. Annual billing saves 20%.",
+ "overview": [
+  "Acuity Scheduling is online scheduling software from Squarespace that lets clients book, reschedule and pay on their own.",
+  "Some med spas and wellness providers use it for booking, intake forms, packages and deposits.",
+  "Acuity is a scheduler and does not list charting, injection mapping or photo records."
+ ],
+ "shots": [
+  {
+   "src": "img/acuity/shot-1.webp",
+   "cap": "Booking calendar"
+  },
+  {
+   "src": "img/acuity/shot-2.webp",
+   "cap": "Appointment notifications"
+  },
+  {
+   "src": "img/acuity/shot-3.webp",
+   "cap": "Client profile"
+  },
+  {
+   "src": "img/acuity/shot-4.webp",
+   "cap": "Checkout"
+  },
+  {
+   "src": "img/acuity/shot-5.webp",
+   "cap": "Client scheduling page"
+  },
+  {
+   "src": "img/acuity/shot-6.webp",
+   "cap": "Packages page"
+  }
+ ],
+ "shotCredit": "Acuity Scheduling",
+ "whoFor": [
+  "Acuity fits solo injectors and estheticians who want clean online booking and forms for a low monthly price.",
+  "Its signed BAA on the Premium plan helps if your intake forms collect health details.",
+  "Med spas that need charts, injection tools or a full client record should compare Mangomint, Jane or Aesthetic Record."
+ ],
+ "verdict": "Acuity is a fine front door for a small practice that charts elsewhere. Only Premium includes a BAA, so price that plan if your forms will hold health information.",
+ "rank": "",
+ "ratings": {
+  "Client booking": 4.4,
+  "Charting": 2.4,
+  "Ease of use": 4.5,
+  "Customer support": 3.9,
+  "Value for money": 4.3,
+  "Reporting": 3.6
+ },
+ "pros": [
+  "Low starting price",
+  "7-day free trial with no card",
+  "Packages, memberships and gift certificates on Standard",
+  "No setup or cancellation fees",
+  "Works with Stripe, Square and PayPal"
+ ],
+ "cons": [
+  "No charting or injection mapping",
+  "BAA only on the Premium plan",
+  "Starter has one calendar and no text reminders",
+  "Weak reporting for a growing team"
+ ],
+ "pricing": {
+  "lead": "Three plans priced by how many calendars you need.",
+  "annual": 0.8,
+  "toggle": [
+   "Monthly",
+   "Annually (save 20%)"
+  ],
+  "plans": [
+   {
+    "n": "Starter",
+    "d": "For one provider",
+    "m": 20,
+    "alt": 16,
+    "unit": "1 calendar",
+    "inc": [
+     "Client self-scheduling",
+     "Unlimited services and appointments",
+     "Email reminders and custom forms",
+     "Payments with Stripe, Square, PayPal or Venmo"
+    ]
+   },
+   {
+    "n": "Standard",
+    "d": "For a small team",
+    "m": 34,
+    "alt": 27,
+    "unit": "up to 6 calendars",
+    "inc": [
+     "Everything in Starter",
+     "Text message reminders",
+     "Packages, memberships and gift certificates",
+     "Waitlist"
+    ]
+   },
+   {
+    "n": "Premium",
+    "d": "For multiple locations",
+    "m": 69,
+    "alt": 55,
+    "unit": "up to 36 calendars",
+    "inc": [
+     "Everything in Standard",
+     "Signed BAA for HIPAA",
+     "Multiple time zones",
+     "Remove Powered by branding",
+     "AI Booking Assistant"
+    ]
+   }
+  ],
+  "src": "Source: Acuity's pricing page (acuityscheduling.com/pricing), checked December 2026. Prices exclude taxes, and every plan has a 7-day free trial with no card. Payment processing fees come from your processor. Confirm with Acuity before you buy."
+ },
+ "features": {
+  "Booking and payments": [
+   "Client self-scheduling",
+   "Deposits and prepayments",
+   "Stored cards and tipping",
+   "Apple Pay and Google Pay",
+   "Packages and subscriptions"
+  ],
+  "Clients": [
+   "Custom intake forms",
+   "Email reminders",
+   "Text reminders (Standard)",
+   "Gift certificates (Standard)",
+   "Waitlist (Standard)"
+  ],
+  "Branding": [
+   "Logo and color branding",
+   "Embed on your website",
+   "Link or QR code booking",
+   "Remove Powered by (Premium)"
+  ],
+  "Management": [
+   "Mobile app",
+   "Multiple locations and time zones",
+   "Zoom and Google Meet links",
+   "Calendar sync",
+   "Custom API and CSS (Premium)"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes, on Standard and up"
+  ],
+  [
+   "Deposits and no-show fees",
+   "yes",
+   "Deposits and prepayments, yes"
+  ],
+  [
+   "Charting and SOAP notes",
+   "ask",
+   "No, not a charting tool"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "No"
+  ],
+  [
+   "Before and after photos",
+   "ask",
+   "No"
+  ],
+  [
+   "ePrescribe",
+   "ask",
+   "No"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ],
+  [
+   "HIPAA",
+   "yes",
+   "Yes, BAA on Premium"
+  ]
+ ],
+ "alts": [
+  [
+   "mangomint",
+   4.6,
+   "$120/mo",
+   "Adds charting and injection markup."
+  ],
+  [
+   "square-appointments",
+   4.0,
+   "$0/mo",
+   "Free plan with built-in card payments."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Booking plus marketing and a marketplace."
+  ],
+  [
+   "jane",
+   4.0,
+   "$59/mo",
+   "Real charting for clinical teams."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Acuity Scheduling cost?",
+   "Acuity costs $16, $27 or $55 a month billed annually, or $20, $34 or $69 billed monthly, for Starter, Standard and Premium."
+  ],
+  [
+   "Does Acuity have a free trial?",
+   "Yes. Every plan has a 7-day free trial with no credit card needed, and there is no ongoing free plan."
+  ],
+  [
+   "Is Acuity HIPAA compliant?",
+   "Acuity includes a signed BAA on its Premium plan. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Can Acuity chart injections?",
+   "No. Acuity handles scheduling, forms, packages and payments and does not list charting or injection mapping."
+  ],
+  [
+   "Acuity or Square Appointments?",
+   "Acuity has better forms, packages and a BAA on Premium. Square has a free plan and takes card payments built in."
+  ]
+ ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "pronk",
+  "name": "Pronk MedSpa Marketing",
+  "url": "https://pronkmedspamarketing.com/",
+  "checked": "December 2026",
+  "founded": "2016 (per Pronk's About page timeline and site data)",
+  "hq": "Port Orange, FL. Address in the site's structured data is 1648 Taylor Rd. #351, Port Orange, FL 32128. Footer lists Daytona Beach, Ormond Beach and Port Orange.",
+  "teamSize": null,
+  "focus": "Med spas only. In its words: \"we only work with med spas. Not dentists, not chiropractors... Medical aesthetics is all we do.\" U.S. practices only, one practice per city.",
+  "overview": [
+    "Pronk MedSpa Marketing is a Florida agency that works only with med spas and takes one practice per city.",
+    "It runs SEO, Google and Meta ads, AI search, email and text, reviews, win-back campaigns, events and direct mail in four monthly programs, plus a Google Business Profile tool called Mira.",
+    "It is one of the few med spa agencies that publishes prices and contract terms: from $997 to $7,500 a month, with a 3 or 6 month first term and then month-to-month."
+  ],
+  "services": [
+    {"name": "SEO", "detail": "Local SEO, treatment and city pages, technical SEO and Google Business Profile work, included from the Accelerate program up, per Pronk."},
+    {"name": "Google Ads", "detail": "A separate campaign, keywords and budget for each treatment, per Pronk; included from Accelerate up."},
+    {"name": "Meta ads", "detail": "Ad creative designed and built by its team with 4 to 6 variants per ad set; Launch includes up to 2 Meta campaigns, per Pronk."},
+    {"name": "AI search (AEO/GEO)", "detail": "Content, structured data and citations so ChatGPT, Perplexity and Google AI Overviews recommend the practice; add-on on Accelerate, included on Dominate and VIP, per Pronk."},
+    {"name": "Lead follow-up", "detail": "Its own pronkAI platform (CRM, automated follow-up, AI chatbot, scheduling, pipeline), an AI voice receptionist for after-hours and missed calls, and an optional human appointment setter add-on priced by lead volume, per Pronk."},
+    {"name": "Email and text", "detail": "Monthly email campaigns, full lifecycle automation on higher tiers, and Boomerang win-back campaigns by email, SMS and mail, per Pronk."},
+    {"name": "Reviews", "detail": "Automated review requests after appointments and review responses within 4 to 6 hours, per Pronk."},
+    {"name": "Google Business Profile (Mira)", "detail": "Mira, its AI GBP tool, writes posts, refreshes photos, keeps services current, requests and answers reviews, builds citations and tracks Maps rankings; $499/mo, per Pronk."},
+    {"name": "Direct mail", "detail": "Retargeting and reactivation postcards: 100+ a month on Dominate, 500 a month on VIP, per Pronk."},
+    {"name": "Events and seasonal campaigns", "detail": "Event strategy and promotion plus a seasonal campaign calendar on higher tiers, per Pronk."},
+    {"name": "Websites", "detail": "Not part of the monthly programs. A website and brand identity are part of its Launch Kit for new practices (price not shown), and custom landing pages are an add-on, per Pronk."},
+    {"name": "Photo and video", "detail": "Listed as an add-on, per Pronk."},
+    {"name": "Social media", "detail": "Organic social posts and blog writing are not in the programs; they can be added as supplemental services, per Pronk's FAQ."}
+  ],
+  "pricing": {
+    "published": true,
+    "plans": [
+      {"name": "Launch", "price": "from $997/mo", "setup": "No setup fee", "includes": ["Meta Ads, up to 2 concurrent campaigns, creative built by Pronk", "Basic pronkAI lead follow-up and automation", "AI voice receptionist for after-hours and missed calls", "24/7 website AI chatbot", "Reputation management", "Monthly report plus one strategy call"], "adSpend": "Not stated"},
+      {"name": "Accelerate (most popular)", "price": "from $2,000/mo", "setup": "No setup fee", "includes": ["SEO (AI search available as add-on)", "Ad campaigns plus retargeting across platforms", "Advanced pronkAI automation", "AI voice receptionist and 24/7 chatbot", "Review management and responses", "Monthly email campaigns", "One Boomerang win-back campaign per quarter", "Quarterly seasonal campaign calendar", "Monthly reporting plus monthly strategy call"], "adSpend": "Not stated"},
+      {"name": "Dominate", "price": "from $3,500/mo", "setup": "No setup fee", "includes": ["SEO plus AI search included", "Ads with creative testing, lookalikes and segmentation", "Full CRM, AI chatbot and pipeline management", "Full reputation system plus competitor monitoring", "Full lifecycle email automation", "100+ retargeting postcards a month", "Monthly Boomerang campaigns", "Quarterly events", "Founder-set strategy (Matt Watson)", "Monthly reporting, AI dashboards and 3 strategy calls a month"], "adSpend": "Not stated"},
+      {"name": "VIP", "price": "$7,500/mo", "setup": "No setup fee", "includes": ["Everything in Dominate", "Matt Watson runs the account, personal cell 7 days a week", "Weekly or bi-weekly strategy meetings", "Quarterly onsite visit to your practice", "Unlimited ad campaigns", "County-level exclusivity", "Mira included", "500 postcards a month", "Bi-weekly competitor briefings", "Dedicated Slack channel", "Custom EHR integrations"], "adSpend": "Not stated"},
+      {"name": "Mira (standalone or add-on)", "price": "$499/mo", "setup": "No setup fee", "includes": ["AI Google Business Profile posts", "Photo refresh", "Profile and services upkeep", "Review requests and monitoring", "Maps ranking tracking"], "adSpend": "n/a"}
+    ],
+    "notes": "Prices are \"from\" or \"starting at\" figures, per Pronk. Its FAQ says individual services (just SEO or just ads) are not sold. Ad spend is not addressed on the programs page. VIP is capped at 10 practices, with 2 spots open \"as of October 2026\". The VIP page calls Dominate a \"$5,500/month program\", which conflicts with the $3,500 shown on the programs page and FAQ. Add-ons: Mira $499/mo, appointment setter (priced by lead volume), landing pages, photo and video, branded review stand. Launch Kit for new practices has no listed price.",
+    "source": "https://pronkmedspamarketing.com/programs/"
+  },
+  "contract": "Launch: 3-month initial commitment. Accelerate, Dominate and VIP: 6-month initial commitment. Then month-to-month on all programs. Mira alone is month-to-month, cancel anytime. Pronk says it will not lock you into a 12-month contract or \"charge you to leave if it's not working after your initial term.\"",
+  "ownership": null,
+  "reporting": "Every report includes leads, cost per lead, conversion rates, SEO rankings and revenue attribution, per Pronk. Cadence by program differs between pages: the FAQ says monthly dashboard (Launch), bi-weekly (Accelerate) and weekly with a dedicated strategist (Dominate), while the programs page lists monthly reporting for all tiers with 1 to 3 strategy calls a month.",
+  "tools": "Own software: pronkAI (CRM, follow-up sequences, AI chatbot, scheduling, pipeline, reporting; launched 2024 per its timeline) and Mira (AI Google Business Profile manager). No Google or Meta partner badge seen.",
+  "clientsClaimed": "No count. Its FAQ says it \"intentionally limit[s]\" its roster because of the one-practice-per-city model.",
+  "resultsClaims": [
+    {"claim": "3x average client ROI, per Pronk (homepage and programs page).", "source": "https://pronkmedspamarketing.com/"},
+    {"claim": "Botox consults up 64%, Semaglutide consults up 138%, HydraFacial bookings up 56% (no client named), per Pronk.", "source": "https://pronkmedspamarketing.com/"},
+    {"claim": "Most clients see their program pay for itself within the first quarter; Google Ads leads in the first week; SEO movement in 60 to 90 days, per Pronk.", "source": "https://pronkmedspamarketing.com/faq/"}
+  ],
+  "caseStudies": [
+    {"client": "Unnamed multi-location med spa, Daytona Beach, FL", "result": "Per Pronk: 202% organic traffic increase, #1 local rankings for 12 keywords, full schedule in 3 months.", "source": "https://pronkmedspamarketing.com/results/"},
+    {"client": "Noor Esthetique, Washington, D.C. area", "result": "Per Pronk: $7.81 cost per lead, all leads contacted within 60 seconds (up from 15%), 3x lead-to-appointment conversion, 310% more Google Business Profile visibility.", "source": "https://pronkmedspamarketing.com/results/"},
+    {"client": "Total Anti-Aging & Wellness, Central Florida", "result": "Per Pronk: 5.4 organic leads a day with $0 ad spend, 30-60% close rate on organic leads, 15-17% of lapsed patients returned.", "source": "https://pronkmedspamarketing.com/results/"},
+    {"client": "Cosmetic Solutions, Philadelphia, PA", "result": "Per Pronk: 134 leads from one holiday campaign at $1.05 per lead on about $141 total ad spend, for $800+ treatments.", "source": "https://pronkmedspamarketing.com/results/"}
+  ],
+  "process": [
+    "Free Revenue Leak Report (audit of Google presence, rankings, competitors, reviews and tracking). Pronk says you keep the audit whether or not you hire them.",
+    "30-minute Practice Growth Session to check if your city is open and pick a program.",
+    "Week 1: audit and strategy. Week 2: account setup, tracking and creative brief. Weeks 3-4: campaigns go live, with a 90-day roadmap (per Pronk's FAQ).",
+    "You give access to your Google Business Profile, website, ad accounts and CRM, and join a 30-minute strategy call (FAQ says every two weeks; programs page says about 30 minutes a month)."
+  ],
+  "guarantees": "No outcome guarantee. Pronk says it \"guarantees our process and our expertise, not specific outcomes\" and that anyone guaranteeing a number of leads \"is lying\".",
+  "notable": [
+    "Founder Matt Watson says he has 23+ years in digital marketing and helped build the original SEO strategy for Ideal Image in the early 2000s (per Pronk).",
+    "Per Pronk, Matt holds an MBA, a PMP and a Harvard Business School Healthcare Strategy certificate.",
+    "One practice per city on all programs; county-level exclusivity on VIP. If your city is taken you can join a waitlist.",
+    "Publishes free calculators (ad spend, LTV, no-show cost, membership revenue and more) and a multi-part med spa SEO guide."
+  ],
+  "caveats": [
+    "Pricing changed vs. our earlier notes: Pronk now publishes four programs ($997 to $7,500 a month) and contract terms. Earlier research said no pricing was published.",
+    "Whether ad spend is included is not stated. Assume it is separate and ask.",
+    "Its review system sends 4-5 star patients to Google and routes 1-3 star patients to a private form. Google's review policy prohibits selectively asking only happy customers for reviews (\"review gating\"). Ask how they handle this.",
+    "Ownership of ad accounts, the pronkAI CRM data and any pages it builds if you leave is not stated.",
+    "Websites are not part of the monthly programs (only in the Launch Kit or as a landing page add-on).",
+    "No team size is published. Strategy runs through the founder; ask who does day-to-day work on Launch and Accelerate.",
+    "Some page details conflict: Dominate is $3,500 on the programs page but called a $5,500 program on the VIP page; reporting cadence differs between FAQ and programs page.",
+    "Case studies are mostly unnamed or first-name brands without dates."
+  ],
+  "faq": [
+    ["How much does Pronk cost?", "Per Pronk: Launch from $997/mo, Accelerate from $2,000/mo, Dominate from $3,500/mo, VIP $7,500/mo. Mira is $499/mo. No setup fees on programs. Ad spend is not addressed."],
+    ["Is there a long contract?", "3 months for Launch, 6 months for the other programs, then month-to-month."],
+    ["Will Pronk work with my competitor?", "No, per Pronk. It takes one practice per city (one per county on VIP) and keeps a waitlist for taken markets."],
+    ["Does Pronk build websites?", "Not in the monthly programs. It builds a site and brand in its Launch Kit for new practices, and sells landing pages as an add-on."],
+    ["Does Pronk guarantee results?", "No. It says it guarantees its process, not outcomes."],
+    ["Who will run my account?", "Matt Watson sets strategy on Dominate and runs the account himself on VIP. Lower tiers are team-led with a dedicated resource, per Pronk."]
+  ],
+  "sources": [
+    "https://pronkmedspamarketing.com/",
+    "https://pronkmedspamarketing.com/programs/",
+    "https://pronkmedspamarketing.com/programs/vip/",
+    "https://pronkmedspamarketing.com/faq/",
+    "https://pronkmedspamarketing.com/about/",
+    "https://pronkmedspamarketing.com/results/",
+    "https://pronkmedspamarketing.com/mira/",
+    "https://pronkmedspamarketing.com/med-spa-launch-kit/",
+    "https://pronkmedspamarketing.com/med-spa-reputation-management/",
+    "https://pronkmedspamarketing.com/med-spa-google-ads/",
+    "https://pronkmedspamarketing.com/med-spa-meta-ads/",
+    "https://pronkmedspamarketing.com/med-spa-ai-search/",
+    "https://pronkmedspamarketing.com/schedule-session/",
+    "https://support.google.com/business/answer/2622994"
+  ]
+}

@@ -1,0 +1,26 @@
+/* agency review pages (build_agency_reviews.py), on top of review.css */
+.svs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sv{background:#F7EFF1;border-radius:18px;padding:16px 18px}
+.sv b{display:flex;align-items:center;gap:8px;font-size:15.5px}
+.sv b svg{width:16px;height:16px;color:var(--good);flex:none}
+.sv p{font-size:14.5px;color:var(--soft);margin-top:4px}
+.miss{font-size:14.5px;color:var(--soft);margin-top:16px}
+.miss b{color:var(--ink)}
+.plan .adsp{font-size:13px;color:var(--soft);margin-top:auto}
+.clist{list-style:none;display:flex;flex-direction:column;gap:10px}
+.clist li{background:#F7EFF1;border-radius:16px;padding:14px 16px;font-size:15.5px;position:relative;padding-left:40px}
+.clist li::before{content:"“";position:absolute;left:14px;top:6px;font-family:var(--serif);font-size:30px;color:var(--accent);line-height:1}
+.tools{font-size:14.5px;color:var(--soft);margin-top:16px}
+.tools b{color:var(--ink)}
+.wk td:first-child{color:var(--soft);width:38%;vertical-align:top}
+.wk td:last-child{text-align:left!important;font-weight:600}
+.steps{margin:6px 0 0 20px;display:flex;flex-direction:column;gap:8px;font-size:15.5px}
+.steps li::marker{color:var(--accent);font-weight:700}
+.qlist{list-style:none;display:flex;flex-direction:column;gap:12px}
+.qlist li{display:flex;gap:12px;font-size:15.5px}
+.qlist svg{width:20px;height:20px;color:#B8862E;flex:none;margin-top:1px}
+.shot-main img{object-position:top}
+@media (max-width:640px){
+  .svs{grid-template-columns:1fr}
+  .plans{grid-template-columns:minmax(0,1fr)!important}
+}

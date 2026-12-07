@@ -1,0 +1,268 @@
+{
+ "name": "AestheticsPro",
+ "url": "https://www.aestheticspro.com/",
+ "by": "Med spa software by",
+ "cat": "EMR & charting",
+ "catHref": "emr.html",
+ "metaDesc": "Our AestheticsPro review for med spa owners: published plan prices, EMR and charting, photos, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "EMR and charting",
+  "All-in-one",
+  "HIPAA compliant"
+ ],
+ "score": 4.2,
+ "take": "An all-in-one med spa system with a published price.",
+ "takeRest": "Scheduling, e-records, photos, payments and marketing in one platform, with plans from $160 a month.",
+ "facts": [
+  [
+   "Starting price",
+   "$160/mo (2 users)"
+  ],
+  [
+   "Intro offer",
+   "$99/mo first year, US only"
+  ],
+  [
+   "Extra users",
+   "$85/mo each on Pro-Plus"
+  ],
+  [
+   "Contract",
+   "Ask the vendor"
+  ],
+  [
+   "Free trial",
+   "Free demo"
+  ],
+  [
+   "E-prescribe",
+   "AP ERx, may cost extra"
+  ],
+  [
+   "HIPAA",
+   "Yes, per AestheticsPro"
+  ]
+ ],
+ "factsNote": "Prices from AestheticsPro's pricing page, checked December 2026.",
+ "overview": [
+  "AestheticsPro is cloud-based software built for medical spas.",
+  "It combines scheduling, e-records and charting, photos, e-prescribing and telemedicine in one system.",
+  "It also adds memberships, payments, marketing tools and reporting, with iOS and Android apps."
+ ],
+ "shots": [
+  {
+   "src": "img/aestheticspro/shot-1.webp",
+   "cap": "Calendar on iPad"
+  },
+  {
+   "src": "img/aestheticspro/shot-2.webp",
+   "cap": "Client profile"
+  },
+  {
+   "src": "img/aestheticspro/shot-3.webp",
+   "cap": "Photo gallery"
+  },
+  {
+   "src": "img/aestheticspro/shot-4.webp",
+   "cap": "Forms and e-records dashboard"
+  },
+  {
+   "src": "img/aestheticspro/shot-5.webp",
+   "cap": "AP Payments dashboard"
+  },
+  {
+   "src": "img/aestheticspro/shot-6.webp",
+   "cap": "AI content assistant for notes"
+  }
+ ],
+ "shotCredit": "AestheticsPro (App Store)",
+ "whoFor": [
+  "AestheticsPro fits med spas that want scheduling, charting, photos and payments from one vendor.",
+  "Spas that need very deep injection mapping may want to compare Aesthetic Record."
+ ],
+ "verdict": "A solid all-in-one for med spas that want a published price and charting in the same system. Ask about processing terms, the intro offer rules and contract length before you sign.",
+ "rank": "",
+ "ratings": {
+  "Charting": 4.2,
+  "Injection mapping": 3.8,
+  "Photos": 4.3,
+  "Ease of use": 4.2,
+  "Customer support": 4.3,
+  "Value for money": 4.2
+ },
+ "pros": [
+  "Plan prices are published on the website",
+  "500+ ready-made forms plus custom forms",
+  "Photo tools with side-by-side comparisons",
+  "Medical director dashboard for chart approvals",
+  "Built-in payments, memberships and marketing"
+ ],
+ "cons": [
+  "Intro price requires enrolling in AP Payments",
+  "Contract length and setup fees are not published",
+  "Some features, including AP ERx and texting, may cost extra",
+  "AI concierge tools are listed as coming soon"
+ ],
+ "pricing": {
+  "lead": "Three plans with monthly pricing, plus a limited intro offer for new US customers.",
+  "plans": [
+   {
+    "n": "Pro-Plus",
+    "d": "Includes 2 users",
+    "m": 160,
+    "unit": "2 users",
+    "inc": [
+     "Extra users $85/mo each, up to 3 users",
+     "AP ERx, AP Texting, AP Marketing Suite and Kai AI Suite (some need a fee)",
+     "Live support and scheduled onboarding",
+     "Intro: $99/mo for year one with AP Payments, US only"
+    ]
+   },
+   {
+    "n": "Executive",
+    "d": "Unlimited users",
+    "m": 285,
+    "unit": "unlimited users",
+    "inc": [
+     "Everything in Pro-Plus",
+     "Unlimited users and roles",
+     "Multi-location support",
+     "Advanced integrations"
+    ]
+   },
+   {
+    "n": "Enterprise",
+    "d": "Custom API and reporting",
+    "m": 350,
+    "unit": "unlimited users",
+    "inc": [
+     "Everything in Executive",
+     "Custom API solutions",
+     "Custom comprehensive reporting"
+    ]
+   }
+  ],
+  "src": "Source: AestheticsPro's pricing page (aestheticspro.com/Software-Pricing), checked December 2026. AP Payments processing fees apply and no rates are published. Setup fees, contract terms and trial details are not listed, so ask sales. Confirm with AestheticsPro before you buy."
+ },
+ "features": {
+  "Charting": [
+   "EMR, forms and charting",
+   "500+ ready-to-use forms",
+   "Custom forms built with AI",
+   "Stored client signatures",
+   "Medical director dashboard",
+   "AP ERx e-prescribing",
+   "Telemedicine"
+  ],
+  "Photos": [
+   "AP Photo for treatment photos",
+   "Side-by-side comparisons",
+   "Photo gallery in the client profile"
+  ],
+  "Booking and payments": [
+   "Calendar and scheduling",
+   "Online booking",
+   "AP Payments",
+   "Memberships and loyalty",
+   "Client portal"
+  ],
+  "Growth": [
+   "AP Marketing Suite",
+   "Reporting",
+   "Client communication center",
+   "Kai AI Suite (listed as coming soon)",
+   "iOS and Android apps"
+  ]
+ },
+ "fit": [
+  [
+   "Injection mapping",
+   "ask",
+   "Ask for a demo"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Charting and sign-off",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Yes, AP ERx"
+  ],
+  [
+   "Memberships and packages",
+   "yes",
+   "Memberships and loyalty"
+  ],
+  [
+   "Online booking",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Telehealth",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes, Executive"
+  ]
+ ],
+ "alts": [
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user/mo",
+   "Deeper injection charting, lower per-user price."
+  ],
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Better booking, lighter charting."
+  ],
+  [
+   "patientnow",
+   4.3,
+   "Quote",
+   "EMR-first, with strong photo tools."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Cheaper, with site marks and eRx."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does AestheticsPro cost?",
+   "Pro-Plus is $160 per month with 2 users, Executive is $285 per month and Enterprise is $350 per month. New US customers can get Pro-Plus for $99 per month for the first year if they enroll in AP Payments."
+  ],
+  [
+   "Does AestheticsPro have a free trial?",
+   "AestheticsPro's site offers a free demo. It does not list a free trial."
+  ],
+  [
+   "Does AestheticsPro do e-prescribing?",
+   "Yes, through AP ERx. The pricing page marks it with an asterisk, so ask whether it costs extra."
+  ],
+  [
+   "Is AestheticsPro HIPAA compliant?",
+   "AestheticsPro says it is HIPAA and PCI compliant. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Does AestheticsPro charge setup fees?",
+   "The pricing page does not list setup fees or contract terms. Ask sales for both in writing."
+  ]
+ ]
+}

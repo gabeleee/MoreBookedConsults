@@ -1,0 +1,15 @@
+{
+ "sources": [
+  "prosperhealthcare.com 301 -> prosper.com/personal-loans/healthcare-financing",
+  "/providers page",
+  "prosper.com/legal/healthcare-provider-terms-and-conditions",
+  "Credit Karma review (Aug 2020: not accepting applications)",
+  "Prosper-Healthcare-Lending-2026.pdf brochure (not readable)"
+ ],
+ "uncertain": [
+  "still operating per 2026 pages but standalone domain gone; Credit Karma note is stale",
+  "provider payment timing/recourse not in terms",
+  "screenshots are generic Prosper personal-loan app",
+  "med spas not named"
+ ]
+}
