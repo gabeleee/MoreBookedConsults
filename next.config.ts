@@ -62,6 +62,8 @@ const nextConfig: NextConfig = {
       { source: "/home-v3/", destination: "/", permanent: true },
       // 2026-11-18: the draft Full Book page was retired for the one plan.
       { source: "/full-book/", destination: "/pricing/", permanent: true }, // /pricing/ is the guide pricing page now
+      // 2026-12-07 (Gabe): the long Boulevard vs Zenoti post was merged into the comparison page (in-depth sections + FAQ).
+      { source: "/blog/boulevard-vs-zenoti/", destination: "/boulevard-vs-zenoti/", permanent: true },
       {
         source: "/blog/plastic-surgery-lead-generation/",
         destination: "/plastic-surgery-lead-generation/",
