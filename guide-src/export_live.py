@@ -29,6 +29,11 @@ URL = {
     'stats.html': '/med-spa-software-statistics/',
     'about.html': '/about/',
     'pricing.html': '/pricing/',
+    'partners.html': '/partners/',
+    'med-spa-medical-director.html': '/med-spa-medical-director/',
+    'good-faith-exam-services.html': '/good-faith-exam-services/',
+    'best-med-spa-consultants.html': '/best-med-spa-consultants/',
+    'med-spa-insurance.html': '/med-spa-insurance/',
     'compare.html': '/compare/',
 }
 for s in SOFT:

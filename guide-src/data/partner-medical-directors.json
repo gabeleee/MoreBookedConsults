@@ -1,0 +1,313 @@
+{
+ "category": "medical-directors",
+ "checked": "2026-12-07",
+ "keyword": "medical director for med spa",
+ "companies": [
+  {
+   "slug": "medical-director-co",
+   "name": "Medical Director Co.",
+   "url": "https://www.medicaldirectorco.com",
+   "model": "Matches clinics with a state-licensed MD/DO medical director on a monthly retainer",
+   "bestFor": "Owners who want a published price and a month-to-month contract",
+   "price": "From $799/mo",
+   "priceNum": 799,
+   "priceUnit": "per month",
+   "contract": "Month-to-month, no setup or placement fees",
+   "coverage": "All 50 states plus DC, Puerto Rico, Guam and USVI",
+   "highlights": [
+    "Plans start at $799 a month with $0 setup fee",
+    "Physician malpractice insurance and legal fees included in the monthly rate",
+    "Covers protocols for injectables, microneedling, peels and lasers",
+    "Remote oversight includes monthly or quarterly chart review",
+    "Nurse-owned company based in Dallas, Texas"
+   ],
+   "watchOut": "The site gives several different match times (12 hours to a few days), so ask for the real timeline in your state and what the $799 tier actually covers.",
+   "claims": [
+    "Placement in 24 hours, or 12 hours in Texas, per Medical Director Co."
+   ],
+   "sources": [
+    "https://www.medicaldirectorco.com/clinic-types/medical-director-for-medspa/",
+    "https://www.medicaldirectorco.com/services/"
+   ]
+  },
+  {
+   "slug": "moxie",
+   "name": "Moxie",
+   "url": "https://www.joinmoxie.com",
+   "model": "Med spa business partner that introduces up to three vetted medical director candidates",
+   "bestFor": "New med spas that also want software, coaching and supply savings",
+   "price": "Network MDs generally $650/mo for new med spas",
+   "priceNum": 650,
+   "priceUnit": "per month",
+   "contract": null,
+   "coverage": "US, except no medical director matching in Florida",
+   "highlights": [
+    "Introduces up to three medical director candidates to interview",
+    "Matching typically takes up to 10 days after onboarding",
+    "Network MD rate generally rises to $1,000/mo past 100 clients a month",
+    "Includes a state-based compliance checklist and customizable SOPs and consents",
+    "No medical director matching offered in Florida"
+   ],
+   "watchOut": "The $650 figure is the director's fee, and Moxie's own fee is charged against your full sales total but its rate is not published, so get both numbers in writing.",
+   "claims": [
+    "700+ med spas scaled, per Moxie"
+   ],
+   "sources": [
+    "https://www.joinmoxie.com/medical-director",
+    "https://joinmoxie.com/find-medical-director",
+    "https://joinmoxie.com/new-partner-faq"
+   ]
+  },
+  {
+   "slug": "wellness-md-group",
+   "name": "Wellness MD Group",
+   "url": "https://www.wellnessmdgroup.com",
+   "model": "Supplies a board-certified medical director of record, plus MSO-PC setup where state law requires it",
+   "bestFor": "Med spas that also run IV therapy, weight loss or telehealth lines",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": "per month",
+   "contract": null,
+   "coverage": "All 50 states",
+   "highlights": [
+    "Plans start at a flat monthly fee, per its FAQ",
+    "Includes protocols, standing orders and NP/RN supervision",
+    "Monthly to quarterly chart reviews, more for high-risk services",
+    "Builds an MSO-PC structure in corporate practice of medicine states",
+    "Also offers good faith exams, staffing and LegitScript certification help"
+   ],
+   "watchOut": "No price, contract length or malpractice coverage is published, so ask for all three before you sign.",
+   "claims": [
+    "Matching usually within days, per Wellness MD Group"
+   ],
+   "sources": [
+    "https://www.wellnessmdgroup.com",
+    "https://www.wellnessmdgroup.com/medical-director-services",
+    "https://wellnessmdgroup.com/medical-director-services-for-med-spa-owners-and-wellness-centers"
+   ]
+  },
+  {
+   "slug": "doctors-for-providers",
+   "name": "Doctors For Providers",
+   "url": "https://doctors4providers.com",
+   "model": "Matching service for medical directors and collaborating physicians, with a live meet and greet before you commit",
+   "bestFor": "Owners who want to meet the physician first and pay nothing until oversight starts",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": "per month",
+   "contract": null,
+   "coverage": "All 50 states",
+   "highlights": [
+    "No upfront search, recruitment or matching fees",
+    "Physician malpractice included with most directorships where state law permits",
+    "Free state-specific directorship agreements and sample med spa protocols",
+    "Replacement physician introductions without extra placement fees",
+    "AmSpa Silver Vendor Affiliate with a member discount"
+   ],
+   "watchOut": "Monthly fees are quote-only and malpractice is included with most, not all, directorships, so confirm both for your state.",
+   "claims": [
+    "5,000+ physicians in its network, per Doctors For Providers",
+    "Qualified medical directors identified within 24 to 48 hours, per Doctors For Providers"
+   ],
+   "sources": [
+    "https://doctors4providers.com/",
+    "https://doctors4providers.com/medical-directors/",
+    "https://doctors4providers.com/faqs/",
+    "https://www.americanmedspa.org/news/doctors-for-providers-joins-amspa-as-silver-vendor-affiliate-offers-deal-for-members/"
+   ]
+  },
+  {
+   "slug": "us-medical-directors",
+   "name": "US Medical Directors",
+   "url": "https://usmedicaldirectors.com",
+   "model": "Monthly subscription for physician medical director oversight, chart review and training",
+   "bestFor": "Injectors and small med spas that also want group buying on injectables",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": "per month",
+   "contract": "No setup fees and no termination fees",
+   "coverage": "47 states, per its med spa page",
+   "highlights": [
+    "Board-certified physician medical directors with monthly chart reviews",
+    "Backup physician coverage listed as 7 days a week",
+    "Bulk purchasing benefits on injectables and fillers for clients",
+    "Attorney-drafted agreements with no setup or termination fees",
+    "Owned by NW Aesthetics Medspa LLC in Portland, Oregon"
+   ],
+   "watchOut": "Price and malpractice coverage are not published, so ask for both and check which physician will actually be licensed in your state.",
+   "claims": [
+    "Trusted by hundreds of med spas and wellness businesses, per US Medical Directors"
+   ],
+   "sources": [
+    "https://usmedicaldirectors.com/",
+    "https://usmedicaldirectors.com/medical-director-services-med-spas/"
+   ]
+  },
+  {
+   "slug": "portrait",
+   "name": "Portrait",
+   "url": "https://www.portraitcare.com",
+   "model": "Free membership program for independent med spas with medical director matching as an add-on",
+   "bestFor": "Independent practices that want supply discounts and matching in one place",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": "Membership is month-to-month with no long-term contract",
+   "coverage": "US, with state matching pages (e.g. Texas, California, Florida, New York)",
+   "highlights": [
+    "Membership is free to join with no revenue share",
+    "Medical director matching listed as a paid add-on service",
+    "Supply discounts up to 60% at top tier, per its pricing page",
+    "EHR included free at Bronze tier and above"
+   ],
+   "watchOut": "Matching fees and the director's monthly rate are not published, and the practice keeps ultimate compliance responsibility, so ask what oversight the matched director provides.",
+   "claims": [
+    "800+ med spas and wellness centers launched, per Portrait"
+   ],
+   "sources": [
+    "https://portraitcare.com",
+    "https://www.portraitcare.com/pricing",
+    "https://portraitcare.com/medical-director/texas"
+   ]
+  },
+  {
+   "slug": "collaborating-docs",
+   "name": "Collaborating Docs (CollabDocs)",
+   "url": "https://collaboratingdocs.com",
+   "model": "Matches NPs and PAs with vetted collaborating physicians, aesthetics included",
+   "bestFor": "NP- or PA-owned aesthetic practices that need a collaborating physician",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": "per month",
+   "contract": null,
+   "coverage": "All 50 states",
+   "highlights": [
+    "Match guaranteed within 14 days or your money back",
+    "Physician malpractice coverage included for every collaboration",
+    "90-day concierge support program after matching",
+    "Physician meets the clinician monthly and reviews a share of charts",
+    "AmSpa Silver Vendor Affiliate"
+   ],
+   "watchOut": "It is built around NP and PA collaboration rather than full med spa medical directorship, so confirm it covers RN injectors and your service menu.",
+   "claims": [
+    "8,500+ NPs and PAs matched, per Collaborating Docs",
+    "Most clients matched in 48 hours, per Collaborating Docs"
+   ],
+   "sources": [
+    "https://www.collaboratingdocs.com",
+    "https://collaboratingdocs.com/employers/",
+    "https://www.americanmedspa.org/?p=12282"
+   ]
+  },
+  {
+   "slug": "zivian-health",
+   "name": "Zivian Health",
+   "url": "https://zivianhealth.com",
+   "model": "Physician network plus compliance software for medical directors, collaborating physicians and PC ownership",
+   "bestFor": "Multi-location or multi-state groups that want compliance tracking software too",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": "per month",
+   "contract": "Collaboration agreements cancel with 30-day notice",
+   "coverage": "All 50 states",
+   "highlights": [
+    "No initiation fee beyond the fee in your service agreement",
+    "Zivian covers physician malpractice insurance for collaborations",
+    "Platform includes compliance tracking and AI chart review",
+    "Lists med spas and aesthetics among practices it supports",
+    "Physician PC owners licensed in all 50 states"
+   ],
+   "watchOut": "Medical director pricing depends on scope and involvement and is not published, so get a written scope before comparing quotes.",
+   "claims": [
+    "Physician match for most partners in 3 to 5 business days, per Zivian Health"
+   ],
+   "sources": [
+    "https://www.zivianhealth.com/medical-directorship",
+    "https://zivianhealth.com/faqs/"
+   ]
+  },
+  {
+   "slug": "med-spa-oversight",
+   "name": "Med Spa Oversight",
+   "url": "https://medspaoversight.com",
+   "model": "Monthly oversight package with medical director, GFE coverage, EMR and meeting minutes",
+   "bestFor": "Texas med spas that want oversight, GFEs and an EMR in one bill",
+   "price": "$599 to $899/mo; GFE network $89/mo + $35 per exam",
+   "priceNum": 599,
+   "priceUnit": "per month",
+   "contract": null,
+   "coverage": "Texas focus (regional)",
+   "highlights": [
+    "Full Medical Oversight runs $599 to $899 a month",
+    "Includes chart audits and monthly director and midlevel meeting minutes",
+    "HIPAA-compliant EMR with scheduling included in the package",
+    "Separate GFE network at $89 a month plus $35 per exam",
+    "Built around Texas Medical Board compliance"
+   ],
+   "watchOut": "The site does not name its physician or publish contract, cancellation or malpractice terms, so ask who the medical director is and verify the license.",
+   "claims": [],
+   "sources": [
+    "https://medspaoversight.com/services/",
+    "https://medspaoversight.com/faq/"
+   ]
+  }
+ ],
+ "costIntro": "Among vendors that publish numbers, flat oversight runs $599 to $899 a month at Med Spa Oversight and from $799 a month at Medical Director Co., and Moxie says its network directors generally charge $650 a month for new med spas.",
+ "howToChoose": [
+  "Confirm the physician holds an active, unrestricted license in your state, not just somewhere in the vendor's network.",
+  "Match the director's training to your menu, since not every director will oversee threads, GLP-1s, hormones or IV therapy.",
+  "Ask whether malpractice coverage for the director is included and whether it covers your specific services.",
+  "Get the chart review frequency, on-site visit schedule and after-hours availability written into the agreement.",
+  "Compare month-to-month options against longer terms and read the termination clause before signing.",
+  "If you are in a corporate practice of medicine state, ask whether the vendor sets up the MSO and physician-owned entity.",
+  "Pick a flat monthly fee over a percentage of revenue, which can raise fee-splitting and kickback concerns."
+ ],
+ "questions": [
+  "What is the total monthly cost, and what is the matching or placement fee, if any?",
+  "Is the physician licensed in my state, and can I meet them before I sign?",
+  "Which of my services will this director agree to oversee?",
+  "How often will the director review charts and visit in person?",
+  "Is the director's malpractice insurance included, and what does it cover?",
+  "Who performs good faith exams, and are they included in the fee?",
+  "How long is the contract, and how much notice do I need to cancel?",
+  "What happens if the director quits or is no longer a good fit?"
+ ],
+ "redFlags": [
+  "The director wants to be paid a percentage of your revenue or per treatment.",
+  "The vendor offers a director with no license in your state.",
+  "There is no written plan for chart review, protocols or availability when a complication happens.",
+  "The director has never practiced the aesthetic treatments they would oversee.",
+  "The vendor cannot show you the agreement or the malpractice terms before you pay.",
+  "The pitch is a signature only, with no real supervision, which many state boards frown on."
+ ],
+ "faq": [
+  {
+   "q": "Does a med spa need a medical director?",
+   "a": "Most states require physician oversight for medical treatments like Botox, fillers, lasers and IV therapy. Rules vary by state, so check with your state medical board or a healthcare attorney."
+  },
+  {
+   "q": "How much does a med spa medical director cost?",
+   "a": "Published rates on this page start around $599 to $799 a month for remote oversight packages. Moxie says its network directors generally charge $650 a month for new med spas, rising to about $1,000 past 100 clients a month."
+  },
+  {
+   "q": "What is a medical director as a service?",
+   "a": "It is a company that matches your med spa with a licensed physician who provides oversight for a monthly fee. Many also supply agreements, protocols, chart review and malpractice coverage."
+  },
+  {
+   "q": "Can a medical director supervise a med spa remotely?",
+   "a": "Some states allow remote oversight with chart review and virtual availability, while others expect on-site involvement. Rules vary by state, so confirm with your state board before you sign."
+  },
+  {
+   "q": "Can a nurse practitioner be the medical director of a med spa?",
+   "a": "In some states where NPs can practice independently, an NP may fill the role, while other states require a physician. Check your state's nursing and medical board rules or ask a healthcare attorney."
+  },
+  {
+   "q": "Can one medical director oversee multiple locations?",
+   "a": "Often yes, if the director is licensed in each state and stays within supervision limits. Some states cap how many sites or providers one physician can supervise."
+  },
+  {
+   "q": "How long does it take to get matched with a medical director?",
+   "a": "Vendors on this page quote from 24 hours to about 14 days. Strict states and specialty services can take longer."
+  }
+ ]
+}

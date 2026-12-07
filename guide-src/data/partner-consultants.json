@@ -1,0 +1,354 @@
+{
+  "category": "consultants",
+  "checked": "2026-12-07",
+  "keyword": "med spa consultant",
+  "companies": [
+    {
+      "slug": "dermaesthetic-consulting",
+      "name": "DermAesthetic Consulting",
+      "url": "https://dermaestheticconsulting.com/",
+      "model": "Project-based startup, scale and on-site sales training programs, starting with a free strategy session",
+      "bestFor": "New owners who want one firm to handle funding, build-out, launch and sales training",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": null,
+      "coverage": "Nationwide (US)",
+      "highlights": [
+        "Programs grouped as Fund, Launch, Grow and Train",
+        "Launch covers build-out management, business plans for lenders and compliance guidance",
+        "Says launch takes about 6 months without build-out, 12 to 14 with",
+        "AmSpa Platinum Vendor Affiliate, renewed July 2026",
+        "Founder Ashley James built four aesthetic and plastic surgery clinics"
+      ],
+      "watchOut": "Fees are not published, and the firm also sells its own CRM software, so ask what is included and whether the software is required.",
+      "claims": [
+        "Clients typically break even in months 2 to 4, per DermAesthetic Consulting",
+        "80+ aesthetic practices helped to launch, per DermAesthetic Consulting"
+      ],
+      "sources": [
+        "https://dermaestheticconsulting.com/",
+        "https://dermaestheticconsulting.com/launch/",
+        "https://americanmedspa.org/resources/vendor-directory/business-consulting",
+        "https://americanmedspa.org/news/dermaesthetic-consulting-supports-amspa-members-as-platinum-vendor-affiliate-2"
+      ]
+    },
+    {
+      "slug": "terri-ross-consulting",
+      "name": "Terri Ross Consulting",
+      "url": "https://terrirossconsulting.com/",
+      "model": "Executive coaching, sales training and mentorship for aesthetic practices, starting with a questionnaire and strategy call",
+      "bestFor": "Established practices that want higher sales conversion and tighter financials",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": null,
+      "coverage": "US and international; onsite or virtual sales training",
+      "highlights": [
+        "Founded in 2012 by Terri Ross",
+        "Private coaching includes bi-weekly 1:1 strategy sessions with a TRC coach",
+        "Sales training for front desk, managers, coordinators and providers",
+        "Monthly mentorship group with coaching calls and hot seats",
+        "Also offers a formal business evaluation diagnostic"
+      ],
+      "watchOut": "No prices or engagement lengths are published, so get the coaching term and total fee in writing before signing.",
+      "claims": [
+        "Trained and consulted for more than 2,000 aesthetic practices worldwide, per Terri Ross Consulting"
+      ],
+      "sources": [
+        "https://terrirossconsulting.com/",
+        "https://terrirossconsulting.com/services/private-coaching/"
+      ]
+    },
+    {
+      "slug": "shorr-solutions",
+      "name": "Shorr Solutions",
+      "url": "https://shorrsolutions.com/",
+      "model": "Practice management consulting for aesthetic, dermatology and plastic surgery practices, from startup to exit",
+      "bestFor": "Owners who want help with HR, P&L, compliance training and startup planning in one place",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": null,
+      "coverage": "Based in Coral Springs, FL; client testimonials from 12 states",
+      "highlights": [
+        "Free 30-minute consult to start",
+        "Startup support covers business plan, staffing, software setup and launch marketing",
+        "Sells HIPAA, OSHA and sales training plus hiring packages",
+        "Also helps with practice valuations and selling a practice",
+        "Aesthetic Everything Award winner 2017 to 2025, per its site"
+      ],
+      "watchOut": "Packages are listed without prices or terms, so ask for a written scope and fee for each package you need.",
+      "claims": [],
+      "sources": [
+        "https://shorrsolutions.com/",
+        "https://shorrsolutions.com/packages-programs/",
+        "https://shorrsolutions.com/solutions/opening-your-own-aesthetic-practice/"
+      ]
+    },
+    {
+      "slug": "acara-partners",
+      "name": "Acara Partners",
+      "url": "https://acarapartners.com/",
+      "model": "Market assessment, operations strategy and a one-year sales forecast, then help with implementation",
+      "bestFor": "Owners opening a med spa or growing an existing one who want a business plan and forecast",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": null,
+      "coverage": "National and international, per its site",
+      "highlights": [
+        "Three steps: assessment, strategy and action plan, implementation support",
+        "Plan includes one year of sales forecasting",
+        "Separate business development program for launching a med spa",
+        "Co-founder Francis Acunzo helped launch an early medical spa 25 years ago",
+        "Also sells branding, websites and marketing"
+      ],
+      "watchOut": "No prices, terms or client counts are published, so ask for references from med spas it helped open.",
+      "claims": [
+        "The first full-service business consulting agency focused on the aesthetic medical industry, per Acara Partners"
+      ],
+      "sources": [
+        "https://acarapartners.com/",
+        "https://acarapartners.com/business-consulting/"
+      ]
+    },
+    {
+      "slug": "illumination-consulting",
+      "name": "Illumination Consulting",
+      "url": "https://illuminationconsulting.com/",
+      "model": "Business consulting plus digital marketing agency with a five-stage med spa growth process",
+      "bestFor": "Owners who want strategy and marketing from the same firm",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": "No long-term contracts, per its site",
+      "coverage": "Remote across the US; based in Beverly Hills, CA",
+      "highlights": [
+        "Covers profitability, operations, patient retention and expansion planning",
+        "In business since 1998, per its site",
+        "Free clinic growth and treatment profitability tools on its site",
+        "Serves many industries, not only aesthetics"
+      ],
+      "watchOut": "It is also a marketing agency serving many industries, so ask whether the consulting fee is separate from any marketing retainer.",
+      "claims": [
+        "500+ businesses served, per Illumination Consulting"
+      ],
+      "sources": [
+        "https://illuminationconsulting.com/",
+        "https://illuminationconsulting.com/services/consulting-services/med-spa-business-consulting"
+      ]
+    },
+    {
+      "slug": "clinadvize",
+      "name": "ClinAdvize",
+      "url": "https://clinadvize.com/",
+      "model": "Founder-led monthly consulting with unlimited support, or pay-per-session help for one problem",
+      "bestFor": "Nurses, NPs and other clinicians launching a small clinic on a budget",
+      "price": "$250 per Power Hour; launch plan $2,500 + $399/mo",
+      "priceNum": 399,
+      "priceUnit": "per month",
+      "contract": "No annual contract; cancel anytime",
+      "coverage": "Remote, clients across the US",
+      "highlights": [
+        "Mission Liftoff: $2,500 onboarding plus $399 per month",
+        "Single Power Hour sessions for $250",
+        "Covers entity setup guidance, compliance roadmap and menu pricing",
+        "Includes EMR and vendor selection help",
+        "Payment plans available on request"
+      ],
+      "watchOut": "Optimizer and Revive plans for existing clinics have no published price, so ask before assuming the $399 rate applies.",
+      "claims": [
+        "$25K+ in negotiated vendor savings through its marketplace, per ClinAdvize"
+      ],
+      "sources": [
+        "https://clinadvize.com/",
+        "https://clinadvize.com/MissionLiftoff"
+      ]
+    },
+    {
+      "slug": "projected-growth-consulting",
+      "name": "Projected Growth Consulting",
+      "url": "https://projectedgrowthconsulting.com/",
+      "model": "Startup program with 1:1 coaching and a written business plan, plus growth coaching and sales events",
+      "bestFor": "New owners who need a lender-ready business plan, and practices that want event-driven sales",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": null,
+      "coverage": null,
+      "highlights": [
+        "Startup program includes over 10 hours of 1:1 coaching",
+        "25 to 50 labor hours to write your business plan",
+        "One year of course access for up to 2 logins",
+        "Does not handle real estate or attorney work for you",
+        "Founder Kelly Smith has 20+ years in medical aesthetics"
+      ],
+      "watchOut": "No price is published for the startup program, so ask for the total fee and what happens after the coaching hours run out.",
+      "claims": [
+        "Helped more than 6,000 elective medical practices, per Projected Growth Consulting"
+      ],
+      "sources": [
+        "https://projectedgrowthconsulting.com/",
+        "https://projectedgrowthconsulting.com/business-startup-program"
+      ]
+    },
+    {
+      "slug": "md-business-advisors",
+      "name": "MD Business Advisors",
+      "url": "https://mdbusinessadvisors.com/",
+      "model": "Coaching programs and an online learning community, with custom consulting proposals",
+      "bestFor": "Owners who want lower-cost ongoing education plus optional consulting",
+      "price": "Programs from $199/mo",
+      "priceNum": 199,
+      "priceUnit": "per month",
+      "contract": null,
+      "coverage": "Based in Daytona Beach, FL",
+      "highlights": [
+        "Start, Grow and Thrive paths by practice stage",
+        "Programs start at $199 per month",
+        "2027 planning workshop listed at $499 per business",
+        "Serves aesthetics, wellness and functional medicine practices",
+        "In business more than 25 years, per its site"
+      ],
+      "watchOut": "The $199 price is for programs, not 1:1 consulting, whose fees are quoted case by case.",
+      "claims": [],
+      "sources": [
+        "https://mdbusinessadvisors.com/",
+        "https://medspabizu.com/consulting-coaching-programs-to-start-up-successfully/"
+      ]
+    },
+    {
+      "slug": "spa-advisors",
+      "name": "Spa Advisors",
+      "url": "https://spaadvisors.com/",
+      "model": "Financial feasibility, profitability and acquisition advisory, sold in modules or as full development",
+      "bestFor": "Financed founders, med spa buyers and multi-location operators who want numbers-first advice",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": null,
+      "coverage": "Nationwide (US); based in Phoenix, AZ",
+      "highlights": [
+        "Free 15-minute profitability review to start",
+        "Modules: feasibility, compensation realignment, profitability, acquisition review",
+        "Plan for an existing med spa in about 30 days",
+        "Does not take unfinanced concepts or branding-only projects",
+        "Founder Kathryn Moroz has 25 years of advisory experience"
+      ],
+      "watchOut": "Consulting fees are not published, and new builds require financing already in place.",
+      "claims": [
+        "One California client cut payroll from over 55% to 42% of revenue, per Spa Advisors"
+      ],
+      "sources": [
+        "https://spaadvisors.com/"
+      ]
+    },
+    {
+      "slug": "the-medspa-coach",
+      "name": "The Medspa Coach",
+      "url": "https://themedspacoach.com/",
+      "model": "Tiered launch packages with a set support period, plus revitalization packages for existing med spas",
+      "bestFor": "Small new med spas that want a defined package with on-site staff training",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": "Top Launchpad Complete tier is a 12-month subscription",
+      "coverage": null,
+      "highlights": [
+        "Three launch tiers with 3, 6 or 12 months of phone and Zoom support",
+        "Packages include market analysis, service menu and policy manual",
+        "Higher tiers add website, on-site staff training and EMR setup",
+        "Run by a consultant with 16 years in aesthetics, per its site"
+      ],
+      "watchOut": "No prices are published and it is a small boutique practice, so confirm who does the work and how many clients they carry.",
+      "claims": [],
+      "sources": [
+        "https://themedspacoach.com/",
+        "https://themedspacoach.com/consulting/"
+      ]
+    },
+    {
+      "slug": "stella-advisory",
+      "name": "Stella Advisory",
+      "url": "https://www.stellaadvisoryservices.com/",
+      "model": "Fractional operations leadership and growth advisory for aesthetic practices",
+      "bestFor": "Growing practices that need part-time executive operations help instead of a full-time COO",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": null,
+      "coverage": null,
+      "highlights": [
+        "Offers fractional leadership, growth and operations, and executive advisory",
+        "Free 30-minute discovery call",
+        "Principal Ashley Bunner has a decade in aesthetic practice operations",
+        "AmSpa members get 5% off the first three-month engagement"
+      ],
+      "watchOut": "Prices, coverage and engagement length are not published, so ask how many hours per month a fractional engagement includes.",
+      "claims": [],
+      "sources": [
+        "https://www.stellaadvisoryservices.com/",
+        "https://americanmedspa.org/resources/vendor-directory/business-consulting"
+      ]
+    }
+  ],
+  "costIntro": "Most med spa consultants quote after a free call, but published prices range from $199 a month for coaching programs to $250 for a single session and $2,500 plus $399 a month for a launch plan.",
+  "howToChoose": [
+    "Decide first whether you need startup help, ongoing operations coaching, sales training or a financial review, since most firms lean toward one.",
+    "Pick a consultant who has opened or run a med spa, not only a general business coach.",
+    "Ask for references from practices at your size and stage, ideally in your state.",
+    "Prefer a written scope with deliverables, hours and a fixed fee over an open-ended retainer.",
+    "Check whether the firm also sells software, marketing or products, and whether buying them is required.",
+    "Make sure a healthcare attorney handles entity setup and ownership rules, since a consultant cannot give legal advice.",
+    "Look for month-to-month or short terms first, then extend once you see results."
+  ],
+  "questions": [
+    "What exactly is included, and what costs extra?",
+    "What is the total fee, and is it fixed, hourly or monthly?",
+    "How long is the commitment, and how do I cancel?",
+    "Who on your team will actually do the work, and what is their med spa experience?",
+    "Can I speak with two clients who opened or grew a practice like mine?",
+    "Do you earn commissions or referral fees from vendors you recommend?",
+    "Do I have to use your software, marketing or partners?",
+    "Which parts should I take to a healthcare attorney or CPA instead?"
+  ],
+  "redFlags": [
+    "The firm promises a revenue number or a guaranteed break-even month.",
+    "It will not give a written scope or total fee before you sign.",
+    "It requires a long contract before you have seen any work.",
+    "It gives firm legal answers on ownership or delegation without telling you to check with an attorney.",
+    "It pushes you to buy its own software or vendors' devices as part of the plan.",
+    "It cannot name anyone on the team who has run a med spa."
+  ],
+  "faq": [
+    {
+      "q": "What does a med spa consultant do?",
+      "a": "A med spa consultant helps owners plan, open or improve the business side of a practice. Common work includes business plans, pricing, staffing, sales training, operations systems and financial reviews."
+    },
+    {
+      "q": "How much does a med spa consultant cost?",
+      "a": "Most firms do not publish prices and quote after a free call. Among firms that do publish, ClinAdvize lists $250 per session or $2,500 plus $399 a month, and MD Business Advisors lists programs from $199 a month."
+    },
+    {
+      "q": "Do I need a consultant to open a med spa?",
+      "a": "No, it is not required, but first-time owners often use one for the business plan, build-out and launch. A healthcare attorney is still the right source for entity setup and ownership rules."
+    },
+    {
+      "q": "Can a consultant handle med spa compliance and legal setup?",
+      "a": "Consultants can share general compliance checklists and policies, but they cannot give legal advice. Rules on ownership, medical directors and delegation vary by state, so check with your state medical or nursing board or a healthcare attorney."
+    },
+    {
+      "q": "How long does it take to open a med spa with a consultant?",
+      "a": "Timelines depend on funding and build-out. DermAesthetic Consulting says about 6 months without a build-out and 12 to 14 months with one, and Spa Advisors says typical openings take 6 to 12 months."
+    },
+    {
+      "q": "What is the difference between a med spa consultant and a marketing agency?",
+      "a": "A consultant works on the business itself, such as pricing, staffing, operations and finances. A marketing agency focuses on getting new patients through ads, SEO and social media, though some firms sell both."
+    },
+    {
+      "q": "What is a fractional COO for a med spa?",
+      "a": "A fractional COO is an experienced operations leader who works part time for your practice. It suits owners who need executive help with systems and team but cannot yet afford a full-time hire."
+    }
+  ]
+}

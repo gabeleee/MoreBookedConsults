@@ -1,0 +1,314 @@
+{
+ "category": "insurance",
+ "checked": "2026-12-07",
+ "keyword": "med spa insurance",
+ "keywords": [
+  "med spa insurance",
+  "med spa malpractice insurance",
+  "med spa liability insurance"
+ ],
+ "companies": [
+  {
+   "slug": "cmf-group",
+   "name": "CM&F Group",
+   "url": "https://www.cmfgroup.com/",
+   "model": "Online malpractice program for med spas and their providers, quoted and bound on its website",
+   "bestFor": "Owners who want a fast online group policy that covers the practice and its injectors",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "All 50 states plus DC listed in its state selector",
+   "highlights": [
+    "Policies are written on an occurrence form, so no tail is needed",
+    "Professional liability limits of $1M per claim, $6M aggregate",
+    "Covers NPs, PAs, RNs, estheticians and nurse injectors in one group plan",
+    "AmSpa partner program is underwritten by MedPro Group, rated A++ by A.M. Best",
+    "General liability, supervising physician and medical director coverage offered as add-ons"
+   ],
+   "watchOut": "Medical director coverage is limited to administrative services, so confirm how your supervising physician's clinical work is covered.",
+   "claims": [
+    "Save up to 50% vs. other top providers, per CM&F Group",
+    "Quotes in as little as five minutes, per CM&F Group"
+   ],
+   "sources": [
+    "https://www.cmfgroup.com/healthcare-group-liability-insurance/med-spa-malpractice-insurance/",
+    "https://www.cmfgroup.com/about-cm-f/cmf-partners/med-spa-professional-liability-for-amspa-members/"
+   ]
+  },
+  {
+   "slug": "heffernan-insurance-brokers",
+   "name": "Heffernan Insurance Brokers",
+   "url": "https://www.heffins.com/",
+   "model": "Independent broker that shops med spa malpractice and business coverage across carriers",
+   "bestFor": "Owners who want a broker to package malpractice, cyber and employment coverage together",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "Offices in CA, WA, OR, AZ, NV, UT, MO, MD, PA and HI; licensing by state not published",
+   "highlights": [
+    "Covers Botox, lasers, body contouring, IV hydration and hormone therapy",
+    "Adds general liability, cyber, employment practices and board complaint defense",
+    "Offers both tail and occurrence options depending on the carrier",
+    "Has been an AmSpa vendor affiliate"
+   ],
+   "watchOut": "The page does not name its carriers, so ask which insurer is on each quote and its A.M. Best rating.",
+   "claims": [],
+   "sources": [
+    "https://www.heffins.com/business-insurance/health-care/medical-malpractice-med-mal/medical-spa-malpractice-insurance/",
+    "https://www.heffins.com/locations/"
+   ]
+  },
+  {
+   "slug": "wellness-medical-protection-group",
+   "name": "Wellness Medical Protection Group (WMPG)",
+   "url": "https://wmpg.insure/",
+   "model": "Specialty broker placing med spa and wellness practices in surplus lines and standard markets",
+   "bestFor": "Practices that mix injectables with hormones, GLP-1 weight loss, IV or regenerative services",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "Licensed in all 50 states, per WMPG",
+   "highlights": [
+    "Working in this niche since 2001",
+    "Places 32 practice classes, including hormone therapy, weight loss and IV",
+    "Names Lloyd's, MedPro, Admiral and The Hartford among its markets",
+    "AmSpa members get free quotes and a consent form library"
+   ],
+   "watchOut": "Much of its coverage is surplus lines, which is not backed by state guaranty funds, so ask whether each quote is admitted or non-admitted.",
+   "claims": [],
+   "sources": [
+    "https://wmpg.insure/",
+    "https://wmpg.insure/amspa/",
+    "https://www.americanmedspa.org/?p=12363"
+   ]
+  },
+  {
+   "slug": "hudson-insurance-group",
+   "name": "Hudson Insurance Group (HudsonPro MedSpa)",
+   "url": "https://hudsoninsgroup.com/products/medical-professional-liability/medspa",
+   "model": "Carrier quick-quote malpractice product for small med spas, sold through agents and brokers",
+   "bestFor": "Small med spas doing standard FDA-approved, non-invasive aesthetic treatments",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "Available nationwide",
+   "highlights": [
+    "Quick quote for med spas under $4M revenue with no known losses",
+    "Standard limits of $1M per claim, $3M aggregate, claims-made",
+    "Deductible options of $0, $2,500 or $5,000",
+    "Laser hair removal claims capped at a $100,000 sublimit",
+    "Excludes liposuction, lipodissolve and mesotherapy"
+   ],
+   "watchOut": "The $100,000 laser hair removal sublimit is far below the main limit, so check it if lasers are a big part of your menu.",
+   "claims": [],
+   "sources": [
+    "https://hudsoninsgroup.com/products/medical-professional-liability/medspa"
+   ]
+  },
+  {
+   "slug": "admiral-insurance",
+   "name": "Admiral Insurance Group",
+   "url": "https://www.admiralins.com/professional-liability/medical-spas/",
+   "model": "Specialty carrier writing med spa professional liability through wholesale brokers",
+   "bestFor": "Larger or multi-location med spas that want high limits or offer newer services",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": null,
+   "highlights": [
+    "Limits up to $5M each claim and $10M aggregate",
+    "Eligible classes include Botox, fillers, lasers, pellets and weight loss",
+    "Most policies automatically cover newly added procedures",
+    "Multi-location operations can go on one policy",
+    "Member company of W. R. Berkley Corporation"
+   ],
+   "watchOut": "Coverage is claims-made and reported, so plan for tail coverage if you ever switch carriers or close.",
+   "claims": [],
+   "sources": [
+    "https://www.admiralins.com/professional-liability/medical-spas/"
+   ]
+  },
+  {
+   "slug": "nso",
+   "name": "NSO (Nurses Service Organization)",
+   "url": "https://www.nso.com/malpractice-insurance/individuals/aesthetics",
+   "model": "Individual malpractice policies for nurses and NPs doing aesthetic procedures, plus nursing firm coverage",
+   "bestFor": "Nurse injectors and NPs who want their own policy on top of the med spa's",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": null,
+   "highlights": [
+    "Covers nearly 100 non-surgical aesthetic procedures, including neurotoxins and fillers",
+    "Limits up to $1M per claim, $3M aggregate, higher available",
+    "Legal fees paid in addition to the liability limits",
+    "License defense up to $25,000",
+    "15% rate reduction for self-employed nurses in approved states"
+   ],
+   "watchOut": "This is mainly individual nurse coverage, so it does not replace an entity policy for the med spa itself.",
+   "claims": [],
+   "sources": [
+    "https://www.nso.com/malpractice-insurance/individuals/aesthetics"
+   ]
+  },
+  {
+   "slug": "insureon",
+   "name": "Insureon",
+   "url": "https://insureon.com/personal-care-business-insurance/medical-spas",
+   "model": "Online agency: one application, compare quotes from several carriers, buy and download a certificate",
+   "bestFor": "Small med spas that want quick online quotes for the business policies",
+   "price": "Avg $208/mo for malpractice among its med spa customers",
+   "priceNum": null,
+   "priceUnit": "per month",
+   "contract": null,
+   "coverage": null,
+   "highlights": [
+    "Average general liability cost of $52 a month for its med spa customers",
+    "Average business owner's policy cost of $102 a month",
+    "Offers workers' comp, cyber, EPLI, HIPAA defense and product liability",
+    "Division of SPG Insurance Solutions, based in Chicago"
+   ],
+   "watchOut": "Its averages come mostly from businesses under five employees, so a multi-provider med spa should expect higher malpractice quotes.",
+   "claims": [],
+   "sources": [
+    "https://insureon.com/personal-care-business-insurance/medical-spas"
+   ]
+  },
+  {
+   "slug": "world-insurance",
+   "name": "World Insurance Associates",
+   "url": "https://www.worldinsurance.com/product/medspa-insurance",
+   "model": "Licensed broker building custom med spa programs with treatment-specific endorsements",
+   "bestFor": "Med spas offering IV, hormone, weight loss or exosome treatments that need endorsements",
+   "price": "Avg about $2,800/yr premium, per World",
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": null,
+   "highlights": [
+    "Medical directors covered automatically",
+    "Endorsements for IV, hormones, weight loss, PRP and body contouring",
+    "Defense outside the limits and first dollar defense listed",
+    "Healthcare team has more than 40 years of experience"
+   ],
+   "watchOut": "The page does not name carriers or states, so ask which insurer backs each quote and whether it is admitted in your state.",
+   "claims": [],
+   "sources": [
+    "https://www.worldinsurance.com/product/medspa-insurance"
+   ]
+  },
+  {
+   "slug": "beauty-and-bodywork-insurance",
+   "name": "Beauty & Bodywork Insurance (BBI)",
+   "url": "https://www.insurebodywork.com/spa-insurance/medical-spa",
+   "model": "Med spa business policy quoted by a licensed agent after an online application",
+   "bestFor": "W-2 staffed med spas that want malpractice, liability and property from one place",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": null,
+   "highlights": [
+    "Only sold to med spa businesses, not individual providers",
+    "Covers injectables, lasers, IV drips, hormone therapy and weight loss",
+    "Add-ons include cyber, EPLI, umbrella and medical director E&O",
+    "Built for practices with W-2 staff"
+   ],
+   "watchOut": "Ask how 1099 contractors are handled, since the program is structured for W-2 staffed practices.",
+   "claims": [],
+   "sources": [
+    "https://www.insurebodywork.com/spa-insurance/medical-spa"
+   ]
+  },
+  {
+   "slug": "latent-insurance",
+   "name": "Latent Insurance Services",
+   "url": "https://latentinsure.com/med-spa-insurance/",
+   "model": "Independent brokerage that compares med spa packages from multiple carriers online",
+   "bestFor": "Small med spas, especially in California, that want a broker to bundle policies",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "California license listed; other states not stated",
+   "highlights": [
+    "Compares options from 20+ carriers",
+    "Packages malpractice, general liability, BOP, workers' comp and cyber",
+    "Online application with quote options often within minutes",
+    "Member of the Big I independent agents association"
+   ],
+   "watchOut": "Only a California license is listed, so confirm it can place coverage in your state before applying.",
+   "claims": [
+    "Bundling typically saves 15 to 25%, per Latent"
+   ],
+   "sources": [
+    "https://latentinsure.com/med-spa-insurance/",
+    "https://latentinsure.com/med-spa-insurance/malpractice-insurance/"
+   ]
+  }
+ ],
+ "costIntro": "Few insurers publish med spa prices, but Insureon reports its med spa customers pay about $208 a month for malpractice and World Insurance puts the average premium near $2,800 a year, with actual quotes depending on services, providers and limits.",
+ "howToChoose": [
+  "Decide whether you need an entity policy for the med spa, individual policies for each injector, or both.",
+  "Check whether the policy is occurrence or claims-made, and price the tail before you sign a claims-made policy.",
+  "List every service you offer, including IV, hormones, GLP-1s and lasers, and confirm each one is named or not excluded.",
+  "Compare sublimits for lasers, abuse and HIPAA, not just the headline per-claim limit.",
+  "Confirm how your medical director is covered, since some programs only cover administrative duties.",
+  "Ask whether the carrier is admitted in your state or placed through surplus lines.",
+  "Get at least one quote from a carrier program and one from a broker who specializes in med spas."
+ ],
+ "questions": [
+  "Is this policy written on an occurrence or a claims-made form?",
+  "If claims-made, what does tail coverage cost and what is my retroactive date?",
+  "Which of my services are covered, and which are excluded or sublimited?",
+  "Does the policy cover the business entity, each provider, or both?",
+  "How are my medical director and any 1099 contractors covered?",
+  "Are defense costs paid inside or outside the limits?",
+  "Which carrier writes this policy, what is its A.M. Best rating, and is it admitted in my state?",
+  "Do I have consent to settle, or can the insurer settle a claim without me?"
+ ],
+ "redFlags": [
+  "The quote does not name the insurance carrier behind the policy.",
+  "Services you offer, such as IV therapy or lasers, are missing from the application or covered by a tiny sublimit.",
+  "A claims-made policy is presented without any mention of tail coverage.",
+  "The agent says your medical director's own policy covers the whole practice.",
+  "Defense costs reduce your limits and nobody points that out.",
+  "The broker cannot say whether the policy is admitted or surplus lines."
+ ],
+ "faq": [
+  {
+   "q": "What insurance does a med spa need?",
+   "a": "Most med spas carry malpractice (professional liability) for treatments plus general liability for things like slips and falls. Many also add property, workers' comp, cyber and employment practices coverage. Requirements vary by state, so check with your state board and your broker."
+  },
+  {
+   "q": "How much is med spa malpractice insurance?",
+   "a": "Few carriers publish prices, and quotes depend on services, provider count, claims history and limits. Insureon reports about $208 a month on average for its med spa customers, and World Insurance cites an average near $2,800 a year."
+  },
+  {
+   "q": "Do nurse injectors need their own malpractice insurance if the med spa has a policy?",
+   "a": "Many owners require it so each provider has coverage that follows them to other jobs. A practice policy may not cover every role or location an injector works in. Ask your carrier how the group policy and individual policies fit together."
+  },
+  {
+   "q": "What is the difference between occurrence and claims-made coverage?",
+   "a": "Occurrence covers incidents that happened during the policy period even if the claim comes later. Claims-made only covers claims reported while the policy is active, so you usually need tail coverage when you switch or close."
+  },
+  {
+   "q": "Does the medical director's malpractice policy cover the med spa?",
+   "a": "Usually not. A physician's own policy generally covers their own practice, and the med spa needs coverage for the business and its other providers. Rules on supervision vary by state, so check with your state board or a healthcare attorney."
+  },
+  {
+   "q": "Does med spa insurance cover IV therapy, hormones and GLP-1 weight loss?",
+   "a": "Some programs list these services and some exclude or limit them. Declare every service on the application and get written confirmation that each one is covered."
+  },
+  {
+   "q": "Is med spa insurance required by law?",
+   "a": "Requirements vary by state and by license type, and workers' comp is commonly required once you have employees. Some supervision agreements and leases also require proof of malpractice coverage. Check with your state board or a healthcare attorney for your situation."
+  }
+ ]
+}
