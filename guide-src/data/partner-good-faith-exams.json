@@ -1,0 +1,351 @@
+{
+ "category": "good-faith-exams",
+ "checked": "2026-12-07",
+ "keyword": "good faith exam service",
+ "companies": [
+  {
+   "slug": "qualiphy",
+   "name": "Qualiphy",
+   "url": "https://qualiphy.me/",
+   "model": "On-demand telehealth good faith exams by physicians, PAs or NPs, paid per exam",
+   "bestFor": "Med spas that want pay-as-you-go exams with no monthly fee",
+   "price": "$27.99 per exam",
+   "priceNum": 27.99,
+   "priceUnit": "per exam",
+   "contract": "Pay as you go, cancel anytime, no sign-up or monthly fee",
+   "coverage": "48 states and DC (not Alabama or Mississippi), per its FAQ page",
+   "highlights": [
+    "Medical practices pay $28.99 per consultation, med spas $27.99",
+    "Med spa hours listed as 5am to 8pm PST Monday to Saturday",
+    "Patients do not need to create an account before screening",
+    "White-label option lets patients connect from your website, EMR or booking page",
+    "Integrated inside Aesthetic Record as a GFE partner"
+   ],
+   "watchOut": "Its own pages disagree on coverage (48 states on the FAQ page, 50 in newer material) and on closing hours, so confirm your state and the hours in writing.",
+   "claims": [
+    "Trusted by thousands of med spas and clinics, per Qualiphy",
+    "Clears 70+ med spa procedures, per Qualiphy"
+   ],
+   "sources": [
+    "https://qualiphy.me/",
+    "https://qualiphy.me/pricing",
+    "https://qualiphy.me/?p=19065",
+    "https://prospyrmed.com/blog/post/best-good-faith-exam-providers"
+   ]
+  },
+  {
+   "slug": "goodfaithexams-com",
+   "name": "GoodFaithExams.com",
+   "url": "https://goodfaithexams.com/",
+   "model": "Live video good faith exams by a provider licensed in the patient's state, flat fee per completed exam",
+   "bestFor": "Single or multi-location practices that want the lowest published flat rate and no minimums",
+   "price": "$26.99 per exam",
+   "priceNum": 26.99,
+   "priceUnit": "per exam",
+   "contract": "No contracts, subscriptions, minimums, setup or onboarding fees",
+   "coverage": "All 50 states, per GoodFaithExams.com",
+   "highlights": [
+    "Billed only when the exam is completed, cleared or not",
+    "Same rate at every location, no volume discounts",
+    "Open Monday to Sunday, including after-hours and weekends",
+    "Exams documented in SOAP format with consent and provider credentials",
+    "Founder and medical director is Dr. Micah Craig, MD"
+   ],
+   "watchOut": "It launched in 2026, its FAQ lists $27.99 while its pricing page says $26.99, and medical director services are not included, so confirm the rate and your oversight setup.",
+   "claims": [
+    "Connects patients to a provider in under a minute, per GoodFaithExams.com"
+   ],
+   "sources": [
+    "https://goodfaithexams.com/",
+    "https://goodfaithexams.com/good-faith-exams-pricing/",
+    "https://goodfaithexams.com/how-good-faith-exams-work/"
+   ]
+  },
+  {
+   "slug": "spakinect",
+   "name": "Spakinect",
+   "url": "https://www.spakinect.com/",
+   "model": "Membership plus per-patient telehealth good faith exams by W-2 employed providers",
+   "bestFor": "Med spas that want a membership with compliance support and member perks",
+   "price": "From $99/mo plus per-exam fees",
+   "priceNum": 99,
+   "priceUnit": "per month",
+   "contract": null,
+   "coverage": "39 states plus DC listed on its states page",
+   "highlights": [
+    "Up to 11 treatments can be assessed in one exam",
+    "Covers 180+ treatments",
+    "Providers are W-2 employees with 40+ hours of onboarding",
+    "Membership includes over $3,500 in partner benefits, such as AmSpa",
+    "In business since 2012"
+   ],
+   "watchOut": "The per-exam fee on top of the $99 membership is not published, so ask for the full per-patient cost before comparing.",
+   "claims": [
+    "1.56 million+ exams completed for 4,500+ med spas, per Spakinect",
+    "100% medical board audit pass rate and 31-second average connection, per Spakinect"
+   ],
+   "sources": [
+    "https://www.spakinect.com/",
+    "https://www.spakinect.com/pricing",
+    "https://www.spakinect.com/states-we-service"
+   ]
+  },
+  {
+   "slug": "medical-health-covers",
+   "name": "Medical Health Covers",
+   "url": "https://healthcoversonline.com/",
+   "model": "Telehealth good faith exams by licensed providers, paid per completed exam",
+   "bestFor": "Practices in its 10 listed states that want a per-exam rate with no minimums",
+   "price": "$27 per exam",
+   "priceNum": 27,
+   "priceUnit": "per exam",
+   "contract": "No contracts or monthly minimums, cancel anytime",
+   "coverage": "CA, TX, FL, NV, AZ, CO, IL, GA, NM, WA (regional)",
+   "highlights": [
+    "Based in Redondo Beach, California",
+    "Offers on-demand, scheduled, and video or online review exams",
+    "Optional exam video recording where consent rules allow",
+    "Support open 7 days, 7am to 6pm Monday to Saturday"
+   ],
+   "watchOut": "It covers only 10 states and describes itself as a technology platform connecting you to providers, so confirm who the treating provider is and their license state.",
+   "claims": [
+    "Supported workflows for over 100,000 good faith exams, per Medical Health Covers",
+    "Supports hundreds of med spa clinics, per Medical Health Covers"
+   ],
+   "sources": [
+    "https://healthcoversonline.com/",
+    "https://healthcoversonline.com/good-faith-exams-medspa-compliance/"
+   ]
+  },
+  {
+   "slug": "medicalgfe",
+   "name": "MedicalGFE",
+   "url": "https://medicalgfe.com/",
+   "model": "Video good faith exams by independent California-licensed MDs, NPs and PAs, per completed exam",
+   "bestFor": "California-only med spas that do not need same-hour clearance",
+   "price": "$25 per exam",
+   "priceNum": 25,
+   "priceUnit": "per exam",
+   "contract": "No monthly fee, setup fee, minimum or medical director retainer",
+   "coverage": "California only (regional)",
+   "highlights": [
+    "Started but uncompleted exams are not billed",
+    "Clinical review in 24 to 48 hours after intake",
+    "BAA signed at onboarding at no extra charge",
+    "Consolidated billing for groups with 5+ California locations"
+   ],
+   "watchOut": "The 24 to 48 hour review window means it does not fit walk-in or same-day treatment, so plan exams ahead of appointments.",
+   "claims": [],
+   "sources": [
+    "https://medicalgfe.com/",
+    "https://medicalgfe.com/med-spa-telehealth-pricing-medicalgfe/"
+   ]
+  },
+  {
+   "slug": "docuspa",
+   "name": "DocUspa",
+   "url": "https://www.docuspa.com/",
+   "model": "Live telehealth video clearance exams through its own network of board-certified providers",
+   "bestFor": "Clinics that want same-day clearances across many procedure types",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "Nationwide, per DocUspa (no state list published)",
+   "highlights": [
+    "Advertises same-day clearances",
+    "Covers 11 procedure categories, including neurotoxins, fillers and semaglutide",
+    "Setup takes less than 10 minutes, per its site"
+   ],
+   "watchOut": "No price, terms or state list are published on its site, so ask for all three before signing up.",
+   "claims": [
+    "200+ clinics have joined, per DocUspa"
+   ],
+   "sources": [
+    "https://www.docuspa.com/"
+   ]
+  },
+  {
+   "slug": "wellness-md-group",
+   "name": "Wellness MD Group",
+   "url": "https://wellnessmdgroup.com/good-faith-exams",
+   "model": "Live video or async good faith exams by MDs, DOs, NPs or PAs, custom priced",
+   "bestFor": "Clinics switching providers that want a custom quote against current pricing",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "All 50 states, per Wellness MD Group",
+   "highlights": [
+    "Offers both live video and async exams depending on state and treatment",
+    "State-specific workflows and location pages",
+    "Will run a savings comparison against your current pricing"
+   ],
+   "watchOut": "Pricing and contract terms are not published, so get a written quote and ask which states require live video rather than async.",
+   "claims": [
+    "Clearances often happen within minutes, per Wellness MD Group"
+   ],
+   "sources": [
+    "https://wellnessmdgroup.com/good-faith-exams"
+   ]
+  },
+  {
+   "slug": "guardianmd",
+   "name": "GuardianMD (Guardian Medical Direction)",
+   "url": "https://guardianmedicaldirection.com/good-faith-exams-telemedicine/",
+   "model": "Live video exams by NPs or PAs in the same practice as your medical director",
+   "bestFor": "Practices that want GFEs tied to a medical director or collaborating physician",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "All states except Alaska and Mississippi, per GuardianMD",
+   "highlights": [
+    "On-demand or scheduled exams, 7 days a week",
+    "Exam providers work in the same practice as your medical director",
+    "Event coverage offered for an extra fee",
+    "Also matches practices with medical directors"
+   ],
+   "watchOut": "Pricing is quote only and the GFE service is built around its medical director program, so ask whether you can buy exams without it.",
+   "claims": [
+    "Works with 4,000+ wellness clinics, per GuardianMD"
+   ],
+   "sources": [
+    "https://guardianmedicaldirection.com/",
+    "https://guardianmedicaldirection.com/good-faith-exams-telemedicine/",
+    "https://guardianmedicaldirection.com/news/good-faith-exams-telemedicine-clearance/"
+   ]
+  },
+  {
+   "slug": "trueeval",
+   "name": "TrueEval",
+   "url": "https://trueeval.com/",
+   "model": "Full clinical visits by TrueEval Medical Group clinicians, sold inside a scoped clinical program",
+   "bestFor": "Multi-state or larger operators building a full telehealth program, not just clearances",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": "Scoped written agreement, no state or volume minimum",
+   "coverage": "All 50 states plus DC, scoped per state",
+   "highlights": [
+    "Good faith exams are not sold separately",
+    "Clinicians practice under TrueEval Medical Group PLLC",
+    "Published GFE guides for CA, TX, KY, VA, CT, MA and NV",
+    "Each visit covers one clinical concern"
+   ],
+   "watchOut": "Pricing and turnaround are only set in the agreement, so have your counsel review service levels before signing.",
+   "claims": [],
+   "sources": [
+    "https://trueeval.com/",
+    "https://trueeval.com/services/good-faith-exams"
+   ]
+  },
+  {
+   "slug": "cuvo",
+   "name": "Cuvo Health",
+   "url": "https://cuvo.co/",
+   "model": "Telehealth prescription program platform with good faith exams included on every plan",
+   "bestFor": "Med spas also launching GLP-1, hormone or other prescription programs",
+   "price": "From $997/mo plus $9,800 setup",
+   "priceNum": 997,
+   "priceUnit": "per month",
+   "contract": "Month to month after setup, cancel anytime",
+   "coverage": "Licensed providers in all 50 states, per Cuvo",
+   "highlights": [
+    "Good faith exams included with no per-exam fee",
+    "Program consults cost $25 each when completed",
+    "Grow plan is $2,500/mo after $15,000 setup",
+    "Medication, labs and live video visits are billed separately"
+   ],
+   "watchOut": "The setup fee only makes sense if you will run its prescription programs, so compare against per-exam vendors if you only need clearances.",
+   "claims": [
+    "300+ providers licensed across all 50 states and DC, per Cuvo"
+   ],
+   "sources": [
+    "https://cuvo.co/pricing",
+    "https://cuvo.co/blog/good-faith-exam-telehealth-for-med-spas"
+   ]
+  },
+  {
+   "slug": "medspire-health",
+   "name": "MedSpire Health",
+   "url": "https://medspire-health.com/good-faith-exams/",
+   "model": "On-demand, scheduled or async good faith exams by advanced practitioners or physicians, billed per exam",
+   "bestFor": "Clinics without an on-staff NP or PA that want a branded exam interface",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": "per exam",
+   "contract": null,
+   "coverage": null,
+   "highlights": [
+    "Based in Seattle, Washington",
+    "Offers on-demand, scheduled and async exams",
+    "Exams typically completed the same day",
+    "Hours listed as Monday to Friday, 9am to 5pm"
+   ],
+   "watchOut": "It publishes no price or state list and lists weekday-only hours, so check weekend coverage if you treat on Saturdays.",
+   "claims": [],
+   "sources": [
+    "https://medspire-health.com/good-faith-exams/"
+   ]
+  }
+ ],
+ "costIntro": "Published per-exam rates run from $25 (MedicalGFE, California only) to $27.99 (Qualiphy), while Spakinect starts at $99/mo plus exam fees and Cuvo bundles exams into plans from $997/mo.",
+ "howToChoose": [
+  "Confirm the vendor has providers licensed in every state where your patients sit during the exam.",
+  "Ask whether exams are live video or async, and check which one your state board accepts.",
+  "Match turnaround to your schedule, since some vendors connect in minutes and others take 24 to 48 hours.",
+  "Check the hours against your own, especially evenings and Saturdays when walk-ins happen.",
+  "Ask how many treatments one exam covers and how long the clearance lasts before a new exam is needed.",
+  "Prefer vendors that plug into your booking system or EMR so staff do not copy notes by hand.",
+  "Remember an exam vendor is not a medical director, so confirm who supervises your treatments."
+ ],
+ "questions": [
+  "Which states are your providers licensed in today, and is my state fully covered?",
+  "Are your exams live video, async, or both, and which do you use in my state?",
+  "What is the all-in cost per exam, including any membership, after-hours or multi-treatment fees?",
+  "Am I billed if the patient is deferred or declined, or if they drop off mid-exam?",
+  "What are your provider hours, and how fast does a patient usually connect?",
+  "How many treatments does one exam cover, and for how long?",
+  "What documentation do I receive, and does it go into my EMR automatically?",
+  "Do you sign a BAA, and how long do you keep exam records?"
+ ],
+ "redFlags": [
+  "The vendor will not say which states its providers are licensed in.",
+  "Exams are a short questionnaire with no provider review, in a state that expects a live exam.",
+  "Approval is promised before the provider has seen the patient's history.",
+  "Pricing is only on a call and the vendor will not put the per-exam cost in writing.",
+  "No BAA is offered, or the vendor cannot explain where exam records are stored.",
+  "Contract terms include a long minimum volume or auto-renewal you did not ask for."
+ ],
+ "faq": [
+  {
+   "q": "What is a good faith exam?",
+   "a": "A good faith exam is an evaluation by a licensed provider before a patient gets a medical aesthetic treatment like Botox or filler. It sets up the provider-patient relationship for that treatment. Exact rules vary by state."
+  },
+  {
+   "q": "Can a good faith exam be done by telehealth?",
+   "a": "Many states allow telehealth good faith exams when the provider is licensed in the patient's state. Some states expect live video rather than an async questionnaire. Rules vary by state, so check with your state board or a healthcare attorney."
+  },
+  {
+   "q": "Who can perform a good faith exam?",
+   "a": "It is usually a physician, physician assistant or nurse practitioner, depending on the state. Some states require delegation or collaboration with a physician. Check your state medical and nursing board rules."
+  },
+  {
+   "q": "How much does a good faith exam service cost?",
+   "a": "Published per-exam prices in this list run from $25 to $27.99. Some vendors charge a monthly membership on top, and others quote only on a call."
+  },
+  {
+   "q": "How often does a patient need a new good faith exam?",
+   "a": "Many vendors suggest at least once a year, plus a new exam when the treatment changes or the patient's health changes. Some states set shorter cycles, so confirm with your medical director."
+  },
+  {
+   "q": "Is a good faith exam service the same as a medical director?",
+   "a": "No. A good faith exam service clears individual patients, while a medical director oversees your protocols and staff. Most med spas still need medical oversight, and requirements vary by state."
+  },
+  {
+   "q": "How is Qualiphy priced?",
+   "a": "Qualiphy lists $27.99 per exam for med spas with no sign-up or monthly fee. Its FAQ says it serves 48 states and DC."
+  }
+ ]
+}

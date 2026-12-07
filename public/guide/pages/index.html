@@ -24,7 +24,7 @@
     <nav class="nav-links">
       <a href="/best-med-spa-software/">Software</a>
       <a href="/best-med-spa-marketing-agencies/">Agencies</a>
-      <a href="#partners">Partners</a>
+      <a href="/partners/">Partners</a>
       <a href="/compare/">Compare</a>
       <a href="/med-spa-software-statistics/">Data</a>
     </nav>
@@ -145,7 +145,7 @@
       </div>
       <div><b>Software</b><a href="/best-med-spa-software/">Booking software</a><a href="/best-med-spa-emr/">EMR and charting</a><a href="/best-patient-financing-for-med-spas/">Patient financing</a><a href="/compare/">Comparisons</a></div>
       <div><b>Agencies</b><a href="/best-med-spa-marketing-agencies/">Marketing agencies</a><a href="/best-med-spa-seo-companies/">SEO companies</a><a href="/#agencies">Agency picks</a><a href="/#match">Match me with an agency</a></div>
-      <div><b>Partners</b><a href="/#partners">Medical directors</a><a href="/#partners">Good faith exams</a><a href="/#partners">Insurance</a><a href="/#partners">Consultants</a></div>
+      <div><b>Partners</b><a href="/med-spa-medical-director/">Medical directors</a><a href="/good-faith-exam-services/">Good faith exams</a><a href="/med-spa-insurance/">Insurance</a><a href="/best-med-spa-consultants/">Consultants</a></div>
       <div><b>Company</b><a href="/about/">About</a><a href="/about/#how-we-review">How we review</a><a href="/about/#money">How we make money</a><a href="/about/#vendors">For vendors</a><a href="/about/#contact">Contact</a></div>
     </div>
     <div class="f-bot">
@@ -336,15 +336,18 @@ const PT = [
   {name:"Medical Directors & GFEs", items:[
     ["moxie","Medical director matching","Helps new and growing spas find a medical director from its physician network.",["Medical director matching","Help with compliance setup","Bundled with its spa software"]],
     ["qualiphy","Telehealth good faith exams","Good faith exams by video, so clients can be cleared before treatment.",["Video good faith exams","Works in many states","Pay per exam"]]],
-   cta:["Need a medical director in your state?","Tell us your state and treatments, and we'll introduce options that fit.","Find a medical director"]},
+   cta:["Need a medical director in your state?","Tell us your state and treatments, and we'll introduce options that fit.","Find a medical director"],
+   more:[["med-spa-medical-director.html","Compare medical director services"],["good-faith-exam-services.html","Compare good faith exam services"]]},
   {name:"Insurance", items:[
     ["cmf","Malpractice insurance","Malpractice coverage for med spa owners and their providers.",["Owner and provider policies","Built for aesthetic practices","Quotes online"]],
-    ["heffernan","Insurance broker","A broker that shops med spa malpractice and business coverage for you.",["Compares several carriers","Malpractice and business policies","One point of contact"]],
-    ["hiscox","Business insurance","General liability and business coverage for small practices.",["General liability","Property and cyber options","Quotes online"]]]},
+    ["heffernan","Insurance broker","A broker that shops med spa malpractice and business coverage for you.",["Compares several carriers","Malpractice and business policies","One point of contact"]],],
+   cta:["Shopping for med spa insurance?","Tell us your state and who you need covered, and we'll introduce brokers and carriers that fit.","Get insurance options"],
+   more:[["med-spa-insurance.html","Compare med spa insurance options"]]},
   {name:"Consultants", items:[
     ["acara","Med spa business consulting","Help opening a med spa from scratch or growing an existing one.",["Startup planning","Operations and staffing","Growth strategy"]],
     ["illumination","Med spa business consulting","Consulting for owners who want to fix operations and grow.",["Business reviews","Pricing and menus","Team training"]]],
-   cta:["Opening a new med spa?","Tell us where you are in the process, and we'll introduce consultants who fit.","Match me with a consultant"]}
+   cta:["Opening a new med spa?","Tell us where you are in the process, and we'll introduce consultants who fit.","Match me with a consultant"],
+   more:[["best-med-spa-consultants.html","Compare med spa consultants"]]}
 ];
 let pc = 0;
 function renderPartners(){
@@ -357,7 +360,7 @@ function renderPartners(){
       <p>${d}</p>
       <ul>${pts.map(x=>`<li>${chk}${x}</li>`).join('')}</ul>
       <div class="c-btns"><a class="btn" href="#match">Request intro</a></div>
-    </div>`).join('') + (t.cta ? `<div class="pc cta"><h3>${t.cta[0]}</h3><p>${t.cta[1]}</p><a class="btn btn-pink" href="#match">${t.cta[2]}</a></div>` : '');
+    </div>`).join('') + (t.cta ? `<div class="pc cta"><h3>${t.cta[0]}</h3><p>${t.cta[1]}</p><a class="btn btn-pink" href="#match">${t.cta[2]}</a>${(t.more||[]).map(([h,l])=>`<a class="pc-more" href="${h}">${l} →</a>`).join('')}</div>` : '');
 }
 renderPartners();
 

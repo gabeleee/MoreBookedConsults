@@ -272,3 +272,5 @@ header{background:var(--bg);position:sticky;top:0;z-index:10}
 .m-sub{font-size:15px;color:var(--soft);margin-top:4px}
 .m-err{font-size:13px;color:var(--bad);margin-top:8px}
 .m-field .btn:disabled{opacity:.7}
+
+.pc-more{position:relative;display:block;margin-top:12px;font-weight:700;font-size:14.5px;color:var(--pink);text-decoration:underline}

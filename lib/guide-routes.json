@@ -36,6 +36,26 @@
   "file": "pricing.html"
  },
  {
+  "url": "/partners/",
+  "file": "partners.html"
+ },
+ {
+  "url": "/med-spa-medical-director/",
+  "file": "med-spa-medical-director.html"
+ },
+ {
+  "url": "/good-faith-exam-services/",
+  "file": "good-faith-exam-services.html"
+ },
+ {
+  "url": "/best-med-spa-consultants/",
+  "file": "best-med-spa-consultants.html"
+ },
+ {
+  "url": "/med-spa-insurance/",
+  "file": "med-spa-insurance.html"
+ },
+ {
   "url": "/compare/",
   "file": "compare.html"
  },
