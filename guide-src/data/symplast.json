@@ -1,0 +1,268 @@
+{
+ "name": "Symplast",
+ "url": "https://symplast.com/",
+ "by": "Mobile EHR, practice management and CRM by",
+ "cat": "EMR & charting",
+ "catHref": "emr.html",
+ "metaDesc": "Our Symplast review for med spa owners: what the mobile EHR includes, contract terms, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "EHR and charting",
+  "Mobile first",
+  "Plastic surgery focus"
+ ],
+ "score": 4.2,
+ "take": "A mobile-first EHR built for plastic surgery.",
+ "takeRest": "Charts, photos, payments and a CRM on iPhone and iPad, sold on a one-year contract.",
+ "facts": [
+  [
+   "Starting price",
+   "Quote only"
+  ],
+  [
+   "Contract",
+   "1 year, paid monthly"
+  ],
+  [
+   "Setup",
+   "One-time setup fee"
+  ],
+  [
+   "E-prescribe",
+   "Yes, mobile"
+  ],
+  [
+   "Devices",
+   "iPhone, iPad, Mac or PC"
+  ],
+  [
+   "Best for",
+   "Plastic surgery + med spa"
+  ],
+  [
+   "Award",
+   "Best in KLAS 2026, per Symplast"
+  ]
+ ],
+ "factsNote": "From Symplast's website, checked December 2026. Symplast does not publish prices.",
+ "overview": [
+  "Symplast is a mobile-first EHR, practice management and CRM platform for aesthetic plastic surgery practices and med spas.",
+  "It includes AI Scribe, e-prescribing, digital consents, before and after media, payments and a patient app.",
+  "Symplast says it was named Best in KLAS 2026 for ambulatory plastic surgery."
+ ],
+ "shots": [
+  {
+   "src": "img/symplast/shot-1.webp",
+   "cap": "AI consult note in the chart"
+  },
+  {
+   "src": "img/symplast/shot-2.webp",
+   "cap": "Calendar"
+  },
+  {
+   "src": "img/symplast/shot-3.webp",
+   "cap": "Practice flow board"
+  },
+  {
+   "src": "img/symplast/shot-4.webp",
+   "cap": "Estimate and invoice"
+  },
+  {
+   "src": "img/symplast/shot-5.webp",
+   "cap": "Home dashboard"
+  }
+ ],
+ "shotCredit": "Symplast (App Store)",
+ "whoFor": [
+  "Symplast fits plastic surgery practices with a med spa side that want everything on an iPad or iPhone.",
+  "Standalone med spas focused on injectables may find the surgery features and one-year contract more than they need."
+ ],
+ "verdict": "Symplast makes the most sense if a surgeon runs the practice. For a pure med spa, compare it against Aesthetic Record before signing a one-year deal.",
+ "rank": "",
+ "ratings": {
+  "Charting": 4.4,
+  "Injection mapping": 3.9,
+  "Photos": 4.5,
+  "Ease of use": 4.3,
+  "Customer support": 4.4,
+  "Value for money": 3.9
+ },
+ "pros": [
+  "Runs fully on iPhone and iPad",
+  "AI Scribe and ambient listening",
+  "Photo and video management with annotation",
+  "CRM with missed-call text-back",
+  "Support and training included"
+ ],
+ "cons": [
+  "No published pricing",
+  "One-year contract and setup fee",
+  "Built mainly for plastic surgery",
+  "No named injection mapping tool"
+ ],
+ "pricing": {
+  "lead": "Symplast sells three tiers, all priced by quote.",
+  "plans": [
+   {
+    "n": "Launch",
+    "d": "Full platform with concierge support",
+    "priceTxt": "Quote",
+    "inc": [
+     "EHR, scheduling, AI Scribe and eRx",
+     "CRM and communication suite",
+     "Payments and in-app photos",
+     "Inventory"
+    ],
+    "cta": "Get a quote ↗"
+   },
+   {
+    "n": "Growth",
+    "d": "Adds a growth execution team",
+    "priceTxt": "Quote",
+    "inc": [
+     "Everything in Launch",
+     "Campaign management",
+     "Lead capture and recall campaigns",
+     "Monthly optimization sessions"
+    ],
+    "cta": "Get a quote ↗"
+   },
+   {
+    "n": "Velocity",
+    "d": "Invite-only partnership for large practices",
+    "priceTxt": "Invite only",
+    "inc": [
+     "Full platform",
+     "Dedicated growth strategist",
+     "In-practice training",
+     "Monthly reporting"
+    ],
+    "cta": "Learn more ↗"
+   }
+  ],
+  "src": "Source: symplast.com, checked December 2026. No pricing page was found. Symplast's switching FAQ says the standard agreement is one year paid monthly, with a one-time setup fee and a flat data migration fee quoted up front."
+ },
+ "features": {
+  "Charting (EHR)": [
+   "Templates and macros",
+   "AI Scribe and ambient listening",
+   "Voice and handwriting to text",
+   "Digital consents and intake portal",
+   "Mobile e-prescribe",
+   "Insurance billing"
+  ],
+  "Media": [
+   "Before and after photos and video",
+   "In-app annotation",
+   "Tagging and albums",
+   "Shareable patient sets",
+   "Photo consent forms"
+  ],
+  "Practice and payments": [
+   "Scheduling and online requests",
+   "Text and email reminders",
+   "Practice flow board",
+   "Tap to pay, payment links and cards on file",
+   "Payment plans and memberships",
+   "Booking deposits and CareCredit"
+  ],
+  "CRM and AI": [
+   "Lead capture and follow-up",
+   "Missed-call text-back",
+   "Two-way texting and calling",
+   "Reputation and social planner",
+   "AI chatbot",
+   "Patient app"
+  ]
+ },
+ "fit": [
+  [
+   "Charting and AI Scribe",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "Photo annotation, check in demo"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Memberships and payment plans",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Online booking",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Multiple locations",
+   "ask",
+   "Check in demo"
+  ]
+ ],
+ "alts": [
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user",
+   "Built for injectors, published pricing."
+  ],
+  [
+   "patientnow",
+   4.3,
+   "Quote",
+   "EMR with RxPhoto and marketing."
+  ],
+  [
+   "nextech",
+   4.1,
+   "Quote",
+   "Multi-specialty EHR with TouchMD."
+  ],
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Booking-first with lighter charting."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Symplast cost?",
+   "Symplast doesn't publish prices. Its standard agreement is one year paid monthly, plus a one-time setup fee and a flat data migration fee."
+  ],
+  [
+   "Does Symplast work on an iPad?",
+   "Yes. Symplast is built mobile first and runs on iPhone and iPad, plus Mac or Windows computers."
+  ],
+  [
+   "Is Symplast HIPAA compliant?",
+   "Symplast describes its platform and messaging as HIPAA compliant. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Can Symplast move my data from another EMR?",
+   "Symplast says it migrates data from Nextech, PatientNow, ModMed, DrChrono, Aesthetic Record and others."
+  ],
+  [
+   "Is Symplast good for a med spa without a surgeon?",
+   "It can work, but it's built mainly for plastic surgery. Injector-led spas should also look at Aesthetic Record."
+  ]
+ ]
+}

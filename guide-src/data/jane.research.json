@@ -1,0 +1,19 @@
+{
+ "checked": "2026-12",
+ "sources": [
+  "https://jane.app/pricing",
+  "https://jane.app/features",
+  "https://jane.app/",
+  "https://jane.app/guide/is-jane-hipaa-compliant",
+  "Apple App Store id1590241313 (Jane for Clients)"
+ ],
+ "uncertain": [
+  "Per-practitioner rates for full-time and part-time licenses not shown on pricing page",
+  "Contract terms not stated",
+  "Multi-location support, deposits, no-show fees, photos, injection mapping not verified",
+  "Jane does not mention med spas on its site",
+  "Screenshots: 5 from jane.app homepage marketing images, 1 from patient app store listing (practitioner UI is mock data)",
+  "Logo is the Jane for Clients App Store icon (full-bleed teal square)",
+  "ePrescribe 'coming soon this winter' per jane.app"
+ ]
+}

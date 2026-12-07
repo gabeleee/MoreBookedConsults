@@ -1,0 +1,276 @@
+{
+ "name": "Aesthetic Record",
+ "url": "https://www.aestheticrecord.com/",
+ "by": "Med spa EMR and practice software by",
+ "cat": "EMR & charting",
+ "catHref": "emr.html",
+ "metaDesc": "Our Aesthetic Record review for med spa owners: real per-user pricing, injection mapping, photos, pros and cons, and alternatives.",
+ "badge": "Best for injectors",
+ "tags": [
+  "EMR and charting",
+  "Injection mapping",
+  "Per-user pricing"
+ ],
+ "score": 4.6,
+ "take": "Charting built around how injectors actually work.",
+ "takeRest": "Injection points, units and photos on an iPad, plus booking, memberships and payments.",
+ "facts": [
+  [
+   "Starting price",
+   "$15/user/mo"
+  ],
+  [
+   "Onboarding",
+   "$399 one time"
+  ],
+  [
+   "Contract",
+   "No monthly contract"
+  ],
+  [
+   "Free trial",
+   "14 days, risk free"
+  ],
+  [
+   "E-prescribe",
+   "Add-on, from $31/mo"
+  ],
+  [
+   "Best for",
+   "Injector-led spas"
+  ],
+  [
+   "HIPAA",
+   "Yes, per Aesthetic Record"
+  ]
+ ],
+ "factsNote": "Prices from Aesthetic Record's pricing page, checked December 2026.",
+ "overview": [
+  "Aesthetic Record is an EMR and practice platform made for med spas.",
+  "Providers chart on an iPad or iPhone, marking injection points, products and units right on the patient's photo.",
+  "It also covers booking, memberships, inventory, payments and online sales, priced per user each month."
+ ],
+ "shots": [
+  {
+   "src": "img/aesthetic-record/shot-1.webp",
+   "cap": "Injection mapping on iPad"
+  },
+  {
+   "src": "img/aesthetic-record/shot-2.webp",
+   "cap": "Patient chart with photos"
+  },
+  {
+   "src": "img/aesthetic-record/shot-3.webp",
+   "cap": "Calendar on iPad"
+  },
+  {
+   "src": "img/aesthetic-record/shot-4.webp",
+   "cap": "Injection mapping on iPhone"
+  },
+  {
+   "src": "img/aesthetic-record/shot-5.webp",
+   "cap": "Taking a payment"
+  },
+  {
+   "src": "img/aesthetic-record/shot-6.webp",
+   "cap": "Patient profile in AR ONE"
+  }
+ ],
+ "shotCredit": "Aesthetic Record (App Store)",
+ "whoFor": [
+  "Aesthetic Record fits injector-led spas that want serious charting and photos at the center of the business.",
+  "Spas that care most about a polished client booking experience may prefer Boulevard and connect a charting tool."
+ ],
+ "verdict": "For injectors, this is the charting tool to beat. Budget for the $399 onboarding fee and the eRx add-on if you prescribe.",
+ "rank": "Ranked #1 for charting",
+ "ratings": {
+  "Charting": 4.8,
+  "Injection mapping": 4.9,
+  "Photos": 4.7,
+  "Ease of use": 4.3,
+  "Customer support": 4.4,
+  "Value for money": 4.6
+ },
+ "pros": [
+  "Injection points, products and units marked on photos",
+  "Low per-user price with no monthly contract",
+  "Before and after photos with alignment and video",
+  "Medical director sign-off and chart audits",
+  "Memberships, deposits and online sales built in"
+ ],
+ "cons": [
+  "$399 onboarding fee per plan",
+  "E-prescribing and AI charting cost extra",
+  "Charting happens mainly in the iOS app",
+  "Booking feels less polished than Boulevard"
+ ],
+ "pricing": {
+  "lead": "Two plans priced per user each month, plus Enterprise for groups.",
+  "plans": [
+   {
+    "n": "Essentials",
+    "d": "Core EMR, booking and payments",
+    "m": 15,
+    "unit": "per user",
+    "inc": [
+     "Photo management and charting",
+     "Medical director oversight",
+     "Memberships, packages and patient wallet",
+     "Online booking and inventory",
+     "$399 one-time onboarding"
+    ]
+   },
+   {
+    "n": "Accelerator",
+    "d": "Adds integrations, dashboards and video",
+    "m": 19,
+    "unit": "per user",
+    "pop": 1,
+    "inc": [
+     "Everything in Essentials",
+     "Before and after videos",
+     "KPI dashboards and time tracking",
+     "Integrations like RepeatMD, TouchMD and PatientFi",
+     "$399 one-time onboarding"
+    ]
+   },
+   {
+    "n": "Enterprise",
+    "d": "Multi-location groups and franchises",
+    "m": null,
+    "inc": [
+     "Multi-location dashboards",
+     "Account cloning across locations",
+     "Strategic account manager",
+     "Onsite setup and training"
+    ],
+    "cta": "Contact Aesthetic Record"
+   }
+  ],
+  "src": "Source: Aesthetic Record's pricing page (aestheticrecord.com/pricing), checked December 2026. Add-ons: Cloud eRx from $31 to $40 per prescriber per month ($40 to $45 with controlled substances), ChartSmart AI $30, $50 or $75 per month. AR Pay, two-way texting and eFax cost extra. Confirm with Aesthetic Record before you buy."
+ },
+ "features": {
+  "Charting": [
+   "Procedure charting and templates",
+   "Injection points and units on photos",
+   "Chart sign-off and medical director audits",
+   "ChartSmart AI charting (add-on)",
+   "Cloud eRx and EPCS (add-on)",
+   "Good faith exam tracking",
+   "Telehealth and Qualiphy integration"
+  ],
+  "Photos": [
+   "High-res before and after photos and video",
+   "SmartMatch ghost alignment",
+   "Side-by-side comparisons",
+   "Photo and video consent forms",
+   "Export for marketing"
+  ],
+  "Payments and booking": [
+   "Chart-to-cart checkout",
+   "Cards on file, deposits and cancellation fees",
+   "Text2Pay, eGift cards and patient financing",
+   "Online booking and eCommerce",
+   "Memberships and loyalty",
+   "Automated reminders"
+  ],
+  "Business": [
+   "Business reports",
+   "Inventory with lot tracking",
+   "Staff performance and time tracking",
+   "Two-way texting, surveys and reviews",
+   "Lead management",
+   "Patient portal"
+  ]
+ },
+ "fit": [
+  [
+   "Injection mapping",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Charting and sign-off",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Yes, add-on"
+  ],
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Online booking",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes, Enterprise"
+  ]
+ ],
+ "alts": [
+  [
+   "patientnow",
+   4.3,
+   "Quote",
+   "EMR-first, with strong photo tools."
+  ],
+  [
+   "symplast",
+   4.2,
+   "Quote",
+   "Mobile EHR made for plastic surgery."
+  ],
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Better booking, lighter charting."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Cheaper, with site marks and eRx."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Aesthetic Record cost?",
+   "Aesthetic Record's Essentials plan is $15 per user per month and Accelerator is $19 per user per month. Each has a one-time $399 onboarding fee, and Enterprise is quoted."
+  ],
+  [
+   "Does Aesthetic Record have a free trial?",
+   "Aesthetic Record's site advertises a 14-day risk-free trial."
+  ],
+  [
+   "Does Aesthetic Record do e-prescribing?",
+   "Yes, as an add-on. Cloud eRx runs about $31 to $45 per prescriber per month depending on billing term and controlled substances."
+  ],
+  [
+   "Is Aesthetic Record HIPAA compliant?",
+   "Aesthetic Record says it is HIPAA and PIPEDA compliant, with encryption, two-factor login and audit logs. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Can I use Aesthetic Record with Boulevard?",
+   "Many spas pair a booking platform with a separate EMR. Ask both companies how they connect before you commit."
+  ]
+ ]
+}

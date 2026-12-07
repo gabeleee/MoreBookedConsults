@@ -1,0 +1,281 @@
+{
+ "name": "Jane App",
+ "url": "https://jane.app/",
+ "by": "Booking, charting and billing software for health and wellness clinics by",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our Jane App review for med spa owners: real pricing, charting and booking, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "Booking software",
+  "Charting",
+  "Clinic focus"
+ ],
+ "score": 4.0,
+ "take": "Strong clinical charting at a low price, but built for clinics, not med spas.",
+ "takeRest": "Jane is easy to learn and has real charts, forms and billing, though it has no med spa tools like injection mapping or e-prescribing yet.",
+ "facts": [
+  [
+   "Starting price",
+   "$59/mo"
+  ],
+  [
+   "Pricing",
+   "Per practitioner"
+  ],
+  [
+   "Contract",
+   "Not stated"
+  ],
+  [
+   "Free trial",
+   "No, demo only"
+  ],
+  [
+   "Onboarding",
+   "Free data import and call"
+  ],
+  [
+   "Best for",
+   "Clinics that chart a lot"
+  ],
+  [
+   "HIPAA",
+   "Yes, sign a BAA with Jane"
+  ]
+ ],
+ "factsNote": "Prices from Jane's pricing page, checked December 2026. Per-practitioner rates beyond the first are not shown on the page.",
+ "overview": [
+  "Jane is practice management software for health and wellness clinics, with online booking, charting, intake forms, payments and billing in one system.",
+  "Jane's site lists physiotherapy, chiropractic, massage, mental health, acupuncture and naturopathy, and med spas also use it for booking and charts.",
+  "Jane does not list med spa features like injection mapping or before and after photo tools, and e-prescribing is shown as coming soon for US clinics."
+ ],
+ "shots": [
+  {
+   "src": "img/jane/shot-1.webp",
+   "cap": "Calendar and video visit"
+  },
+  {
+   "src": "img/jane/shot-2.webp",
+   "cap": "Calendar with online bookings"
+  },
+  {
+   "src": "img/jane/shot-3.webp",
+   "cap": "Chart note with AI Scribe"
+  },
+  {
+   "src": "img/jane/shot-4.webp",
+   "cap": "Billing and insurance on a client file"
+  },
+  {
+   "src": "img/jane/shot-5.webp",
+   "cap": "Secure messaging with clients"
+  },
+  {
+   "src": "img/jane/shot-6.webp",
+   "cap": "Client booking app on iPad"
+  }
+ ],
+ "shotCredit": "Jane App",
+ "whoFor": [
+  "Jane fits med spas with a medical director or nurse practitioner who wants proper charts and a simple, steady system.",
+  "Practices that sell memberships and packages need the Thrive plan, since those tools are not in Practice.",
+  "Med spas that want injection maps, photo comparisons or built-in marketing flows should compare Mangomint, Aesthetic Record or Boulevard."
+ ],
+ "verdict": "Jane is a good pick if charting matters more to you than med spa extras. Ask for a demo that shows how your injectors would chart, since the product is not built around aesthetics.",
+ "rank": "",
+ "ratings": {
+  "Client booking": 4.1,
+  "Charting": 4.2,
+  "Ease of use": 4.4,
+  "Customer support": 4.4,
+  "Value for money": 4.2,
+  "Reporting": 3.8
+ },
+ "pros": [
+  "Real charting with an AI Scribe add-on",
+  "Low starting price",
+  "Free data import and onboarding call",
+  "Unlimited support by chat, email and phone",
+  "Admin staff without bookable hours are free"
+ ],
+ "cons": [
+  "No med spa tools like injection mapping listed",
+  "No free trial",
+  "Packages and memberships need the Thrive plan",
+  "E-prescribing is still coming soon"
+ ],
+ "pricing": {
+  "lead": "Three plans, with extra practitioners billed on top.",
+  "plans": [
+   {
+    "n": "Balance",
+    "d": "For one practitioner just starting out",
+    "m": 59,
+    "unit": "1 practitioner",
+    "inc": [
+     "Limited to 20 appointments a month",
+     "One practitioner profile",
+     "Charting, forms and online booking",
+     "AI Scribe and group telehealth as add-ons"
+    ]
+   },
+   {
+    "n": "Practice",
+    "d": "For a clinic with unlimited bookings",
+    "m": 79,
+    "unit": "includes 1 full-time practitioner",
+    "inc": [
+     "Unlimited appointments and staff profiles",
+     "Free text reminders in many regions",
+     "Timesheets",
+     "Insurance billing as an add-on"
+    ]
+   },
+   {
+    "n": "Thrive",
+    "d": "For clinics that sell packages",
+    "m": 99,
+    "unit": "includes 1 full-time practitioner",
+    "inc": [
+     "Everything in Practice",
+     "Packages and memberships",
+     "Return visit reminders",
+     "Ratings and reviews and advanced scheduling"
+    ]
+   },
+   {
+    "n": "Add-ons",
+    "d": "Optional extras",
+    "priceTxt": "From $15",
+    "unitTxt": "/mo each",
+    "inc": [
+     "AI Scribe: $15/mo per practitioner",
+     "Group telehealth: $15/mo per practitioner",
+     "Insurance billing: $20/mo plus per practitioner",
+     "Jane Websites: $59/mo per clinic"
+    ]
+   }
+  ],
+  "src": "Source: Jane's pricing page (jane.app/pricing), checked December 2026. Extra practitioners cost more, with separate full-time and part-time rates that the page does not show. Card processing is 2.85% + 25\u00a2 online and 2.6% + 10\u00a2 in person. Confirm with Jane before you buy."
+ },
+ "features": {
+  "Booking and payments": [
+   "Online booking",
+   "Automated email and text reminders",
+   "Jane Payments",
+   "Packages and memberships (Thrive)",
+   "Patient mobile app",
+   "Telehealth"
+  ],
+  "Charting and care": [
+   "Charts, forms and surveys",
+   "Intake forms",
+   "AI Scribe (add-on)",
+   "Secure messaging",
+   "Insurance billing (add-on)"
+  ],
+  "Marketing": [
+   "Jane Websites (add-on)",
+   "SEO tools",
+   "Ratings and reviews (Thrive)",
+   "Return visit reminders (Thrive)"
+  ],
+  "Management": [
+   "Reporting and analytics",
+   "Staff timesheets",
+   "Payroll",
+   "Integrations such as Fullscript and Physitrack"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes, on the Thrive plan"
+  ],
+  [
+   "Deposits and no-show fees",
+   "ask",
+   "Not listed on the pricing page"
+  ],
+  [
+   "Charting and SOAP notes",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "Not listed"
+  ],
+  [
+   "Before and after photos",
+   "ask",
+   "Not listed"
+  ],
+  [
+   "ePrescribe",
+   "ask",
+   "Coming soon for US clinics"
+  ],
+  [
+   "Multiple locations",
+   "ask",
+   "Ask Jane"
+  ],
+  [
+   "HIPAA",
+   "yes",
+   "Yes, with a BAA"
+  ]
+ ],
+ "alts": [
+  [
+   "mangomint",
+   4.6,
+   "$120/mo",
+   "Made for med spas, with injection markup."
+  ],
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user/mo",
+   "Med spa charting with a deeper EMR."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Cheaper, with more marketing tools."
+  ],
+  [
+   "square-appointments",
+   4.0,
+   "$0/mo",
+   "Simple booking and payments, no charting."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Jane App cost?",
+   "Jane starts at $59 a month for Balance, $79 for Practice and $99 for Thrive, each for one practitioner. Extra practitioners cost more, and the page does not show those rates."
+  ],
+  [
+   "Does Jane have a free trial?",
+   "No. Jane says it does not offer a free trial, but you can book a demo or ask for an unlimited-use demo account."
+  ],
+  [
+   "Is Jane HIPAA compliant?",
+   "Jane says it is HIPAA compliant and shares responsibility with your clinic. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Can Jane run a med spa?",
+   "Jane can handle booking, charts, forms and payments, but it does not list injection mapping, before and after photos or e-prescribing. Many med spas will want those."
+  ],
+  [
+   "Jane or Mangomint?",
+   "Jane costs less to start and has stronger clinical roots. Mangomint is built for spas and med spas, with injection markup, memberships and marketing in one plan."
+  ]
+ ]
+}

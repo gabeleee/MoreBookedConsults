@@ -1,0 +1,153 @@
+{
+ "name": "Mangomint",
+ "url": "https://www.mangomint.com/",
+ "oneLiner": "Mangomint is cloud booking, payments and client management software for salons, spas and med spas.",
+ "overview": [
+  "Mangomint combines online booking, calendar, payments, client profiles, memberships and packages, forms and charting, and marketing in one platform.",
+  "For med spas it offers customizable intake forms, SOAP notes, image markup for injection sites, and before and after photo tracking, with HIPAA compliance available under a signed BAA.",
+  "It says it is an electronic medical record (EMR) with a minimalist interface, and that all plans include free onboarding and data transfer with no contracts."
+ ],
+ "pricing": {
+  "published": true,
+  "model": "per location plus per user",
+  "annualDiscount": null,
+  "freeTrial": "Free trial account with demo data; no credit card requirement stated on the page",
+  "plans": [
+   {
+    "name": "Mangomint (single plan)",
+    "price": 120,
+    "was": null,
+    "unit": "/mo per location, plus $10/mo per user",
+    "desc": "One plan with all core features; add-ons are optional",
+    "includes": [
+     "Calendar, online booking, Express Booking, payments and POS",
+     "Client management, memberships and packages, forms and charting",
+     "Retail and inventory, staff management, reporting, multi-location",
+     "Unlimited text and email appointment reminders at no extra cost",
+     "Free onboarding and free data transfer"
+    ],
+    "popular": false
+   }
+  ],
+  "source": "https://www.mangomint.com/pricing/",
+  "notes": "Anyone with a profile (staff, providers, front desk, booth renters) counts as a user at $10/mo. Add-ons: Phone $70/mo per line; Marketing from $30/mo (credit tiers 3,500 credits $30, 6,000 $50, 15,000 $100, 35,000 $200, 60,000 $300); Payroll $50/mo plus $8 per worker. Payment processing: 2.45% + 15 cents in person, 2.90% + 30 cents virtual (large businesses may qualify for custom rates). Express Booking, self checkout, cards on file and deposits require Mangomint Payments. No annual discount is published. Site shows a sample total of $200/mo for the default calculator setup."
+ },
+ "features": {
+  "Scheduling and payments": [
+   "Calendar and scheduling",
+   "Online booking embedded on your website, login-free",
+   "Express Booking",
+   "Payments and point of sale",
+   "Virtual waiting room",
+   "Mobile apps (iOS and Android)",
+   "Client self checkout, cards on file, deposits"
+  ],
+  "Clients and clinical": [
+   "Client management and client profiles",
+   "Integrated forms and charting",
+   "SOAP notes",
+   "Image markup for injection sites",
+   "Before and after photo tracking",
+   "Form review and approval by team members",
+   "Memberships and packages with online sales and client portal",
+   "Gift cards",
+   "Web chat and Phone add-on (calls and texts)"
+  ],
+  "Marketing and growth": [
+   "Automated flows",
+   "Campaigns",
+   "Offers and discounts",
+   "Unlimited text and email reminders",
+   "Mira AI receptionist (calls and texts)"
+  ],
+  "Management": [
+   "Retail and inventory",
+   "Staff management",
+   "Reporting",
+   "Multi-location",
+   "Payroll processing add-on",
+   "Integrations (Doxy.me, Docovia, Mailchimp, QuickBooks)"
+  ]
+ },
+ "medspaFit": {
+  "memberships": "yes",
+  "packages": "yes - sell bundled-service packages and memberships online, track usage",
+  "deposits": "yes - deposits and full payments at booking (requires Mangomint Payments)",
+  "charting": "yes - SOAP notes, customizable forms, treatment tracking; says it is an EMR",
+  "ePrescribe": "not listed on vendor pages reviewed",
+  "injectionMapping": "image markup on forms to draw and pinpoint injection sites",
+  "beforeAfterPhotos": "yes - upload client photos and track before and after over time",
+  "multiLocation": "yes - toggle locations on calendar, location-specific booking links",
+  "hipaa": "Says it maintains HIPAA compliance with a signed BAA for med spa customers; contact support to enable; stores client data and documents 7+ years. Not PIPEDA or PHIPA compliant yet."
+ },
+ "facts": {
+  "founded": "2017",
+  "hq": null,
+  "locations or customers claimed": "Says 10,000+ med spa professionals switched to Mangomint",
+  "integrations": "Doxy.me, Docovia, Mailchimp, QuickBooks (payroll sync)"
+ },
+ "faqFacts": [
+  "No contracts; cancel any time and take your data with you.",
+  "Free trial account with demo data; free onboarding and data transfer; teams of 2+ providers get a dedicated onboarding specialist, often live in about two weeks.",
+  "HIPAA compliance with a signed BAA is available for med spas; contact support to enable it.",
+  "Unlimited text and email appointment confirmations and reminders are included at no extra cost.",
+  "Mangomint takes no fee on appointments booked through your own website; you can use your own processor but need Mangomint Payments for Express Booking, deposits, cards on file and self checkout.",
+  "Support is described as top-rated, from experts in the U.S.; support hours are not published on the pricing page."
+ ],
+ "screenshots": [
+  {
+   "file": "calendar-and-app.png",
+   "sourceUrl": "https://images.ctfassets.net/oco7uqwlyque/48QQhxFIGLOfNcgeNshCmR/a32986883a501b05e10e63ad98366b40/lp-mobile-apps-hero.png",
+   "pageUrl": "https://www.mangomint.com/features/mobile-apps/",
+   "shows": "Tablet calendar with appointment panel plus phone app menu (has a stock photo at right)"
+  },
+  {
+   "file": "calendar-day-view.jpg",
+   "sourceUrl": "https://images.ctfassets.net/oco7uqwlyque/EqstXZ6A31gbMFqWyGhhQ/a7bc4697265ae62495228245732ccdcd/lp-visualize-your-schedule-at-a-glance.jpg",
+   "pageUrl": "https://www.mangomint.com/features/scheduling/",
+   "shows": "Two-provider colour-coded day calendar"
+  },
+  {
+   "file": "soap-notes.jpg",
+   "sourceUrl": "https://images.ctfassets.net/oco7uqwlyque/3KQf1DSZuiAWYcHHvRITi1/c0dafa761c6963dad3e8902a9da8c2cb/feature-forms-soap-treatment-notes-desktop.jpg",
+   "pageUrl": "https://www.mangomint.com/features/integrated-forms/",
+   "shows": "Injection treatment form with before and after photo upload and submitted form view, HIPAA badge (stock photo in middle)"
+  },
+  {
+   "file": "image-markup.png",
+   "sourceUrl": "https://images.ctfassets.net/oco7uqwlyque/5ftkxJVKK1fRQmwAN8iNkX/5d83814b3af6b2623f35ef73a1afa6fd/5_Image_Markup.png",
+   "pageUrl": "https://www.mangomint.com/features/integrated-forms/",
+   "shows": "Face image with drawing tools to mark injection sites and add notes"
+  },
+  {
+   "file": "form-builder.jpg",
+   "sourceUrl": "https://images.ctfassets.net/oco7uqwlyque/3mUtEtiwFmcLrRwruiyisc/c232a77b0227c3268907b247194a8a77/feature-forms-build-your-form-desktop.jpg",
+   "pageUrl": "https://www.mangomint.com/features/integrated-forms/",
+   "shows": "Form builder with new client intake form and signature field"
+  },
+  {
+   "file": "online-booking.png",
+   "sourceUrl": "https://images.ctfassets.net/oco7uqwlyque/2hrtEehSABs9L1SDtlPzbf/f298294ecd334e401bd53de1e15fc946/1_Hero.png",
+   "pageUrl": "https://www.mangomint.com/features/online-booking/",
+   "shows": "Online booking flow with card capture and Finalize Booking button (stock photo at right)"
+  },
+  {
+   "file": "memberships-dashboard.jpg",
+   "sourceUrl": "https://images.ctfassets.net/oco7uqwlyque/5A9NimP8dzgDu4Ci4Vj1HZ/a31fc9f444ccd9e169c5af63ffac8279/memberships-sophisticated-member-management.jpg",
+   "pageUrl": "https://www.mangomint.com/features/memberships-and-packages/",
+   "shows": "Memberships dashboard with plan and payment status"
+  },
+  {
+   "file": "client-timeline.jpg",
+   "sourceUrl": "https://images.ctfassets.net/oco7uqwlyque/1Q6a5hltTAi1wz6pF4HPas/2e50d9ae01d69c99c4ae2c5172fc2dd4/lp-client-management-timeline.jpg",
+   "pageUrl": "https://www.mangomint.com/features/client-management/",
+   "shows": "Client profile timeline with appointments, notes and photos"
+  },
+  {
+   "file": "app-texting.jpg",
+   "sourceUrl": "https://images.ctfassets.net/oco7uqwlyque/6rZMyZvXhxGWCcuZih0z3h/2346275fa927b27af9779513586dd1c9/mobile-app-two-way-texting.jpg",
+   "pageUrl": "https://www.mangomint.com/features/mobile-apps/",
+   "shows": "Phone app two-way client texting"
+  }
+ ]
+}

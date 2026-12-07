@@ -1,0 +1,267 @@
+{
+ "name": "Pabau",
+ "url": "https://pabau.com/",
+ "by": "Clinic software by",
+ "cat": "EMR & charting",
+ "catHref": "emr.html",
+ "metaDesc": "Our Pabau review for med spa owners: US pricing from $104 a month, charting, consent forms, AI scribe, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "EMR and charting",
+  "Per-location pricing",
+  "AI scribe"
+ ],
+ "score": 4.1,
+ "take": "Clinic software from the UK that now sells in the US.",
+ "takeRest": "Charting, consent forms, photos, booking and payments, priced by team size with every feature included.",
+ "facts": [
+  [
+   "Starting price",
+   "From $104/mo, solo"
+  ],
+  [
+   "Larger teams",
+   "Demo required"
+  ],
+  [
+   "Prepay discount",
+   "10% to 20%"
+  ],
+  [
+   "Contract",
+   "No commitment"
+  ],
+  [
+   "Free trial",
+   "None, product tour"
+  ],
+  [
+   "E-prescribe",
+   "Listed in all plans"
+  ],
+  [
+   "HIPAA",
+   "Yes, per Pabau"
+  ]
+ ],
+ "factsNote": "Prices from Pabau's pricing page, checked December 2026.",
+ "overview": [
+  "Pabau is clinic software for med spas, aesthetics, dermatology and wellness practices.",
+  "It covers client records, forms and consent, before and after photos, scheduling and online booking.",
+  "It also adds payments, memberships, marketing automation and an AI scribe that drafts consult notes."
+ ],
+ "shots": [
+  {
+   "src": "img/pabau/shot-1.webp",
+   "cap": "Client card"
+  },
+  {
+   "src": "img/pabau/shot-2.webp",
+   "cap": "Treatment pathway with consent and photos"
+  },
+  {
+   "src": "img/pabau/shot-3.webp",
+   "cap": "Pabau Scribe notes"
+  },
+  {
+   "src": "img/pabau/shot-4.webp",
+   "cap": "Client journey pathway"
+  },
+  {
+   "src": "img/pabau/shot-5.webp",
+   "cap": "Payments screen"
+  },
+  {
+   "src": "img/pabau/shot-6.webp",
+   "cap": "Calendar in Pabau Go"
+  }
+ ],
+ "shotCredit": "Pabau (website and App Store)",
+ "whoFor": [
+  "Pabau fits small to mid-size aesthetic clinics that want every feature in one plan and pay by team size.",
+  "Spas that mainly want injector-style charting may prefer Aesthetic Record."
+ ],
+ "verdict": "A capable all-in-one with a clear pricing idea: every plan has every feature. Only the solo price is public, so get a quote for your team size and confirm US payments and prescribing.",
+ "rank": "",
+ "ratings": {
+  "Charting": 4.2,
+  "Injection mapping": 3.9,
+  "Photos": 4.1,
+  "Ease of use": 4.2,
+  "Customer support": 4.3,
+  "Value for money": 4.0
+ },
+ "pros": [
+  "Every plan includes every feature",
+  "No commitment, with prepay discounts up to 20%",
+  "Consent forms and pre-care sent per treatment",
+  "Pabau Scribe AI drafts consult notes",
+  "Free 24 hour live support"
+ ],
+ "cons": [
+  "Only the solo US price is published",
+  "No free trial of the core plan",
+  "Add-on pricing needs a demo",
+  "Face and body charts are not described on the site"
+ ],
+ "pricing": {
+  "lead": "Priced per location by team size, with the same features on every plan.",
+  "plans": [
+   {
+    "n": "Solo",
+    "d": "1 user",
+    "m": 104,
+    "unit": "per location",
+    "inc": [
+     "Unlimited patients",
+     "All platform features",
+     "Scheduling, online booking and forms",
+     "Payments, memberships and packages"
+    ]
+   },
+   {
+    "n": "Team to Group",
+    "d": "2 to 15 users",
+    "priceTxt": "Quote",
+    "unitTxt": "demo required",
+    "inc": [
+     "Team: 2 to 3 users",
+     "Medium: 4 to 5 users",
+     "Group: 6 to 15 users",
+     "Same features as Solo"
+    ],
+    "cta": "Request a quote ↗"
+   },
+   {
+    "n": "Enterprise",
+    "d": "16+ users",
+    "priceTxt": "Quote",
+    "unitTxt": "multi-location",
+    "inc": [
+     "Multi-location support",
+     "Same features as every plan"
+    ],
+    "cta": "Contact Pabau"
+   }
+  ],
+  "src": "Source: Pabau's pricing page (pabau.com/pricing), checked December 2026. Prepaying saves 10% on 12 months, 15% on 24 months or 20% on 36 months. Add-ons such as Marketing Plus, Care Plus, Insights Plus and Engage Plus need a demo for pricing. Confirm US pricing with Pabau before you buy."
+ },
+ "features": {
+  "Charting": [
+   "Structured clinical notes and custom forms",
+   "Pre-built templates",
+   "Pabau Scribe AI consult notes",
+   "Letters and dictation",
+   "E-prescribing and repeat prescriptions",
+   "Digital forms and consent"
+  ],
+  "Photos": [
+   "Before and after photos",
+   "AI Studio skin analysis and result previews"
+  ],
+  "Booking and payments": [
+   "24/7 online booking and waitlist",
+   "Pabau Pay, deposits and invoices",
+   "Point of sale checkout",
+   "Memberships and packages",
+   "Insurance billing"
+  ],
+  "Growth": [
+   "Marketing automation",
+   "Lead management",
+   "Reporting and inventory",
+   "Multi-location management",
+   "Stripe, Klarna and Zapier integrations"
+  ]
+ },
+ "fit": [
+  [
+   "Injection mapping",
+   "ask",
+   "Not listed, ask"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Charting and sign-off",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Listed in plans"
+  ],
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "yes",
+   "Deposits, yes"
+  ],
+  [
+   "Online booking",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ]
+ ],
+ "alts": [
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user/mo",
+   "Built around injection charting and photos."
+  ],
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Better booking, lighter charting."
+  ],
+  [
+   "patientnow",
+   4.3,
+   "Quote",
+   "EMR-first, with strong photo tools."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Cheaper, with site marks and eRx."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Pabau cost in the US?",
+   "The solo plan starts from $104 per month per location. Team, Medium, Group and Enterprise prices are not published and need a demo."
+  ],
+  [
+   "Does Pabau have a free trial?",
+   "Pabau lists no free trial of the core plan. It offers an interactive product tour and free periods on some add-ons."
+  ],
+  [
+   "Does Pabau do e-prescribing?",
+   "Pabau's plan table lists ePrescribe and repeat prescriptions on every plan. Ask how it works for controlled substances in your state."
+  ],
+  [
+   "Is Pabau HIPAA compliant?",
+   "Pabau lists HIPAA among its certifications and says compliance also depends on how your clinic uses it. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Is there a contract?",
+   "Pabau says there is no commitment and you can pay monthly. Prepaying for 12, 24 or 36 months saves 10%, 15% or 20%."
+  ]
+ ]
+}

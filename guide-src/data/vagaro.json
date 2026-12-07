@@ -1,0 +1,276 @@
+{
+ "name": "Vagaro",
+ "url": "https://www.vagaro.com/",
+ "by": "Booking, payments and med spa charting software by",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our Vagaro review for med spa owners: real pricing, add-ons, med spa charting features, pros and cons, and alternatives.",
+ "badge": "Best value for money",
+ "tags": [
+  "Booking software",
+  "Charting",
+  "Low monthly price"
+ ],
+ "score": 4.2,
+ "take": "Lots of features for a low monthly price.",
+ "takeRest": "Charting, injection site marks and e-prescribing are built in, but many extras are paid add-ons.",
+ "facts": [
+  [
+   "Starting price",
+   "$30/mo"
+  ],
+  [
+   "Intro price",
+   "$23.99/mo for 6 months"
+  ],
+  [
+   "$0 option",
+   "Platform fee up to 3%"
+  ],
+  [
+   "Free trial",
+   "30 days"
+  ],
+  [
+   "Contract",
+   "None, cancel anytime"
+  ],
+  [
+   "Best for",
+   "Budget-minded small spas"
+  ],
+  [
+   "Multi-location",
+   "Custom quote"
+  ]
+ ],
+ "factsNote": "Prices from Vagaro's pricing page, checked December 2026.",
+ "overview": [
+  "Vagaro is booking, payments and marketing software for salons, spas and med spas, with a consumer booking marketplace attached.",
+  "For med spas it adds SOAP notes you can draw on, injection site marks tied to product units, before and after photos and e-prescribing.",
+  "Vagaro says more than 1,000 med spas use it, and it moves your data over from other software for free."
+ ],
+ "shots": [
+  {
+   "src": "img/vagaro/shot-1.webp",
+   "cap": "Calendar on iPad"
+  },
+  {
+   "src": "img/vagaro/shot-2.webp",
+   "cap": "Client profile with SOAP face chart"
+  },
+  {
+   "src": "img/vagaro/shot-3.webp",
+   "cap": "Injection site marks with units"
+  },
+  {
+   "src": "img/vagaro/shot-4.webp",
+   "cap": "Checkout"
+  },
+  {
+   "src": "img/vagaro/shot-5.webp",
+   "cap": "Deposits and no-show protection"
+  },
+  {
+   "src": "img/vagaro/shot-6.webp",
+   "cap": "Photo capture inside the chart"
+  }
+ ],
+ "shotCredit": "Vagaro",
+ "whoFor": [
+  "Vagaro fits small med spas that want booking, charting and payments for a low monthly price.",
+  "It also suits spas that sell retail, since inventory and a shopping cart are available.",
+  "Larger spas that want a polished, med spa first experience may prefer Boulevard or Mangomint."
+ ],
+ "verdict": "Vagaro gives you more med spa tools per dollar than almost anything else. Just add up the add-ons you need, like forms, the online shopping cart and text marketing, before you compare it to all-in-one plans.",
+ "rank": "Ranked #5 of 6",
+ "ratings": {
+  "Client booking": 4.2,
+  "Charting": 4.1,
+  "Ease of use": 4.0,
+  "Customer support": 4.1,
+  "Value for money": 4.7,
+  "Reporting": 4.1
+ },
+ "pros": [
+  "Very low starting price with a 30-day free trial",
+  "Injection site marks that deduct product units from inventory",
+  "Built-in e-prescribing and before and after photos",
+  "24/7 phone, email and chat support",
+  "No setup or cancellation fees"
+ ],
+ "cons": [
+  "Forms, shopping cart and text marketing cost extra",
+  "Busy interface with a lot of menus",
+  "Your spa also appears on a public marketplace next to competitors",
+  "Free card reader requires 12 months on Vagaro payments"
+ ],
+ "pricing": {
+  "lead": "One main plan, a $0 option paid for by card processing, and custom pricing for groups.",
+  "plans": [
+   {
+    "n": "Standard",
+    "d": "All the essentials from booking to checkout",
+    "m": 30,
+    "unit": "after an intro price",
+    "inc": [
+     "$23.99/mo for your first 6 months",
+     "Online booking and marketplace listing",
+     "Calendar and reports",
+     "Unlimited reminders and 1,000 free emails",
+     "24/7 support"
+    ]
+   },
+   {
+    "n": "Free with processing",
+    "d": "Standard, paid for by a fee on card payments",
+    "m": 0,
+    "unit": "if your volume covers it",
+    "inc": [
+     "Everything in Standard",
+     "Platform fee up to 3% on transactions",
+     "Fee covers the subscription and premium features"
+    ],
+    "cta": "See how it works \u2197"
+   },
+   {
+    "n": "Multi-Location",
+    "d": "Groups with several locations",
+    "m": null,
+    "inc": [
+     "Everything in Standard",
+     "Dedicated onboarding team",
+     "Syncing across locations",
+     "Access levels and advanced security"
+    ],
+    "cta": "Contact Vagaro"
+   }
+  ],
+  "src": "Source: Vagaro's pricing page (vagaro.com/pro/pricing), checked December 2026. Common add-ons: Forms $10/mo, Online Shopping Cart $10/mo, Text Marketing from $20/mo, Payroll $34/mo plus $5 per employee, Branded App $100/mo. Card processing from 2.29% per Vagaro. Confirm with Vagaro before you buy."
+ },
+ "features": {
+  "Booking and scheduling": [
+   "Calendar and resource management",
+   "24/7 online booking, including Instagram, Facebook and Apple Maps",
+   "Waitlist",
+   "Booking widget for your website",
+   "Unlimited reminders",
+   "Check-in app (add-on)"
+  ],
+  "Med spa charting": [
+   "SOAP notes with templates",
+   "Draw and annotate on face charts",
+   "Injection site marks tied to inventory",
+   "Before and after photos",
+   "Intake and consent forms",
+   "E-prescribe to partner pharmacies",
+   "Provider sign-offs and audit trails"
+  ],
+  "Payments and revenue": [
+   "Card processing and card reader",
+   "Deposits and cards on file",
+   "Memberships, packages and gift cards",
+   "Buy now, pay later with Affirm",
+   "Loyalty program",
+   "Vagaro Capital"
+  ],
+  "Marketing and operations": [
+   "Email and text marketing",
+   "Vera AI to fill open slots",
+   "Website builder and branded app (add-ons)",
+   "Inventory tracking",
+   "Payroll with commissions (add-on)",
+   "Multi-location management"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Charting and SOAP notes",
+   "yes",
+   "Yes, Forms add-on"
+  ],
+  [
+   "Injection mapping",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes, custom plan"
+  ],
+  [
+   "HIPAA",
+   "ask",
+   "Ask for a BAA"
+  ]
+ ],
+ "alts": [
+  [
+   "glossgenius",
+   4.4,
+   "$24/mo",
+   "Similar price with a prettier booking site."
+  ],
+  [
+   "mangomint",
+   4.6,
+   "$120/mo",
+   "Easier to use and more med spa focused."
+  ],
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Our top pick for growing spas."
+  ],
+  [
+   "aesthetic-record",
+   4.6,
+   "Quote",
+   "Deeper charting for injectors."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Vagaro cost?",
+   "Vagaro's Standard plan is $30 a month, with an intro price of $23.99 a month for the first 6 months. There is also a $0 option where a platform fee of up to 3% on card payments covers the subscription."
+  ],
+  [
+   "Does Vagaro have a free trial?",
+   "Yes. Vagaro offers a 30-day free trial and says there are no setup, signup or cancellation fees."
+  ],
+  [
+   "Can Vagaro do med spa charting?",
+   "Yes. Vagaro has SOAP notes you can draw on, injection site marks linked to product units, before and after photos and e-prescribing. Forms and SOAP notes need the $10 a month Forms add-on."
+  ],
+  [
+   "Is Vagaro HIPAA compliant?",
+   "Vagaro says its med spa tools are built to help you comply with HIPAA, with encryption, role-based permissions and audit trails. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Will Vagaro move my data from my old software?",
+   "Yes. Vagaro's onboarding team transfers your data from other software for free."
+  ]
+ ]
+}

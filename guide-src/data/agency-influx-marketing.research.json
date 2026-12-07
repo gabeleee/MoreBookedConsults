@@ -1,0 +1,197 @@
+{
+  "slug": "influx-marketing",
+  "name": "Influx Marketing",
+  "url": "https://www.influxmarketing.com/",
+  "checked": "December 2026",
+  "fit": "add",
+  "founded": null,
+  "hq": "Offices in Pasadena, CA, Salt Lake City, UT and Tampa, FL, per Influx. No street address on its site.",
+  "teamSize": null,
+  "focus": "\"The Digital Agency for Healthcare Practices\": plastic surgeons, medical spas, cosmetic dentistry and other cash-pay healthcare practices.",
+  "overview": [
+    "Influx Marketing is a patient acquisition agency for plastic surgeons, med spas, cosmetic dentists and other cash-pay healthcare practices.",
+    "It designs websites and runs SEO, AI search, Google and Meta ads, social media, email, copywriting and photo and video, with a live dashboard for reporting.",
+    "It is building its own med spa platform, GrowthStack, which is still on a waitlist, and it hosts two podcasts for aesthetic practices."
+  ],
+  "services": [
+    {
+      "name": "Websites",
+      "detail": "Custom website design and development with SEO, redirects and tracking planned before launch."
+    },
+    {
+      "name": "SEO",
+      "detail": "SEO, local SEO for multi-location practices and AI search optimization (AEO), plus content and copywriting."
+    },
+    {
+      "name": "Google Ads",
+      "detail": "Google search ads, display retargeting and YouTube video ads for treatment-specific campaigns."
+    },
+    {
+      "name": "Meta ads",
+      "detail": "Facebook and Instagram campaigns, including Meta Instant Forms for lead capture."
+    },
+    {
+      "name": "Social media",
+      "detail": "Social media management, listed as its own service."
+    },
+    {
+      "name": "Email and text",
+      "detail": "Email marketing is listed as a service; text messaging is not described."
+    },
+    {
+      "name": "Photo and video",
+      "detail": "In-house photo and video production, with its own media production team."
+    },
+    {
+      "name": "Reporting",
+      "detail": "A custom marketing dashboard clients can open any time, plus prepared reports from an analytics team."
+    },
+    {
+      "name": "GrowthStack",
+      "detail": "An all-in-one growth platform for med spas that shows leads, booked appointments and lead revenue; it is rolling out with a waitlist."
+    }
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices on the site. The contact form asks for a total monthly marketing budget with ranges of $500 to $1,000, $1,000 to $2,500, $2,500 to $5,000, $5,000+ or Not sure. These are form options, not stated minimums. Ad management fees and minimum ad spend are not stated.",
+    "source": "https://www.influxmarketing.com/contact/"
+  },
+  "contract": null,
+  "ownership": "Per Influx, the practice owns the domain, brand assets, custom content, commissioned photos, design files, client data and project-specific code, as defined in the agreement. Third-party platforms keep their own license terms. Ownership of ad accounts is not stated.",
+  "reporting": "A custom marketing dashboard you can view any time, with top-level numbers and drill-down detail, plus reports with analysis. Ad reports track lead quality, booked consults, new patients, revenue and ROAS, per Influx. Report frequency is not stated.",
+  "tools": "Displays Google and Facebook partner badges; its GrowthStack page calls Influx a Google Premier Partner. GrowthStack is its own lead and revenue dashboard for med spas, on a waitlist as of December 2026.",
+  "clientsClaimed": "\"Trusted by 3000+ providers at more than 500 locations\", per Influx's GrowthStack page.",
+  "resultsClaims": [
+    {
+      "claim": "Average client results of a 3X increase in website speed, 500+ increase in keyword rankings, 200% more organic traffic and a 250% increase in new patient leads, per Influx. No time frame or method is given.",
+      "source": "https://www.influxmarketing.com/medspa-marketing/"
+    },
+    {
+      "claim": "Manages more than $1 million a month in ad spend, per Influx.",
+      "source": "https://www.influxmarketing.com/services/digital-advertising/"
+    },
+    {
+      "claim": "Historical averages of about 3x ROAS on Google Ads and 1.8x to 4x on Meta, which Influx calls \"historical benchmarks, not promises\".",
+      "source": "https://www.influxmarketing.com/services/digital-advertising/"
+    },
+    {
+      "claim": "Three-time Inc. 5000 honoree, per Influx.",
+      "source": "https://www.influxmarketing.com/growthstack/"
+    },
+    {
+      "claim": "More than a decade in medical aesthetics marketing, per Influx.",
+      "source": "https://www.influxmarketing.com/services/web-design-development/"
+    }
+  ],
+  "caseStudies": [
+    {
+      "client": "Rosa Ceballos (dental practice, named in a testimonial)",
+      "result": "Monthly lead volume tripled within two years, per the client testimonial on Influx's site.",
+      "source": "https://www.influxmarketing.com/company/testimonials/"
+    },
+    {
+      "client": "Manny Rodriguez (multi-location practice, named in a testimonial)",
+      "result": "Says Influx moves each new location to the top of page 1 after launch. No numbers given.",
+      "source": "https://www.influxmarketing.com/medspa-marketing/"
+    }
+  ],
+  "process": [
+    "Free strategy session, booked through the contact form or by phone.",
+    "Discover and learn: research the practice, its goals and the market.",
+    "Strategize and plan: build a roadmap around the openings found.",
+    "Design and build: a website made for the practice and its target patients.",
+    "Launch and execute: run SEO and paid ads, then report on results."
+  ],
+  "guarantees": "None. Its ads FAQ says no agency can guarantee new patients, and its ROAS figures are \"not promises\".",
+  "notable": [
+    "Hosts two podcasts for aesthetic practices, Next Level Practices and Technology of Beauty, and speaks at conferences.",
+    "Leadership page lists four co-founders (Adam Daniells, CEO; Zach Schrock; Max Baybak; Bowie Dinkel) and a large C-suite.",
+    "Testimonials page lists 23 named doctors and owners, many of them plastic surgeons."
+  ],
+  "caveats": [
+    "No published pricing, contract length or cancellation terms.",
+    "Its Our Work page shows client logos only, with no case studies or per-client numbers. The only hard result in testimonials comes from a dental practice.",
+    "The headline averages (250% more leads and others) have no time frame, sample or method.",
+    "Med spas are one of four industries. Most named testimonials are plastic surgeons and dentists.",
+    "Founding year and headcount are not on its site. Clutch and DesignRush list 2014 and a Park City, UT address with 50 to 249 (Clutch) or 50 to 99 (DesignRush) staff, but those profiles do not match the offices on Influx's site, so treat them with care.",
+    "GrowthStack is new and on a waitlist; no feature list or price is published."
+  ],
+  "faq": [
+    [
+      "How much does Influx Marketing cost?",
+      "It does not publish prices. Its contact form asks for a monthly budget, with options from $500 to $1,000 up to $5,000+."
+    ],
+    [
+      "Do I own my website with Influx?",
+      "Per Influx, yes. You own the finished site, domain, content, commissioned photos and design files, as set out in the agreement."
+    ],
+    [
+      "Does Influx run Facebook and Instagram ads?",
+      "Yes. It runs Google, Meta, display and YouTube ads."
+    ],
+    [
+      "Is there a contract?",
+      "Its site refers to a service agreement but does not state length or exit terms. Ask before signing."
+    ],
+    [
+      "Does Influx guarantee results?",
+      "No. Its own FAQ says no agency can guarantee new patients."
+    ],
+    [
+      "Does Influx only work with med spas?",
+      "No. It serves plastic surgeons, med spas, cosmetic dentists and other cash-pay practices."
+    ]
+  ],
+  "sources": [
+    "https://www.influxmarketing.com/",
+    "https://www.influxmarketing.com/medspa-marketing/",
+    "https://www.influxmarketing.com/growthstack/",
+    "https://www.influxmarketing.com/company/leadership/",
+    "https://www.influxmarketing.com/company/our-work/",
+    "https://www.influxmarketing.com/company/testimonials/",
+    "https://www.influxmarketing.com/services/web-design-development/",
+    "https://www.influxmarketing.com/services/digital-advertising/",
+    "https://www.influxmarketing.com/services/analytics-reporting/",
+    "https://www.influxmarketing.com/contact/",
+    "https://clutch.co/profile/influx-marketing",
+    "https://www.designrush.com/agency/profile/influx-marketing"
+  ],
+  "listEntry": {
+    "slug": "influx-marketing",
+    "name": "Influx Marketing",
+    "url": "https://www.influxmarketing.com/",
+    "logo": "influx-marketing.png",
+    "score": null,
+    "price": "Quote",
+    "priceNum": null,
+    "contract": "Not stated",
+    "mtm": false,
+    "focus": "Plastic surgery, med spas and cosmetic dentistry",
+    "hq": "Pasadena, CA",
+    "services": [
+      "Websites",
+      "SEO",
+      "Google Ads",
+      "Meta ads",
+      "Social media",
+      "Email and text",
+      "Photo and video"
+    ],
+    "oneLiner": "A full-service agency for cash-pay aesthetic practices, with in-house photo and video and a live reporting dashboard.",
+    "bestFor": "Larger aesthetic practices that want design-led websites, SEO and paid ads from one team.",
+    "pros": [
+      "Strong design and in-house photo and video",
+      "You own the site, content and photos",
+      "Live dashboard tracks leads to revenue"
+    ],
+    "cons": [
+      "No published pricing or contract terms",
+      "No med spa case studies with numbers",
+      "Med spas are one of four industries"
+    ],
+    "claim": "Clients average 250% more new patient leads.",
+    "priceNote": "",
+    "badge": ""
+  }
+}

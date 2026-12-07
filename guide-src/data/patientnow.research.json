@@ -1,0 +1,163 @@
+{
+  "name": "PatientNow",
+  "url": "https://www.patientnow.com/",
+  "oneLiner": "PatientNow is an all-in-one EMR and practice management platform for med spas, plastic surgery and wellness practices.",
+  "overview": [
+    "PatientNow connects scheduling, EMR, payments, memberships, photos and marketing in one platform.",
+    "Its EMR includes an AI Scribe, digital intake, ePrescribing, lab ordering and telehealth, and RxPhoto handles guided before-and-after photos.",
+    "Pricing is by quote across three plans: Standard, Amplify and Catalyst."
+  ],
+  "pricing": {
+    "published": false,
+    "model": "quote, based on plan, practice size, locations and add-ons",
+    "annualDiscount": null,
+    "freeTrial": null,
+    "plans": [
+      {
+        "name": "Standard",
+        "price": null,
+        "was": null,
+        "unit": "quote",
+        "desc": "Everything you need to run and grow your practice",
+        "includes": [
+          "AI Scribe, complete EMR and practice management",
+          "Online booking, patient portal, email and SMS marketing",
+          "Before and after photos, payments and invoicing",
+          "Loyalty and memberships, reporting, treatment quoting",
+          "Patient financing options (availability varies)"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Amplify",
+        "price": null,
+        "was": null,
+        "unit": "quote",
+        "desc": "Scale faster with advanced marketing and automation",
+        "includes": [
+          "Everything in Standard",
+          "Higher user capacity and expanded marketing limits",
+          "Advanced booking and deposit workflows",
+          "Automated drip campaigns and lead nurturing",
+          "Enhanced before and after showcase"
+        ],
+        "popular": false
+      },
+      {
+        "name": "Catalyst",
+        "price": null,
+        "was": null,
+        "unit": "quote",
+        "desc": "Complete platform for high-growth practices",
+        "includes": [
+          "Everything in Amplify",
+          "Enterprise-level capacity and highest marketing limits",
+          "AI-powered business insights",
+          "Telehealth and e-Prescribing",
+          "Reputation management, lab ordering, insurance billing, e-faxing (availability varies)"
+        ],
+        "popular": false
+      }
+    ],
+    "source": "https://www.patientnow.com/pricing",
+    "notes": "No prices published; every plan says 'Get a quote' or 'Talk to our team'. Price depends on plan, practice size, number of locations and add-ons. Add-ons include Lab Management, eRx, Telehealth, e-faxing, Optum insurance processing, Recura AI, Before & After Gallery, reputation tools, API access and unlimited users. Med spa pages also reference a PatientNow Essentials product; its pricing is not published either."
+  },
+  "features": {
+    "Clinical": [
+      "AI Scribe drafted visit notes",
+      "Aesthetic charting templates (injectables, lasers, skin, weight loss)",
+      "Digital intake and consent forms by SMS or email",
+      "ePrescribing and lab ordering via 120+ connected vendors",
+      "Telehealth virtual consults",
+      "Treatment timeline with notes, photos and forms",
+      "Audit logs, consent tracking, role-based access"
+    ],
+    "Photos (RxPhoto)": [
+      "Guided capture with ghosting overlays",
+      "Side-by-side, slider and annotated comparisons",
+      "Mark injection sites and units on the photo",
+      "Consent tracking and secure sharing",
+      "Website before/after galleries"
+    ],
+    "Payments & booking": [
+      "Online booking, waitlists, reminders, auto rebooking",
+      "Deposits, cards on file, split payments, payment links",
+      "No-show and late-cancel fee policies by location",
+      "Memberships, packages, prepaid treatments, recurring billing",
+      "Next-day funding and CareCredit financing",
+      "Retail sales"
+    ],
+    "Growth & operations": [
+      "Email and SMS campaigns by treatment history",
+      "Review generation and reputation tools",
+      "Recura AI front desk for calls and lead follow-up",
+      "Insights hub reports by provider or service",
+      "Inventory, staff permissions, QuickBooks sync",
+      "Multi-location Command Center"
+    ]
+  },
+  "medspaFit": {
+    "memberships": "yes - memberships and recurring billing in the payment workflow",
+    "packages": "yes - packages, bundled services and prepaid treatments",
+    "deposits": "yes - deposits, cards on file and no-show or late-cancel fees set by location",
+    "charting": "yes - aesthetic charting templates, AI Scribe, digital consents",
+    "ePrescribe": "yes - ePrescribing and lab ordering (add-on on lower plans, included in Catalyst)",
+    "injectionMapping": "yes - RxPhoto lets you mark injection sites and units directly on the photo",
+    "beforeAfterPhotos": "yes - RxPhoto guides, ghosting, comparisons, consent and galleries",
+    "multiLocation": "yes - Command Center; configuration can be copied to new locations; search availability across up to 4 locations",
+    "onlineBooking": "yes - online booking, waitlists and automated rebooking",
+    "hipaa": "Vendor states it is HIPAA compliant with audit logs, consent tracking and role-based access, and holds Meaningful Use certification"
+  },
+  "facts": {
+    "founded": "2004",
+    "hq": null,
+    "customers claimed": "5,000+ active locations worldwide (vendor claim)",
+    "integrations": "CareCredit (Synchrony), Optum insurance processing, QuickBooks Online, WooCommerce, Yext, Swell, CRM integrations, API access (add-on)"
+  },
+  "faqFacts": [
+    "Pricing is quote-only and depends on plan, practice size, locations and add-ons.",
+    "The vendor says it is HIPAA compliant and holds Meaningful Use certification.",
+    "PatientNow was founded in 2004 and acquired the Recura AI growth engine in 2025.",
+    "The FAQ says Command Center for multi-location is included at no extra cost for eligible PatientNow Essentials practices.",
+    "Payments include next-day funding, deposits and CareCredit financing.",
+    "The pricing page offers a demo and quote with no obligation; no free trial is published."
+  ],
+  "screenshots": [
+    {
+      "file": "patient-profile-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/bc/32/51bc32de-9b73-d210-8617-b0a98d775e02/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M4_U0029_-_2026-06-17_at_13.32.21.png/360x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id1483512201",
+      "shows": "Patient profile with consents and demographics (iPad, demo data)"
+    },
+    {
+      "file": "patient-appointments-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/1d/20/4e1d209d-eebd-3a89-1e49-bcffb2cb25e0/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M4_U0029_-_2026-06-17_at_13.30.01.png/360x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id1483512201",
+      "shows": "Patient appointment history (iPad, demo data)"
+    },
+    {
+      "file": "photo-gallery-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/76/08/f57608c7-1e94-4bf3-c40b-384c7aa95569/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M4_U0029_-_2026-06-17_at_13.30.31.png/360x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id1483512201",
+      "shows": "Patient photo gallery (iPad, test images)"
+    },
+    {
+      "file": "scheduling-iphone.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/9f/4f/399f4f0c-78db-874e-f300-b1648aad9ca3/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-17_at_12.44.01.png/320x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id1483512201",
+      "shows": "Resource scheduling calendar (iPhone)"
+    },
+    {
+      "file": "tap-to-pay-iphone.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/92/46/779246f4-57fd-651d-4190-68b9349b13c1/6_iphone.png/320x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id6752850748",
+      "shows": "PatientNow Go tap-to-pay screen (iPhone)"
+    },
+    {
+      "file": "calendar-essentials-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/02/48/1002481c-c456-2447-e27d-51104454a8f6/3c.jpg/360x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id6475698078",
+      "shows": "PatientNow Essentials daily calendar (iPad)"
+    }
+  ]
+}

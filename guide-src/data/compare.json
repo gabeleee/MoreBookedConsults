@@ -1,0 +1,207 @@
+{
+ "_note": "X vs Y pages. build_compare.py reads this plus data/<a>.json and data/<b>.json. Every fact here comes from the two review JSONs (vendor sites, checked Dec 2026). Order pairs the way people search them. Searches/mo from agency-referral-keywords.md.",
+ "pairs": [
+  {
+   "a": "cherry", "b": "carecredit", "searches": 690,
+   "meta": "Cherry vs CareCredit for med spas: credit checks, deferred interest, fees for your spa and how fast you get paid.",
+   "verdict": "Cherry is easier for patients to say yes to: a soft credit check only, no deferred interest and no monthly or setup fee for your spa. CareCredit is the card many patients already carry, with a merchant fee from 1.9% and non-recourse funding, but its short promos use deferred interest.",
+   "chooseA": ["You want approvals that never touch a patient's credit score", "You want 0% plans with no deferred interest surprises", "You sell smaller treatments and want interest-free Pay-in-4"],
+   "chooseB": ["Many of your patients already have a CareCredit card", "You want a published merchant fee, from as low as 1.9%", "You want to be paid even if a patient stops paying"],
+   "glance": [
+    ["Credit check", "Soft pull only", "Prequalify with no score impact"],
+    ["Patient APR", "0% to 35.99%", "32.99% standard, 6 to 24 month promos"],
+    ["Deferred interest", "No", "Yes, on promo plans"],
+    ["Monthly or setup fee", "None", "Not published"],
+    ["Merchant fee", "Varies, not published", "As low as 1.9%"],
+    ["You get paid", "2 to 3 business days", "Within 2 business days"],
+    ["If a patient doesn't pay", "Ask Cherry", "You're still paid (non-recourse)"],
+    ["Where patients can use it", "At spas that offer Cherry", "290,000+ locations"]
+   ],
+   "faq": [
+    ["Is Cherry or CareCredit better for a med spa?", "Cherry is usually easier for patients because it uses a soft credit check and has no deferred interest. CareCredit wins when patients already hold the card, and it publishes a merchant fee from 1.9%."],
+    ["Does Cherry run a hard credit check?", "No. Cherry says it uses a soft credit check only, so applying doesn't affect a patient's score."],
+    ["Does CareCredit charge deferred interest?", "Yes, on its shorter promotional plans. If the balance isn't paid in full by the end of the promo, interest is charged back to the purchase date."],
+    ["Which one pays my spa faster?", "They're close. CareCredit pays within 2 business days and Cherry pays in 2 to 3 business days."],
+    ["Can a med spa offer both?", "Yes. Nothing stops a spa from offering both, and some patients will qualify for one and not the other."]
+   ]
+  },
+  {
+   "a": "glossgenius", "b": "vagaro", "searches": 340,
+   "meta": "GlossGenius vs Vagaro for med spas: prices, charting, e-prescribing, free trials and which one fits your spa.",
+   "verdict": "GlossGenius gives you the nicer booking site and simpler pricing, and its Practice plans add charting, photos and medical director sign-off. Vagaro costs less to start and includes injection site marks and e-prescribing, but forms, texting and the shopping cart are paid add-ons and the screens are busier.",
+   "chooseA": ["A beautiful booking website matters most to you", "You want one simple, published price", "You need medical director sign-off built in"],
+   "chooseB": ["You want the lowest monthly price", "You need e-prescribing and injection site marks", "You want 24/7 phone, email and chat support"],
+   "glance": [
+    ["Starting price", "$24/mo, billed annually", "$30/mo, $23.99 for the first 6 months"],
+    ["Med spa plans", "From $148/mo with charting", "Standard plan plus a $10/mo Forms add-on"],
+    ["Free trial", "14 days, no card", "30 days"],
+    ["Charting", "Practice plans only", "Yes, with the Forms add-on"],
+    ["Injection mapping", "Photo markup only", "Yes, deducts units from inventory"],
+    ["E-prescribing", "Not listed", "Yes"],
+    ["Card processing", "2.4% + 15¢ in person", "From 2.29%"],
+    ["Contract", "Annual billing saves up to 14%", "None, cancel anytime"]
+   ],
+   "faq": [
+    ["Is GlossGenius or Vagaro cheaper for a med spa?", "Vagaro is cheaper to start at $30 a month. Once you need charting, GlossGenius Practice plans start at $148 a month billed annually, while Vagaro adds charting with a $10 a month Forms add-on."],
+    ["Which one has e-prescribing?", "Vagaro lists e-prescribing as built in. GlossGenius doesn't list it."],
+    ["Do GlossGenius and Vagaro have free trials?", "Yes. GlossGenius offers 14 days with no card, and Vagaro offers 30 days."],
+    ["Can both chart injections?", "Vagaro has injection site marks that deduct product units from inventory. GlossGenius offers photo markup on its Practice plans."]
+   ]
+  },
+  {
+   "a": "glossgenius", "b": "square-appointments", "searches": 320,
+   "meta": "GlossGenius vs Square Appointments for med spas: free plans, charting, card fees and which one fits a new spa.",
+   "verdict": "Square Appointments is free to start and simple, but it has no charting, so a med spa needs a second system for medical records. GlossGenius costs money from day one, yet its Practice plans put charting, photos and medical director sign-off in the same place as booking.",
+   "chooseA": ["You want charting and before and after photos with your booking", "You want a polished booking website out of the box", "You need medical director sign-off"],
+   "chooseB": ["You're brand new and want to start for $0", "You already take payments with Square", "You keep charting in a separate EMR"],
+   "glance": [
+    ["Starting price", "$24/mo, billed annually", "$0/mo"],
+    ["Paid plans", "$48, $148 and $248/mo", "$49 and $149/mo per location"],
+    ["Charting", "Practice plans", "No"],
+    ["Before and after photos", "Yes", "No"],
+    ["No-show fees", "Yes", "Plus plan and up"],
+    ["Free trial", "14 days, no card", "30 days on paid plans"],
+    ["Card processing", "2.4% + 15¢ in person", "2.9% + 30¢ online on paid plans"],
+    ["HIPAA", "Yes, per GlossGenius", "BAA covers some setups"]
+   ],
+   "faq": [
+    ["Is Square Appointments really free?", "Square has a $0 plan for one location. You pay card processing on every sale, and no-show protection needs the $49 Plus plan."],
+    ["Can Square Appointments do med spa charting?", "No. Square says it isn't a charting tool, so you'd need a separate EMR for medical records."],
+    ["Is GlossGenius worth it over a free app?", "If you need charting and photos, yes. GlossGenius Practice plans include them, so you aren't paying for a second system."]
+   ]
+  },
+  {
+   "a": "vagaro", "b": "square-appointments", "searches": 170,
+   "meta": "Vagaro vs Square Appointments for med spas: price, charting, e-prescribing and which cheap option fits your spa.",
+   "verdict": "Both are cheap. Vagaro does far more for a med spa, with charting, injection site marks, before and after photos and e-prescribing. Square is simpler and has a true $0 plan, but no charting at all.",
+   "chooseA": ["You want charting and e-prescribing without a separate EMR", "You track injectable units in inventory", "You want 24/7 phone support"],
+   "chooseB": ["You want a free plan with unlimited staff calendars", "You already use Square card readers", "You want the simplest possible setup"],
+   "glance": [
+    ["Starting price", "$30/mo, or $0 with a platform fee up to 3%", "$0/mo"],
+    ["Paid plans", "Standard, Multi-Location by quote", "$49 and $149/mo per location"],
+    ["Charting", "Yes, with the Forms add-on", "No"],
+    ["Injection mapping", "Yes", "No"],
+    ["E-prescribing", "Yes", "No"],
+    ["Free trial", "30 days", "30 days on paid plans"],
+    ["Card processing", "From 2.29%", "2.9% + 30¢ online on paid plans"],
+    ["Marketplace listing", "Yes, next to competitors", "No"]
+   ],
+   "faq": [
+    ["Is Vagaro or Square cheaper?", "Square's Free plan costs $0 a month. Vagaro starts at $30 a month, or $0 if a platform fee of up to 3% on card payments covers it."],
+    ["Which one can chart injections?", "Vagaro. It has charting, injection site marks and e-prescribing. Square has no charting."],
+    ["Does Vagaro list my spa on a marketplace?", "Yes. Vagaro shows businesses on its public marketplace, which can put your spa next to nearby competitors."]
+   ]
+  },
+  {
+   "a": "mangomint", "b": "boulevard", "searches": 70,
+   "meta": "Mangomint vs Boulevard for med spas: pricing, ease of use, memberships, charting and which one fits your team.",
+   "verdict": "Mangomint is easier to learn and simpler to buy: one plan, no contract, a free trial and free data transfer. Boulevard costs a bit more for a small team and starts with a demo, but it has the more polished client booking flow, deeper memberships and e-prescribing.",
+   "chooseA": ["Your team is small and you want staff trained in a day", "You want unlimited text and email reminders included", "You want free onboarding and data transfer"],
+   "chooseB": ["Memberships and packages are a big part of your revenue", "You need e-prescribing", "You plan to grow past one location"],
+   "glance": [
+    ["Starting price", "$120/mo per location + $10/user", "$143/mo for 1 location"],
+    ["Example: 5 staff", "$170/mo", "$143/mo on Essentials (up to 5 providers)"],
+    ["Contract", "None", "Annual billing saves 10%"],
+    ["Free trial", "Yes, with demo data", "Demo first"],
+    ["E-prescribing", "Not listed", "Yes"],
+    ["Injection mapping", "Yes, image markup", "Check in demo"],
+    ["Reminders", "Unlimited texts and emails", "250 texts and 1,000 emails on Essentials"],
+    ["Onboarding", "Free, includes data transfer", "Ask Boulevard"]
+   ],
+   "faq": [
+    ["Is Mangomint cheaper than Boulevard?", "For a very small team, yes. Mangomint is $120 a month plus $10 per user, so 2 users cost $140. Boulevard Essentials is $143 a month for up to 5 providers, so at 5 staff Boulevard is cheaper."],
+    ["Which one is easier to learn?", "Mangomint. Its clean, simple screens are the main reason small teams pick it."],
+    ["Does Mangomint have e-prescribing?", "Mangomint doesn't list e-prescribing. Boulevard does."],
+    ["Can I try them before I buy?", "Mangomint offers a free trial with demo data. Boulevard starts with a demo."]
+   ]
+  },
+  {
+   "a": "mangomint", "b": "vagaro", "searches": 60,
+   "meta": "Mangomint vs Vagaro for med spas: price, add-ons, charting, ease of use and which one fits a small spa.",
+   "verdict": "Vagaro is the cheaper start and includes e-prescribing, but extras add up and the screens are busy. Mangomint costs more and is the easiest software for a small team to learn, with unlimited reminders and free data transfer in one plan.",
+   "chooseA": ["Ease of use for your front desk matters most", "You want one plan with reminders included", "You don't want your spa listed next to competitors"],
+   "chooseB": ["You want the lowest monthly price", "You need e-prescribing", "You want 24/7 phone support"],
+   "glance": [
+    ["Starting price", "$120/mo per location + $10/user", "$30/mo, $23.99 for the first 6 months"],
+    ["Common add-ons", "Phone, marketing and payroll", "Forms $10, cart $10, texting from $20"],
+    ["Free trial", "Yes, with demo data", "30 days"],
+    ["Contract", "None", "None, cancel anytime"],
+    ["Charting", "Yes", "Yes, with the Forms add-on"],
+    ["E-prescribing", "Not listed", "Yes"],
+    ["Onboarding", "Free, includes data transfer", "No setup or cancellation fees"],
+    ["Marketplace listing", "No", "Yes, next to competitors"]
+   ],
+   "faq": [
+    ["Is Vagaro cheaper than Mangomint?", "Yes, to start. Vagaro is $30 a month before add-ons, while Mangomint is $120 a month per location plus $10 per user."],
+    ["Which one is easier to use?", "Mangomint. Vagaro packs in a lot of menus, which some front desks find busy."],
+    ["Do both include charting?", "Yes. Mangomint includes charting in its plan, and Vagaro adds it with the $10 a month Forms add-on."]
+   ]
+  },
+  {
+   "a": "vagaro", "b": "boulevard", "searches": 50,
+   "meta": "Vagaro vs Boulevard for med spas: price, memberships, booking experience, charting and which one fits your spa.",
+   "verdict": "Vagaro is a budget all-rounder with charting and e-prescribing from $30 a month. Boulevard starts at $143 a month but gives clients a far more polished booking experience and stronger memberships, which matters more as you grow.",
+   "chooseA": ["You're watching every dollar", "You want a 30-day free trial", "You track injectable units in inventory"],
+   "chooseB": ["Memberships and packages drive your revenue", "Your clients expect a premium booking experience", "You plan to add providers or locations"],
+   "glance": [
+    ["Starting price", "$30/mo", "$143/mo"],
+    ["Pricing", "Main plan plus paid add-ons", "Per location, four plans"],
+    ["Free trial", "30 days", "Demo first"],
+    ["Charting", "Yes, with the Forms add-on", "Yes, forms and charts"],
+    ["E-prescribing", "Yes", "Yes"],
+    ["Injection mapping", "Yes", "Check in demo"],
+    ["AI receptionist", "Not listed", "Yes"],
+    ["Marketplace listing", "Yes, next to competitors", "No"]
+   ],
+   "faq": [
+    ["Is Boulevard worth the extra cost over Vagaro?", "For a growing spa that sells memberships, usually yes. For a solo provider watching costs, Vagaro covers the basics for much less."],
+    ["Do both have e-prescribing?", "Yes. Both list e-prescribing."],
+    ["Which one has a free trial?", "Vagaro offers 30 days. Boulevard starts with a demo."]
+   ]
+  },
+  {
+   "a": "patientfi", "b": "cherry", "searches": 50,
+   "meta": "PatientFi vs Cherry for med spas: credit checks, 0% offers, fees, integrations and how fast your spa gets paid.",
+   "verdict": "Both use soft credit checks and publish no monthly fee for your spa. Cherry is simpler for patients, with no deferred interest and Pay-in-4 for small tickets. PatientFi ties reusable approvals to your spa and connects with Nextech, PatientNow and Aesthetic Record.",
+   "chooseA": ["You use Nextech, PatientNow or Aesthetic Record", "You want approvals patients can reuse at your spa", "You sell big treatments, up to $60,000"],
+   "chooseB": ["You want plans with no deferred interest", "You sell smaller treatments and want Pay-in-4", "You want payouts in 2 to 3 business days"],
+   "glance": [
+    ["Credit check", "Soft pull only", "Soft pull only"],
+    ["Patient APR", "As low as 6.99%", "0% to 35.99%"],
+    ["0% offers", "Waived only if paid in full", "Yes, no deferred interest"],
+    ["Monthly fee", "None published", "None"],
+    ["Merchant fee", "Not published", "Not published"],
+    ["You get paid", "1 to 3 business days, varies", "2 to 3 business days"],
+    ["If a patient misses", "No cost to your spa", "Ask Cherry"],
+    ["Integrations", "Nextech, PatientNow, Aesthetic Record", "Allē"]
+   ],
+   "faq": [
+    ["Is PatientFi or Cherry better for a med spa?", "Cherry is simpler for patients and for small tickets. PatientFi suits spas on Nextech, PatientNow or Aesthetic Record that want reusable approvals."],
+    ["Do PatientFi and Cherry check credit?", "Both use a soft credit check, so applying doesn't affect a patient's score."],
+    ["Are PatientFi's 0% offers deferred interest?", "PatientFi says interest on its zero-interest offers is waived only if the balance is paid in full, so patients should read the terms."]
+   ]
+  },
+  {
+   "a": "boulevard", "b": "zenoti", "searches": 20,
+   "meta": "Boulevard vs Zenoti for med spas: pricing, setup time, multi-location tools and which one fits your spa.",
+   "verdict": "Boulevard is the better fit for most single and growing spas, with published prices and an easier, more polished booking flow. Zenoti is built for groups with 3 or more locations, with deep reporting, e-prescribing and 24/7 support, but prices are by quote and setup takes longer.",
+   "chooseA": ["You have 1 or 2 locations", "You want published prices", "You want staff productive quickly"],
+   "chooseB": ["You run 3 or more locations or a franchise", "Reporting across locations matters most", "You want 24/7 support for every customer"],
+   "glance": [
+    ["Starting price", "$143/mo", "Quote only"],
+    ["Best for", "Spas with 5+ providers", "3 or more locations"],
+    ["Free trial", "Demo first", "Demo only"],
+    ["E-prescribing", "Yes", "Yes, via Surescripts"],
+    ["Before and after photos", "Check in demo", "Yes, guided capture"],
+    ["AI receptionist", "Yes", "Yes, AI Plus package"],
+    ["Support", "Ask Boulevard", "24/7"],
+    ["Setup", "Ask Boulevard", "Longer than simpler apps"]
+   ],
+   "faq": [
+    ["How much does Zenoti cost compared to Boulevard?", "Zenoti doesn't publish prices, so you need a quote. Boulevard starts at $143 a month for one location."],
+    ["Which one is better for multiple locations?", "Both handle several locations. Zenoti goes deeper on franchise and multi-location reporting, while Boulevard is easier to run."],
+    ["Do both have e-prescribing?", "Yes. Boulevard lists ePrescribe, and Zenoti offers it through Surescripts."]
+   ]
+  }
+ ]
+}

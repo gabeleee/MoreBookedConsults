@@ -1,0 +1,94 @@
+{
+  "slug": "patientgain",
+  "name": "PatientGain",
+  "url": "https://www.patientgain.com/",
+  "checked": "December 2026",
+  "founded": null,
+  "hq": "Los Altos, CA (105 Fremont Avenue, Suite C), per PatientGain's terms of use",
+  "teamSize": null,
+  "focus": "Healthcare practices broadly. Per PatientGain, it serves '42 different specialties and type of healthcare practices', including primary care, dental, dermatology, wellness and 'Medical Spa and Aesthetics Practices'.",
+  "overview": [
+    "PatientGain is a California company that sells a HIPAA-focused marketing platform plus done-for-you service to medical, dental and med spa practices.",
+    "Plans bundle a new website, SEO, its own apps (texting, chatbot, CRM, reviews, missed-call text-back) and optional Google and Meta ads for an 18% fee.",
+    "What is different is that it publishes monthly prices and signs a BAA covering its apps and service, but the prices differ from page to page."
+  ],
+  "services": [
+    {"name": "Websites", "detail": "A new HIPAA-compliant healthcare website on every main plan; the pricing page says GOLD sites run on WordPress hosted on Google Cloud, and 'We Make All website Changes For You'."},
+    {"name": "SEO", "detail": "'Advanced Local SEO + AI SEO' on the Growth plan; local SEO also sold alone from '$500/mon to $800/mon'."},
+    {"name": "Google Ads", "detail": "Done-for-you Google campaigns, billed as an '18% Fee' on the Growth plan; ad spend is extra."},
+    {"name": "Meta ads", "detail": "Done-for-you Facebook and Instagram campaigns 'With BAA', same 18% fee."},
+    {"name": "Social media", "detail": "Social posting app and a social posting bundle 'from $399' per month; Google Business Profile '10 Posts / mon' on Foundation."},
+    {"name": "Email and text", "detail": "Monthly email campaign included on Foundation; 2-way texting 'from $199' per month; full-service email 'from $499' per month."},
+    {"name": "Lead follow-up", "detail": "Built-in HIPAA CRM, a leads funnel that sorts new vs existing vs high-intent leads, missed-call text-back and a chatbot 'from $149' per month."},
+    {"name": "Reviews", "detail": "ReputeMD reputation app, 'Starting at $200/mon', or included as 'Reputation & Review Apps' on Growth."},
+    {"name": "Analytics", "detail": "HIPAA-compliant analytics and a 'Live Performance Dashboard' included; analytics alone 'Starting at $129/mon'."},
+    {"name": "Loyalty program", "detail": "Med spa loyalty and rewards program 'starting at $499/mon', per the med spa page."}
+  ],
+  "pricing": {
+    "published": true,
+    "plans": [
+      {"name": "Foundation", "price": "$800/mo", "setup": "Not stated as a number; heading reads 'Full Website Ownership With Setup Fees'", "includes": ["New healthcare website", "10 essential apps", "Google Business Profile, 10 posts per month", "Monthly email campaign", "HIPAA analytics and live dashboard", "Website changes done for you"], "adSpend": "Ads not listed on this plan"},
+      {"name": "Growth", "price": "$1,600/mo", "setup": null, "includes": ["New healthcare website", "20 apps and services", "Advanced local SEO and AI SEO", "Reputation and review apps", "HIPAA CRM", "Priority support", "Reduced fee for extra locations"], "adSpend": "Ad spend separate; Google and Meta ads billed at an '18% Fee'"},
+      {"name": "Competitive", "price": "$4,000/mo", "setup": null, "includes": ["New healthcare website", "Advanced SEO and local search", "Digital PR", "Patient engagement tools", "Priority support"], "adSpend": "Not stated"},
+      {"name": "GOLD (pricing page)", "price": "from $799/mo", "setup": "'Pay Monthly - No Upfront Costs'", "includes": ["WordPress website hosted on Google Cloud", "SEO", "A/B tested design", "20 apps and features", "Project manager and account manager"], "adSpend": "Ad costs extra"},
+      {"name": "PLATINUM (pricing page)", "price": "$1,399/mo", "setup": null, "includes": ["Everything in GOLD", "Conversion tracking", "Lead funnel management", "Mobile and desktop A/B testing", "VIP project and account manager"], "adSpend": "Ad costs extra"}
+    ],
+    "notes": "Published prices conflict across pages. /pricing says 'Typically $899/mon to $2499/mon - No Setup Fees' with GOLD from $799 and PLATINUM $1,399. /all-pricing lists Foundation $800, Growth $1,600, Competitive $4,000, and GOLD $800 / PLATINUM $1,600. The med spa page says '$1600 to $4000/mon', names a '$1699 per month' PLATINUM plan, and elsewhere says '$1699 to $2499'. The reviews page says 'Typical Pricing is $799/Mon to $1999/mon'. A la carte apps start at $149/mo. The 18% ad fee is not clearly defined as a share of ad spend.",
+    "source": "https://www.patientgain.com/all-pricing"
+  },
+  "contract": "Unclear. /all-pricing shows '12-Month Contract No Upfront Fee - Subscription Based' without saying which plans it covers. The help page says 'We offer contract based and month-to-month pricing.' Full terms are only in the customer dashboard or by emailing billing@patientgain.com, per the legal page.",
+  "ownership": "The pricing page heading says 'Full Website Ownership With Setup Fees', which suggests you own the site only on a setup-fee option. No public terms on domain, content or ad account ownership after cancellation.",
+  "reporting": "'Live Performance Dashboard Included' with HIPAA analytics, per PatientGain. Each account gets a project manager and a technical lead, who 'both attend monthly Zoom meetings', per PatientGain.",
+  "tools": "Own platform: unified dashboard, HIPAA CRM, 2-way texting, chatbot, intake forms, online booking, missed-call text-back, ReputeMD reviews, SPoSA HIPAA analytics, PatientReel video testimonials. Says it connects with 'more than 100 EMRs' and signs a BAA covering apps and service. No Google or Meta partner badge shown.",
+  "clientsClaimed": "'Join thousands of providers' and 'helped hundreds of healthcare practices and thousands of medical professionals over the last 10+ years', per PatientGain",
+  "resultsClaims": [
+    {"claim": "'Typical patient acquisition costs anywhere from $8 to $27 per new patient in most US areas', per PatientGain", "source": "https://www.patientgain.com/customers-reviews-results-roi"},
+    {"claim": "A mid-US aesthetics practice went from a 3.3% to an 11.80% website conversion rate (1,784 leads from 15,118 visits), per PatientGain, with 'Your results will vary'", "source": "https://www.patientgain.com/medical-spa-marketing-plan-ideas"},
+    {"claim": "Has 'run thousands of online campaigns', per PatientGain", "source": "https://www.patientgain.com/customers-reviews-results-roi"}
+  ],
+  "caseStudies": [
+    {"client": "Orlando med spa (unnamed)", "result": "Solved HIPAA analytics tracking with the SPoSA platform; no numbers given, per PatientGain.", "source": "https://www.patientgain.com/case-study"},
+    {"client": "ABC Pain Clinic (placeholder name)", "result": "Cut marketing overhead by 61%, per PatientGain.", "source": "https://www.patientgain.com/case-study"},
+    {"client": "ABC Urgent Care (placeholder name)", "result": "Consolidated six vendors and stopped paid ads, per PatientGain.", "source": "https://www.patientgain.com/case-study"}
+  ],
+  "process": [
+    "Book a Zoom demo; PatientGain says contracts are not discussed on that first call.",
+    "Each customer is assigned a Project Manager and a Technical Lead.",
+    "Setup includes the website, apps and Google Business Profile; changes are done for you.",
+    "Monthly Zoom meetings with the assigned staff, per PatientGain."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Publishes many press releases for new apps, such as ReputeMD and PatientReel (newsfilecorp.com).",
+    "Offers a BAA that it says covers 'all apps and even our service'."
+  ],
+  "caveats": [
+    "Prices conflict across its own pages ($799 to $4,000 per month, with the same plan names at different prices). Get the exact plan and price in writing.",
+    "Not med spa focused: most case studies are primary care, urgent care, pain and pediatrics, and many use placeholder names like 'ABC Pediatrics'. The only med spa case study has no numbers.",
+    "A 12-month contract appears on the pricing page, but the help page also mentions month-to-month. Ask which applies and what cancelling costs.",
+    "Website ownership seems tied to a setup-fee option. Ask whether you keep the site and domain if you leave the no-upfront-fee plans.",
+    "The 18% ads fee is not clearly explained. Ask if it is 18% of ad spend and if there is a minimum.",
+    "Founder, founding year and team size are not on the site. Third-party databases disagree on who the CEO is.",
+    "Contract terms are not public; PatientGain says new customers get them via billing@patientgain.com."
+  ],
+  "faq": [
+    ["How much does PatientGain cost?", "Its pages list $799 to $4,000 per month, depending on the page and plan. The med spa page cites $1,600 to $4,000 per month."],
+    ["Is there a setup fee?", "The pricing page says 'No Setup Fees', but another pricing page links full website ownership to setup fees. Ask for the exact terms."],
+    ["Is there a contract?", "PatientGain offers 'contract based and month-to-month pricing'. One pricing page shows a 12-month contract."],
+    ["How are ads billed?", "Ad spend is separate. Google and Meta ad management is listed as an 18% fee."],
+    ["Is it HIPAA compliant?", "PatientGain says all services are HIPAA compliant and it signs a BAA covering its apps and service."],
+    ["Does it work only with med spas?", "No. It serves 42 healthcare specialties, per PatientGain. Med spas are one of them."],
+    ["Who will I work with?", "A Project Manager and a Technical Lead, who meet with you monthly on Zoom, per PatientGain."]
+  ],
+  "sources": [
+    "https://www.patientgain.com/",
+    "https://www.patientgain.com/pricing",
+    "https://www.patientgain.com/all-pricing",
+    "https://www.patientgain.com/medical-spa-marketing-plan-ideas",
+    "https://www.patientgain.com/case-study",
+    "https://www.patientgain.com/customers-reviews-results-roi",
+    "https://www.patientgain.com/help",
+    "https://www.patientgain.com/legal",
+    "https://www.patientgain.com/terms-of-use"
+  ]
+}

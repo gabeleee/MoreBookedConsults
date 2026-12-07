@@ -1,0 +1,120 @@
+{
+  "slug": "medspa-marketing-guys",
+  "name": "Med Spa Marketing Guys",
+  "url": "https://medspamarketingguys.com/",
+  "checked": "December 2026",
+  "fit": "add",
+  "founded": null,
+  "hq": "Lists 222 E 41st St, New York, NY 10017. Its phone (07583 774098) is in UK mobile format and its website terms are governed by the laws of Ireland, per its Terms page.",
+  "teamSize": null,
+  "focus": "Med spas and aesthetic clinics. In its words: 'Our team specializes in working exclusively with med spas, aesthetic clinics, and cosmetic practices.' Its list also includes plastic surgeons, dermatology clinics, medical weight loss clinics and wellness centers.",
+  "overview": [
+    "Med Spa Marketing Guys is a small agency founded by Cormac Reynolds that sells SEO, Google and Meta ads, and GoHighLevel CRM setups to med spas.",
+    "It publishes starting prices: SEO and AI visibility from $487 a month, Google and Meta ads from $699 a month, and CRM and full system builds from $2,787 and $4,587.",
+    "The site makes no hard results claims, names one client, and gives few company details, so owners should ask for references and a written contract."
+  ],
+  "services": [
+    {"name": "SEO", "detail": "Keyword research, on-page SEO, local SEO and Google Business Profile work, plus 'AI and GEO' work aimed at AI Overviews and ChatGPT, from $487/mo."},
+    {"name": "Google Ads", "detail": "Google Ads management with landing page work and conversion tracking, in its Google and Meta Ads plan from $699/mo."},
+    {"name": "Meta ads", "detail": "Facebook and Instagram lead ads with creative, landing pages and CRM follow-up; it says regulated treatments like injectables and weight loss are 'assessed individually against current platform restrictions.'"},
+    {"name": "Lead follow-up", "detail": "GoHighLevel builds with missed-call text-back, automated email and SMS, AI chat, booking and reminders; it says its systems 'can respond to new enquiries within seconds.'"},
+    {"name": "Email and text", "detail": "Automated SMS and email nurture, reminders, no-show follow-up and reactivation through GoHighLevel."},
+    {"name": "Reviews", "detail": "Automated review requests after appointments, and a reputation management service page."},
+    {"name": "Social media", "detail": "Social media, Instagram, TikTok and YouTube marketing pages for med spas; scope and price are not published."},
+    {"name": "Websites", "detail": "Landing pages and funnels, or improvements to an existing website; full website builds are not priced."}
+  ],
+  "pricing": {
+    "published": true,
+    "plans": [
+      {"name": "Med Spa Search and AI Visibility", "price": "From $487/mo", "setup": null, "includes": ["Keyword research and competitor analysis", "On-page SEO", "Local SEO and Google Business Profile", "AI and GEO strategy for AI Overviews and ChatGPT"], "adSpend": null},
+      {"name": "Google & Meta Ads", "price": "From $699/mo", "setup": null, "includes": ["Google Ads management", "Facebook and Instagram ads", "Landing page optimization", "Conversion tracking and reporting"], "adSpend": "Not included. Its Meta ads page says many clinics start with $1,500 to $5,000/mo in ad spend."},
+      {"name": "GoHighLevel CRM & Lead Follow-Up", "price": "From $2,787 (site does not say if one-time or monthly)", "setup": null, "includes": ["Funnel build", "Landing pages and forms", "Consultation booking and reminders", "Missed-call text-back and automated email and SMS follow-up"], "adSpend": null},
+      {"name": "Full Patient Acquisition System", "price": "From $4,587 (site does not say if one-time or monthly)", "setup": null, "includes": ["SEO and AI visibility for Search, Maps and AI answers", "Landing pages and lead capture for website and Meta campaigns", "GoHighLevel CRM with automated follow-up, reminders and booking"], "adSpend": null}
+    ],
+    "notes": "All prices are 'from' prices on the homepage. The two monthly plans say '/month'; the CRM and full system prices do not say whether they are one-time or monthly. Its GoHighLevel page says it quotes 'based on the work involved, including the number of locations, lead sources, calendars, and workflows.' The FAQ says many clinics invest $2,000 to $20,000+ per month in marketing.",
+    "source": "https://medspamarketingguys.com/"
+  },
+  "contract": null,
+  "ownership": "Per its FAQ: 'Your website pages, automation workflows, funnels, and CRM assets belong to you.'",
+  "reporting": "Says it reports on spend, lead quality, cost per lead, booked consultations and return on ad spend, and which campaigns generate revenue. No cadence or sample report is published.",
+  "tools": "GoHighLevel (CRM, funnels, automations), Google Ads, Meta ads, AI chat. The Nova case study says the GoHighLevel build was done through 'sister site The Funnels Guys.'",
+  "clientsClaimed": "No client count. The About page says the team has worked with clients 'across the United Kingdom, the United States, Canada, Australia, and beyond.'",
+  "resultsClaims": [
+    {"claim": "Its systems 'can respond to new enquiries within seconds using automated SMS, email, and AI chat.'", "source": "https://medspamarketingguys.com/"},
+    {"claim": "Badge: 'Trusted Industry Experts with 15 Years in Digital Marketing.' The About page says the founder has worked in digital marketing since 2013 ('more than a decade').", "source": "https://medspamarketingguys.com/about/"},
+    {"claim": "'SEO typically begins gaining traction within 3 to 6 months.'", "source": "https://medspamarketingguys.com/"}
+  ],
+  "caseStudies": [
+    {"client": "Unnamed cryotherapy and med spa", "result": "Landing pages for self-booking, workflow cleanup, automated follow-up and reminders. Unnamed client quotes say January was its 'best month so far' and show rate and bookings improved. No numbers are given.", "source": "https://medspamarketingguys.com/case-study-how-a-cryotherapy-med-spa-increased-bookings-improved-show-rates-and-achieved-its-best-month-yet/"},
+    {"client": "Nova Health and Wellness Center (Arizona)", "result": "Facebook lead ads for a clinic launch and a GoHighLevel booking and follow-up system. No results are reported.", "source": "https://medspamarketingguys.com/nova-health-and-wellness-center-from-facebook-inquiries-to-appointment-booking/"},
+    {"client": "Unnamed local service business (not a med spa)", "result": "Local SEO campaign that it says increased organic leads and reduced reliance on paid ads. No numbers are given.", "source": "https://medspamarketingguys.com/case-study-how-an-seo-campaign-helped-a-local-service-business-increase-organic-leads-and-reduce-reliance-on-paid-ads/"}
+  ],
+  "process": [
+    "Free SEO and AI audit: checks Google Search, Google Maps and ChatGPT for up to three treatments in your city, for one location, and emails three first fixes.",
+    "Free strategy call.",
+    "For CRM builds: review your current setup, build around your front desk, test the full patient journey, then train your team."
+  ],
+  "guarantees": "None. Its Terms say 'we do not guarantee specific results' on revenue, rankings, ad performance, enquiries or bookings.",
+  "notable": [
+    "One of the few med spa agencies with published starting prices, including SEO from $487/mo.",
+    "Built around GoHighLevel: missed-call text-back, AI chat, reminders, no-show follow-up and reactivation.",
+    "Says clients own their pages, funnels, workflows and CRM assets.",
+    "Ranked #1 in several 2026 'best med spa marketing agency' roundups on news and tech sites (for example AZ Big Media and PC Tech Mag)."
+  ],
+  "caveats": [
+    "Roundup rankings: AZ Big Media (by Lauren Hernandez, June 10, 2026) and PC Tech Mag (by Travis Head, June 12, 2026) both rank it #1. Neither article carries a sponsored or paid label that we could find, but both read like placement content: no prices, no testing method, and AZ Big Media sells 'Sponsored Content' per its site navigation. We could not confirm they were paid. Do not treat them as independent reviews.",
+    "Company details are thin and mixed: a New York street address, a UK-format mobile number (07583 774098), and website terms governed by Irish law. No legal entity name is given.",
+    "Experience claims do not match: the homepage badge says 15 years in digital marketing, the About page says since 2013 ('more than a decade').",
+    "Says it works 'exclusively' with med spas and aesthetic practices, but one of its three case studies is a non-medical local service business and the founder's past work spans many industries.",
+    "No numbers in any case study, only one named client, and no named testimonials on the homepage. The Meta ads page showed leftover placeholder text in its testimonials section ('Retain your existing testimonials, client logos and As Seen On graphics').",
+    "Contract length, cancellation terms and whether the $2,787 and $4,587 prices are one-time or monthly are not published.",
+    "No team members other than the founder are named, and team size is not stated.",
+    "Its own site blocked automated fetching from plain clients; content was read through a browser-style fetch."
+  ],
+  "faq": [
+    ["How much does Med Spa Marketing Guys cost?", "Its homepage lists SEO and AI visibility from $487/mo and Google and Meta ads from $699/mo. A GoHighLevel CRM and follow-up build starts at $2,787 and a full patient acquisition system at $4,587. The site does not say if those two are one-time or monthly. Ad spend is extra."],
+    ["Does Med Spa Marketing Guys require a contract?", "Its site does not publish contract length or cancellation terms. Ask for both in writing before you sign."],
+    ["Do I own my website and CRM if I leave?", "Per its FAQ, your website pages, automation workflows, funnels and CRM assets belong to you."],
+    ["Does it guarantee results?", "No. Its terms say it does not guarantee specific results on revenue, rankings, ads, enquiries or bookings."],
+    ["What software does it use?", "GoHighLevel for CRM, funnels, text and email follow-up, reminders and review requests."],
+    ["Is there a free audit?", "Yes. It checks Google Search, Google Maps and ChatGPT for up to three treatments in your city, for one location, and emails you three first fixes."]
+  ],
+  "sources": [
+    "https://medspamarketingguys.com/",
+    "https://medspamarketingguys.com/about/",
+    "https://medspamarketingguys.com/services-2/",
+    "https://medspamarketingguys.com/case-studies/",
+    "https://medspamarketingguys.com/gohighlevel-case-studies/",
+    "https://medspamarketingguys.com/case-study-how-a-cryotherapy-med-spa-increased-bookings-improved-show-rates-and-achieved-its-best-month-yet/",
+    "https://medspamarketingguys.com/nova-health-and-wellness-center-from-facebook-inquiries-to-appointment-booking/",
+    "https://medspamarketingguys.com/gohighlevel-for-medspas/",
+    "https://medspamarketingguys.com/paid-instagram-and-facebook-ads-for-med-spas/",
+    "https://medspamarketingguys.com/free-audit/",
+    "https://medspamarketingguys.com/industries/",
+    "https://medspamarketingguys.com/contact-us/",
+    "https://medspamarketingguys.com/wpautoterms/terms-and-conditions/",
+    "https://azbigmedia.com/business/marketing/best-med-spa-marketing-agencies-in-the-usa/",
+    "https://pctechmag.com/2026/06/who-is-the-best-med-spa-marketing-agency-we-compared-the-top-options-for-2026/"
+  ],
+  "listEntry": {
+    "slug": "medspa-marketing-guys",
+    "name": "Med Spa Marketing Guys",
+    "url": "https://medspamarketingguys.com/",
+    "logo": "medspa-marketing-guys.png",
+    "score": null,
+    "price": "$487/mo",
+    "priceNum": 487,
+    "contract": "Not published",
+    "mtm": false,
+    "focus": "Med spas and aesthetic clinics",
+    "hq": "New York, NY",
+    "services": ["SEO", "Google Ads", "Meta ads", "Lead follow-up", "Email and text", "Reviews", "Social media", "Websites"],
+    "oneLiner": "A small med spa agency that pairs SEO and ads with GoHighLevel follow-up, with starting prices on its site.",
+    "bestFor": "Budget-minded med spas that want SEO or ads plus automated lead follow-up and can vet a small agency themselves.",
+    "pros": ["Published starting prices from $487/mo", "Strong focus on lead follow-up and booking automation", "Says you own your pages, funnels and CRM"],
+    "cons": ["No numbers in its case studies and only one named client", "Contract terms not published; mixed US, UK and Irish company details", "Top rankings come from roundup articles that read like placements"],
+    "claim": "Med Spa Marketing for the AI Search and Ads Era",
+    "priceNote": "SEO from $487/mo, ads from $699/mo plus ad spend. CRM build from $2,787 and full system from $4,587 (one-time or monthly not stated).",
+    "badge": ""
+  }
+}

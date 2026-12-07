@@ -1,0 +1,129 @@
+{
+ "name": "Moxie",
+ "url": "https://joinmoxie.com",
+ "oneLiner": "Moxie is an EMR and software suite for medspas and aesthetic practices bundled with hands-on business coaching, supply savings and compliance support.",
+ "overview": [
+  "Moxie Suite combines scheduling, charting and EMR, payments, inventory, memberships and packages, e-prescribing and payroll for aesthetic practices.",
+  "It is sold together with human support: a Practice Success Manager, business coaching, medical director matching, launch help and discounted supply ordering.",
+  "Moxie says it has scaled 700+ medspas and positions itself as a replacement for 5+ separate systems."
+ ],
+ "pricing": {
+  "published": false,
+  "model": "Quote only (book a demo or intro call)",
+  "annualDiscount": null,
+  "freeTrial": "None published; site offers a free strategy call or demo",
+  "plans": [],
+  "source": "https://joinmoxie.com (no pricing page found; /pricing returns 404)",
+  "notes": "Moxie does not publish prices on joinmoxie.com, its software page, e-prescribe, memberships or treatment plan pages. A payment terminal is sent at launch; processing rates described only as competitive. Supply VIP pricing claims up to 55% savings."
+ },
+ "features": {
+  "Clinical (EMR)": [
+   "Customizable charting",
+   "Treatment Plans",
+   "AI Scribe (powered by Twofold) drafting SOAP notes and patient notes",
+   "Integrated Good Faith Exams",
+   "E-prescribe via SureScripts (95% of US pharmacies)",
+   "Mobile-friendly EMR with photo editing on any device",
+   "Secure client messaging"
+  ],
+  "Scheduling and payments": [
+   "Online booking and intake forms",
+   "Calendar Flow: per-injector booking menus and appointment timing",
+   "Multi-provider appointments in one booking",
+   "Automated reminders",
+   "Payment processing with terminal, BNPL and patient financing",
+   "Integrations with Alle Rewards and Aspire"
+  ],
+  "Revenue and retention": [
+   "Memberships and packages with Beauty Bank credits",
+   "Online store for memberships, packages and gift cards",
+   "Built-in upsell prompts at booking, reminders and checkout",
+   "Patient retention tools",
+   "Reporting on membership revenue and cancellations"
+  ],
+  "Operations and business support": [
+   "Inventory management and supply ordering with VIP pricing",
+   "Payroll and benefits",
+   "Financial reporting and Practice 360",
+   "Compliance tools with state-specific checklists",
+   "Medical director matching",
+   "Business coaching, marketing services, practice recruiting, Moxie Capital",
+   "Maia AI assistant"
+  ]
+ },
+ "medspaFit": {
+  "memberships": "yes",
+  "packages": "yes (build bundles, sell in person or online)",
+  "deposits": "unclear - not stated on pages read",
+  "charting": "yes - customizable charting, AI Scribe, treatment plans",
+  "ePrescribe": "yes - built in via SureScripts, auto-documents to chart",
+  "injectionMapping": "unclear - AI Scribe captures units and injection sites in notes; no face-chart tool described",
+  "beforeAfterPhotos": "partial - mobile photo editing in charting; before/after comparison not described",
+  "multiLocation": "yes - multi-provider and multi-location support described",
+  "hipaa": "Vendor says it is HIPAA attested; AI Scribe vendor Twofold follows HIPAA/HITECH, US data centers, recordings deleted after processing."
+ },
+ "facts": {
+  "founded": "2022 (site structured data)",
+  "hq": null,
+  "locations or customers claimed": "700+ medspas scaled; $31M saved on supplies across supported practices; 5.0 Google rating (claims)",
+  "integrations": "SureScripts, Stripe Treasury, Alle Rewards, Aspire, Twofold"
+ },
+ "faqFacts": [
+  "Pricing is not published; contact Moxie for a quote via demo or strategy call.",
+  "Moxie is HIPAA attested per its site.",
+  "E-prescribing is available for eligible providers (NP, PA, MD); RNs cannot prescribe.",
+  "A payment terminal is sent to practices at launch and payments sync into Moxie Suite.",
+  "Each practice gets a Practice Success Manager; migrations support is offered.",
+  "VIP supply pricing on injectables and devices claims savings up to 55%."
+ ],
+ "screenshots": [
+  {
+   "file": "img/moxie/raw/moxie-booking.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/62d6530a61ad7106276fd746/6993056cfe858ef42e24c544_Online%20Booking%20%26%20Scheduling.webp",
+   "pageUrl": "https://joinmoxie.com/medspa-software",
+   "shows": "Phone: online booking service selection"
+  },
+  {
+   "file": "img/moxie/raw/moxie-charting.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/62d6530a61ad7106276fd746/6993056c9b7686b16b59156c_Advanced%20Charting%20Capabilities.webp",
+   "pageUrl": "https://joinmoxie.com/medspa-software",
+   "shows": "Chart product details (lot, expiration) overlay"
+  },
+  {
+   "file": "img/moxie/raw/moxie-inventory.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/62d6530a61ad7106276fd746/6993056c102cfd81a33f270c_Inventory%20Management%20%26%20Supply%20Ordering.webp",
+   "pageUrl": "https://joinmoxie.com/medspa-software",
+   "shows": "Tablet inventory with added/removed counts"
+  },
+  {
+   "file": "img/moxie/raw/moxie-memberships-sell.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/62d6530a61ad7106276fd746/68c99cf87510591271d64fe6_Moxie%20Sell%20Anywhere%20Image.webp",
+   "pageUrl": "https://joinmoxie.com/medspa-memberships-packages",
+   "shows": "Phone: online store for packages and gift cards"
+  },
+  {
+   "file": "img/moxie/raw/moxie-multiprovider.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/62d6530a61ad7106276fd746/6941aedb2dac3a70f7649a6e_Multi-Provider%20Care%20Image%20from%20Moxie.webp",
+   "pageUrl": "https://joinmoxie.com/calendar-flow",
+   "shows": "Appointment summary with multiple services and providers"
+  },
+  {
+   "file": "img/moxie/raw/moxie-payments.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/62d6530a61ad7106276fd746/6993056cc66d81e78119e5be_Payment%20Processing%20%26%20Patient%20Financing.webp",
+   "pageUrl": "https://joinmoxie.com/medspa-software",
+   "shows": "Invoices list and payment method selection"
+  },
+  {
+   "file": "img/moxie/raw/moxie-scribe-soap.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/62d6530a61ad7106276fd746/6ae33d932cc3c6da0f21e5fb_ai-scribe-soap-chart-note.webp",
+   "pageUrl": "https://joinmoxie.com/ai-scribe",
+   "shows": "AI Scribe SOAP chart note with products used"
+  },
+  {
+   "file": "img/moxie/raw/moxie-scribe-patientnotes.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/62d6530a61ad7106276fd746/6ae33d934420059d3d170fe5_ai-scribe-patient-notes.webp",
+   "pageUrl": "https://joinmoxie.com/ai-scribe",
+   "shows": "AI Scribe patient notes in client profile"
+  }
+ ]
+}

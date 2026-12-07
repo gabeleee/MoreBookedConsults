@@ -1,0 +1,224 @@
+{
+ "by": "Healthcare personal loans from",
+ "cat": "Patient financing",
+ "catHref": "financing.html",
+ "compareHref": "index.html#software",
+ "badge": "",
+ "rank": "",
+ "name": "Prosper Healthcare Lending",
+ "url": "https://www.prosper.com/personal-loans/healthcare-financing/providers",
+ "metaDesc": "Our Prosper Healthcare Lending review for med spa owners: provider fees, patient APRs and origination fees, funding, pros and cons, and alternatives.",
+ "tags": [
+  "Patient financing",
+  "Fixed-rate loans",
+  "No provider fees"
+ ],
+ "score": 3.9,
+ "take": "Fixed-rate personal loans for patients, with no fees for your practice.",
+ "takeRest": "Loans of $2,000 to $50,000 over 2 to 6 years, but no 0% promotions and an origination fee for patients.",
+ "facts": [
+  [
+   "Provider fee",
+   "None, per Prosper"
+  ],
+  [
+   "Credit check",
+   "Checking a rate won't affect credit"
+  ],
+  [
+   "Patient APR",
+   "8.99% to 35.99%"
+  ],
+  [
+   "Origination fee",
+   "1% to 9.99%, paid by patient"
+  ],
+  [
+   "Loan size",
+   "$2,000 to $50,000"
+  ],
+  [
+   "Plan lengths",
+   "2 to 6 years"
+  ],
+  [
+   "Patient funding",
+   "About 1 business day"
+  ]
+ ],
+ "factsNote": "From Prosper's healthcare pages and provider terms, checked December 2026. The old prosperhealthcare.com domain now redirects to prosper.com.",
+ "overview": [
+  "Prosper Healthcare Lending offers patients unsecured personal loans made by WebBank, with fixed monthly payments.",
+  "Providers sign up free and share a link, QR code or PDF, and patients check a rate online without affecting their credit.",
+  "Prosper's pages list cosmetic and plastic surgery centers, but they don't name med spas."
+ ],
+ "shots": [
+  {
+   "src": "img/prosper-healthcare/shot-1.webp",
+   "cap": "Checking a rate in the Prosper app"
+  },
+  {
+   "src": "img/prosper-healthcare/shot-2.webp",
+   "cap": "Choosing a loan offer"
+  },
+  {
+   "src": "img/prosper-healthcare/shot-3.webp",
+   "cap": "Loan dashboard after funding"
+  }
+ ],
+ "shotCredit": "Prosper (App Store listing for Prosper personal loans)",
+ "whoFor": [
+  "Prosper fits med spas selling high-ticket packages that patients would rather pay off in fixed monthly payments.",
+  "It's a poor fit for small treatments or patients who want a 0% promotion, since Prosper has no introductory 0% offer."
+ ],
+ "verdict": "Prosper is a low-effort add-on that costs your spa nothing to offer. Treat it as a backup for big treatment plans, and ask how and when your spa gets paid.",
+ "ratings": {
+  "Approval odds": 3.8,
+  "Patient experience": 3.9,
+  "Practice fees": 4.5,
+  "Funding speed": 3.6,
+  "Ease of use": 3.9,
+  "Support": 3.6
+ },
+ "pros": [
+  "No fees for your practice, per Prosper",
+  "Fixed rates and payments, no deferred interest",
+  "Checking a rate doesn't affect credit",
+  "Loans up to $50,000 and terms up to 6 years",
+  "Provider terms require the same price for cash and financed patients"
+ ],
+ "cons": [
+  "Origination fee and APRs up to 35.99% for patients",
+  "No 0% promotions to help close a sale",
+  "Patient funding timing is stated, spa payment timing isn't",
+  "Pages don't name med spas, and a 2020 review said Prosper wasn't taking new applications"
+ ],
+ "pricing": {
+  "title": "What Prosper Healthcare Lending costs your spa",
+  "lead": "Prosper says it doesn't charge providers any fees. The patient pays the interest and an origination fee.",
+  "plans": [
+   {
+    "n": "Healthcare personal loan",
+    "d": "Unsecured loan made by WebBank",
+    "priceTxt": "$0",
+    "unitTxt": "provider fees, per Prosper",
+    "inc": [
+     "$2,000 to $50,000",
+     "2 to 6 years, fixed payments",
+     "APR 8.99% to 35.99%",
+     "Origination fee 1% to 9.99%",
+     "No prepayment penalty"
+    ],
+    "cta": "Visit Prosper ↗"
+   }
+  ],
+  "src": "Source: prosper.com healthcare financing pages and healthcare provider terms and conditions, checked December 2026. Prosper says it does not charge providers fees. Patient APRs and origination fees depend on credit. Loans are made by WebBank. Confirm with Prosper before you enroll."
+ },
+ "featuresLead": "What Prosper offers patients and your practice, from its website.",
+ "features": {
+  "For patients": [
+   "Check a rate online in minutes",
+   "No credit impact to check a rate",
+   "Fixed monthly payments",
+   "No prepayment penalty"
+  ],
+  "For your practice": [
+   "Free to sign up",
+   "QR code for your site and office",
+   "Downloadable PDF for patients",
+   "Provider terms: same price cash or financed"
+  ],
+  "Treatments": [
+   "Cosmetic and plastic surgery",
+   "Cosmetic dental",
+   "Bariatric and fertility",
+   "Behavioral health"
+  ]
+ },
+ "fitTitle": "How Prosper Healthcare Lending works for a med spa",
+ "fit": [
+  [
+   "Provider fee",
+   "yes",
+   "None"
+  ],
+  [
+   "Prequalify without hurting credit",
+   "yes",
+   "Yes"
+  ],
+  [
+   "0% APR options",
+   "ask",
+   "No"
+  ],
+  [
+   "Deferred interest",
+   "yes",
+   "No"
+  ],
+  [
+   "Risk if patient defaults",
+   "ask",
+   "Terms don't describe recourse"
+  ],
+  [
+   "Med spas named",
+   "ask",
+   "Not named"
+  ],
+  [
+   "Booking or EMR integration",
+   "ask",
+   "Not listed"
+  ]
+ ],
+ "alts": [
+  [
+   "cherry",
+   4.6,
+   "No monthly fee",
+   "Soft credit check and 0% options."
+  ],
+  [
+   "patientfi",
+   4.3,
+   "No monthly fee",
+   "Reusable approvals and a practice portal."
+  ],
+  [
+   "carecredit",
+   4.2,
+   "As low as 1.9%",
+   "The healthcare card patients already know."
+  ],
+  [
+   "sunbit",
+   4.0,
+   "Quote only",
+   "Simple installment loans with a soft credit check."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Prosper cost a med spa?",
+   "Prosper says it doesn't charge providers any fees. Patients pay interest and a 1% to 9.99% origination fee."
+  ],
+  [
+   "Is Prosper Healthcare Lending still operating?",
+   "Prosper's healthcare pages and a 2026 brochure are live, but the prosperhealthcare.com domain now redirects to prosper.com. A 2020 Credit Karma review said it wasn't taking new applications, so confirm with Prosper."
+  ],
+  [
+   "Does Prosper do a hard credit check?",
+   "Prosper says checking a rate won't affect a patient's credit score. Accepting a loan means a full application."
+  ],
+  [
+   "Is Prosper 0% APR or deferred interest?",
+   "Neither. Prosper loans are fixed-rate with APRs from 8.99% to 35.99%, and a 2020 review noted no introductory 0% offer."
+  ],
+  [
+   "How does my spa get paid?",
+   "Prosper's patient page says funds may arrive in about one business day, subject to verification. Its provider terms don't set payment timing or recourse, so ask how your spa is paid."
+  ]
+ ]
+}

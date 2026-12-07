@@ -1,0 +1,14 @@
+{
+ "sources": [
+  "sunbit.com/",
+  "sunbit.com/merchant-benefits/healthcare/",
+  "sunbit.com/rates_and_terms/",
+  "App Store id1551590090"
+ ],
+ "uncertain": [
+  "merchant fee, funding timing not published",
+  "healthcare page says 0% plan available to approved customers but disclaimer says depends on merchant participation",
+  "no med spa mention",
+  "screenshots are patient app (card/loans), no merchant dashboard found"
+ ]
+}

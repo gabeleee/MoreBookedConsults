@@ -1,0 +1,140 @@
+{
+ "name": "CareCredit",
+ "url": "https://www.carecredit.com",
+ "providerUrl": "https://www.carecredit.com/providers/",
+ "oneLiner": "CareCredit is Synchrony's healthcare credit card (plus a Pay Later installment loan) that patients use to pay for care, with the practice paid in two business days and no recourse if the patient does not pay.",
+ "overview": [
+  "Your practice enrolls, then shares a custom link or QR code so patients can prequalify and apply on their phone.",
+  "Patients get a decision in about six seconds and can use approved credit right away, on a reusable card or a one-time Pay Later loan.",
+  "CareCredit deposits payment to your bank within two business days minus its fee and carries the risk if the patient delays or defaults."
+ ],
+ "costToPractice": {
+  "monthlyFee": "Not published. CareCredit's provider page mentions 'no annual fee' for practices but gives no monthly fee amounts.",
+  "merchantFees": "Merchant fees 'as low as 1.9%'. CareCredit says fees are tied to the financing options you offer, with no hidden transaction fees; exact rates come after talking to the team.",
+  "setup": "No setup fee amount is published; CareCredit says it will explain the program and processing fees during enrollment.",
+  "source": "https://www.carecredit.com/providers/faq/"
+ },
+ "patientTerms": {
+  "aprRange": "Reduced-APR plans: 17.90% (24 mo), 18.90% (36 mo), 19.90% (48 mo) on $1,000+; 20.90% (60 mo) on $2,500+. Standard purchase APR for new accounts is 32.99% (penalty APR 39.99%). Pay Later loan APR is fixed but not stated.",
+  "promoOptions": "Deferred interest: no interest on purchases of $200+ if paid in full within 6, 12, 18 or 24 months, otherwise interest is charged from the purchase date. Practices must offer at least 6 months of special financing on $200+ purchases.",
+  "termLengths": "6, 12, 18, 24 months (deferred interest); 24, 36, 48, 60 months (reduced APR); Pay Later loan has a fixed term.",
+  "approvalAmounts": "Credit limit is set per applicant and not published. Pay Later loans are for purchases of $500+.",
+  "creditCheck": "Prequalification with no impact to credit score; the full application is subject to credit approval.",
+  "source": "https://www.carecredit.com/providers/"
+ },
+ "options": [
+  {
+   "name": "Short-term promo (deferred interest)",
+   "desc": "No interest if the promotional balance is paid in full in time.",
+   "includes": [
+    "6, 12, 18 or 24 months on purchases of $200+",
+    "Interest charged from purchase date if not paid off in the promo period",
+    "Minimum monthly payments required",
+    "Practice must offer at least 6 months on $200+"
+   ]
+  },
+  {
+   "name": "Long-term reduced APR",
+   "desc": "Fixed monthly payments for bigger treatment plans.",
+   "includes": [
+    "24-60 month terms",
+    "17.90% to 20.90% APR",
+    "$1,000+ for 24-48 months, $2,500+ for 60 months",
+    "Fixed monthly payments until paid in full"
+   ]
+  },
+  {
+   "name": "Pay Later loan",
+   "desc": "A one-time installment loan offered in the same application.",
+   "includes": [
+    "Purchases of $500+",
+    "Fixed APR and term",
+    "Closes once paid in full",
+    "Patients get a portal link in a welcome email"
+   ]
+  }
+ ],
+ "features": {
+  "For patients": [
+   "One application can unlock the credit card, the Pay Later loan or a choice of both",
+   "Reusable card for ongoing care across 290K+ locations",
+   "CareCredit Mobile app with digital card, payments and provider finder",
+   "Payment calculator for monthly estimates"
+  ],
+  "For the practice": [
+   "Paid within 2 business days by electronic deposit",
+   "Non-recourse: you are paid even if the cardholder defaults",
+   "Provider Center with Manage Promotions to customize financing options",
+   "Custom link and QR code; CareCredit says 90% of approved cardholders who apply via these make a purchase"
+  ],
+  "Integrations": [
+   "26 software platforms shown on the provider page, including PatientNow, Nextech, Meevo, Clover, Dentrix and Open Dental",
+   "Names come from logo file names on the page, so confirm your software directly"
+  ],
+  "Marketing materials": [
+   "Marketing Toolkit: QR signage, free custom QR materials, banners, buttons, email and social templates, videos",
+   "Customizable CareCredit financing page for your website",
+   "Payment calculator widget for your site"
+  ]
+ },
+ "facts": {
+  "founded": null,
+  "hq": null,
+  "practices claimed": "290K+ enrolled locations and 12M+ open cardholder accounts (provider page). Founding year and HQ are not stated on the provider pages; CareCredit says 35+ years in patient financing and is a Synchrony solution.",
+  "funding speed": "Within two business days of the purchase, minus the processing fee.",
+  "integrations": "PatientNow, Nextech, Meevo, Clover, Dentrix, Open Dental and others (listed by logo, 26 total). No Boulevard or Zenoti logo was found."
+ },
+ "faqFacts": [
+  "CareCredit pays practices within two business days and, per its FAQ, carries the risk if a cardholder does not pay.",
+  "Merchant fees are 'as low as 1.9%' with the exact rate depending on the financing options offered.",
+  "Short-term promos are deferred interest: miss the payoff date and interest is charged from the purchase date.",
+  "Standard purchase APR for new accounts is 32.99% with a 39.99% penalty APR.",
+  "Patients can prequalify with no impact to their credit score and get a decision in about six seconds.",
+  "Practices must accept CareCredit for all purchases and offer at least 6 months of special financing on $200+ purchases.",
+  "CareCredit reports $157+ billion financed since inception."
+ ],
+ "screenshots": [
+  {
+   "file": "carecredit-mobile-app-3.png",
+   "sourceUrl": "https://apps.apple.com/us/app/carecredit-mobile/id1031312446",
+   "pageUrl": "https://apps.apple.com/us/app/carecredit-mobile/id1031312446",
+   "shows": "CareCredit Mobile: account balance, available credit and Make a Payment"
+  },
+  {
+   "file": "carecredit-mobile-app-4.png",
+   "sourceUrl": "https://apps.apple.com/us/app/carecredit-mobile/id1031312446",
+   "pageUrl": "https://apps.apple.com/us/app/carecredit-mobile/id1031312446",
+   "shows": "CareCredit Mobile: pay my CareCredit account or healthcare bill"
+  },
+  {
+   "file": "carecredit-mobile-app-5.png",
+   "sourceUrl": "https://apps.apple.com/us/app/carecredit-mobile/id1031312446",
+   "pageUrl": "https://apps.apple.com/us/app/carecredit-mobile/id1031312446",
+   "shows": "CareCredit Mobile: find enrolled provider locations on a map"
+  },
+  {
+   "file": "carecredit-mobile-app-8.png",
+   "sourceUrl": "https://apps.apple.com/us/app/carecredit-mobile/id1031312446",
+   "pageUrl": "https://apps.apple.com/us/app/carecredit-mobile/id1031312446",
+   "shows": "CareCredit Mobile: promotional purchase details with deferred interest balances"
+  },
+  {
+   "file": "site-patient-application-phone.jpg",
+   "sourceUrl": "https://www.carecredit.com/sites/pc/image/provider-hiw-step3.jpg",
+   "pageUrl": "https://www.carecredit.com/providers/how-it-works/",
+   "shows": "Patient applying/prequalifying on a phone"
+  },
+  {
+   "file": "site-patient-scans-qr-code-signage.jpg",
+   "sourceUrl": "https://www.carecredit.com/sites/pc/image/provider-hiw-step-2.jpg",
+   "pageUrl": "https://www.carecredit.com/providers/how-it-works/",
+   "shows": "Patient scanning a practice QR code next to financing signage"
+  },
+  {
+   "file": "site-provider-enroll-form-laptop.jpg",
+   "sourceUrl": "https://www.carecredit.com/sites/pc/image/howitworks-step-1.jpg",
+   "pageUrl": "https://www.carecredit.com/providers/how-it-works/",
+   "shows": "Provider enrollment form on a laptop"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "name": "Square Appointments",
+ "url": "https://squareup.com/us/en/appointments",
+ "by": "Booking and payments software for service businesses by",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our Square Appointments review for med spa owners: real pricing, booking and payments, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "Booking software",
+  "Payments",
+  "Free plan"
+ ],
+ "score": 4.0,
+ "take": "The easiest way to start taking bookings and card payments for free.",
+ "takeRest": "Square is simple and cheap, but it has no charting, so a med spa needs a separate system for medical records.",
+ "facts": [
+  [
+   "Starting price",
+   "$0/mo"
+  ],
+  [
+   "Pricing",
+   "Per location"
+  ],
+  [
+   "Contract",
+   "None stated"
+  ],
+  [
+   "Free trial",
+   "30 days on paid plans"
+  ],
+  [
+   "Staff fees",
+   "None listed"
+  ],
+  [
+   "Best for",
+   "Solo and small spas"
+  ],
+  [
+   "HIPAA",
+   "Ask Square, BAA covers some setups"
+  ]
+ ],
+ "factsNote": "Prices from Square's pricing page, checked December 2026. The page did not list per-staff fees.",
+ "overview": [
+  "Square Appointments is booking software from Square that links a calendar, online booking and card payments in one place.",
+  "Many med spas and beauty businesses use it because it is free to start and works with Square card readers.",
+  "It is a scheduling and payments tool, so it does not offer charting, injection mapping or photo records."
+ ],
+ "shots": [
+  {
+   "src": "img/square-appointments/shot-1.webp",
+   "cap": "Calendar on iPad"
+  },
+  {
+   "src": "img/square-appointments/shot-2.webp",
+   "cap": "No-show reminder texts"
+  },
+  {
+   "src": "img/square-appointments/shot-3.webp",
+   "cap": "Client booking account"
+  },
+  {
+   "src": "img/square-appointments/shot-4.webp",
+   "cap": "Online booking page on iPhone"
+  },
+  {
+   "src": "img/square-appointments/shot-5.webp",
+   "cap": "Taking payment at checkout"
+  },
+  {
+   "src": "img/square-appointments/shot-6.webp",
+   "cap": "Booking site on phone for a skincare business"
+  }
+ ],
+ "shotCredit": "Square",
+ "whoFor": [
+  "Square Appointments fits solo injectors, estheticians and small spas that mostly need booking and payments.",
+  "It works best if you chart in a separate system and just want a low-cost front desk.",
+  "Med spas that want charting, injection tools or membership features in one place should look at Mangomint, Boulevard or Aesthetic Record."
+ ],
+ "verdict": "Square is a sensible starter system if you are watching costs. Plan on a separate charting tool, and ask Square whether your setup is covered by its BAA before storing client health notes.",
+ "rank": "",
+ "ratings": {
+  "Client booking": 4.3,
+  "Charting": 2.5,
+  "Ease of use": 4.6,
+  "Customer support": 3.9,
+  "Value for money": 4.6,
+  "Reporting": 4.0
+ },
+ "pros": [
+  "Free plan with unlimited staff calendars",
+  "Works with Square card readers and payments",
+  "No per-staff fees listed",
+  "30-day free trial of paid plans",
+  "Easy to set up in a day"
+ ],
+ "cons": [
+  "No charting or injection mapping",
+  "No-show fees need the Plus plan",
+  "Memberships and intake forms are not listed on the pricing page",
+  "Support can be slow for small accounts"
+ ],
+ "pricing": {
+  "lead": "A free plan, two paid plans per location and custom pricing for larger sellers.",
+  "plans": [
+   {
+    "n": "Free",
+    "d": "Core booking for one location",
+    "m": 0,
+    "unit": "per location",
+    "inc": [
+     "Online booking site",
+     "Appointment reminders",
+     "Unlimited staff calendars",
+     "Card rate 2.6% + 15\u00a2 in person"
+    ]
+   },
+   {
+    "n": "Plus",
+    "d": "Adds no-show protection",
+    "m": 49,
+    "unit": "per location",
+    "inc": [
+     "Cancellation policy and no-show fees",
+     "Multi-staff appointment booking",
+     "Waitlist",
+     "Card rate 2.5% + 15\u00a2 in person"
+    ]
+   },
+   {
+    "n": "Premium",
+    "d": "Adds reporting and resources",
+    "m": 149,
+    "unit": "per location",
+    "inc": [
+     "Future bookings report",
+     "Service cost tracking",
+     "Resource management",
+     "Card rate 2.4% + 15\u00a2 in person"
+    ]
+   },
+   {
+    "n": "Pro",
+    "d": "For sellers over $250,000 a year",
+    "priceTxt": "Custom",
+    "unitTxt": "quote",
+    "inc": [
+     "Custom card rates",
+     "Contact Square for details"
+    ],
+    "cta": "Contact Square \u2197"
+   }
+  ],
+  "src": "Source: Square's Appointments pricing page (squareup.com/us/en/appointments/pricing), checked December 2026. Online card rates are 3.3% + 30\u00a2 on Free and 2.9% + 30\u00a2 on Plus and Premium. Plus and Premium include a 30-day free trial. Confirm with Square before you buy."
+ },
+ "features": {
+  "Booking and payments": [
+   "Online booking site",
+   "Booking from Facebook, Instagram and QR codes",
+   "Card payments with Square",
+   "Class booking",
+   "Cancellation policy template"
+  ],
+  "Scheduling": [
+   "Unlimited staff calendars",
+   "Google Calendar sync",
+   "Multi-location scheduling",
+   "Recurring appointments",
+   "Waitlist (Plus)",
+   "Resource management"
+  ],
+  "Clients": [
+   "Appointment reminders",
+   "No-show fees (Plus)",
+   "Client contracts sent at booking",
+   "Square Assistant"
+  ],
+  "Management": [
+   "Reporting",
+   "Future bookings report (Premium)",
+   "Service cost tracking (Premium)",
+   "Mobile apps for iPhone and iPad"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and packages",
+   "ask",
+   "Not listed on the pricing page"
+  ],
+  [
+   "Deposits and no-show fees",
+   "yes",
+   "Yes, on Plus and up"
+  ],
+  [
+   "Charting and SOAP notes",
+   "ask",
+   "No, not a charting tool"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "No"
+  ],
+  [
+   "Before and after photos",
+   "ask",
+   "No"
+  ],
+  [
+   "ePrescribe",
+   "ask",
+   "No"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes, billed per location"
+  ],
+  [
+   "HIPAA",
+   "ask",
+   "BAA covers some setups, confirm yours"
+  ]
+ ],
+ "alts": [
+  [
+   "mangomint",
+   4.6,
+   "$120/mo",
+   "Adds charting and injection markup."
+  ],
+  [
+   "glossgenius",
+   4.4,
+   "$24/mo",
+   "Beauty-first booking with med spa plans."
+  ],
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "More marketing tools for the money."
+  ],
+  [
+   "jane",
+   4.0,
+   "$59/mo",
+   "Real charting for clinical teams."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Square Appointments cost?",
+   "The Free plan is $0 a month per location. Plus is $49 and Premium is $149 a month per location, with card processing fees on top."
+  ],
+  [
+   "Does Square Appointments charge per staff member?",
+   "The pricing page lists no per-staff fees and says it offers unlimited staff calendars, but check your quote before you buy."
+  ],
+  [
+   "Is Square Appointments HIPAA compliant?",
+   "Square's BAA covers Square Appointments only in setups that Square treats as HIPAA-enabled, and sellers must decide whether HIPAA applies to them. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Can Square chart injections?",
+   "No. Square Appointments handles booking and payments and does not list charting, injection mapping or photo records."
+  ],
+  [
+   "Square Appointments or Mangomint?",
+   "Square is cheaper and quick to start, with no charting. Mangomint costs more but adds forms, SOAP notes and injection markup built for med spas."
+  ]
+ ]
+}

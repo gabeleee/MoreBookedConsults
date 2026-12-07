@@ -1,0 +1,238 @@
+{
+ "name": "Zenoti",
+ "url": "https://www.zenoti.com/",
+ "by": "Booking, charting and business software by",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our Zenoti review for med spa owners: what it does for multi-location spas, charting and e-prescribing, pricing, pros and cons, and alternatives.",
+ "badge": "Best for chains",
+ "tags": [
+  "Booking software",
+  "Charting and eRx",
+  "Multi-location"
+ ],
+ "score": 4.3,
+ "take": "Built for groups with several locations.",
+ "takeRest": "Deep reporting, charting, e-prescribing and AI tools, but heavier to set up than most single spas need.",
+ "facts": [
+  [
+   "Starting price",
+   "Quote only"
+  ],
+  [
+   "Free trial",
+   "Demo only"
+  ],
+  [
+   "Founded",
+   "2010"
+  ],
+  [
+   "Businesses",
+   "30,000+, per Zenoti"
+  ],
+  [
+   "E-prescribe",
+   "Yes, via Surescripts"
+  ],
+  [
+   "Best for",
+   "3 or more locations"
+  ],
+  [
+   "Support",
+   "24/7"
+  ]
+ ],
+ "factsNote": "From Zenoti's website, checked December 2026. Zenoti does not publish prices.",
+ "overview": [
+  "Zenoti is software for salons, spas, med spas and fitness businesses, from one location to large franchises.",
+  "For med spas it lists charting with procedure templates, injectable records, guided before and after photos, AI Scribe notes, e-prescribing and telehealth.",
+  "Zenoti says more than 30,000 businesses in over 50 countries use it."
+ ],
+ "shots": [
+  {
+   "src": "img/zenoti/shot-1.webp",
+   "cap": "Appointment book on desktop and phone"
+  },
+  {
+   "src": "img/zenoti/shot-2.webp",
+   "cap": "Before and after photos"
+  },
+  {
+   "src": "img/zenoti/shot-3.webp",
+   "cap": "Checkout"
+  },
+  {
+   "src": "img/zenoti/shot-4.webp",
+   "cap": "Guided photo capture on a tablet"
+  },
+  {
+   "src": "img/zenoti/shot-5.webp",
+   "cap": "Intake form on a tablet"
+  },
+  {
+   "src": "img/zenoti/shot-6.webp",
+   "cap": "Memberships in the client app"
+  }
+ ],
+ "shotCredit": "Zenoti",
+ "whoFor": [
+  "Zenoti fits med spa groups and franchises with 3 or more locations that need central reporting and controls.",
+  "Single-location spas will usually find it more than they need, and quicker to set up tools like Boulevard or Mangomint."
+ ],
+ "verdict": "If you run several locations, Zenoti belongs on your shortlist. If you run one, the setup time and quote-based pricing probably aren't worth it.",
+ "rank": "Ranked #3 of 6",
+ "ratings": {
+  "Client booking": 4.3,
+  "Charting": 4.4,
+  "Ease of use": 3.9,
+  "Customer support": 4.0,
+  "Value for money": 3.9,
+  "Reporting": 4.7
+ },
+ "pros": [
+  "Strong multi-location and franchise tools",
+  "Charting, injectable records and e-prescribing built in",
+  "Guided photo capture with side-by-side comparisons",
+  "AI receptionist and lead tools",
+  "24/7 support for every customer"
+ ],
+ "cons": [
+  "No published pricing",
+  "Longer setup than simpler apps",
+  "Harder for new staff to learn",
+  "Texts and calls are billed by usage",
+  "AI agents need the AI Plus package"
+ ],
+ "pricing": {
+  "lead": "Zenoti doesn't publish prices on its website.",
+  "nopub": "<b>Quote only.</b> Every Zenoti plan says \"Get a quote.\" Plans are grouped by business type, AI agents need the AI Plus package, and texts and calls are billed by usage. Ask for the full monthly total, including usage fees, in writing.",
+  "plans": [],
+  "src": "Source: Zenoti's pricing page (zenoti.com/pricing), checked December 2026."
+ },
+ "features": {
+  "Clinical": [
+   "Charting with procedure templates",
+   "AI Scribe treatment notes",
+   "Digital intake and consent forms",
+   "Injectable records with product, units and lot",
+   "Guided photo capture and comparisons",
+   "E-prescribing via Surescripts",
+   "Telehealth",
+   "Treatment quotes"
+  ],
+  "Payments and retention": [
+   "Point of sale and Zenoti Payments",
+   "Text2Pay",
+   "Memberships and packages",
+   "Gift cards and loyalty",
+   "Buy now, pay later (Sunbit, Klarna)"
+  ],
+  "Operations": [
+   "Appointment book",
+   "Payroll, tips and commissions",
+   "Inventory",
+   "Rooms and equipment",
+   "Multi-location and franchise tools"
+  ],
+  "Booking, marketing and AI": [
+   "Online booking and Reserve with Google",
+   "Marketing automation",
+   "Reputation management",
+   "Waitlist",
+   "AI Receptionist and Lead Manager",
+   "Reports and business intelligence"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "Charting and SOAP notes",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "Unit records, check face mapping"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ],
+  [
+   "HIPAA",
+   "yes",
+   "Yes, per Zenoti"
+  ]
+ ],
+ "alts": [
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Easier to run, with published pricing."
+  ],
+  [
+   "mangomint",
+   4.6,
+   "$120/mo",
+   "Simpler for small teams."
+  ],
+  [
+   "patientnow",
+   4.3,
+   "Quote",
+   "EMR-first, for surgical and med spa groups."
+  ],
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user",
+   "Charting built for injectors."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Zenoti cost?",
+   "Zenoti doesn't publish prices. Every plan is quote-only, and texts and calls are billed by usage on top."
+  ],
+  [
+   "Does Zenoti have e-prescribing?",
+   "Yes. Zenoti lists e-prescribing through Surescripts, including controlled substances."
+  ],
+  [
+   "Is Zenoti HIPAA compliant?",
+   "Zenoti describes its platform and charting as HIPAA compliant. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "How long does Zenoti take to set up?",
+   "Zenoti says most customers go live in days to weeks, with larger rollouts done in phases. Data migration is included."
+  ],
+  [
+   "Zenoti or Boulevard?",
+   "Zenoti is better for large groups that need central controls. Boulevard is easier to learn and better for one to a few locations."
+  ]
+ ]
+}

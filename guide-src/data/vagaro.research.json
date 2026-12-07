@@ -1,0 +1,215 @@
+{
+ "name": "Vagaro",
+ "url": "https://www.vagaro.com",
+ "oneLiner": "Vagaro is all-in-one booking, payments, marketing and client-management software for salons, spas and med spas, with a consumer marketplace attached.",
+ "overview": [
+  "Vagaro combines online booking, calendar, payments, memberships, packages, forms and marketing in one platform.",
+  "For med spas it adds EMR-style SOAP notes with drawing and injection site marks, before/after photos, e-prescribing, unit-level inventory tracking and HIPAA-oriented access controls.",
+  "Vagaro says it is trusted by 1,000+ med spas and migrates data from other software for free."
+ ],
+ "pricing": {
+  "published": true,
+  "model": "Per business (flat monthly subscription), or $0 subscription funded by a platform fee on card transactions; custom quote for multi-location",
+  "annualDiscount": null,
+  "freeTrial": "30-day free trial",
+  "plans": [
+   {
+    "name": "Standard",
+    "price": 23.99,
+    "was": 30,
+    "unit": "/mo (exclusive rate for first 6 months, then $30/mo)",
+    "desc": "All the essentials from booking to checkout.",
+    "includes": [
+     "Online booking 24/7 and Vagaro Marketplace listing",
+     "Calendar and scheduling",
+     "Advanced reporting",
+     "Unlimited automated reminders and 1,000 free emails",
+     "24/7 support"
+    ],
+    "popular": false
+   },
+   {
+    "name": "Free with Credit Card Processing",
+    "price": 0,
+    "was": 30,
+    "unit": "/mo when you process enough transactions",
+    "desc": "Same as Standard, with the subscription paid by a platform fee of up to 3% on transactions.",
+    "includes": [
+     "Everything in Standard",
+     "Platform fee up to 3% on transactions pays base subscription and premium features",
+     "Keep any remainder of the fee after the subscription is covered"
+    ],
+    "popular": true
+   },
+   {
+    "name": "Multi-Location",
+    "price": null,
+    "was": null,
+    "unit": "custom pricing",
+    "desc": "Enterprise platform across locations.",
+    "includes": [
+     "Everything in Standard",
+     "Dedicated migration, onboarding and support team",
+     "Flagship syncing across locations",
+     "Data lakes, webhooks, access levels, top-tier security",
+     "Up to 7 calendars at $10 each, then unlimited additional calendars at no extra cost"
+    ],
+    "popular": false
+   }
+  ],
+  "source": "https://www.vagaro.com/pro/pricing",
+  "notes": "Add-ons: Text Marketing from $20/mo; Forms $10/mo; Online Shopping Cart (memberships, packages, deposits, gift cards) $10/mo; MySite website $20/mo; Branded App $100/mo; Payroll $34/mo + $5/employee; Check-In App $10/mo; Live Stream $10/mo; Vagaro Drive from $10/mo; QuickBooks $10/mo; Xero $30/mo; Data Lake $40/mo; Email Marketing free to start. Vera Fill My Books: fees apply. Pricing page states no setup, signup or cancellation fees and $0 taken from online bookings. Free card reader requires 12 months on Vagaro Merchant Services ($150 early cancellation fee). Med spa page says processing rates as low as 2.29% (exact tiers not published on the pricing page). Prices shown are US."
+ },
+ "features": {
+  "Scheduling and booking": [
+   "Calendar and resource management",
+   "24/7 online booking on Vagaro, Instagram, Facebook and Apple Maps",
+   "Customer waitlist",
+   "Business and employee booking widget",
+   "Free Vagaro Marketplace listing",
+   "Unlimited notifications and appointment reminders",
+   "Check-in app (add-on)"
+  ],
+  "Clinical (med spa)": [
+   "SOAP notes with templates and drag-and-drop builder",
+   "Draw, dot and annotate on charts",
+   "Site marks linked to products and automatic inventory deduction",
+   "Before and after photo capture, tagging and storage",
+   "Custom EMR fields",
+   "Automated intake forms and consent forms",
+   "E-prescribe to partner pharmacies",
+   "Role-based access and audit trails",
+   "Provider sign-offs"
+  ],
+  "Payments and revenue": [
+   "Integrated card processing and free card reader (conditions apply)",
+   "Deposits and cards on file for no-show protection",
+   "Memberships, packages and gift certificates",
+   "Buy Now Pay Later via Affirm (up to $30K)",
+   "Invoices",
+   "Customer loyalty programs",
+   "Vagaro Capital financing"
+  ],
+  "Marketing and operations": [
+   "Email marketing and text marketing (add-on)",
+   "Vera AI Fill My Books",
+   "Daily Deals",
+   "Website builder (MySite) and branded app (add-ons)",
+   "Advanced reporting",
+   "Inventory tracking",
+   "Payroll with commissions (add-on)",
+   "Multi-location management"
+  ]
+ },
+ "medspaFit": {
+  "memberships": "yes",
+  "packages": "yes (memberships, packages and gift cards; online sale via $10/mo Shopping Cart add-on)",
+  "deposits": "yes (deposits and card-on-file, charge for no-shows; deposit setup shown in app)",
+  "charting": "yes - SOAP notes with draw/annotate, custom fields, photos, provider sign-off",
+  "ePrescribe": "yes - built in, partner pharmacies",
+  "injectionMapping": "yes - site marks with product and unit tracking tied to inventory",
+  "beforeAfterPhotos": "yes - tagging, annotation, comparison over time per vendor FAQ",
+  "multiLocation": "yes - custom-priced Multi-Location plan",
+  "hipaa": "Vendor says it is designed to help med spas comply with HIPAA: encryption, role-based permissions, audit trails, PHI stored in the cloud. No BAA terms stated on the pages read."
+ },
+ "facts": {
+  "founded": null,
+  "hq": null,
+  "locations or customers claimed": "Trusted by 1,000+ med spas nationwide (med spa page); founded/HQ not verified on pages read",
+  "integrations": "QuickBooks Online, Xero, Power BI, Sage, HubSpot, Salesforce, Tableau, NetSuite (via Data Lake add-on), Affirm"
+ },
+ "faqFacts": [
+  "30-day free trial; pricing page says cancel at any time with no setup, signup or cancellation fees.",
+  "Standard is $23.99/mo for the first 6 months (list $30/mo); a $0/mo option exists if card processing volume covers a platform fee of up to 3%.",
+  "Free data transfer and migration from other software by the Imports and Onboarding team.",
+  "Forms (intake, consent, SOAP notes) are a $10/mo add-on; online shopping cart for memberships/packages is $10/mo.",
+  "Vagaro says it is HIPAA-compliant by design (encryption, role-based permissions, audit trails).",
+  "24/7 live phone, email and chat support is included."
+ ],
+ "screenshots": [
+  {
+   "file": "img/vagaro/raw/vagaro-appstore-ipa-1.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "pageUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "shows": "Tablet calendar with color-coded appointments"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-appstore-ipa-2.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "pageUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "shows": "Tablet checkout screen"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-appstore-ipa-3.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "pageUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "shows": "Deposit and no-show settings for online booking"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-appstore-ipa-5.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "pageUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "shows": "Real-time insights dashboard"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-appstore-ipa-8.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "pageUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "shows": "Digital form builder (new client form)"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-appstore-scr-3.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "pageUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "shows": "Phone: calendar with appointment actions (notes, forms)"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-appstore-scr-9.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "pageUrl": "https://apps.apple.com/us/app/vagaro-pro/id346778559",
+   "shows": "Phone: new client questionnaire with medication questions"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-medspa-emr.png",
+   "sourceUrl": "https://marketingpayloadcms.blob.core.windows.net/media/cmhdreymsg07207lpnahbhml6-emr-software.png",
+   "pageUrl": "https://www.vagaro.com/pro/medical-spa-software",
+   "shows": "Client profile SOAP tab with face chart"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-soap-draw.png",
+   "sourceUrl": "https://marketingpayloadcms.blob.core.windows.net/media/cmcjdmxgsig5s07lm6flfsz3a-soapnotes-draw.png",
+   "pageUrl": "https://www.vagaro.com/pro/soap-notes",
+   "shows": "SOAP note drawing toolbar with Dysport, Juvederm, Botox site marks"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-soap-inventory.png",
+   "sourceUrl": "https://marketingpayloadcms.blob.core.windows.net/media/cmnqi53zzi80l07mvt67l1pt0-soapnotes-inventory.png",
+   "pageUrl": "https://www.vagaro.com/pro/soap-notes",
+   "shows": "Injection site marks with product unit counts"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-soap-capture.png",
+   "sourceUrl": "https://marketingpayloadcms.blob.core.windows.net/media/cmnqi3hnfi49707mvrtwi8cch-soapnotes-capture.png",
+   "pageUrl": "https://www.vagaro.com/pro/soap-notes",
+   "shows": "Phone: in-chart photo capture"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-soap-customfields.png",
+   "sourceUrl": "https://marketingpayloadcms.blob.core.windows.net/media/cmnnfocbiatpe07n2yannd9c2-soapnotes-customfields.png",
+   "pageUrl": "https://www.vagaro.com/pro/soap-notes",
+   "shows": "Custom fields (health vitals) in client record"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-soap-in-calendar.png",
+   "sourceUrl": "https://marketingpayloadcms.blob.core.windows.net/media/cmcje0yflj5er07lmdoty79pn-soapnotes-in-calendar.png",
+   "pageUrl": "https://www.vagaro.com/pro/soap-notes",
+   "shows": "SOAP notes opened from the calendar (laptop mockup)"
+  },
+  {
+   "file": "img/vagaro/raw/vagaro-medspa-bento-3.png",
+   "sourceUrl": "https://marketingpayloadcms.blob.core.windows.net/media/cmhdnyuq97z6j07n0901cdtnj-bento-3.png",
+   "pageUrl": "https://www.vagaro.com/pro/medical-spa-software",
+   "shows": "Appointment deposit card (marketing graphic)"
+  }
+ ]
+}

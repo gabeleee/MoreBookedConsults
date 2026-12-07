@@ -1,0 +1,104 @@
+{
+  "slug": "studio-3-marketing",
+  "name": "Studio 3 Marketing",
+  "url": "https://www.studio3marketing.com/",
+  "checked": "December 2026",
+  "founded": "2011, per Studio 3's About page",
+  "hq": "Austin, TX is listed as 'National HQ'. Other offices: Los Angeles (listed at 1800 S. Brand Blvd, Glendale, CA, 'Creative HQ') and Tampa (listed at 1208 S Myrtle Ave, Clearwater, FL, 'Eastern HQ'), per Studio 3",
+  "teamSize": "'200+ U.S.-Based Employees', per Studio 3's About page. Older copy in the site's llms.txt says 180+ or 190+. Self-reported.",
+  "focus": "Aesthetics and plastic surgery first ('Revolutionizing Aesthetics Marketing since 2011'). The site also has pages for medical, legal, ophthalmology and orthopedic clients.",
+  "overview": [
+    "Studio 3 is a large full-service marketing agency with offices in LA, Austin and Tampa that has focused on aesthetics since 2011, per Studio 3.",
+    "It does branding, websites, in-house photo and video, SEO, Google and Meta ads, social media and email, and sells its own lead follow-up software called LeadLoop.",
+    "What stands out is its size (200+ staff, per Studio 3), on-location video shoots, websites built on DatoCMS instead of WordPress, and a 3-month front-desk coaching program."
+  ],
+  "services": [
+    {"name": "Branding", "detail": "Brand and messaging work, listed as a standalone service."},
+    {"name": "Websites", "detail": "Custom designed sites built on DatoCMS, not WordPress; Studio 3 says 'every website we create is client-owned'."},
+    {"name": "Photo and video", "detail": "In-house production team; per Studio 3, 'In one or two days, Studio 3 films enough content to power your social feeds for months.'"},
+    {"name": "SEO", "detail": "Local SEO, Google Business Profile optimization and ongoing content work by 'over a dozen SEO technicians, trained entirely in-house', per Studio 3."},
+    {"name": "AI search optimization", "detail": "Listed as its own service (optimizing for AI-driven search)."},
+    {"name": "Google Ads", "detail": "Google Ads management including Quality Score work, ad design and landing pages, run from the client's own account."},
+    {"name": "Meta ads", "detail": "Paid Facebook and Instagram campaigns 'built to generate demand, not vanity likes', per Studio 3."},
+    {"name": "Social media", "detail": "Organic content creation, strategy and account management in-house, with a recommended monthly boosting budget."},
+    {"name": "Email and text", "detail": "Email campaigns with list segmentation and compliance setup; the email page does not mention SMS campaigns."},
+    {"name": "Lead follow-up", "detail": "LeadLoop software: one dashboard for leads from email, phone, text and social DMs, automated follow-ups, source attribution and ROI reporting."},
+    {"name": "Front desk coaching", "detail": "Patient Acquisition Coaching: a three-month program with weekly sessions, call and email review, scripts and KPI check-ins, led by VP of Practice Growth Andrea Watkins."},
+    {"name": "Multi-location sites", "detail": "S3 Multi-Location Technology: one site with per-location pages and multi-city SEO for groups."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices, packages or minimum budgets on the site. The contact form asks which services you want but not your budget. Pricing for LeadLoop and coaching is not stated, and the site does not say if LeadLoop is included with other services.",
+    "source": "https://www.studio3marketing.com/contact/"
+  },
+  "contract": null,
+  "ownership": "Website: 'At Studio 3, every website we create is client-owned' and 'The design, code, content, and even custom images are yours with full rights' (Content Platform page). Ad accounts: Studio 3 says it runs ads from the client's own account so the client keeps 'control, visibility, and ownership' (Digital Advertising page). Domain and hosting terms are not stated.",
+  "reporting": "LeadLoop dashboards that 'track ROI and lead performance by channel' and show how marketing spend 'translates into actual revenue growth', per Studio 3. No reporting cadence for SEO or ads is stated.",
+  "tools": "Own LeadLoop lead management software; own DatoCMS-based content platform. Google Premier Partner ('just 3% of agencies', held 'for five years in a row', per Studio 3) and Meta Business Partner, per Studio 3. Not independently checked against the Google Partners directory.",
+  "clientsClaimed": "No client count. Per Studio 3: 1:4 employee-to-client ratio, '302 markets with #1 rankings', and '58 #1 Rankings in the Top 200 US Cities'. Retention is '96%' on the med spa page and llms.txt but '90%' on the About page.",
+  "resultsClaims": [
+    {"claim": "'More #1 Rankings Than Any Other Aesthetics Marketing Agency', per Studio 3 (no method given)", "source": "https://www.studio3marketing.com/med-spa/"},
+    {"claim": "#1 rankings in 302 markets and 58 #1 rankings in the top 200 US cities, per Studio 3", "source": "https://www.studio3marketing.com/med-spa/"},
+    {"claim": "96% client retention, per Studio 3's med spa page (the About page says 90%)", "source": "https://www.studio3marketing.com/med-spa/"},
+    {"claim": "Helped clients scale 'from 2 to 71 locations', per Studio 3", "source": "https://www.studio3marketing.com/med-spa/services/multi-location-technology/"},
+    {"claim": "Email has a 'Potential 36-to-1 ROI', per Studio 3 (no source given)", "source": "https://www.studio3marketing.com/med-spa/services/email-marketing/"}
+  ],
+  "caseStudies": [
+    {"client": "Aurora Medical Spa (multi-state med spa brand, client since 2024)", "result": "+199% web traffic in 6 months, 167 new web pages, 2.5M Instagram impressions, per Studio 3. The page lists the impressions window as both 2 months and 9 months.", "source": "https://www.studio3marketing.com/our-work/aurora-medical-spa/"},
+    {"client": "Genesis Lifestyle Medicine (wellness and aesthetics brand, 42 locations, client since 2020)", "result": "Web traffic up 1,204x over 5 years, 63k monthly organic visits, 42 location homepages, per Studio 3.", "source": "https://www.studio3marketing.com/our-work/genesis-lifestyle-medicine/"},
+    {"client": "SVIA (aesthetics centers, Northern California)", "result": "4x faster response time, +58% captured leads, +51% lead-to-consult rate, 1M social impressions in 8 months, per Studio 3.", "source": "https://www.studio3marketing.com/med-spa/services/leadloop/"},
+    {"client": "Athenix (multi-state aesthetics network)", "result": "+186k Instagram followers and +37k TikTok followers, per Studio 3.", "source": "https://www.studio3marketing.com/med-spa/"},
+    {"client": "Portland Plastic Surgery Group", "result": "3x search impressions and +40% website leads after a 67-day redesign, per Studio 3.", "source": "https://www.studio3marketing.com/med-spa/"}
+  ],
+  "process": [
+    "Book a marketing consultation by phone (888-351-3514) or the contact form.",
+    "Studio 3 describes the flow as 'It Begins With a Conversation. Then an Analysis. Then S3 Solutions.'",
+    "Coaching clients start with a review of intake and consultation flow, then weekly sessions for three months."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Owned by ten partners who all work in the company; Studio 3 says it has 'no single owner or face of the company' (About and Who We Are pages). Matt Bartilson is listed as Founder and Partner.",
+    "A 2025 WebAward for the Chu Vision Institute website is shown on the homepage, per Studio 3.",
+    "Builds sites on DatoCMS rather than WordPress, per Studio 3."
+  ],
+  "caveats": [
+    "No published pricing, minimums or contract terms. Ask for the monthly fee, ad management fee, contract length and cancellation terms in writing.",
+    "Not med spa only: it also serves plastic surgeons, medical, legal, ophthalmology and orthopedic clients.",
+    "Site numbers conflict: retention is 96% on some pages and 90% on the About page; team size is 180+, 190+ or 200+ depending on the page; the Aurora case study gives two different time frames for the same metric.",
+    "Sites run on DatoCMS, not WordPress. Studio 3 says you own the design, code and content, but ask how you would move or host the site yourself if you leave.",
+    "Ask whether LeadLoop is included or billed separately, and whether you keep your lead data if you cancel.",
+    "Most showcased clients are multi-location brands or plastic surgeons. Ask for examples of single-location med spas.",
+    "Case study numbers are self-reported with few baselines or methods."
+  ],
+  "faq": [
+    ["How much does Studio 3 cost?", "Studio 3 does not publish prices. You get a quote after a consultation."],
+    ["Does Studio 3 only work with med spas?", "No. It focuses on aesthetics and plastic surgery but also lists medical, legal, ophthalmology and orthopedic clients."],
+    ["Do I own my website?", "Studio 3 says every site it builds is client-owned, including design, code, content and custom images."],
+    ["Do I own my ad accounts?", "Studio 3 says it runs ads from the client's own account so the client keeps ownership."],
+    ["Do they shoot photos and video?", "Yes. Studio 3 has an in-house production team that films on location."],
+    ["What is LeadLoop?", "Studio 3's own lead management software. It puts leads from calls, texts, email and DMs in one dashboard with automated follow-up and ROI reports."],
+    ["Do they help my front desk book more consults?", "Yes. Patient Acquisition Coaching is a three-month program with weekly training for front desk and consult staff. Price is not published."],
+    ["What contract length do they require?", "Not stated on the site. Ask before signing."]
+  ],
+  "sources": [
+    "https://www.studio3marketing.com/",
+    "https://www.studio3marketing.com/med-spa/",
+    "https://www.studio3marketing.com/about-us/",
+    "https://www.studio3marketing.com/who-we-are/",
+    "https://www.studio3marketing.com/med-spa/services/leadloop/",
+    "https://www.studio3marketing.com/med-spa/services/digital-advertising/",
+    "https://www.studio3marketing.com/med-spa/services/seo/",
+    "https://www.studio3marketing.com/med-spa/services/website-design/",
+    "https://www.studio3marketing.com/med-spa/services/social-media-marketing/",
+    "https://www.studio3marketing.com/med-spa/services/email-marketing/",
+    "https://www.studio3marketing.com/med-spa/services/patient-acquisition-coaching/",
+    "https://www.studio3marketing.com/med-spa/services/multi-location-technology/",
+    "https://www.studio3marketing.com/med-spa/services/content-platform/",
+    "https://www.studio3marketing.com/our-work/aurora-medical-spa/",
+    "https://www.studio3marketing.com/our-work/genesis-lifestyle-medicine/",
+    "https://www.studio3marketing.com/lp/med-spa-marketing/",
+    "https://www.studio3marketing.com/contact/",
+    "https://www.studio3marketing.com/llms.txt"
+  ]
+}

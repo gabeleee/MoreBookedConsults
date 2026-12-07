@@ -1,0 +1,47 @@
+{
+ "out": "emr.html",
+ "title": "Best Med Spa EMR",
+ "metaDesc": "The best EMR and charting software for med spas in 2026: injection mapping, photos, e-prescribing and real prices compared.",
+ "crumb": "EMR and charting",
+ "h1": "Best med spa EMR", "h1span": "for 2026",
+ "sub": "We compared the charting systems med spas and aesthetic practices use most on injection mapping, photos, e-prescribing, ease of use and price.",
+ "listTitle": "All med spa EMRs, ranked",
+ "listSub": "Filter by your type of practice, budget and the charting tools you can't live without.",
+ "noun": "EMRs",
+ "products": [
+  {"k": "aesthetic-record", "badge": "Best for injectors", "price": 15, "priceTxt": "$15/user/mo", "best": "Injector-led spas", "tags": ["injector", "multi"]},
+  {"k": "patientnow", "badge": "Best for surgical practices", "price": null, "priceTxt": "Quote", "best": "Surgical and multi-provider practices", "tags": ["surgical", "multi"]},
+  {"k": "aestheticspro", "badge": "Best all-in-one", "price": 160, "priceTxt": "$160/mo", "best": "Spas that want one vendor for everything", "tags": ["injector", "multi"]},
+  {"k": "symplast", "badge": "Best on iPhone and iPad", "price": null, "priceTxt": "Quote", "best": "Plastic surgery with a med spa side", "tags": ["surgical"]},
+  {"k": "pabau", "badge": "Every feature in every plan", "price": 104, "priceTxt": "$104/mo", "best": "Small to mid-size clinics", "tags": ["injector", "multi"]},
+  {"k": "nextech", "badge": "Best for multi-specialty", "price": null, "priceTxt": "Quote", "best": "Practices with several specialties", "tags": ["surgical", "multi"]},
+  {"k": "optimantra", "badge": "Best budget pick", "price": 99, "priceTxt": "$99/mo", "best": "IV, wellness and injectable clinics", "tags": ["wellness", "injector"]}
+ ],
+ "filters": [
+  {"name": "Type of practice", "key": "tag", "type": "any", "opts": [["injector", "Injector-led med spa"], ["surgical", "Plastic surgery or derm"], ["wellness", "IV and wellness"], ["multi", "Multiple locations"]]},
+  {"name": "Starting price", "key": "price", "type": "max", "opts": [["any", "Any price"], ["pub", "Published price only"], ["150", "Under $150/mo to start"]]}
+ ],
+ "feats": ["Charting", "Injection mapping", "Before and after photos", "ePrescribe", "Memberships and packages", "Online booking", "Telehealth"],
+ "mustHave": ["Injection mapping", "Before and after photos", "ePrescribe", "Memberships and packages", "Online booking", "Telehealth"],
+ "tableFacts": [["Contract", ["Contract"]], ["Free trial", ["Free trial"]], ["E-prescribing", ["E-prescribe"]]],
+ "tableExtra": ["Deposits and no-show fees", "Multiple locations"],
+ "method": {
+  "intro": ["Every EMR gets the same checklist, built around how an injector actually charts a visit.", "The editor score is the weighted total, and each review shows every part of it.", "Vendors can pay to be introduced to owners who ask, but paying never changes a score or a ranking."],
+  "weights": [["30%", "Charting and injection mapping", "How fast a provider can chart a visit, mark injection points and log units."], ["20%", "Photos", "Guided before and after photos that line up visit to visit."], ["20%", "Ease of use", "How quickly a new injector can learn it on an iPad."], ["15%", "Support and onboarding", "Help moving your old charts and fixing problems."], ["15%", "Price", "What a typical spa pays each month, including add-ons like e-prescribing."]]
+ },
+ "guideTitle": "How to choose a med spa EMR",
+ "guide": [
+  ["Watch an injector chart a real visit", ["Ask each vendor to chart a filler or toxin visit in the demo, start to finish.", "Count the taps it takes to mark points, units and lot numbers."]],
+  ["Check the photo tools", ["Before and after photos sell treatments and protect you in a dispute.", "Look for guides that line up each photo with the last one."]],
+  ["Price the add-ons", ["E-prescribing, AI charting and texting are often extra.", "Aesthetic Record charges for e-prescribing from $31 a month, and OptiMantra charges $38."]],
+  ["Decide where booking lives", ["Some EMRs include booking and memberships, while others work best next to booking software.", "If you keep both, check that they share client records."]],
+  ["Ask for a signed BAA", ["A HIPAA badge on a website isn't enough.", "Get a signed business associate agreement before you store a single chart."]]
+ ],
+ "faq": [
+  ["What is the best EMR for a med spa?", "For injector-led med spas, our top pick is Aesthetic Record, which is built around injection mapping and photos. Surgical practices with a med spa side often do better with PatientNow or Symplast."],
+  ["How much does med spa EMR software cost?", "Published prices start at $15 per user a month for Aesthetic Record (plus a $399 onboarding fee), $99 a month for OptiMantra, $104 a month for a solo Pabau plan and $160 a month for AestheticsPro. PatientNow, Symplast and Nextech price by quote."],
+  ["Do I need an EMR if my booking software has charting?", "Not always. Booking platforms like Boulevard, Mangomint and Vagaro include charting. Spas that do a lot of injectables often want a dedicated EMR for injection mapping and photos."],
+  ["What is injection mapping?", "It's a face chart where the provider marks each injection point, the product and the units used. It makes repeat visits faster and keeps a clear medical record."],
+  ["Which EMRs include e-prescribing?", "Six of the seven list it, and it often costs extra. Aesthetic Record and OptiMantra sell it as an add-on, and PatientNow charges for it on lower plans. Nextech doesn't describe it on its site, so ask in a demo."]
+ ]
+}

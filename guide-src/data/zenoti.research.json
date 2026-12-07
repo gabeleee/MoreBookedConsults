@@ -1,0 +1,135 @@
+{
+ "name": "Zenoti",
+ "url": "https://www.zenoti.com/",
+ "oneLiner": "Zenoti is cloud-based software for salons, spas, med spas and fitness businesses that combines booking, POS, memberships, charting, marketing and AI tools.",
+ "overview": [
+  "Zenoti runs booking, point of sale, memberships and packages, forms and charting, inventory, payroll and marketing on one platform.",
+  "For med spas it lists HIPAA-compliant charting, injectable documentation, before and after photos tied to the patient record, AI Scribe notes, e-prescribing and telehealth.",
+  "It scales from one location to large franchises and sells AI add-ons such as an AI Receptionist, AI Lead Manager and AI Concierge."
+ ],
+ "pricing": {
+  "published": false,
+  "model": "quote",
+  "annualDiscount": null,
+  "freeTrial": "None stated; product demo offered",
+  "plans": [],
+  "source": "https://www.zenoti.com/pricing",
+  "notes": "Pricing page lists no prices; every plan is Get a Quote. Plans are grouped by business type (Salon and Spa, Medspa, Fitness, Barbershop) with a core Zenoti OS and an AI Workforce layer; an AI Plus package is required for AI agents and includes a dedicated Customer Success Manager. Communication usage (voice, SMS, messaging) is billed on consumption with optional base packs. Multi-location pricing is customized. Do not state a price."
+ },
+ "features": {
+  "Operations": [
+   "Appointment book",
+   "Employee management",
+   "Payroll, tipping and commissions",
+   "Staff performance and goals",
+   "Inventory management",
+   "Resource and room management",
+   "Multi-location management",
+   "Franchise tools"
+  ],
+  "Transactions and retention": [
+   "Point of sale",
+   "Payment processing (Zenoti Payments)",
+   "Text2Pay",
+   "Memberships and packages",
+   "Gift cards",
+   "Loyalty and rewards",
+   "Referral marketing",
+   "Buy now pay later (Sunbit, Klarna, Adyen)",
+   "Credit card surcharge"
+  ],
+  "Clinical (med spa)": [
+   "Forms and charting with procedure-specific templates",
+   "AI Scribe treatment notes",
+   "Digital intake and consent forms",
+   "Injectable records (product, units, lot, expiry)",
+   "Photo Manager with guided overlays and side-by-side comparison",
+   "e-prescribing via Surescripts (EPCS and non-EPCS)",
+   "HIPAA-compliant telehealth",
+   "Personalized treatment quotes"
+  ],
+  "Booking, marketing and AI": [
+   "Online booking (Webstore)",
+   "Social booking and Reserve with Google",
+   "Marketing automation",
+   "Reputation management",
+   "Waitlist management",
+   "Dynamic pricing and automated upsells",
+   "AI Receptionist",
+   "AI Lead Manager",
+   "AI Concierge (Hyperconnect)",
+   "Zeenie AI assistant",
+   "Business intelligence and reporting",
+   "Zenoti Mobile and MyZen provider app"
+  ]
+ },
+ "medspaFit": {
+  "memberships": "yes - memberships and beauty banks",
+  "packages": "yes - packages and personalized treatment quotes",
+  "deposits": "unclear - not described on pages reviewed (Text2Pay and payments listed)",
+  "charting": "yes - procedure-specific SOAP-style templates, AI Scribe, copy from previous session",
+  "ePrescribe": "yes - Surescripts integration, EPCS and non-EPCS, says connects to 95% of U.S. pharmacies",
+  "injectionMapping": "injection site documentation and zone-level unit records; visual face mapping not described",
+  "beforeAfterPhotos": "yes - HIPAA-compliant photo capture with guided overlays and side-by-side comparison",
+  "multiLocation": "yes - single location to enterprise franchises",
+  "hipaa": "Describes platform and charting as HIPAA-compliant; also says GDPR-compliant"
+ },
+ "facts": {
+  "founded": "2010 (as ManageMySpa, started by brothers Sudheer and Dheeraj Koneru in Hyderabad, India)",
+  "hq": null,
+  "locations or customers claimed": "30,000+ businesses across 50+ countries",
+  "integrations": "Surescripts, Sunbit, Klarna, Adyen; replaces tools like HubSpot, Mailchimp, Podium, Gusto per vendor"
+ },
+ "faqFacts": [
+  "Pricing is quote-only; there is no published price list.",
+  "Every subscription includes onboarding support, training resources and Zenoti University; 24/7 global support for all customers.",
+  "AI Plus customers also get a dedicated Customer Success Manager and SLA-backed priority support; AI agents require the AI Plus package.",
+  "Data migration is white-glove: customer data, appointment history and memberships; most customers go live in days to weeks, larger rollouts are phased.",
+  "Voice, SMS and messaging tools are included but billed by usage with optional base packs.",
+  "Zenoti is cloud based and works on desktop, tablet and mobile."
+ ],
+ "screenshots": [
+  {
+   "file": "appointment-book.png",
+   "sourceUrl": "https://cdn.sanity.io/images/10yku790/production/a76c94903beaba3f48721e03a8f2e947a878b36e-1140x1140.png",
+   "pageUrl": "https://www.zenoti.com/platform/zenoti-mobile-app",
+   "shows": "Desktop appointment book with provider columns plus phone schedule"
+  },
+  {
+   "file": "checkout-pos.png",
+   "sourceUrl": "https://cdn.sanity.io/images/10yku790/production/2966bb43f6901356896b1e1970dc6a4536df67be-1140x1140.png",
+   "pageUrl": "https://www.zenoti.com/platform/zenoti-mobile-app",
+   "shows": "Invoice and checkout screen with services, campaigns and commissions"
+  },
+  {
+   "file": "intake-form-tablet.png",
+   "sourceUrl": "https://cdn.sanity.io/images/10yku790/production/6ad6ab812e4e85752c7500bc3c7b9601386e43dd-1489x1097.png",
+   "pageUrl": "https://www.zenoti.com/platform/forms-and-charting",
+   "shows": "Tablet intake form for a slimming treatment"
+  },
+  {
+   "file": "before-after-photos.png",
+   "sourceUrl": "https://cdn.sanity.io/images/10yku790/production/705b33c075a9652d773ee4f7d2f5ab1b1d6b6ac4-918x699.webp",
+   "pageUrl": "https://www.zenoti.com/platform/forms-and-charting",
+   "shows": "Side-by-side before and after laser treatment photos"
+  },
+  {
+   "file": "photo-capture.png",
+   "sourceUrl": "https://cdn.sanity.io/images/10yku790/production/3106b9afff9fc3709bbad830504bb7a26925907e-1140x1140.png",
+   "pageUrl": "https://www.zenoti.com/platform/photo-manager",
+   "shows": "Tablet photo capture with face alignment guides"
+  },
+  {
+   "file": "kiosk-checkin.png",
+   "sourceUrl": "https://cdn.sanity.io/images/10yku790/production/47e58b452d762329b417ff4cd06357b9a1b47fcd-2420x1700.png",
+   "pageUrl": "https://www.zenoti.com/platform/online-booking",
+   "shows": "Guest kiosk sign-in and queue screen"
+  },
+  {
+   "file": "app-memberships.png",
+   "sourceUrl": "https://cdn.sanity.io/images/10yku790/production/a84883502d11672bf9227d95982869fe6a3beaa6-1140x1140.png",
+   "pageUrl": "https://www.zenoti.com/platform/membership-and-packages",
+   "shows": "Guest mobile app membership selection"
+  }
+ ]
+}

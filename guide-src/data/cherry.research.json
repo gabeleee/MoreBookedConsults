@@ -1,0 +1,135 @@
+{
+ "name": "Cherry",
+ "url": "https://withcherry.com",
+ "providerUrl": "https://withcherry.com/medical-aesthetics",
+ "oneLiner": "Cherry is a buy-now-pay-later platform that lets med spa patients split a treatment into interest-free or low-APR installments while the practice is paid up front.",
+ "overview": [
+  "The patient applies by text link or in the office with a soft credit check and gets an instant decision.",
+  "If approved, they pick a plan, from a 6-week Pay-in-4 to monthly plans up to 60 months, and pay a down payment at checkout.",
+  "Cherry pays the practice the full amount minus its merchant fee in 2-3 business days and collects from the patient."
+ ],
+ "costToPractice": {
+  "monthlyFee": "None. Cherry's help center says there is no setup fee or monthly fee.",
+  "merchantFees": "A per-transaction fee that varies with your pricing settings. Cherry's comparison page shows a merchant fee range of '1.7% - 13.9' (the page text is cut off, so the unit is unclear); Cherry also says practices can 'save up to 50%' on merchant fees versus other options. No rate card is published.",
+  "setup": "None (free sign up).",
+  "source": "https://withcherry.com/help-center/for-providers"
+ },
+ "patientTerms": {
+  "aprRange": "0% to 35.99% APR (from Cherry's site footer).",
+  "promoOptions": "Pay-in-4 over 6 weeks that is always interest-free, plus qualifying true 0% APR monthly plans. Cherry states it has no deferred interest, no compounding interest and no origination fees or prepayment penalties. Eligible Allergan Aesthetics treatments can get 6 months of 0% APR at no cost to the practice through All\u0113.",
+  "termLengths": "1 to 60 months.",
+  "approvalAmounts": "$35 to $65,000 per the site footer; the med spa page says up to $50,000. Cherry claims about 90% approval.",
+  "creditCheck": "Soft pull only. Cherry says it never performs a hard credit check. It reports payment history to Equifax, Experian and TransUnion.",
+  "source": "https://withcherry.com/about-us"
+ },
+ "options": [
+  {
+   "name": "Pay-in-4",
+   "desc": "A short, always interest-free plan for smaller treatments.",
+   "includes": [
+    "4 payments every 2 weeks (a 6-week plan)",
+    "Always 0% interest",
+    "Down payment equal to the first installment due at checkout",
+    "Cherry says the approval cap is lower for this product (a PatientFi comparison page puts it near $3,500; Cherry does not publish that figure)"
+   ]
+  },
+  {
+   "name": "Monthly payment plans",
+   "desc": "Longer installments for higher-ticket treatments and packages.",
+   "includes": [
+    "Terms up to 60 months",
+    "Qualifying patients get true 0% APR; others get rates up to 35.99% APR",
+    "Fixed monthly payments by debit card, credit card (2.99% patient fee) or ACH",
+    "No prepayment penalty"
+   ]
+  },
+  {
+   "name": "All\u0113 Payment Plans, powered by Cherry",
+   "desc": "A co-branded plan for patients of Allergan Aesthetics treatments.",
+   "includes": [
+    "6 months of 0% APR at no cost to the practice for eligible Allergan Aesthetics treatments",
+    "Patients apply inside the All\u0113 app and still earn All\u0113 points",
+    "Cherry says about 50% of All\u0113 plan transactions come from patients new to treatment"
+   ]
+  }
+ ],
+ "features": {
+  "For patients": [
+   "About 35-60 second application (Cherry's pages say both)",
+   "Instant decision, soft credit check only",
+   "Patient portal to track and pay installments",
+   "Approval is specific to your practice, with a minimum 30-day validity"
+  ],
+  "For the practice": [
+   "Free sign up with no monthly fee",
+   "Paid in full up front in 2-3 business days",
+   "Cherry handles repayment and collections with the patient",
+   "Provider Portal at provider.withcherry.com to send applications and see approvals"
+  ],
+  "Integrations and apps": [
+   "Cherry for Providers iOS app to text applications and check out patients",
+   "All\u0113 (Allergan) integration",
+   "Card processing terminal with PIMS connectors (currently for veterinary practices)",
+   "Med spa EMR or booking integrations are not listed on the pages reviewed"
+  ],
+  "Marketing materials": [
+   "Free marketing kit: social posts, email, signage, brochures and flyers",
+   "Customizable payment-plan graphics showing 'as low as' monthly prices",
+   "Referral program for providers"
+  ]
+ },
+ "facts": {
+  "founded": null,
+  "hq": "San Francisco, California (mailing address on site footer)",
+  "practices claimed": "Inconsistent across pages: 'over 10,000 med spas' and '15,000 med spas' on the med spa page, '60,000 healthcare providers' on the homepage title, '85,000+ practices' on the comparison page, '67,000+ providers' in the patient app listing.",
+  "funding speed": "Full payment minus merchant fee in 2-3 business days (FAQ); the homepage also says 'immediate funding upon approval'.",
+  "integrations": "All\u0113 (Allergan), Cherry for Providers iOS app; veterinary PIMS connectors for the card terminal. No med spa software integrations published."
+ },
+ "faqFacts": [
+  "Cherry runs a soft credit check only and says it never does a hard pull.",
+  "Cherry says there is no setup fee and no monthly fee; practices pay a per-transaction fee that varies by pricing settings.",
+  "Practices are paid 2-3 business days after the sale, and Cherry handles repayment from the patient.",
+  "Plans run from a 6-week Pay-in-4 to 60 months, and Cherry's footer lists APRs from 0% to 35.99%.",
+  "Approvals are specific to each practice and last at least 30 days.",
+  "Cherry is a technology provider, not a lender; loans are made by financing partners.",
+  "Patients paying installments by credit card are charged a 2.99% processing fee; late and NSF fees are $15 each."
+ ],
+ "screenshots": [
+  {
+   "file": "cherry-providers-app-1.png",
+   "sourceUrl": "https://apps.apple.com/us/app/cherry-for-providers/id1472247158",
+   "pageUrl": "https://apps.apple.com/us/app/cherry-for-providers/id1472247158",
+   "shows": "Cherry for Providers app home screen with New Payment Plan button"
+  },
+  {
+   "file": "cherry-providers-app-2.png",
+   "sourceUrl": "https://apps.apple.com/us/app/cherry-for-providers/id1472247158",
+   "pageUrl": "https://apps.apple.com/us/app/cherry-for-providers/id1472247158",
+   "shows": "Provider app showing a patient approved for up to $3,200 and purchase amount entry (sample data)"
+  },
+  {
+   "file": "cherry-providers-app-3.png",
+   "sourceUrl": "https://apps.apple.com/us/app/cherry-for-providers/id1472247158",
+   "pageUrl": "https://apps.apple.com/us/app/cherry-for-providers/id1472247158",
+   "shows": "Provider app payment plan selection (9 months, 0% APR) (sample data)"
+  },
+  {
+   "file": "cherry-patient-app-2.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/cherry-the-smarter-way-to-pay/id6759454662",
+   "pageUrl": "https://apps.apple.com/us/app/cherry-the-smarter-way-to-pay/id6759454662",
+   "shows": "Patient app: track plan progress and payment schedule"
+  },
+  {
+   "file": "cherry-patient-app-3.jpg",
+   "sourceUrl": "https://apps.apple.com/us/app/cherry-the-smarter-way-to-pay/id6759454662",
+   "pageUrl": "https://apps.apple.com/us/app/cherry-the-smarter-way-to-pay/id6759454662",
+   "shows": "Patient app: find Cherry providers on a map"
+  },
+  {
+   "file": "site-phone-application.webp",
+   "sourceUrl": "https://cdn.prod.website-files.com/681bf1d6f7dea459fe255c59/68547560f44af9821bd2bf96_pink-half-phone-mock-compressed.webp",
+   "pageUrl": "https://withcherry.com/medical-aesthetics",
+   "shows": "Phone mockup of plan options ('as low as $60/month' on a $1,500 total)"
+  }
+ ]
+}

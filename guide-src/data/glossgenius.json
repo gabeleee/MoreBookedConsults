@@ -1,0 +1,307 @@
+{
+ "name": "GlossGenius",
+ "url": "https://glossgenius.com/",
+ "by": "Booking, payments and med spa EMR software by",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our GlossGenius review for med spa owners: real pricing for the med spa plans, EMR features, pros and cons, and alternatives.",
+ "badge": "Best budget pick",
+ "tags": [
+  "Booking software",
+  "EMR on med spa plans",
+  "Free trial"
+ ],
+ "score": 4.4,
+ "take": "The best value for solo injectors and new spas.",
+ "takeRest": "A beautiful booking site and simple payments, with med spa plans that add charting and photos.",
+ "facts": [
+  [
+   "Starting price",
+   "$24/mo"
+  ],
+  [
+   "Med spa plans",
+   "From $148/mo"
+  ],
+  [
+   "Annual billing",
+   "Save up to 14%"
+  ],
+  [
+   "Free trial",
+   "14 days, no card"
+  ],
+  [
+   "Card processing",
+   "2.4% + 15\u00a2 in person"
+  ],
+  [
+   "Best for",
+   "Solo injectors and new spas"
+  ],
+  [
+   "Extra locations",
+   "15% off plan price"
+  ]
+ ],
+ "factsNote": "Prices from GlossGenius's pricing page, billed annually, checked December 2026.",
+ "overview": [
+  "GlossGenius is booking, payments and marketing software for beauty, wellness and aesthetics businesses.",
+  "Its Medspa and Aesthetics plans add charting, photo markup, before and after comparisons and medical director sign-off.",
+  "GlossGenius says more than 130,000 businesses use it, including over 5,000 aesthetic practices."
+ ],
+ "shots": [
+  {
+   "src": "img/glossgenius/shot-1.webp",
+   "cap": "Client chart entries and history"
+  },
+  {
+   "src": "img/glossgenius/shot-2.webp",
+   "cap": "Before and after comparison"
+  },
+  {
+   "src": "img/glossgenius/shot-3.webp",
+   "cap": "Client photos sorted by appointment"
+  },
+  {
+   "src": "img/glossgenius/shot-4.webp",
+   "cap": "Selling memberships at checkout"
+  },
+  {
+   "src": "img/glossgenius/shot-5.webp",
+   "cap": "Neurotoxin SOAP note with signature"
+  },
+  {
+   "src": "img/glossgenius/shot-6.webp",
+   "cap": "Booking website"
+  },
+  {
+   "src": "img/glossgenius/shot-7.webp",
+   "cap": "Appointment on the phone app"
+  }
+ ],
+ "shotCredit": "GlossGenius",
+ "whoFor": [
+  "GlossGenius fits solo injectors and small new spas that want a gorgeous booking site and simple tools for little money.",
+  "Spas that need charting should look at the Practice Essentials plan rather than the cheapest beauty plans.",
+  "Busy multi-provider spas will usually want the deeper memberships and reporting in Boulevard or Mangomint."
+ ],
+ "verdict": "For a solo injector, GlossGenius is the easiest yes on this list. Pick a med spa plan if you chart, and check that photo markup covers how you map injections before you commit.",
+ "rank": "Ranked #4 of 6",
+ "ratings": {
+  "Client booking": 4.6,
+  "Charting": 4.0,
+  "Ease of use": 4.7,
+  "Customer support": 4.3,
+  "Value for money": 4.6,
+  "Reporting": 4.1
+ },
+ "pros": [
+  "Beautiful booking website out of the box",
+  "14-day free trial with no credit card",
+  "Simple, published pricing",
+  "Medical director sign-off built in",
+  "Before and after photo comparisons"
+ ],
+ "cons": [
+  "The cheapest plans have no charting",
+  "E-prescribing is not listed",
+  "Lighter reporting than bigger platforms",
+  "AI receptionist and payroll cost extra"
+ ],
+ "pricing": {
+  "title": "GlossGenius pricing",
+  "lead": "GlossGenius has beauty plans and two med spa plans. Most med spas will want a Practice plan for charting and photos.",
+  "annual": 1,
+  "annualLabel": "Billed monthly",
+  "plans": [
+   {
+    "n": "Standard",
+    "d": "Just starting out, no charting",
+    "m": 24,
+    "unit": "billed annually",
+    "inc": [
+     "Custom booking website",
+     "Unlimited client notifications",
+     "Email and text marketing",
+     "Packages and memberships"
+    ],
+    "alt": 28,
+    "unitAlt": "billed monthly"
+   },
+   {
+    "n": "Gold",
+    "d": "Teams up to 9, no charting",
+    "m": 48,
+    "unit": "billed annually",
+    "inc": [
+     "Everything in Standard",
+     "Forms and waivers",
+     "Google booking and reviews",
+     "Waitlist and room management"
+    ],
+    "alt": 56,
+    "unitAlt": "billed monthly"
+   },
+   {
+    "n": "Practice Essentials",
+    "d": "Med spas that need EMR tools",
+    "m": 148,
+    "unit": "billed annually",
+    "pop": 1,
+    "popTxt": "Best for med spas",
+    "inc": [
+     "Charting and photo markup",
+     "Medical director sign-off",
+     "50 GB auto-sorted client photos",
+     "Memberships, packages and forms",
+     "HIPAA compliance"
+    ],
+    "alt": 168,
+    "unitAlt": "billed monthly"
+   },
+   {
+    "n": "Practice Advanced",
+    "d": "Unlimited providers, full AI suite",
+    "m": 248,
+    "unit": "billed annually",
+    "inc": [
+     "Everything in Essentials",
+     "100 GB photo storage",
+     "2,500 text credits",
+     "Premium support and onboarding specialist"
+    ],
+    "alt": 298,
+    "unitAlt": "billed monthly"
+   }
+  ],
+  "src": "Source: GlossGenius's pricing page (glossgenius.com/pricing), checked December 2026. Prices shown are billed annually; monthly billing costs more (for example $168/mo for Practice Essentials). A Platinum beauty plan is $148/mo. Add-ons: Reception AI $50/mo, Payroll $40/mo plus $6 per seat. Confirm with GlossGenius before you buy.",
+  "toggle": [
+   "Billed annually",
+   "Billed monthly"
+  ]
+ },
+ "features": {
+  "Booking and scheduling": [
+   "Custom booking website",
+   "Login-free online booking",
+   "Drag and drop calendar",
+   "Deposits and no-show policies",
+   "Waitlist and Google booking",
+   "Room and resource management"
+  ],
+  "Med spa charting": [
+   "Charting and SOAP notes",
+   "Photo markup",
+   "Medical director sign-off",
+   "Auto-sorted client photos",
+   "Before and after comparisons",
+   "Forms and waivers"
+  ],
+  "Payments and revenue": [
+   "Card readers and Tap to Pay",
+   "Memberships and packages",
+   "Gift cards and invoices",
+   "Buy now, pay later (Affirm, Afterpay, Klarna)",
+   "Same-day payouts"
+  ],
+  "Marketing and AI": [
+   "Email and text marketing",
+   "Growth Analyst AI",
+   "Reception AI for calls and texts (add-on)",
+   "Review management",
+   "Reports and staff performance",
+   "Inventory and low-stock alerts"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Charting and SOAP notes",
+   "yes",
+   "Practice plans"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "Photo markup only"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes"
+  ],
+  [
+   "ePrescribe",
+   "ask",
+   "Not listed"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ],
+  [
+   "HIPAA",
+   "yes",
+   "Yes, per GlossGenius"
+  ]
+ ],
+ "alts": [
+  [
+   "vagaro",
+   4.2,
+   "$30/mo",
+   "Similar price, adds e-prescribing and site marks."
+  ],
+  [
+   "mangomint",
+   4.6,
+   "$120/mo",
+   "More depth for growing teams."
+  ],
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Our top pick for growing spas."
+  ],
+  [
+   "moxie",
+   4.1,
+   "Quote",
+   "Software plus help opening your spa."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does GlossGenius cost for a med spa?",
+   "GlossGenius's med spa plans are Practice Essentials at $148 a month and Practice Advanced at $248 a month, billed annually. Monthly billing costs more."
+  ],
+  [
+   "Does GlossGenius have a free trial?",
+   "Yes. Every plan has a 14-day free trial, and you don't need a credit card to start."
+  ],
+  [
+   "Does GlossGenius have charting?",
+   "Yes, on the Medspa and Aesthetics plans. They include charting, photo markup, before and after comparisons and medical director sign-off."
+  ],
+  [
+   "Is GlossGenius HIPAA compliant?",
+   "GlossGenius lists HIPAA compliance in its med spa plans. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "What are GlossGenius's card fees?",
+   "GlossGenius lists 2.4% + 15\u00a2 for in-person payments and 3.4% + 15\u00a2 for cards on file and online payments."
+  ]
+ ]
+}

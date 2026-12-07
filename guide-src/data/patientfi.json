@@ -1,0 +1,262 @@
+{
+ "name": "PatientFi",
+ "url": "https://patientfi.com/aesthetics/",
+ "by": "Patient payment plans for aesthetics by",
+ "cat": "Patient financing",
+ "catHref": "financing.html",
+ "compareHref": "index.html#software",
+ "metaDesc": "Our PatientFi review for med spa owners: practice fees, patient APRs, reusable approvals, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "Patient financing",
+  "Soft credit check",
+  "Reusable approvals"
+ ],
+ "score": 4.3,
+ "take": "Payment plans with approvals patients can reuse.",
+ "takeRest": "Soft credit checks, zero-interest offers and a digital wallet tied to your spa.",
+ "facts": [
+  [
+   "Monthly fee",
+   "None published"
+  ],
+  [
+   "Merchant fee",
+   "Not published"
+  ],
+  [
+   "Credit check",
+   "Soft pull only"
+  ],
+  [
+   "Patient APR",
+   "As low as 6.99%"
+  ],
+  [
+   "Amounts",
+   "$200 to $60,000"
+  ],
+  [
+   "Founded",
+   "2017, Irvine, CA"
+  ],
+  [
+   "Risk if patient misses",
+   "None to your spa"
+  ]
+ ],
+ "factsNote": "From PatientFi's website and provider FAQ, checked December 2026.",
+ "overview": [
+  "PatientFi is a patient financing service built for aesthetics practices.",
+  "Patients apply from your link, a text or a QR code, get an offer in minutes with a soft credit check and pick a monthly plan.",
+  "Approvals go into a reusable digital wallet tied to your spa, and PatientFi's partner banks make the loans."
+ ],
+ "shots": [
+  {
+   "src": "img/patientfi/shot-1.webp",
+   "cap": "Practice portal and patient sign-up"
+  },
+  {
+   "src": "img/patientfi/shot-2.webp",
+   "cap": "Applications list in the practice portal"
+  },
+  {
+   "src": "img/patientfi/shot-3.webp",
+   "cap": "Patient choosing a monthly plan"
+  },
+  {
+   "src": "img/patientfi/shot-4.webp",
+   "cap": "Creating a transaction in 3 steps"
+  },
+  {
+   "src": "img/patientfi/shot-5.webp",
+   "cap": "Scan-to-apply sign for your office"
+  },
+  {
+   "src": "img/patientfi/shot-6.webp",
+   "cap": "Text-to-apply template"
+  }
+ ],
+ "shotCredit": "PatientFi",
+ "whoFor": [
+  "PatientFi fits spas where patients come back for ongoing treatments, since approvals can be reused without a new application.",
+  "It also suits spas on Nextech, PatientNow or Aesthetic Record, which PatientFi has announced integrations with."
+ ],
+ "verdict": "PatientFi is a strong second option next to Cherry, especially for repeat patients. Get its merchant fees by plan length in writing before you choose.",
+ "rank": "",
+ "ratings": {
+  "Approval odds": 4.4,
+  "Patient experience": 4.4,
+  "Practice fees": 4.2,
+  "Funding speed": 4.1,
+  "Ease of use": 4.3,
+  "Support": 4.5
+ },
+ "pros": [
+  "Soft credit check, no fee to apply",
+  "Reusable approvals tied to your spa",
+  "Zero-interest offers for approved patients",
+  "No fees to your spa if a patient misses a payment",
+  "Practice Success Manager and free marketing materials"
+ ],
+ "cons": [
+  "Merchant fees aren't published",
+  "Zero-interest offers are waived only if paid in full",
+  "Funding time varies by bank",
+  "No Boulevard or Zenoti integration found"
+ ],
+ "pricing": {
+  "title": "What PatientFi costs your spa",
+  "lead": "PatientFi doesn't publish its practice fees. Your spa pays a service fee on each sale, set when you sign up.",
+  "plans": [
+   {
+    "n": "Zero-interest plans",
+    "d": "Short promo plans",
+    "priceTxt": "0%",
+    "unitTxt": "if paid in full in time",
+    "inc": [
+     "3 to 24 month promos",
+     "Not every term at every spa",
+     "No prepayment penalty"
+    ],
+    "cta": "Visit PatientFi ↗"
+   },
+   {
+    "n": "Fixed-rate plans",
+    "d": "Longer plans for bigger packages",
+    "priceTxt": "From 6.99%",
+    "unitTxt": "APR for patients",
+    "inc": [
+     "Fixed monthly payments",
+     "Sample range 6.99% to 32.99% APR",
+     "Up to $60,000"
+    ],
+    "cta": "Visit PatientFi ↗"
+   },
+   {
+    "n": "Reusable wallet",
+    "d": "Approvals patients keep",
+    "priceTxt": "Reuse",
+    "unitTxt": "without reapplying",
+    "inc": [
+     "Approval tied to your spa",
+     "Reload for new treatments",
+     "No new credit check to reuse"
+    ],
+    "cta": "Visit PatientFi ↗"
+   }
+  ],
+  "src": "Source: patientfi.com and PatientFi's provider FAQ, checked December 2026. PatientFi says to contact them for current practice rates. Confirm fees and funding times with PatientFi before you sign up."
+ },
+ "featuresLead": "What PatientFi offers patients and your spa, from its website.",
+ "features": {
+  "For patients": [
+   "Soft credit check, no fee to apply",
+   "Offers in minutes on a phone",
+   "Reusable approval",
+   "No compounding interest"
+  ],
+  "For your spa": [
+   "Practice portal for applications and transactions",
+   "Application, loan and funding status",
+   "Paid up front, no fees if a patient misses",
+   "Practice Success Manager and staff training"
+  ],
+  "Integrations": [
+   "Announced: Nextech, PatientNow, ModMed, Aesthetic Record",
+   "ASPIRE Galderma Rewards"
+  ],
+  "Marketing materials": [
+   "Branded QR signs and table displays",
+   "Text and email templates",
+   "Website banners and landing pages",
+   "Social assets"
+  ]
+ },
+ "fitTitle": "How PatientFi works for a med spa",
+ "fit": [
+  [
+   "Monthly fee",
+   "yes",
+   "None published"
+  ],
+  [
+   "Soft credit check",
+   "yes",
+   "Yes"
+  ],
+  [
+   "0% options",
+   "yes",
+   "Yes, if paid in full"
+  ],
+  [
+   "You get paid",
+   "ask",
+   "1 to 3 business days, varies"
+  ],
+  [
+   "Risk if patient misses",
+   "yes",
+   "None to your spa"
+  ],
+  [
+   "Merchant fee",
+   "ask",
+   "Ask PatientFi"
+  ],
+  [
+   "Booking or EMR integration",
+   "yes",
+   "Nextech, PatientNow, Aesthetic Record"
+  ]
+ ],
+ "alts": [
+  [
+   "cherry",
+   4.6,
+   "No monthly fee",
+   "Our top financing pick."
+  ],
+  [
+   "carecredit",
+   4.2,
+   "No monthly fee",
+   "The name patients already know."
+  ],
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user",
+   "EMR that connects to PatientFi."
+  ],
+  [
+   "patientnow",
+   4.3,
+   "Quote",
+   "EMR with financing built in."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does PatientFi cost a med spa?",
+   "PatientFi doesn't publish a monthly fee or rate card. Your spa pays a service fee on each sale, set during sign up, so ask for rates by plan length."
+  ],
+  [
+   "Does PatientFi do a hard credit check?",
+   "No. PatientFi uses a soft credit check to make an offer, and there is no fee to apply."
+  ],
+  [
+   "What happens if a patient misses a payment?",
+   "PatientFi says there are no fees to your spa if a patient misses a payment."
+  ],
+  [
+   "How long does PatientFi take to pay my spa?",
+   "PatientFi's FAQ says funds usually arrive 1 to 3 business days after you request them, depending on your bank."
+  ],
+  [
+   "Does PatientFi work with my EMR?",
+   "PatientFi has announced integrations with Nextech, PatientNow, ModMed and Aesthetic Record. We found no Boulevard or Zenoti integration."
+  ]
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "by": "Point-of-sale patient financing by",
+ "cat": "Patient financing",
+ "catHref": "financing.html",
+ "compareHref": "index.html#software",
+ "badge": "",
+ "rank": "",
+ "name": "Sunbit",
+ "url": "https://sunbit.com/merchant-benefits/healthcare/",
+ "metaDesc": "Our Sunbit review for med spa owners: how patient loans work, 0% options, fees, funding, pros and cons, and alternatives.",
+ "tags": [
+  "Patient financing",
+  "Soft credit check",
+  "Practice paid up front"
+ ],
+ "score": 4.0,
+ "take": "Simple payment plans for patients, built mostly around dental and general healthcare.",
+ "takeRest": "Soft credit check to see options, loans from $50 to $20,000, and your practice is paid up front.",
+ "facts": [
+  [
+   "Monthly fee",
+   "Not published"
+  ],
+  [
+   "Merchant fee",
+   "Not published"
+  ],
+  [
+   "Credit check",
+   "Soft pull to see options"
+  ],
+  [
+   "Patient APR",
+   "0% to 35.99%"
+  ],
+  [
+   "Loan size",
+   "$50 to $20,000"
+  ],
+  [
+   "Plan lengths",
+   "3 to 72 months"
+  ],
+  [
+   "You get paid",
+   "Up front, timing not published"
+  ]
+ ],
+ "factsNote": "From Sunbit's healthcare, rates and terms pages, checked December 2026. Sunbit's pages do not mention med spas by name.",
+ "overview": [
+  "Sunbit is a point-of-sale financing company that lets patients turn a bill into monthly payments.",
+  "Patients apply from a link or in your office, see their options after a soft credit check and make a payment at checkout.",
+  "Loans are made by TAB Bank, and Sunbit says your practice is paid up front so you don't chase collections."
+ ],
+ "shots": [
+  {
+   "src": "img/sunbit/shot-1.webp",
+   "cap": "Sunbit card in the patient app"
+  },
+  {
+   "src": "img/sunbit/shot-2.webp",
+   "cap": "Loan details and payment schedule"
+  },
+  {
+   "src": "img/sunbit/shot-3.webp",
+   "cap": "Chat support inside the app"
+  },
+  {
+   "src": "img/sunbit/shot-4.webp",
+   "cap": "Spending insights for cardholders"
+  }
+ ],
+ "shotCredit": "Sunbit (App Store listing)",
+ "whoFor": [
+  "Sunbit fits med spas that want a plain installment option for mid-priced treatments and packages.",
+  "It's a weaker pick if you want a vendor that markets itself to aesthetics, since Sunbit's pages focus on dental, auto and general healthcare."
+ ],
+ "verdict": "Sunbit is a reasonable second financing option at a med spa. Ask whether your spa qualifies for the 0% plans and what the merchant fee is on each one, since neither is published.",
+ "ratings": {
+  "Approval odds": 4.2,
+  "Patient experience": 4.1,
+  "Practice fees": 3.6,
+  "Funding speed": 4.0,
+  "Ease of use": 4.3,
+  "Support": 3.9
+ },
+ "pros": [
+  "Soft credit check to see options",
+  "No late, origination or penalty fees for patients, per Sunbit",
+  "Practice paid up front, so no collections work",
+  "Loans up to $20,000 and terms up to 72 months",
+  "Says it integrates with popular medical billing systems"
+ ],
+ "cons": [
+  "Merchant fees aren't published",
+  "0% plans depend on your participation and the patient's credit",
+  "Some interest-free plans are deferred-interest style",
+  "Pages don't mention med spas or list named integrations"
+ ],
+ "pricing": {
+  "title": "What Sunbit costs your spa",
+  "lead": "Sunbit doesn't publish what your practice pays. Patients pay no origination or late fees, per Sunbit.",
+  "plans": [
+   {
+    "n": "True 0% APR plan",
+    "d": "3-month plan, when offered",
+    "priceTxt": "0% APR",
+    "unitTxt": "for approved patients",
+    "inc": [
+     "No interest accrues during the plan",
+     "Only at participating merchants",
+     "Depends on the patient's credit"
+    ],
+    "cta": "Visit Sunbit ↗"
+   },
+   {
+    "n": "Avoid Paying Interest",
+    "d": "Works like deferred interest",
+    "priceTxt": "Quote",
+    "unitTxt": "merchant fee not published",
+    "inc": [
+     "Interest accrues from purchase date",
+     "Waived if paid in full in time",
+     "Read the terms closely"
+    ],
+    "cta": "Visit Sunbit ↗"
+   },
+   {
+    "n": "Standard installment loan",
+    "d": "6, 12 or 18 months and longer",
+    "priceTxt": "Up to 35.99%",
+    "unitTxt": "APR for patients",
+    "inc": [
+     "$50 to $20,000",
+     "3 to 72 months total range",
+     "Payment due at checkout"
+    ],
+    "cta": "Visit Sunbit ↗"
+   }
+  ],
+  "src": "Source: sunbit.com healthcare page and rates and terms page, checked December 2026. Sunbit says there are no late, origination or penalty fees for patients. Merchant fees are not published. Loans are made by Transportation Alliance Bank (TAB Bank) and Sunbit Now, LLC is not the lender. Confirm with Sunbit before you sign up."
+ },
+ "featuresLead": "What Sunbit offers patients and your practice, from its website.",
+ "features": {
+  "For patients": [
+   "Soft credit check to see options",
+   "Offers in minutes at checkout",
+   "Payment due at checkout by debit card",
+   "Patient app to manage loans"
+  ],
+  "For your practice": [
+   "Practice paid up front",
+   "No collections work",
+   "Merchant dashboard",
+   "Request a demo to enroll"
+  ],
+  "Integrations": [
+   "Says it works with popular medical billing systems",
+   "Sunbit for Stripe",
+   "Integration partners page"
+  ]
+ },
+ "fitTitle": "How Sunbit works for a med spa",
+ "fit": [
+  [
+   "Monthly fee",
+   "ask",
+   "Not published"
+  ],
+  [
+   "Soft credit check",
+   "yes",
+   "To see options"
+  ],
+  [
+   "True 0% APR option",
+   "yes",
+   "At some merchants"
+  ],
+  [
+   "Deferred-interest style plan",
+   "ask",
+   "Yes, on some plans"
+  ],
+  [
+   "You get paid",
+   "yes",
+   "Up front"
+  ],
+  [
+   "Risk if patient defaults",
+   "yes",
+   "Practice paid up front, ask for terms"
+  ],
+  [
+   "Merchant fee",
+   "ask",
+   "Ask Sunbit"
+  ]
+ ],
+ "alts": [
+  [
+   "cherry",
+   4.6,
+   "No monthly fee",
+   "Built for aesthetics, with a soft credit check."
+  ],
+  [
+   "carecredit",
+   4.2,
+   "As low as 1.9%",
+   "The healthcare card patients already know."
+  ],
+  [
+   "patientfi",
+   4.3,
+   "No monthly fee",
+   "Reusable approvals and a practice portal."
+  ],
+  [
+   "alphaeon",
+   4.0,
+   "Quote only",
+   "Credit card and installment plans from one application."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Sunbit cost a med spa?",
+   "Sunbit doesn't publish its merchant fee. Patients pay no late, origination or penalty fees, per Sunbit, so ask for your practice's rate in writing."
+  ],
+  [
+   "Does Sunbit do a hard credit check?",
+   "Sunbit says checking eligibility is a soft inquiry. Accepting an offer can affect credit, since accounts and payments may be reported to a credit bureau."
+  ],
+  [
+   "Is Sunbit 0% APR or deferred interest?",
+   "Both exist. Sunbit lists a true 0% APR plan and an Avoid Paying Interest plan that works like deferred interest. Which one a patient sees depends on your participation and their credit."
+  ],
+  [
+   "Does my spa carry the risk if a patient doesn't pay?",
+   "Sunbit says your practice is paid up front so you don't worry about collections. It doesn't use the word recourse, so ask for that in your agreement."
+  ],
+  [
+   "Does Sunbit work with med spas?",
+   "Sunbit's pages list dental, auto, healthcare, veterinary and eyewear and don't mention med spas. Ask whether they enroll aesthetic practices and which billing systems they connect to."
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "out": "financing.html",
+ "title": "Best Patient Financing for Med Spas",
+ "metaDesc": "The best patient financing for med spas in 2026: Cherry, CareCredit, PatientFi and more compared on fees, credit checks, deferred interest and payouts.",
+ "crumb": "Patient financing",
+ "h1": "Best patient financing", "h1span": "for med spas",
+ "sub": "We compared the payment plan companies med spas use most on approval odds, the patient experience, fees to your spa and how fast you get paid.",
+ "listTitle": "All patient financing, ranked",
+ "listSub": "Filter by the terms that matter to your spa and your patients.",
+ "noun": "companies",
+ "noPrice": true,
+ "priceLabel": "Fee to your spa",
+ "products": [
+  {"k": "cherry", "badge": "Best approvals", "priceTxt": "No monthly fee", "best": "Most med spas", "tags": []},
+  {"k": "patientfi", "badge": "Best for repeat clients", "priceTxt": "None published", "best": "Spas on Nextech, PatientNow or Aesthetic Record", "tags": []},
+  {"k": "carecredit", "badge": "Best-known card", "priceTxt": "From 1.9%", "best": "Patients who already carry the card", "tags": []},
+  {"k": "sunbit", "badge": "Best for small tickets", "priceTxt": "Not published", "best": "Treatments from $50", "tags": []},
+  {"k": "alphaeon", "badge": "Card or installments", "priceTxt": "Quote", "best": "Aesthetic practices that want both", "tags": []},
+  {"k": "prosper-healthcare", "badge": "No fees for your practice", "priceTxt": "None, per Prosper", "best": "Big treatments, $2,000 to $50,000", "tags": []},
+  {"k": "united-credit", "badge": "Widest credit range", "priceTxt": "Not published", "best": "Patients with less than perfect credit", "tags": []}
+ ],
+ "filters": [],
+ "feats": ["Soft credit check", "0% APR options", "Deferred interest", "You get paid", "Risk if patient defaults", "Booking or EMR integration"],
+ "featLabels": {"Deferred interest": "No deferred interest", "You get paid": "Fast payout", "Risk if patient defaults": "No risk if patient defaults", "Booking or EMR integration": "EMR integration"},
+ "mustHave": ["Soft credit check", "0% APR options", "Deferred interest", "Risk if patient defaults", "Booking or EMR integration"],
+ "tableFacts": [["Patient APR", ["Patient APR", "Standard APR"]], ["Plan lengths", ["Plan lengths", "Promo plans", "Plan types"]], ["Loan size", ["Loan size", "Amounts"]], ["Merchant fee", ["Merchant fee", "Provider fee"]]],
+ "tableExtra": ["Monthly fee"],
+ "method": {
+  "intro": ["Every financing company gets the same checklist, built around what happens at your front desk when a patient asks to pay over time.", "The editor score is the weighted total, and each review shows every part of it.", "Lenders can pay to be introduced to owners who ask, but paying never changes a score or a ranking."],
+  "weights": [["30%", "Approval odds", "How many of your patients can get approved, and whether checking hurts their credit."], ["20%", "Patient experience", "Clear terms, no surprise interest and an easy application on a phone."], ["20%", "Fees to your spa", "Monthly, setup and merchant fees, and whether they're published."], ["15%", "Funding speed", "How fast the money lands in your account."], ["15%", "Ease of use", "How simple it is for staff to offer and for patients to apply."]]
+ },
+ "guideTitle": "How to choose patient financing",
+ "guide": [
+  ["Ask what it costs your spa per sale", ["Most companies charge a merchant fee on each financed sale, and most don't publish it.", "Get the fee for each plan length in writing before you sign."]],
+  ["Check how patients are approved", ["A soft credit check lets patients see offers without hurting their score.", "Cherry, PatientFi and Sunbit use soft checks, and CareCredit lets patients prequalify."]],
+  ["Watch for deferred interest", ["With deferred interest, a patient who doesn't pay in full by the end of a promo owes interest back to day one.", "Cherry and Prosper say they don't use it, and CareCredit's short promos do."]],
+  ["Find out who carries the risk", ["Ask what happens to your spa if a patient stops paying.", "CareCredit and PatientFi say your spa isn't on the hook, while others don't say."]],
+  ["Offer more than one", ["Patients turned down by one company may qualify with another.", "Pairing a soft-check lender with a card patients already carry covers more of them."]]
+ ],
+ "faq": [
+  ["What is the best patient financing for a med spa?", "Our top pick is Cherry for its soft credit check, no deferred interest and no monthly fee for your spa. CareCredit is a strong second option because many patients already have the card."],
+  ["How much does patient financing cost a med spa?", "Most companies charge a merchant fee on each financed sale. CareCredit's starts as low as 1.9%, Prosper says it charges providers nothing, and Cherry, PatientFi and Sunbit don't publish theirs."],
+  ["Does patient financing hurt a patient's credit?", "Not to check offers with most companies here. Cherry, PatientFi and Sunbit use soft credit checks, and CareCredit and Prosper let patients prequalify without a score impact."],
+  ["What is deferred interest?", "It's a promo where interest is waived only if the balance is paid in full by the end. If not, the patient owes interest back to the purchase date."],
+  ["How fast does my spa get paid?", "CareCredit pays within 2 business days, Alphaeon in 48 hours or less, Cherry in 2 to 3 business days and PatientFi in 1 to 3 business days, depending on the bank."]
+ ]
+}

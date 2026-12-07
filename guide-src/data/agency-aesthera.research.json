@@ -1,0 +1,94 @@
+{
+  "slug": "aesthera",
+  "name": "Aesthera Marketing",
+  "url": "https://aestheramarketing.com/",
+  "checked": "December 2026",
+  "founded": "Brand launched May 2026 by Just Digital Inc, per AmSpa. Its site says the parent agency has worked since 2012.",
+  "hq": "Pasadena, CA (21 Miller Alley Suite 210, by appointment only). AmSpa describes parent Just Digital Inc as based in Los Angeles.",
+  "teamSize": "7 people named on its About page, including founder Hugo Fernandez. The size of parent Just Digital Inc is not stated.",
+  "focus": "Med spas and aesthetic practices, in its words: 'A marketing agency for med spas & aesthetic practices.'",
+  "overview": [
+    "Aesthera Marketing is the med spa and aesthetics brand of Just Digital Inc, a Los Angeles area agency, launched in May 2026.",
+    "It runs Google and Meta ads, local SEO and AI search, email, social media and WordPress websites, sold as three published packages.",
+    "What stands out is month-to-month terms, published starting prices, and a plain statement that the ad accounts, campaigns and data stay under your login."
+  ],
+  "services": [
+    {"name": "Google Ads", "detail": "Google Search campaigns with a landing page per campaign, lead tracking and weekly tuning; every lead is graded on whether it booked."},
+    {"name": "Meta ads", "detail": "Facebook and Instagram campaigns, often built around a first-visit offer such as a free skin analysis."},
+    {"name": "SEO", "detail": "Google Business Profile set-up, a review-generation system, a page for each treatment, blog content and schema; $2,000/mo on its own."},
+    {"name": "AI search", "detail": "Structures listings, reviews and content so ChatGPT, Perplexity, Google AI Mode and Claude can recommend the practice."},
+    {"name": "Email and text", "detail": "List growth, regular email campaigns and email automations for new leads, post-visit follow-up and lapsed patients; ad leads also get an instant text."},
+    {"name": "Social media", "detail": "On-brand social posts; the Complete package includes 4 posts a month."},
+    {"name": "Websites", "detail": "Custom WordPress sites with treatment pages and booking integration (Boulevard, Vagaro, Symplast, Aesthetic Record), typically $12k to $18k and about 12 weeks."},
+    {"name": "Branding", "detail": "Brand identity and logo work, shown in its Drip MediSpa case study."},
+    {"name": "Reviews", "detail": "A review-generation system and review cadence as part of SEO."}
+  ],
+  "pricing": {
+    "published": true,
+    "plans": [
+      {"name": "Essentials", "price": "from $1,500/mo", "setup": "$2,000 one-time", "includes": ["1 ads channel", "Tracking and analytics", "Dedicated account manager and monthly strategy meetings"], "adSpend": "Separate; recommended $1,500/mo"},
+      {"name": "Complete", "price": "from $3,000/mo", "setup": "$5,000 one-time", "includes": ["1 ads channel", "SEO and AI search", "Email marketing", "4 social posts a month", "Website maintenance", "Dedicated account manager and monthly strategy meetings", "Tracking and analytics"], "adSpend": "Separate"},
+      {"name": "Growth", "price": "from $5,000/mo", "setup": null, "includes": ["2 ads channels", "SEO and AI search", "Email marketing", "Social media management", "Website maintenance", "Dedicated account manager and monthly strategy meetings", "Custom add-ons"], "adSpend": "Separate"}
+    ],
+    "notes": "Prices are 'starting at'. Growth is aimed at multi-location groups. SEO alone is $2,000/mo. Custom websites typically cost $12k to $18k. Ad spend is paid on your own ad accounts. It says it takes 'a small cohort of new clients each quarter'.",
+    "source": "https://aestheramarketing.com/services"
+  },
+  "contract": "Month to month, per its paid ads page: 'We work month-to-month.' Notice period not stated.",
+  "ownership": "Per Aesthera, the ad account, campaigns and data 'all live under your login' and stay with you if you leave, with no rebuild fee. Websites are built on WordPress and are 'a business asset you own outright'.",
+  "reporting": "Weekly view of which campaigns produce bookings, monthly reports on spend, leads and cost per booked patient, a monthly strategy call, and a shared Slack channel, per Aesthera.",
+  "tools": "Google Ads, Meta, WordPress; booking integrations with Boulevard, Vagaro, Symplast and Aesthetic Record. AmSpa Platinum Vendor Affiliate, per AmSpa. Shows a 'Verified by DesignRush' badge.",
+  "clientsClaimed": "'Thousands of businesses nationwide' since 2012 (parent agency, all industries), per Aesthera. Client logos shown include Drip MediSpa, Kate Somerville, NuYou, Curved and The Pimple Place.",
+  "resultsClaims": [
+    {"claim": "Helped thousands of businesses acquire new clients since 2012, per Aesthera (this refers to parent Just Digital's work across industries).", "source": "https://aestheramarketing.com/"}
+  ],
+  "caseStudies": [
+    {"client": "The Pimple Place (acne-focused dermatology clinic)", "result": "148 qualified leads in 12 months at $36 per lead, with a 75% lead qualification rate, from Google Ads, per Aesthera.", "source": "https://aestheramarketing.com/work/pimple-place-ads"},
+    {"client": "Unnamed Los Angeles med spa (XERF launch)", "result": "$87 per qualified lead in the first 30 days of Google Ads for a $1,800 to $3,000 treatment, per Aesthera.", "source": "https://aestheramarketing.com/work/xerf-google-ads"},
+    {"client": "Unnamed med spa (free skin analysis offer)", "result": "$640 in Meta ads over 2 months brought 110 leads at $5.82 each and $2,680 in booked revenue, a 4.2x return, per Aesthera.", "source": "https://aestheramarketing.com/work/skin-analysis-meta-ads"},
+    {"client": "Unnamed 20-year-old LA med spa (new laser)", "result": "37 qualified leads and an estimated $44K in pipeline in 90 days on $10.9K of ad spend, per Aesthera.", "source": "https://aestheramarketing.com/work/medspa-google-ads"},
+    {"client": "Drip MediSpa (Englewood, NJ)", "result": "Logo refresh and website redesign; no figures given.", "source": "https://aestheramarketing.com/work/drip-medispa"}
+  ],
+  "process": [
+    "Free audit with a written recommendation for what to do next.",
+    "Build: custom landing pages, campaigns and a tracking system that grades each lead by whether it booked.",
+    "Optimize weekly: bids, audiences, copy and landing pages, with a monthly report and strategy call.",
+    "Websites run about 12 weeks from research to launch, with walkthrough videos at handover."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Founder Hugo Fernandez has spoken at the Medical Spa Show and hosted webinars with AmSpa, per AmSpa's launch announcement.",
+    "AmSpa Platinum Vendor Affiliate, per AmSpa."
+  ],
+  "caveats": [
+    "New brand: launched in May 2026. The 14+ years and 'thousands of businesses' refer to parent agency Just Digital Inc across all industries.",
+    "Setup fees are high: $2,000 on Essentials and $5,000 on Complete, on top of the monthly fee and ad spend.",
+    "Essentials covers one ad channel only. SEO, email and social start at the $3,000/mo Complete plan.",
+    "The cancellation notice period is not stated. No terms page was found (aestheramarketing.com/terms returns 404).",
+    "Some case studies are unnamed clients, and The Pimple Place is a dermatology clinic. Two case studies are dated 2025, before the Aesthera brand launched.",
+    "Websites are a separate cost, typically $12k to $18k."
+  ],
+  "faq": [
+    ["How much does Aesthera cost?", "From $1,500/mo plus a $2,000 setup fee for one ad channel. Complete starts at $3,000/mo plus $5,000 setup, and Growth at $5,000/mo."],
+    ["Is there a contract?", "No long-term contract. Per Aesthera, it works month to month."],
+    ["Do I own the ad accounts?", "Per Aesthera, yes. The accounts, campaigns and data stay under your login, with no rebuild fee if you leave."],
+    ["Who is behind Aesthera?", "It is the med spa brand of Just Digital Inc, a Los Angeles area agency, led by Hugo Fernandez, per AmSpa."],
+    ["How much ad spend do I need?", "It recommends starting at $1,500/mo in ad spend for a single location."],
+    ["How much is a website?", "Custom WordPress sites typically cost $12k to $18k and take about 12 weeks, per Aesthera."]
+  ],
+  "sources": [
+    "https://aestheramarketing.com/",
+    "https://aestheramarketing.com/services",
+    "https://aestheramarketing.com/services/paid-ads",
+    "https://aestheramarketing.com/services/seo",
+    "https://aestheramarketing.com/services/websites",
+    "https://aestheramarketing.com/about",
+    "https://aestheramarketing.com/contact",
+    "https://aestheramarketing.com/work",
+    "https://aestheramarketing.com/work/pimple-place-ads",
+    "https://aestheramarketing.com/work/xerf-google-ads",
+    "https://aestheramarketing.com/work/skin-analysis-meta-ads",
+    "https://aestheramarketing.com/work/medspa-google-ads",
+    "https://aestheramarketing.com/work/drip-medispa",
+    "https://www.americanmedspa.org/news/just-digital-launches-aesthera-marketing-a-dedicated-agency-for-med-spas-and-aesthetic-practices/"
+  ]
+}

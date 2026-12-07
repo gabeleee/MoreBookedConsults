@@ -1,0 +1,99 @@
+{
+  "slug": "etna-interactive",
+  "name": "Etna Interactive",
+  "url": "https://www.etnainteractive.com/",
+  "checked": "December 2026",
+  "founded": "2002",
+  "hq": "Fully remote. Mailing address is a PO box in San Luis Obispo, CA.",
+  "teamSize": "About 60 people named on its Our Team page (counted December 2026)",
+  "focus": "Medical and aesthetic practices: plastic surgery, facial plastic surgery, medical spas, dermatology and ophthalmology, in the US and Canada.",
+  "overview": [
+    "Etna Interactive is a full-service marketing agency for aesthetic and medical practices that has been running since 2002.",
+    "It builds websites and runs SEO, AI search (AEO), paid search and social ads, social media, email, content and reputation work, with a dedicated account executive for each client.",
+    "What sets it apart is its own software (lead and call tracking, a before and after gallery, review management and a WordPress tool for multi-location sites) and a founder who speaks often at plastic surgery and med spa conferences."
+  ],
+  "services": [
+    {"name": "Websites", "detail": "Custom responsive websites built by an in-house team, with long-term site management; per Etna, the practice owns the site it pays for."},
+    {"name": "SEO", "detail": "Ongoing SEO and local SEO plans with monthly metric reviews, built on its SILO content structure."},
+    {"name": "AI search (AEO)", "detail": "Answer engine optimization aimed at showing up in ChatGPT, Google AI, Siri and similar tools."},
+    {"name": "Google Ads", "detail": "Paid search on Google and Bing, offered in three levels of service, with a forecasting model that estimates leads, cost per lead and return by procedure."},
+    {"name": "Meta ads", "detail": "Paid social advertising, including retargeting, as part of its Search and Social Advertising service."},
+    {"name": "Social media", "detail": "Social media strategy, post plans and engagement run by social media strategists."},
+    {"name": "Email and text", "detail": "Email marketing to build a list and nurture prospects; text messaging is not described as a client service."},
+    {"name": "Reviews", "detail": "Reputation management through its own Reputation Ally software, which it describes as HIPAA-compliant."},
+    {"name": "Photo and video", "detail": "Spotlight Photo+Video, an on-site professional photo and video shoot of the team, patients and facility."},
+    {"name": "Lead tracking", "detail": "Its own Call Tracking and Core Lead Management products track the source and value of each lead."},
+    {"name": "Before and after gallery", "detail": "Curator B&A gallery software, with an AI feature that drafts case descriptions."},
+    {"name": "Staff training", "detail": "Training and staff development, including help with customer experience and review cultivation."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices on the site. It offers a free marketing assessment and sends a written proposal within a week. Its About page says Etna 'might not be for you if low price is your main criteria'. Paid ads come in three service levels, but the levels are not priced. Third-party directories (TechBehemoths, DesignRush) also list pricing as not disclosed.",
+    "source": "https://www.etnainteractive.com/about/"
+  },
+  "contract": null,
+  "ownership": "Per Etna, 'you own all your assets' if you part ways, and it grants practices 'ownership of the website they pay for and the freedom to change agencies'. Ad accounts and domains are not named specifically.",
+  "reporting": "A dedicated account executive sends monthly performance reports. There is a Marketing Strategy Meeting every six months and a yearly goal and budget review, per Etna.",
+  "tools": "Own products: Call Tracking, Core Lead Management, Curator B&A (before and after gallery), Reputation Ally (reviews), SILO for WordPress, Spotlight Photo+Video. Homepage and ads page say Google Premier Partner; ads page also says Microsoft Advertising Certified Professional and Bing Ads Accredited Professional.",
+  "clientsClaimed": null,
+  "resultsClaims": [
+    {"claim": "10:1 average ROI for the first year, based on audited lead data, per Etna.", "source": "https://www.etnainteractive.com/"},
+    {"claim": "Etna clients capture 61% of before-and-after search results nationally on mobile, per Etna.", "source": "https://www.etnainteractive.com/spotlights/"},
+    {"claim": "Named one of the top 8 agencies in the Americas for growing practices online by Google, per Etna (fact sheet lists it as a Google Premier Partner Awards finalist).", "source": "https://www.etnainteractive.com/ai-fact-sheet/"},
+    {"claim": "4.63 out of 5 from 72 reviews, shown in the site footer. The reviews page breaks this down as Google 25 reviews at 4.5, Facebook 41 at 5 and Insider Pages 6 at 5, pulled by Etna's own review software.", "source": "https://www.etnainteractive.com/reviews/"}
+  ],
+  "caseStudies": [
+    {"client": "The Wall Center for Plastic Surgery (Louisiana)", "result": "More than a 48 to 1 return on marketing spend, 45% lower cost per lead and nearly 50% more new patient inquiries from Google Ads, per Etna.", "source": "https://www.etnainteractive.com/spotlights/"},
+    {"client": "Karter Advanced Facial Plastic Surgery (Connecticut)", "result": "Paid ad revenue was 5.2 times ad spend after 12 months, matching Etna's forecast, per Etna and the client quote.", "source": "https://www.etnainteractive.com/spotlights/"},
+    {"client": "Dr. Mark Jewell", "result": "Triple the website traffic and monthly consult requests after an SEO overhaul, per Etna.", "source": "https://www.etnainteractive.com/spotlights/"},
+    {"client": "DermSurgery Associates (15+ locations)", "result": "Online inquiries nearly doubled within a few months of a new site on SILO for WordPress, per Etna.", "source": "https://www.etnainteractive.com/spotlights/"},
+    {"client": "The Center for Cosmetic Surgery (Colorado)", "result": "A 6-fold increase in average daily click-throughs after moving 1,850+ cases into Curator B&A, per Etna.", "source": "https://www.etnainteractive.com/spotlights/"}
+  ],
+  "process": [
+    "Free marketing assessment: about an hour on the phone with its business development associate or its CEO, Ryan Miller.",
+    "If Etna thinks it can help, it sends a proposal within a week. If not, it says it will recommend another vendor.",
+    "After a signed proposal and deposit, a dedicated account executive runs discovery, sets goals and sets up tracking tools.",
+    "Monthly: specialists run the plan and the account executive reports on performance. Maintenance requests are handled as needed.",
+    "Every six months: a Marketing Strategy Meeting to review data and adjust goals.",
+    "Yearly: review results, set new goals and agree a marketing budget."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Founder and CEO Ryan Miller has given more than 300 invited talks, including for The Aesthetic Society, ASPS, AmSpa and Allergan Aesthetics, per Etna's fact sheet.",
+    "The founder was a marketing executive at a large plastic surgery practice network before starting Etna, per its Our Origin page.",
+    "Lists awards including Horizon Interactive, WebAwards, Digital Health Awards and DANDA design awards, per Etna's fact sheet."
+  ],
+  "caveats": [
+    "No published pricing. By its own account it is not aimed at owners who pick mainly on price.",
+    "Contract length and cancellation terms are not stated anywhere on the site. A deposit is required to start.",
+    "Partner status is worded two ways: the homepage and ads page say Google Premier Partner, while its April 2026 fact sheet lists 'Google Ads Partner'. Ask which status it holds today.",
+    "Med spas are one of five specialties. Most named case studies are plastic surgery or dermatology practices, not med spas.",
+    "The 10:1 ROI and 4.63 rating figures come from Etna itself. The review count is pulled by its own software. One Google review from July 2025 says customer service was slow and changes were hard to make.",
+    "Ownership of ad accounts and domains is not spelled out, only 'all your assets'."
+  ],
+  "faq": [
+    ["How much does Etna Interactive cost?", "It does not publish prices. You get a quote after a free assessment call."],
+    ["Do I own my website if I leave Etna?", "Per Etna, yes. It says you own the website you pay for and all your assets if you part ways."],
+    ["Is there a long contract?", "The site does not say. Ask for contract length and exit terms in the proposal."],
+    ["Does Etna run Google and Facebook ads?", "Yes. It runs Google and Bing search ads and paid social, in three levels of service."],
+    ["How long has Etna been around?", "Since 2002, per Etna."],
+    ["Does Etna work with med spas or only surgeons?", "It lists medical spas as one of five specialties, alongside plastic surgery, facial plastics, dermatology and ophthalmology."]
+  ],
+  "sources": [
+    "https://www.etnainteractive.com/",
+    "https://www.etnainteractive.com/ai-fact-sheet/",
+    "https://www.etnainteractive.com/about/",
+    "https://www.etnainteractive.com/about/our-origin/",
+    "https://www.etnainteractive.com/about/our-approach/",
+    "https://www.etnainteractive.com/about/what-to-expect/",
+    "https://www.etnainteractive.com/about/team/",
+    "https://www.etnainteractive.com/clients/medical-spa-marketing/",
+    "https://www.etnainteractive.com/services/search-social-advertising/",
+    "https://www.etnainteractive.com/products/",
+    "https://www.etnainteractive.com/spotlights/",
+    "https://www.etnainteractive.com/reviews/",
+    "https://techbehemoths.com/company/etna-interactive",
+    "https://www.designrush.com/agency/profile/etna-interactive"
+  ]
+}

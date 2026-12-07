@@ -1,0 +1,102 @@
+{
+  "slug": "medshark-digital",
+  "name": "MedShark Digital",
+  "url": "https://medsharkdigital.com/",
+  "checked": "December 2026",
+  "fit": "skip",
+  "founded": null,
+  "hq": "500 Penn St NE #3, Washington, DC 20002, per its site.",
+  "teamSize": "About 88 people listed by first name on its About page, across leadership, sales, account management, web, content, SEO and paid search.",
+  "focus": "Cosmetic, medical and dental practices. In its words: 'a marketing agency that specializes in working with cosmetic, medical, and dental practices.' Its specialty pages are cosmetic surgery, dentistry, dermatology, med spa, plastic surgery and TMS therapy.",
+  "overview": [
+    "MedShark Digital is a Washington, DC agency focused on SEO and websites for plastic surgeons, dentists and other medical practices.",
+    "It offers local SEO, link building, website design, Google and Local Service Ads, content, photo and video, and social media strategy.",
+    "Med spas get one general SEO page, and its reviews and case study are mostly plastic surgery and dental."
+  ],
+  "services": [
+    {"name": "SEO", "detail": "Local SEO, on-page content optimization, link building and Google Business Profile work; SEO is the core of its med spa page."},
+    {"name": "Websites", "detail": "Medical website design with mobile and conversion work; its testimonials mention WordPress edits done within days."},
+    {"name": "Google Ads", "detail": "Google search, display, Gmail, remarketing and Local Service Ads, plus geofencing."},
+    {"name": "Meta ads", "detail": "Listed as an option ('Social media ads on sites like Facebook, Instagram, and YouTube') on its paid ads page."},
+    {"name": "Social media", "detail": "Social media strategy page; scope and whether posting is managed are not stated."},
+    {"name": "Photo and video", "detail": "Video and photography listed under content optimization."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices on the site. Its contact page says 'Need pricing?' and asks you to call or fill out a form.",
+    "source": "https://medsharkdigital.com/contact-us/"
+  },
+  "contract": null,
+  "ownership": null,
+  "reporting": "Homepage promises 'Personalized reporting for insights and areas of opportunity' and 'Full transparency in everything we do.' No cadence or sample is published.",
+  "tools": null,
+  "clientsClaimed": "'100s of happy small business owners,' per its homepage.",
+  "resultsClaims": [
+    {"claim": "'100+ 5-star reviews on Google.'", "source": "https://medsharkdigital.com/"},
+    {"claim": "'4.9 Rating on Clutch.co.' We could not find a MedShark Clutch profile to confirm this.", "source": "https://medsharkdigital.com/"},
+    {"claim": "'With over 25 years of medical marketing experience, Bill Fukui leads a team of digital marketing experts.' Its team page lists him as Senior Vice President of Business Development.", "source": "https://medsharkdigital.com/"},
+    {"claim": "'Award Winning Website Design & Development.' No awards are named in text.", "source": "https://medsharkdigital.com/"}
+  ],
+  "caseStudies": [
+    {"client": "Unnamed plastic surgery practice", "result": "A Google Business Profile test: changing the primary category from 'Plastic Surgery Clinic' to 'Plastic Surgeon' 'drastically improved' map rankings, per MedShark. No med spa case study is published.", "source": "https://medsharkdigital.com/case-study/"}
+  ],
+  "process": [
+    "Free consultation or free digital marketing audit.",
+    "The audit covers competitor research, a website review, an SEO audit, Google 3-pack and Business Profile review, social media and a paid ads assessment."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Large named team, heavy on SEO, link building and content roles.",
+    "Bill Fukui has spoken at plastic surgery meetings and co-wrote a chapter in The Business of Plastic Surgery (2019), per his bio page.",
+    "Leadership lists Seth Price as founder, and a testimonial says Bill Fukui introduced the client to 'BluShark and MedShark', which suggests a sister agency."
+  ],
+  "caveats": [
+    "Fit: skip. MedShark is a general medical and dental SEO agency. Med spas get one generic SEO page with no med spa clients, results or offers.",
+    "Its case studies page has a single entry, a Google Business Profile test for a plastic surgery listing.",
+    "The 4.9 Clutch rating claim could not be confirmed; we found no MedShark Clutch profile.",
+    "The site shows several different phone numbers ((202) 335-8547, (202) 779-0588, (771) 444-2221, (202) 930-9315) and a 2024 copyright line.",
+    "No pricing, contract terms or ownership terms are published.",
+    "No lead follow-up, CRM, email or text services are offered."
+  ],
+  "faq": [
+    ["How much does MedShark Digital cost?", "It does not publish prices. You call or fill out a form for pricing."],
+    ["Does MedShark work only with med spas?", "No. It serves plastic surgeons, cosmetic surgeons, dermatologists, dentists, TMS therapy clinics and med spas."],
+    ["What is MedShark best known for?", "SEO and websites for medical and dental practices, with a large in-house SEO and link building team."],
+    ["Does MedShark offer a free audit?", "Yes. It says the free audit covers competitors, your website, SEO, Google Maps listings, social media and paid ads."]
+  ],
+  "sources": [
+    "https://medsharkdigital.com/",
+    "https://medsharkdigital.com/about-us/",
+    "https://medsharkdigital.com/bill-fukui/",
+    "https://medsharkdigital.com/med-spa-marketing/",
+    "https://medsharkdigital.com/case-study/",
+    "https://medsharkdigital.com/testimonials/",
+    "https://medsharkdigital.com/contact-us/",
+    "https://medsharkdigital.com/paid-ads-for-medical-and-dental-providers/",
+    "https://medsharkdigital.com/medical-website-design/",
+    "https://medsharkdigital.com/medical-social-media/",
+    "https://medsharkdigital.com/what-to-expect-from-your-digital-marketing-audit/"
+  ],
+  "listEntry": {
+    "slug": "medshark-digital",
+    "name": "MedShark Digital",
+    "url": "https://medsharkdigital.com/",
+    "logo": "medshark-digital.png",
+    "score": null,
+    "price": "Quote",
+    "priceNum": null,
+    "contract": "Not published",
+    "mtm": false,
+    "focus": "Medical, dental and cosmetic practices",
+    "hq": "Washington, DC",
+    "services": ["Websites", "SEO", "Google Ads", "Meta ads", "Social media", "Photo and video"],
+    "oneLiner": "A DC-based SEO and website agency for plastic surgeons, dentists and other medical practices.",
+    "bestFor": "Practices that mainly want SEO and link building from a large in-house team.",
+    "pros": ["Large in-house SEO, content and link building team", "Free, detailed marketing audit", "Long plastic surgery marketing track record, per its staff bios"],
+    "cons": ["Med spas are a minor focus with no med spa results", "No pricing or contract terms published", "No lead follow-up, CRM, email or text services"],
+    "claim": "Make Waves in Medical Services Online",
+    "priceNote": "Quote only.",
+    "badge": ""
+  }
+}

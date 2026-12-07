@@ -1,0 +1,1057 @@
+{
+  "generated": "2026-12-06",
+  "notes": "All 'stats' were opened and checked against the source page or PDF. 'primary' = data owner publishes it (association, government, peer-reviewed, or the vendor's own benchmark with methodology for ad benchmarks); vendor platform/survey data summarized on blogs is marked 'secondary'.",
+  "stats": [
+    {
+      "theme": "market",
+      "stat": "The US had 10,488 medical spas in 2023, up from 8,899 in 2022.",
+      "value": "10,488",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "AmSpa says there are more than 11,000 med spas in the US.",
+      "value": "11,000+",
+      "year": "2024",
+      "source": "AmSpa press release, 2024 Medical Spa State of the Industry Report",
+      "url": "https://www.americanmedspa.org/news/amspas-2024-medical-spa-state-of-the-industry-report-shows-medical-aesthetics-continues-steady-growth-after-pandemic/",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Rounded figure from AmSpa's release; the report's own count for end-2023 is 10,488."
+    },
+    {
+      "theme": "market",
+      "stat": "AmSpa estimates US medical aesthetics industry revenue at more than $17 billion, growing by more than $1 billion a year.",
+      "value": "$17B+",
+      "year": "2023-2024",
+      "source": "AmSpa Research, Medical Spa State of the Industry Report page",
+      "url": "https://americanmedspa.org/resources/med-spa-statistics",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Headline figure on AmSpa's research page; reference year not stated on the page."
+    },
+    {
+      "theme": "market",
+      "stat": "The average med spa brought in $1,398,833 in annual revenue, up from $1,307,587.",
+      "value": "$1,398,833",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap. Average, not median; skewed upward by large operators."
+    },
+    {
+      "theme": "market",
+      "stat": "The average med spa sees 245 patient visits per month.",
+      "value": "245",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap. Roughly flat since 2018 and down from pandemic-era highs."
+    },
+    {
+      "theme": "market",
+      "stat": "Patients spend an average of $527 per med spa visit (down from $536 in 2022).",
+      "value": "$527",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "73% of med spa patients are repeat patients, up from 65% in 2022.",
+      "value": "73%",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "89% of med spa patients are female.",
+      "value": "89%",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "54% of female med spa patients are aged 35-54; 24% are 55+ and 22% are 18-34.",
+      "value": "54%",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "81% of medical spas are single-location businesses; multi-location operators average nine locations (up from six).",
+      "value": "81%",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "18% of medical spas were newly opened in 2023.",
+      "value": "18%",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap. Implies roughly 1,600-1,900 openings that year."
+    },
+    {
+      "theme": "market",
+      "stat": "67% of single-owner med spas are owned by non-physicians (non-MDs/surgeons).",
+      "value": "67%",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "Only 3% of medical spas are owned by private equity firms.",
+      "value": "3%",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap. Unchanged from 2022."
+    },
+    {
+      "theme": "market",
+      "stat": "74% of med spa medical directors come from non-core specialties (not dermatology/plastic surgery etc.).",
+      "value": "74%",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "84% of med spa owners expected revenue to increase in 2024; 54% of those expected at least 10% growth.",
+      "value": "84%",
+      "year": "2024 outlook",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "Nearly 70% of med spa owners are women.",
+      "value": "~70%",
+      "year": "2023",
+      "source": "AmSpa press release, 2024 Medical Spa State of the Industry Report",
+      "url": "https://www.americanmedspa.org/news/amspas-2024-medical-spa-state-of-the-industry-report-shows-medical-aesthetics-continues-steady-growth-after-pandemic/",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Rounded in the press release."
+    },
+    {
+      "theme": "market",
+      "stat": "Single-location med spas average eight employees; multi-location practices average 12 at their primary location.",
+      "value": "8",
+      "year": "2023",
+      "source": "AmSpa, 2024 Medical Spa State of the Industry Report (executive recap)",
+      "url": "https://www.americanmedspa.org/blog/2024-medical-spa-state-of-the-industry-executive-report",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "AmSpa + Gordian Solutions Group online survey of US med spa owners, Sep 2023 to Mar 2024; full report paywalled, figures from AmSpa's public recap."
+    },
+    {
+      "theme": "market",
+      "stat": "94% of medical spas offered facial injectables.",
+      "value": "94%",
+      "year": "2021",
+      "source": "AmSpa, The 2022 Medical Spa State of the Industry Executive Summary in Context",
+      "url": "https://www.americanmedspa.org/news/the-2022-medical-spa-state-of-the-industry-executive-summary-in-context/",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "From AmSpa's 2022 report (2021 data); older but the latest published service-mix figure."
+    },
+    {
+      "theme": "market",
+      "stat": "Neuromodulators (Botox, Dysport, Xeomin, etc.) accounted for half of all minimally invasive treatments in 2025, and hyaluronic acid fillers for 30%.",
+      "value": "50% / 30%",
+      "year": "2025",
+      "source": "ASPS, 2025 Plastic Surgery Statistics Report",
+      "url": "https://www.plasticsurgery.org/documents/news/statistics/2025/plastic-surgery-statistics-report-2025.pdf",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "ASPS no longer publishes minimally invasive counts for 2025, only shares and rank order. Top 5: neuromodulators, HA fillers, laser skin treatments, laser hair removal/IPL/tattoo removal, non-HA fillers."
+    },
+    {
+      "theme": "market",
+      "stat": "US neuromodulator injections reached 9,883,711 in 2024, up 4%; hyaluronic acid filler procedures were 5,331,426, up 1%.",
+      "value": "9,883,711",
+      "year": "2024",
+      "source": "ASPS press release, 2024 Procedural Statistics",
+      "url": "https://www.plasticsurgery.org/news/press-releases/interest-in-aesthetic-health-remained-consistent-despite-economic-uncertainty-in-2024-according-to-new-report-from-american-society-of-plastic-surgeons",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "ASPS counts include non-member dermatologists and otolaryngologists."
+    },
+    {
+      "theme": "market",
+      "stat": "Americans had more than 28.5 million minimally invasive cosmetic procedures in 2024, up 1.5%.",
+      "value": "28.5M+",
+      "year": "2024",
+      "source": "ASPS press release, 2024 Procedural Statistics",
+      "url": "https://www.plasticsurgery.org/news/press-releases/interest-in-aesthetic-health-remained-consistent-despite-economic-uncertainty-in-2024-according-to-new-report-from-american-society-of-plastic-surgeons",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "Last year ASPS published a total count; 2025 report switched to shares only."
+    },
+    {
+      "theme": "market",
+      "stat": "US cosmetic surgical procedures totaled 1,523,330 in 2025, up 7% from 1,425,390 in 2024.",
+      "value": "1,523,330",
+      "year": "2025",
+      "source": "ASPS, 2025 Plastic Surgery Statistics Report",
+      "url": "https://www.plasticsurgery.org/documents/news/statistics/2025/plastic-surgery-statistics-report-2025.pdf",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "Surgical only; context for the broader aesthetics market."
+    },
+    {
+      "theme": "market",
+      "stat": "82% of ASPS member surgeons reported consultation requests related to GLP-1 weight-loss drug use in 2025.",
+      "value": "82%",
+      "year": "2025",
+      "source": "ASPS, 2025 Plastic Surgery Statistics Report",
+      "url": "https://www.plasticsurgery.org/documents/news/statistics/2025/plastic-surgery-statistics-report-2025.pdf",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "Surgeon-reported; the report says this does not establish causation."
+    },
+    {
+      "theme": "market",
+      "stat": "The US performed over 6.1 million aesthetic procedures by plastic surgeons in 2024, the most of any country.",
+      "value": "6.1M+",
+      "year": "2024",
+      "source": "ISAPS, Global Survey 2024",
+      "url": "https://www.isaps.org/discover/about-isaps/global-statistics/global-survey-2024-full-report-and-press-releases/",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Plastic surgeons only (excludes most med spa injectors), so understates US med spa volume."
+    },
+    {
+      "theme": "market",
+      "stat": "Med spa same-store revenue grew just 2% in 2025 while the number of medspa centers grew 18%.",
+      "value": "2% / 18%",
+      "year": "2025",
+      "source": "Zenoti, 2026 Beauty and Wellness Benchmark Report, Medspa Edition (summary page)",
+      "url": "https://zenoti.com/thecheckin/medspa-trends-2026",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data, calendar year 2025, 'thousands of medspa locations in North America'; exact sample not published."
+    },
+    {
+      "theme": "market",
+      "stat": "Median medspa ticket was $216 in 2025; the 75th percentile was $346 and the top 10% averaged $484.",
+      "value": "$216",
+      "year": "2025",
+      "source": "Zenoti, 2026 Beauty and Wellness Benchmark Report, Medspa Edition (summary page)",
+      "url": "https://zenoti.com/thecheckin/medspa-trends-2026",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data, calendar year 2025, 'thousands of medspa locations in North America'; exact sample not published. Per ticket, not per visit; differs from AmSpa's $527 per-visit average."
+    },
+    {
+      "theme": "market",
+      "stat": "New-client visits at medspas fell 11% in 2025, and existing-client visits fell 2%.",
+      "value": "-11%",
+      "year": "2025",
+      "source": "Zenoti, 2026 Beauty and Wellness Benchmark Report, Medspa Edition (summary page)",
+      "url": "https://zenoti.com/thecheckin/medspa-trends-2026",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data, calendar year 2025, 'thousands of medspa locations in North America'; exact sample not published."
+    },
+    {
+      "theme": "market",
+      "stat": "Median medspa revenue grew 19.2% year over year in H1 2026, but median new-patient growth was just 1.2%, so growth came from existing patients spending more.",
+      "value": "19.2%",
+      "year": "H1 2026",
+      "source": "CorralData H1 2026 Aesthetics Industry Benchmark, as reported by AmSpa",
+      "url": "https://americanmedspa.org/blog/what-research-from-100-medspa-brands-reveals-about-growth-in-2026",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "System data (PM, CRM, billing) from 100+ aesthetics/medspa brands, ~500 locations, ~$500M combined H1 2026 revenue. Skews to larger, data-mature operators; full report gated."
+    },
+    {
+      "theme": "market",
+      "stat": "Average annual revenue per medspa location on Zenoti was $1,035,229 in 2024; top-10% locations reached $3,219,354.",
+      "value": "$1,035,229",
+      "year": "2024",
+      "source": "Zenoti, 2025 Beauty and Wellness Benchmark Report",
+      "url": "https://www.zenoti.com/thecheckin/beauty-wellness-industry-statistics-2025",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data from US + Canada businesses, calendar year 2024; 'average' = median business. Sample size not published."
+    },
+    {
+      "theme": "market",
+      "stat": "56% of aesthetic practice owners said revenue rose 1-10% over the past 12 months; 30% rose 11-25%, 11% rose 26%+, and 3% were flat or down.",
+      "value": "56%",
+      "year": "2025-2026",
+      "source": "Moxie, 2026 State of the Specialty",
+      "url": "https://www.joinmoxie.com/state-of-aesthetic-business",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Kickstand Research survey of 628 US aesthetic practice owners, Feb 18 to Mar 1 2026, +/-4% MOE at 95%. Commissioned by Moxie (vendor)."
+    },
+    {
+      "theme": "market",
+      "stat": "Injectables are offered by 68% of aesthetic practices, device-based treatments by 71%, and GLP-1 weight-loss programs by 47%.",
+      "value": "68% / 71% / 47%",
+      "year": "2026",
+      "source": "Moxie, 2026 State of the Specialty",
+      "url": "https://www.joinmoxie.com/state-of-aesthetic-business",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Kickstand Research survey of 628 US aesthetic practice owners, Feb 18 to Mar 1 2026, +/-4% MOE at 95%. Commissioned by Moxie (vendor)."
+    },
+    {
+      "theme": "market",
+      "stat": "Average out-of-pocket cost per medical spa care event was $734 (vs $4,804 for cosmetic/plastic surgery).",
+      "value": "$734",
+      "year": "2023",
+      "source": "Synchrony, Healthcare Journey Research: Consumers and Providers (via CareCredit insights page)",
+      "url": "https://www.carecredit.com/providers/insights/role-third-party-financing-health-wellness-payments-landscape",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "2023 survey of 2,336 consumers and 960 providers; reported by sponsor (CareCredit/Synchrony)."
+    },
+    {
+      "theme": "software",
+      "stat": "Only about 18% of medical spa appointments are booked online by clients themselves (vs 36% for skincare and 40% for massage businesses).",
+      "value": "18%",
+      "year": "not stated",
+      "source": "Mangomint, Med Spa Booking Statistics (aggregate benchmark)",
+      "url": "https://www.mangomint.com/blog/med-spa-booking-statistics/",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Mangomint benchmark of 100+ medical spa businesses on its platform; time period not stated; FAQ gives 17.56%."
+    },
+    {
+      "theme": "software",
+      "stat": "The median medspa booked 11% of appointments online in 2024; high achievers 20% and top earners 31%.",
+      "value": "11%",
+      "year": "2024",
+      "source": "Zenoti, 2025 Beauty and Wellness Benchmark Report",
+      "url": "https://www.zenoti.com/thecheckin/beauty-wellness-industry-statistics-2025",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data from US + Canada businesses, calendar year 2024; 'average' = median business. Sample size not published."
+    },
+    {
+      "theme": "software",
+      "stat": "Medspa no-show rate was 4% in 2025, down from 5% in 2024 (the highest of any business type that year).",
+      "value": "4%",
+      "year": "2025",
+      "source": "Zenoti, Medspa cancellation rate (2026 Benchmark Report, Medspa Edition)",
+      "url": "https://www.zenoti.com/thecheckin/medspa-cancellation-rate",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data, calendar year 2025, 'thousands of medspa locations in North America'; exact sample not published. Zenoti attributes part of the drop to deposits."
+    },
+    {
+      "theme": "software",
+      "stat": "Medspa cancellation rate was 14% in 2025, down from 16% in 2024.",
+      "value": "14%",
+      "year": "2025",
+      "source": "Zenoti, Medspa cancellation rate (2026 Benchmark Report, Medspa Edition)",
+      "url": "https://www.zenoti.com/thecheckin/medspa-cancellation-rate",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data, calendar year 2025, 'thousands of medspa locations in North America'; exact sample not published."
+    },
+    {
+      "theme": "software",
+      "stat": "Med spas average a 13.59% company cancellation rate, vs 12.08% for the wider beauty and wellness benchmark.",
+      "value": "13.59%",
+      "year": "not stated",
+      "source": "Mangomint, Med Spa Booking Statistics (aggregate benchmark)",
+      "url": "https://www.mangomint.com/blog/med-spa-booking-statistics/",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Mangomint benchmark, 100+ med spas; average of each business's own rate."
+    },
+    {
+      "theme": "software",
+      "stat": "Medspa patients rebooked once cancel 37% of the time, vs 21% for patients not rebooked and 4% for those rebooked twice or more.",
+      "value": "37%",
+      "year": "2025",
+      "source": "Zenoti, 2026 Beauty and Wellness Benchmark Report, Medspa Edition (summary page)",
+      "url": "https://zenoti.com/thecheckin/medspa-trends-2026",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data, calendar year 2025, 'thousands of medspa locations in North America'; exact sample not published."
+    },
+    {
+      "theme": "software",
+      "stat": "Median medspa 24-hour rebooking rate was 40% in 2024 (54% for high achievers, 69% for top earners).",
+      "value": "40%",
+      "year": "2024",
+      "source": "Zenoti, 2025 Beauty and Wellness Benchmark Report",
+      "url": "https://www.zenoti.com/thecheckin/beauty-wellness-industry-statistics-2025",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data from US + Canada businesses, calendar year 2024; 'average' = median business. Sample size not published."
+    },
+    {
+      "theme": "software",
+      "stat": "Median medspa staff utilization was 38% booked in 2025, vs 80% for the top 10%.",
+      "value": "38%",
+      "year": "2025",
+      "source": "Zenoti, 2026 Beauty and Wellness Benchmark Report, Medspa Edition (summary page)",
+      "url": "https://zenoti.com/thecheckin/medspa-trends-2026",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data, calendar year 2025, 'thousands of medspa locations in North America'; exact sample not published."
+    },
+    {
+      "theme": "software",
+      "stat": "Medspa membership sales grew 13% year over year in 2025.",
+      "value": "13%",
+      "year": "2025",
+      "source": "Zenoti, 2026 Beauty and Wellness Benchmark Report, Medspa Edition (summary page)",
+      "url": "https://zenoti.com/thecheckin/medspa-trends-2026",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor platform data, calendar year 2025, 'thousands of medspa locations in North America'; exact sample not published."
+    },
+    {
+      "theme": "software",
+      "stat": "Members spent 2.5x more than non-members and retained 35 percentage points better across practices running a membership program.",
+      "value": "2.5x",
+      "year": "H1 2026",
+      "source": "CorralData H1 2026 Aesthetics Industry Benchmark, as reported by AmSpa",
+      "url": "https://americanmedspa.org/blog/what-research-from-100-medspa-brands-reveals-about-growth-in-2026",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "System data (PM, CRM, billing) from 100+ aesthetics/medspa brands, ~500 locations, ~$500M combined H1 2026 revenue. Skews to larger, data-mature operators; full report gated. Correlation; members self-select."
+    },
+    {
+      "theme": "software",
+      "stat": "Practices that answered new leads in under 13 minutes were a small group; others took from four hours to 24 days. Every practice that answered within 15 minutes and booked 30%+ of appointments online ranked in the top half for growth.",
+      "value": "<15 min",
+      "year": "H1 2026",
+      "source": "CorralData H1 2026 Aesthetics Industry Benchmark, as reported by AmSpa",
+      "url": "https://americanmedspa.org/blog/what-research-from-100-medspa-brands-reveals-about-growth-in-2026",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "System data (PM, CRM, billing) from 100+ aesthetics/medspa brands, ~500 locations, ~$500M combined H1 2026 revenue. Skews to larger, data-mature operators; full report gated. Count of practices in each group not disclosed."
+    },
+    {
+      "theme": "software",
+      "stat": "Text-message appointment reminders raised attendance from 67.8% (no reminder) to 78.6%, a risk ratio of 1.14, in a meta-analysis of randomized trials.",
+      "value": "67.8% to 78.6%",
+      "year": "2013",
+      "source": "Cochrane Database of Systematic Reviews, Gurol-Urganci et al., Mobile phone messaging reminders for attendance at healthcare appointments",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24310741/",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "8 RCTs, 6,615 participants, general healthcare (not aesthetics); moderate-quality evidence. SMS reminders worked about as well as phone calls at lower cost."
+    },
+    {
+      "theme": "software",
+      "stat": "89% of medspa regulars find limited booking hours frustrating, and 79% have skipped booking because it was too hard to reach someone or book online.",
+      "value": "89% / 79%",
+      "year": "2025",
+      "source": "Zenoti, 2025 Medspa Consumer Survey (summary article)",
+      "url": "https://www.zenoti.com/en-uk/thecheckin/medspa-booking-survey-data",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 1,100+ US medspa clients; 'regulars' subgroup size not stated."
+    },
+    {
+      "theme": "software",
+      "stat": "82% of medspa regulars say they'd be more likely to rebook if booking were available 24/7.",
+      "value": "82%",
+      "year": "2025",
+      "source": "Zenoti, 2025 Medspa Consumer Survey (summary article)",
+      "url": "https://www.zenoti.com/en-uk/thecheckin/medspa-booking-survey-data",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 1,100+ US medspa clients; 'regulars' subgroup size not stated."
+    },
+    {
+      "theme": "software",
+      "stat": "71% of medspa regulars are comfortable interacting with an AI receptionist (80% among ages 45-60); 13% are not comfortable at all.",
+      "value": "71%",
+      "year": "2025",
+      "source": "Zenoti, 2025 Medspa Consumer Survey (summary article)",
+      "url": "https://www.zenoti.com/en-uk/thecheckin/medspa-booking-survey-data",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 1,100+ US medspa clients; 'regulars' subgroup size not stated."
+    },
+    {
+      "theme": "software",
+      "stat": "83% of medspa regulars say calling is usually the easiest way to update an appointment.",
+      "value": "83%",
+      "year": "2025",
+      "source": "Zenoti, 2025 Medspa Consumer Survey (summary article)",
+      "url": "https://www.zenoti.com/en-uk/thecheckin/medspa-booking-survey-data",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 1,100+ US medspa clients; 'regulars' subgroup size not stated."
+    },
+    {
+      "theme": "software",
+      "stat": "57.4% of callers whose call to a salon or spa went unanswered were never called back.",
+      "value": "57.4%",
+      "year": "2026",
+      "source": "Zenoti, Front desk capacity, not competence",
+      "url": "https://www.zenoti.com/thecheckin/front-desk-capacity-not-competence",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Zenoti AI Concierge network data: 2.97M calls across 521 businesses, Feb-Aug 2026. Salon/spa mix, not med-spa-only."
+    },
+    {
+      "theme": "software",
+      "stat": "82% of missed calls at salons and spas happen during business hours, not after close.",
+      "value": "82%",
+      "year": "2025",
+      "source": "Zenoti, Front desk capacity, not competence",
+      "url": "https://www.zenoti.com/thecheckin/front-desk-capacity-not-competence",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Zenoti 2025 network data; no further methodology; not med-spa-only."
+    },
+    {
+      "theme": "software",
+      "stat": "Only 35% of aesthetic practices use CRM software for marketing, 32% use their EHR/EMR for it, and 18% use marketing automation.",
+      "value": "35%",
+      "year": "2025",
+      "source": "Growth99, The 2026 State of Aesthetic and Elective Wellness Marketing Benchmark Report",
+      "url": "https://go.growth99.com/hubfs/Sales%20Content/Report/The%202026%20State%20of%20Aesthetic%20and%20Elective%20Wellness%20Marketing%20Benchmark%20Report_2026.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 81 practice owners/managers/marketers (med spas, derm, wellness, aesthetic surgery), Q4 2025. Small sample; vendor sells marketing services."
+    },
+    {
+      "theme": "software",
+      "stat": "47% of aesthetic practices use AI in marketing or operations; 53% have not adopted AI at all.",
+      "value": "47%",
+      "year": "2025",
+      "source": "Growth99, The 2026 State of Aesthetic and Elective Wellness Marketing Benchmark Report",
+      "url": "https://go.growth99.com/hubfs/Sales%20Content/Report/The%202026%20State%20of%20Aesthetic%20and%20Elective%20Wellness%20Marketing%20Benchmark%20Report_2026.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 81 practice owners/managers/marketers (med spas, derm, wellness, aesthetic surgery), Q4 2025. Small sample; vendor sells marketing services."
+    },
+    {
+      "theme": "software",
+      "stat": "52% of aesthetic practices say better practice-management-system integration is their most requested technology improvement.",
+      "value": "52%",
+      "year": "2025",
+      "source": "Growth99, The 2026 State of Aesthetic and Elective Wellness Marketing Benchmark Report",
+      "url": "https://go.growth99.com/hubfs/Sales%20Content/Report/The%202026%20State%20of%20Aesthetic%20and%20Elective%20Wellness%20Marketing%20Benchmark%20Report_2026.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 81 practice owners/managers/marketers (med spas, derm, wellness, aesthetic surgery), Q4 2025. Small sample; vendor sells marketing services."
+    },
+    {
+      "theme": "software",
+      "stat": "73% of aesthetic practice owners stay late or work off the clock on admin, and 70% say running the business is more stressful than expected.",
+      "value": "73%",
+      "year": "2026",
+      "source": "Moxie, 2026 State of the Specialty",
+      "url": "https://www.joinmoxie.com/state-of-aesthetic-business",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Kickstand Research survey of 628 US aesthetic practice owners, Feb 18 to Mar 1 2026, +/-4% MOE at 95%. Commissioned by Moxie (vendor)."
+    },
+    {
+      "theme": "software",
+      "stat": "56% of aesthetic practices report patient retention of 50-69%; 30% report 70-84%.",
+      "value": "56%",
+      "year": "2026",
+      "source": "Moxie, 2026 State of the Specialty",
+      "url": "https://www.joinmoxie.com/state-of-aesthetic-business",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Kickstand Research survey of 628 US aesthetic practice owners, Feb 18 to Mar 1 2026, +/-4% MOE at 95%. Commissioned by Moxie (vendor). Self-reported; definition of retention not standardized."
+    },
+    {
+      "theme": "financing",
+      "stat": "41% of medical aesthetic consumers said they would postpone care if they could not pay using credit.",
+      "value": "41%",
+      "year": "2021",
+      "source": "CareCredit, The Path to Care: Medical Aesthetic (Chadwick Martin Bailey for CareCredit)",
+      "url": "https://www.carecredit.com/sites/pc/pdf/path-to-care-medical-aesthetic.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Online survey Sep 8-22 2021 of 2,574 US healthcare consumers, of whom 278 had or planned medical aesthetic treatment. Small aesthetic subsample; sponsor sells financing."
+    },
+    {
+      "theme": "financing",
+      "stat": "53% of non-cardholders would consider financing if it meant they could move forward with a purchase right away.",
+      "value": "53%",
+      "year": "2021",
+      "source": "CareCredit, The Path to Care: Medical Aesthetic (Chadwick Martin Bailey for CareCredit)",
+      "url": "https://www.carecredit.com/sites/pc/pdf/path-to-care-medical-aesthetic.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Online survey Sep 8-22 2021 of 2,574 US healthcare consumers, of whom 278 had or planned medical aesthetic treatment. Small aesthetic subsample; sponsor sells financing."
+    },
+    {
+      "theme": "financing",
+      "stat": "Top reason aesthetic consumers didn't use financing: they didn't want another credit card or loan (43%); 22% said it wasn't offered by their provider.",
+      "value": "43% / 22%",
+      "year": "2021",
+      "source": "CareCredit, The Path to Care: Medical Aesthetic (Chadwick Martin Bailey for CareCredit)",
+      "url": "https://www.carecredit.com/sites/pc/pdf/path-to-care-medical-aesthetic.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Online survey Sep 8-22 2021 of 2,574 US healthcare consumers, of whom 278 had or planned medical aesthetic treatment. Small aesthetic subsample; sponsor sells financing."
+    },
+    {
+      "theme": "financing",
+      "stat": "Medical aesthetic care decisions take 66 days on average and can involve up to eight stages.",
+      "value": "66 days",
+      "year": "2021",
+      "source": "CareCredit, The Path to Care: Medical Aesthetic (Chadwick Martin Bailey for CareCredit)",
+      "url": "https://www.carecredit.com/sites/pc/pdf/path-to-care-medical-aesthetic.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Online survey Sep 8-22 2021 of 2,574 US healthcare consumers, of whom 278 had or planned medical aesthetic treatment. Small aesthetic subsample; sponsor sells financing."
+    },
+    {
+      "theme": "financing",
+      "stat": "3 in 4 consumers would pursue more medical services if they could pay over time, and 1 in 2 delay care due to cost.",
+      "value": "75% / 50%",
+      "year": "2023",
+      "source": "Synchrony, Healthcare Journey Research: Consumers and Providers (via CareCredit insights page)",
+      "url": "https://www.carecredit.com/providers/insights/role-third-party-financing-health-wellness-payments-landscape",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "2023 survey of 2,336 consumers and 960 providers; reported by sponsor (CareCredit/Synchrony). All healthcare, not aesthetics only."
+    },
+    {
+      "theme": "financing",
+      "stat": "88% of patients want payment information before their appointment (55% before scheduling), yet 77% of payment discussions happen only at the visit.",
+      "value": "88% / 77%",
+      "year": "2023",
+      "source": "Synchrony, Healthcare Journey Research: Consumers and Providers (via CareCredit insights page)",
+      "url": "https://www.carecredit.com/providers/insights/role-third-party-financing-health-wellness-payments-landscape",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "2023 survey of 2,336 consumers and 960 providers; reported by sponsor (CareCredit/Synchrony)."
+    },
+    {
+      "theme": "financing",
+      "stat": "The average first ticket for a patient opening a CareCredit card at a medical aesthetic practice is about $2,000; average repeat use is $833.",
+      "value": "~$2,000",
+      "year": "not stated",
+      "source": "CareCredit, The beauty of established trust (provider insights)",
+      "url": "https://www.carecredit.com/providers/insights/beauty-of-established-trust/",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Sponsor's own transaction data; no period or methodology given. Same page: 12,000 med spas enrolled in the CareCredit network."
+    },
+    {
+      "theme": "financing",
+      "stat": "Surveyed CareCredit cardholders who had cosmetic care in the past 12 months paid an average of $1,606 out of pocket.",
+      "value": "$1,606",
+      "year": "2026",
+      "source": "Synchrony, CareCredit Cardholder Panel: Out-of-Pocket Healthcare Expenses",
+      "url": "https://www.carecredit.com/providers/insights/flexible-payment-options-cosmetic-aesthetic-med-spa/",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Cardholder panel only; sample size not published."
+    },
+    {
+      "theme": "financing",
+      "stat": "Cherry reports an 80%+ approval rate (Q1 2025, with Pay-in-4 enabled), versus a claimed 45% industry average.",
+      "value": "80%+",
+      "year": "Q1 2025",
+      "source": "Cherry, References for claims made on Cherry's webpages",
+      "url": "https://withcherry.com/page-references",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor claim; the 45% 'industry average' has no cited source. Do not present the comparison as independent."
+    },
+    {
+      "theme": "marketing",
+      "stat": "97% of consumers read reviews for local businesses, and 41% 'always' read them (up from 29% a year earlier).",
+      "value": "97% / 41%",
+      "year": "2026",
+      "source": "BrightLocal, Local Consumer Review Survey 2026",
+      "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "1,002 US adults, SurveyMonkey representative panel; published Feb 11 2026. All local businesses, not healthcare-specific."
+    },
+    {
+      "theme": "marketing",
+      "stat": "68% of consumers require at least a 4-star rating to use a business; 31% require 4.5+ stars (up from 17%).",
+      "value": "68% / 31%",
+      "year": "2026",
+      "source": "BrightLocal, Local Consumer Review Survey 2026",
+      "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "1,002 US adults, SurveyMonkey representative panel; published Feb 11 2026. All local businesses, not healthcare-specific."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Use of ChatGPT and other AI tools for business recommendations jumped from 6% to 45%; Google's share as a review source fell from 83% to 71%.",
+      "value": "45%",
+      "year": "2026",
+      "source": "BrightLocal, Local Consumer Review Survey 2026",
+      "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "1,002 US adults, SurveyMonkey representative panel; published Feb 11 2026. All local businesses, not healthcare-specific."
+    },
+    {
+      "theme": "marketing",
+      "stat": "81% of consumers expect a reply to their review within a week, and 50% are unlikely to choose a business that posts templated or generic replies.",
+      "value": "81%",
+      "year": "2026",
+      "source": "BrightLocal, Local Consumer Review Survey 2026",
+      "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "1,002 US adults, SurveyMonkey representative panel; published Feb 11 2026. All local businesses, not healthcare-specific."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Only 4% of consumers say they never read online business reviews.",
+      "value": "4%",
+      "year": "2025",
+      "source": "BrightLocal, Local Consumer Review Survey 2025",
+      "url": "https://www.brightlocal.com/research/local-consumer-review-survey-2025/",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "1,026 US adults, SurveyMonkey panel, published Jan 2025."
+    },
+    {
+      "theme": "marketing",
+      "stat": "75% of patients won't book a provider rated below 4.0 stars, and 44% won't book below 4.5.",
+      "value": "75% / 44%",
+      "year": "2026",
+      "source": "rater8, 2026 Patient Choice Report",
+      "url": "https://rater8.com/2026-patient-choice-report/",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "rater8 (vendor) SurveyMonkey survey, Apr 2026; n=992 US adults after removing speeders. Covers doctors generally, not aesthetics specifically."
+    },
+    {
+      "theme": "marketing",
+      "stat": "55% of patients have canceled or avoided booking a provider because of online reviews, up from 40% in 2025.",
+      "value": "55%",
+      "year": "2026",
+      "source": "rater8, 2026 Patient Choice Report",
+      "url": "https://rater8.com/2026-patient-choice-report/",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "rater8 (vendor) SurveyMonkey survey, Apr 2026; n=992 US adults after removing speeders. Covers doctors generally, not aesthetics specifically."
+    },
+    {
+      "theme": "marketing",
+      "stat": "47% of patients have used AI tools to research healthcare providers, up from 31% in 2025.",
+      "value": "47%",
+      "year": "2026",
+      "source": "rater8, 2026 Patient Choice Report",
+      "url": "https://rater8.com/2026-patient-choice-report/",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "rater8 (vendor) SurveyMonkey survey, Apr 2026; n=992 US adults after removing speeders. Covers doctors generally, not aesthetics specifically."
+    },
+    {
+      "theme": "marketing",
+      "stat": "68% of patients would likely leave a review if their provider asked.",
+      "value": "68%",
+      "year": "2026",
+      "source": "rater8, 2026 Patient Choice Report",
+      "url": "https://rater8.com/2026-patient-choice-report/",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "rater8 (vendor) SurveyMonkey survey, Apr 2026; n=992 US adults after removing speeders. Covers doctors generally, not aesthetics specifically."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Customers are 2.7x more likely to consider a business reputable, 70% more likely to visit and 50% more likely to consider purchasing when it has a complete Google Business Profile.",
+      "value": "2.7x / 70% / 50%",
+      "year": "not stated",
+      "source": "Google Business Profile Help, Complete your Business Profile on Google",
+      "url": "https://support.google.com/business/answer/10515606?hl=en",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Google's own claim; no study, date or methodology published."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Google search ads in Beauty & Personal Care average $4.62 per click and a $39.25 cost per lead (all-industry averages: $5.42 CPC, $66.69 CPL).",
+      "value": "$4.62 CPC / $39.25 CPL",
+      "year": "2026",
+      "source": "LocaliQ / WordStream, 2026 Search Advertising Benchmarks",
+      "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Medians from thousands of LocaliQ/WordStream customer campaigns on Google + Microsoft Ads; page updated June 1 2026. 'Beauty & Personal Care' is broader than med spas."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Google search ads for Physicians & Surgeons average $4.76 per click and a $40.04 cost per lead.",
+      "value": "$4.76 / $40.04",
+      "year": "2026",
+      "source": "LocaliQ / WordStream, 2026 Search Advertising Benchmarks",
+      "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Medians from thousands of LocaliQ/WordStream customer campaigns on Google + Microsoft Ads; page updated June 1 2026. 'Beauty & Personal Care' is broader than med spas."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Search ad conversion rate averages 10.35% for Beauty & Personal Care vs 8.18% across all industries.",
+      "value": "10.35%",
+      "year": "2026",
+      "source": "LocaliQ / WordStream, 2026 Search Advertising Benchmarks",
+      "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Medians from thousands of LocaliQ/WordStream customer campaigns on Google + Microsoft Ads; page updated June 1 2026. 'Beauty & Personal Care' is broader than med spas."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Facebook lead ads in Beauty & Personal Care average a $50.91 cost per lead, the second highest of any industry (all-industry average $27.39).",
+      "value": "$50.91",
+      "year": "2025-2026",
+      "source": "WordStream by LocaliQ, Facebook Ads Benchmarks 2026",
+      "url": "https://www.wordstream.com/wp-content/uploads/2026/09/ws-guide-facebook-ads-benchmarks-2026.pdf",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "1,892 US social campaigns, Apr 1 2025 to Jun 30 2026; medians. Category is broader than med spas."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Facebook lead ads in Beauty & Personal Care average $2.97 per click vs $1.80 across all industries.",
+      "value": "$2.97",
+      "year": "2025-2026",
+      "source": "WordStream by LocaliQ, Facebook Ads Benchmarks 2026",
+      "url": "https://www.wordstream.com/wp-content/uploads/2026/09/ws-guide-facebook-ads-benchmarks-2026.pdf",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "1,892 US social campaigns, Apr 1 2025 to Jun 30 2026; medians. Category is broader than med spas."
+    },
+    {
+      "theme": "marketing",
+      "stat": "52% of aesthetic practices spent under $2,500 a month on marketing in 2025, down from 67% the year before; 25% spent $5,000+ (up from 15%).",
+      "value": "52%",
+      "year": "2025",
+      "source": "Growth99, The 2026 State of Aesthetic and Elective Wellness Marketing Benchmark Report",
+      "url": "https://go.growth99.com/hubfs/Sales%20Content/Report/The%202026%20State%20of%20Aesthetic%20and%20Elective%20Wellness%20Marketing%20Benchmark%20Report_2026.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 81 practice owners/managers/marketers (med spas, derm, wellness, aesthetic surgery), Q4 2025. Small sample; vendor sells marketing services."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Aesthetic practices report an average cost per lead of $39 and a new-patient acquisition cost of $132.",
+      "value": "$39 / $132",
+      "year": "2025",
+      "source": "Growth99, The 2026 State of Aesthetic and Elective Wellness Marketing Benchmark Report",
+      "url": "https://go.growth99.com/hubfs/Sales%20Content/Report/The%202026%20State%20of%20Aesthetic%20and%20Elective%20Wellness%20Marketing%20Benchmark%20Report_2026.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Growth99 customer marketing data (not the survey); methodology not disclosed. Vendor source."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Marketing channels generate 58% of new patients at aesthetic practices and referrals 42%.",
+      "value": "58% / 42%",
+      "year": "2025",
+      "source": "Growth99, The 2026 State of Aesthetic and Elective Wellness Marketing Benchmark Report",
+      "url": "https://go.growth99.com/hubfs/Sales%20Content/Report/The%202026%20State%20of%20Aesthetic%20and%20Elective%20Wellness%20Marketing%20Benchmark%20Report_2026.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 81 practice owners/managers/marketers (med spas, derm, wellness, aesthetic surgery), Q4 2025. Small sample; vendor sells marketing services."
+    },
+    {
+      "theme": "marketing",
+      "stat": "70% of aesthetic practices name Instagram their most effective marketing platform; only 7% use TikTok effectively.",
+      "value": "70%",
+      "year": "2025",
+      "source": "Growth99, The 2026 State of Aesthetic and Elective Wellness Marketing Benchmark Report",
+      "url": "https://go.growth99.com/hubfs/Sales%20Content/Report/The%202026%20State%20of%20Aesthetic%20and%20Elective%20Wellness%20Marketing%20Benchmark%20Report_2026.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Vendor survey of 81 practice owners/managers/marketers (med spas, derm, wellness, aesthetic surgery), Q4 2025. Small sample; vendor sells marketing services."
+    },
+    {
+      "theme": "marketing",
+      "stat": "An aesthetic provider's social media presence positively affected 41% of aesthetic patients' desire to see them; 70% want to see before-and-after photos and only 9% prefer no social presence.",
+      "value": "41%",
+      "year": "2023",
+      "source": "Aesthetic Surgery Journal, Murphrey et al., Patient Preferences and Perceptions Concerning Aesthetic Providers and Social Media",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36804673/",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "Peer-reviewed; random US sample, 651 respondents who had aesthetic procedures."
+    },
+    {
+      "theme": "marketing",
+      "stat": "Medical aesthetic consumers research providers via search engines (44%), provider websites (38%), review/ratings sites (34%) and social media (26%).",
+      "value": "44%",
+      "year": "2021",
+      "source": "CareCredit, The Path to Care: Medical Aesthetic (Chadwick Martin Bailey for CareCredit)",
+      "url": "https://www.carecredit.com/sites/pc/pdf/path-to-care-medical-aesthetic.pdf",
+      "sourceType": "secondary",
+      "confidence": "medium",
+      "note": "Online survey Sep 8-22 2021 of 2,574 US healthcare consumers, of whom 278 had or planned medical aesthetic treatment. Small aesthetic subsample; sponsor sells financing."
+    },
+    {
+      "theme": "marketing",
+      "stat": "79% of facial plastic surgeons agreed that looking better in selfies continues to trend upward as a motivation; 82% of procedures they performed were minimally invasive.",
+      "value": "79%",
+      "year": "2022",
+      "source": "AAFPRS, 2022 Annual Survey press release",
+      "url": "https://www.aafprs.org/Media/Press_Releases/New-Trends-in-Facial-Plastic-Surgery",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Member survey (Dec 2022); surgeon-reported perception, not patient data. 2025 AAFPRS survey reports 80% non-invasive share but no social-media percentage."
+    },
+    {
+      "theme": "staffing",
+      "stat": "There were 104,200 skincare specialist jobs in the US in 2025, with 9% projected growth from 2025 to 2035 (much faster than average).",
+      "value": "104,200",
+      "year": "2025",
+      "source": "US Bureau of Labor Statistics, Occupational Outlook Handbook: Skincare Specialists",
+      "url": "https://www.bls.gov/ooh/personal-care-and-service/skincare-specialists.htm",
+      "sourceType": "primary",
+      "confidence": "high",
+      "note": "All skincare specialists, not only med spa estheticians. Median pay $45,330 ($21.79/hr) in May 2025."
+    },
+    {
+      "theme": "staffing",
+      "stat": "The med spa industry employs more than 100,000 people and added more than 30,000 jobs over three years.",
+      "value": "100,000+",
+      "year": "2024",
+      "source": "AmSpa press release, 2024 Medical Spa State of the Industry Report",
+      "url": "https://www.americanmedspa.org/news/amspas-2024-medical-spa-state-of-the-industry-report-shows-medical-aesthetics-continues-steady-growth-after-pandemic/",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "AmSpa estimate from its survey."
+    },
+    {
+      "theme": "staffing",
+      "stat": "At Las Vegas med spas studied, 73% of injection treatments were performed by non-physicians.",
+      "value": "73%",
+      "year": "2024",
+      "source": "ASDSA / Dermatologic Surgery, Supervision Unveiled: Navigating the Supervision Landscape in Medical Spas",
+      "url": "https://www.asds.net/Skin-Experts/News-Room/Press-Releases/ASDSA-Finds-Lack-of-Physician-Supervision-in-Medical-Spas",
+      "sourceType": "primary",
+      "confidence": "medium",
+      "note": "Peer-reviewed (Dermatologic Surgery, Oct 2024), 63 spas in one city; not nationally representative. Press release dated Jan 8 2025."
+    }
+  ],
+  "untraceable": [
+    {
+      "stat": "US will have ~13,000 med spas by end of 2026 / more med spas than McDonald's by 2027",
+      "origin": "Syndicated Stacker article attributing it to a 2026 Aesthetic Surgery Journal report",
+      "why": "Could not locate the ASJ paper; the ASJ 2026 editorial found (Few & Shridharani) contains no med spa count."
+    },
+    {
+      "stat": "Med spa industry growing 15% annually through 2030 / 38% average profit margin",
+      "origin": "Growth99 / AmSpa blog",
+      "why": "Stated without any named source."
+    },
+    {
+      "stat": "Med spas should spend 5% (or 5-10%) of revenue on marketing",
+      "origin": "Growth99 report and many agency blogs",
+      "why": "Called an 'industry benchmark' with no primary study behind it."
+    },
+    {
+      "stat": "Typical med spa agency retainer of $X,000/month",
+      "origin": "Agency blogs",
+      "why": "No survey with methodology found; Growth99 only reports total marketing spend bands."
+    },
+    {
+      "stat": "Deposits cut no-shows and cancellations by 95%",
+      "origin": "Zenoti FAQ copy",
+      "why": "No baseline, sample or definition; marketing claim."
+    },
+    {
+      "stat": "Financing increases conversion by up to 30% and average ticket by up to 50%",
+      "origin": "Cherry, citing a CNBC article about BNPL generally",
+      "why": "Not med-spa-specific; 'up to' best-case; original study not identified."
+    },
+    {
+      "stat": "Lead contacted within 1 hour is ~7x more likely to qualify; within 5 minutes 100x/21x",
+      "origin": "HBR 'The Short Life of Online Sales Leads' (Oldroyd et al., 2011) and InsideSales/MIT lead response study",
+      "why": "Could not open the full HBR text to confirm figures; general B2B/B2C, 2011 data, not healthcare."
+    },
+    {
+      "stat": "Missed calls cost med spas $100K+ per year / 79% of med spa callers book elsewhere if unanswered",
+      "origin": "AI-receptionist vendor press releases and blogs",
+      "why": "Modeled estimates with assumed values; no primary study."
+    },
+    {
+      "stat": "42% of calls to medical practices go unanswered",
+      "origin": "Widely repeated vendor stat (22 practices, 18 states)",
+      "why": "Original study not locatable."
+    },
+    {
+      "stat": "9% of Americans used BNPL for beauty purchases; 7% bought Botox/fillers",
+      "origin": "NerdWallet 2024 Cost of Beauty Report",
+      "why": "Page renders by JavaScript and could not be opened to verify; also covers all beauty purchases, not procedures."
+    },
+    {
+      "stat": "53% of med spas say paid social is their #1 new-business channel",
+      "origin": "CallRail 2026 Healthcare Marketing Outlook via AmSpa",
+      "why": "Report surveyed only 100 healthcare professionals total; med spa subgroup size not disclosed and figure not found in main PDF."
+    },
+    {
+      "stat": "40-50% of salon/spa appointments are booked after hours",
+      "origin": "Various booking vendors (Phorest 2019: 46%; Zenoti: 32% of online bookings)",
+      "why": "No med-spa-specific after-hours measurement with methodology found."
+    },
+    {
+      "stat": "Medspas offering memberships earn 22% more revenue",
+      "origin": "Zenoti 2023 benchmark, quoted in Zenoti blogs",
+      "why": "Could not open the original 2023 report; correlation only."
+    },
+    {
+      "stat": "$1.39M average med spa revenue",
+      "origin": "Growth99 and others citing AmSpa",
+      "why": "Traceable: it is AmSpa's $1,398,833 (2023 data) rounded; use the AmSpa figure, not the rounded version."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "incredible-marketing",
+  "name": "Incredible Marketing",
+  "url": "https://www.incrediblemarketing.com/",
+  "checked": "December 2026",
+  "founded": "2008, per the 'est. 2008' line on its California HQ page",
+  "hq": "Lake Forest, CA (25361 Commercentre Dr, Ste 100). Also offices in Minneapolis, MN and Las Vegas, NV, plus work done in Melbourne, Australia.",
+  "teamSize": "About 60 people listed on its Meet The Incredibles page (counted December 2026)",
+  "focus": "Elective medicine, mainly plastic surgery and cosmetic practices. It calls itself a 'Medical & Aesthetic Marketing Agency' and a 'Medical Marketing Digital Agency for Plastic Surgeons'.",
+  "overview": [
+    "Incredible Marketing is a California agency that has worked with plastic surgery and aesthetic practices for years.",
+    "Its four listed services are content marketing, SEO, social media and websites, with a dedicated team of 3 to 7 people per client.",
+    "What sets it apart is its terms: no long-term contracts (60 days' notice to cancel), a three-month onboarding program, and a promise that you own the website, content and software it builds."
+  ],
+  "services": [
+    {"name": "SEO", "detail": "Discovery exercises, an SEO audit, local SEO and citation clean-up, with a focus on patient needs over rankings."},
+    {"name": "Websites", "detail": "Custom website design and development with support and maintenance, sold as a flat fee where 'you own everything', per Incredible Marketing."},
+    {"name": "Social media", "detail": "Social strategy, patient personas, community engagement and targeted Facebook and Instagram advertising."},
+    {"name": "Meta ads", "detail": "Paid social targeting is part of its social media service; its YourBreast case study shows Instagram ad campaigns."},
+    {"name": "Content marketing", "detail": "Blog and educational content to position the practice as an expert, distributed through search, social and email."},
+    {"name": "Email and text", "detail": "Not a listed service, though a client testimonial mentions email campaigns."},
+    {"name": "Google Ads", "detail": "Not a listed service, though its team page includes a Google Ads Manager."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices on its site. Its Webflow partner profile says 'Starting at $14,995', without saying which service that covers. Directory sites list a minimum budget of $1,000 to $10,000 (DesignRush) and $1,000+ (The Manifest). Its website page describes website builds as a flat fee.",
+    "source": "https://webflow.com/@incrediblemarketing"
+  },
+  "contract": "No long-term contracts. Cancel any time with 60 days' notice, per Incredible Marketing's homepage. No client service agreement is published; the site's terms page covers only website use and texts.",
+  "ownership": "Per Incredible Marketing: 'Websites, content, software… everything we create to help you grow your practice is yours forever, even if we part ways.' Ad accounts and domains are not named specifically.",
+  "reporting": null,
+  "tools": "Webflow Premium Partner since March 2023, per its Webflow profile. Runs the IM³ / im+ medical marketing education community (newsletter, courses, webinars), which it says has 5,000+ doctors, dentists and staff subscribed.",
+  "clientsClaimed": null,
+  "resultsClaims": [
+    {"claim": "75+ years of collective experience in medical, per Incredible Marketing.", "source": "https://www.incrediblemarketing.com/"},
+    {"claim": "Over 5,000 doctors, dentists and staff subscribe to its IM³ education community, per Incredible Marketing.", "source": "https://www.incrediblemarketing.com/"}
+  ],
+  "caseStudies": [
+    {"client": "New York Group for Plastic Surgery", "result": "Search traffic up over 400% in three years (26K to 120K annual visitors) and monthly form submissions from 12.5 to 72, from 2014 to 2016, per Incredible Marketing.", "source": "https://www.incrediblemarketing.com/case-studies/seo-case-study/"},
+    {"client": "Dermacare Laser and Skin Care Clinics (Carlsbad and San Diego)", "result": "About 600 new patient inquiries a month by calls and forms, and #1 rankings for target treatments such as CoolSculpting and Botox, from 2015 to 2017, per Incredible Marketing.", "source": "https://www.incrediblemarketing.com/case-studies/content-marketing-case-study/"},
+    {"client": "YourBreast / Melbourne Institute of Plastic Surgery (Australia)", "result": "Grew from 100 to 500 breast procedures a year using Instagram, with paid campaigns at about $42 to $63 per lead, per Incredible Marketing.", "source": "https://www.incrediblemarketing.com/case-studies/social-media-case-study/"},
+    {"client": "Montecito Plastic Surgery", "result": "Testimonial and case study page dated September 2017; no figures shown.", "source": "https://www.incrediblemarketing.com/case-studies/montecito-plastic-surgery/"}
+  ],
+  "process": [
+    "Book a one-on-one call through its 'Let's Talk Change' form.",
+    "Three-month onboarding program for all new clients, with call agendas, discovery exercises and expectation timelines.",
+    "Five quick discovery exercises to share goals and expertise.",
+    "Each service then follows its own steps: SEO (discover, plan, optimize, influence, refine), websites (discover, design, develop, launch), social and content (discover, plan, create or engage, distribute or target, refine)."
+  ],
+  "guarantees": "No guarantee of results. It offers no long-term contracts, saying 'We'll absorb all the risk.'",
+  "notable": [
+    "Webflow Community MVP finalist (2024) and Community Rising Star finalist (2022), per its Webflow profile.",
+    "Exhibits at industry events such as ASOCP and The Medical Spa Show, per its blog."
+  ],
+  "caveats": [
+    "No published pricing. A Webflow listing says 'Starting at $14,995', so expect a higher entry cost than most med spa agencies.",
+    "60 days' notice to cancel, longer than the 30 days many agencies ask.",
+    "Paid ads are not a listed service. Ask whether Google Ads is offered and who manages it.",
+    "Most case studies and testimonials are plastic surgeons, and the case study results date from 2014 to 2017. No recent results are published.",
+    "Med spas are not named as a core client type on its main pages; Dermacare (a laser and skin clinic) is the closest example.",
+    "Homepage copy says '10 years experience in medical', while its HQ page says est. 2008. The copy looks dated.",
+    "No reporting method or schedule is described on the site.",
+    "No client service agreement is published, so the 60-day notice and ownership promises should be confirmed in the contract."
+  ],
+  "faq": [
+    ["How much does Incredible Marketing cost?", "It does not publish prices. Its Webflow partner profile lists 'Starting at $14,995' for an unnamed service."],
+    ["Is there a long-term contract?", "No, per Incredible Marketing. You can cancel any time with 60 days' notice."],
+    ["Do I own my website if I leave?", "Per Incredible Marketing, yes. It says websites, content and software are yours forever."],
+    ["Does it run Google Ads?", "Ads are not one of its four listed services. Its social media service includes Facebook and Instagram targeting."],
+    ["How long is onboarding?", "Three months, per Incredible Marketing."],
+    ["How big is the team on my account?", "3 to 7 people, depending on the strategy, per Incredible Marketing."]
+  ],
+  "sources": [
+    "https://www.incrediblemarketing.com/",
+    "https://www.incrediblemarketing.com/about-us/",
+    "https://www.incrediblemarketing.com/meet-the-incredibles/",
+    "https://www.incrediblemarketing.com/locations/california-hq/",
+    "https://www.incrediblemarketing.com/services/seo/",
+    "https://www.incrediblemarketing.com/services/websites/",
+    "https://www.incrediblemarketing.com/services/social-media/",
+    "https://www.incrediblemarketing.com/services/content-marketing/",
+    "https://www.incrediblemarketing.com/case-studies/seo-case-study/",
+    "https://www.incrediblemarketing.com/case-studies/content-marketing-case-study/",
+    "https://www.incrediblemarketing.com/case-studies/social-media-case-study/",
+    "https://www.incrediblemarketing.com/case-studies/montecito-plastic-surgery/",
+    "https://www.incrediblemarketing.com/terms-of-service/",
+    "https://www.incrediblemarketing.com/blog/",
+    "https://webflow.com/@incrediblemarketing",
+    "https://www.designrush.com/agency/profile/incredible-marketing",
+    "https://themanifest.com/company/incredible-marketing"
+  ]
+}

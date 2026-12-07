@@ -1,0 +1,164 @@
+{
+  "name": "Symplast",
+  "url": "https://symplast.com/",
+  "oneLiner": "Symplast is a mobile-first EHR, practice management and CRM platform built for aesthetic plastic surgery practices and med spas.",
+  "overview": [
+    "Symplast combines charts, scheduling, payments, a patient app, before-and-after media and a CRM in one system.",
+    "Its EHR includes AI Scribe, ambient listening, e-prescribe and digital consents, and it was named Best in KLAS 2026 for Ambulatory Plastic Surgery.",
+    "Pricing is not published; the standard contract is one year with monthly payments plus a one-time setup fee."
+  ],
+  "pricing": {
+    "published": false,
+    "model": "quote; tiers are Launch, Growth (Cruise/Accelerate/Momentum) and invite-only Velocity",
+    "annualDiscount": null,
+    "freeTrial": null,
+    "plans": [
+      {
+        "name": "Launch",
+        "price": null,
+        "was": null,
+        "unit": "quote",
+        "desc": "Complete platform with concierge support and CRM",
+        "includes": [
+          "EHR, scheduling suite, AI scribe and e-prescribe",
+          "CRM, communication suite, reputation and social planner",
+          "Payments and in-app photography",
+          "Inventory management",
+          "Support within 60 seconds"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Growth",
+        "price": null,
+        "was": null,
+        "unit": "quote",
+        "desc": "Everything in Launch plus a dedicated growth execution team (Practice Growth Services)",
+        "includes": [
+          "Tiers: Cruise, Accelerate, Momentum",
+          "Active CRM and campaign management",
+          "Lead capture, pipeline and recall campaigns",
+          "AI chatbot activated on higher tiers",
+          "Monthly optimization sessions"
+        ],
+        "popular": false
+      },
+      {
+        "name": "Velocity",
+        "price": null,
+        "was": null,
+        "unit": "invite only",
+        "desc": "Premium growth partnership for plastic surgery practices with $2M to $4M+ revenue",
+        "includes": [
+          "Full Symplast platform",
+          "Dedicated growth strategist and customer success manager",
+          "In-practice training",
+          "Monthly execution and reporting",
+          "Vendor guarantees 10%+ revenue growth in a year for partners who follow the program"
+        ],
+        "popular": false
+      }
+    ],
+    "source": "https://symplast.com/launch/ (no pricing page; /pricing returns 404)",
+    "notes": "No prices anywhere on the site. Switching FAQ: standard agreement is one year with monthly payments, a one-time setup fee covers implementation and migration, and a flat data migration fee is quoted up front. Support and ongoing training are stated as included."
+  },
+  "features": {
+    "Clinical (EHR)": [
+      "Customizable templates and macros",
+      "Voice-to-text and writing-to-text",
+      "ICD-10 / CPT coding",
+      "AI Scribe and ambient listening",
+      "Virtual consultations",
+      "Digital consent forms, patient intake portal, mobile e-sign",
+      "eFax lab forms",
+      "Mobile e-prescribe",
+      "Insurance and e-claims billing"
+    ],
+    "Media": [
+      "Before/after photo and video management",
+      "HIPAA cloud storage",
+      "In-app annotation",
+      "Photo tagging and albums",
+      "Patient-facing shareable sets",
+      "Telehealth screenshot capture",
+      "Photo consent forms"
+    ],
+    "Practice management & payments": [
+      "Automated scheduling suite and online appointment requests",
+      "SMS and email reminders",
+      "Real-time patient status and practice flow",
+      "Credit cards, payment links, Bluetooth tap-to-pay",
+      "Card on file, tipping, surcharge",
+      "Recurring payment plans and wellness programs",
+      "Online booking deposits",
+      "CareCredit integration",
+      "Inventory management"
+    ],
+    "CRM & AI": [
+      "Lead capture and follow-up",
+      "Missed-call text-back",
+      "Two-way SMS and calling",
+      "Reputation management and social planner",
+      "AI chatbot and AI summaries",
+      "Patient mobile app"
+    ]
+  },
+  "medspaFit": {
+    "memberships": "yes - Wellness Programs and membership billing run automatically",
+    "packages": "yes - recurring payment plans and treatment plans auto-processed monthly",
+    "deposits": "yes - online booking deposits and card on file",
+    "charting": "yes - templates, macros, AI scribe; positioned mainly at plastic surgery and also med spas",
+    "ePrescribe": "yes - mobile e-prescribe",
+    "injectionMapping": "unclear - in-app photo annotation is listed; no dedicated injection mapping feature is named",
+    "beforeAfterPhotos": "yes - HIPAA-compliant photo and video management with annotation",
+    "multiLocation": "unclear - not described on the pages reviewed",
+    "onlineBooking": "yes - online appointment requests and booking with deposits",
+    "hipaa": "Vendor describes the platform and messaging as HIPAA-secure/compliant and payments as PCI-compliant"
+  },
+  "facts": {
+    "founded": null,
+    "hq": null,
+    "customers claimed": "Over 5,000 users and more than 1,500 providers across plastic surgery practices and med spas (vendor claim)",
+    "integrations": "CareCredit; partners across loyalty programs, imaging, marketing, e-prescribing, claims, labs and financing; migrations from Nextech, PatientNow, ModMed, DrChrono, Aesthetic Record, 4D"
+  },
+  "faqFacts": [
+    "Standard agreement is one year with monthly payments.",
+    "A one-time setup fee covers implementation and migration; a flat data migration fee is quoted up front.",
+    "Ongoing support and training are stated as included at no extra charge.",
+    "Vendor states it is fully cloud-based; most practices need no new hardware (iPhone, iPad, Apple computers, or iPad plus Windows PC).",
+    "Symplast says it can migrate data from Nextech, PatientNow, ModMed, DrChrono, Aesthetic Record and others.",
+    "Best in KLAS 2026 for Ambulatory Plastic Surgery Solutions (vendor claim)."
+  ],
+  "screenshots": [
+    {
+      "file": "home-dashboard-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/12/fb/b512fb7c-70ed-d591-cba5-acd1b7e9b2ee/0x0ss.png/360x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id965799573",
+      "shows": "Home screen with calendar and quick-launch modules (iPad)"
+    },
+    {
+      "file": "ehr-ai-note-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/4b/96/f04b96a3-347d-4820-e0fb-6d95fb9c8626/0x0ss__U00281_U0029.png/360x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id965799573",
+      "shows": "Patient chart with AI-generated consultation note (iPad)"
+    },
+    {
+      "file": "calendar-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/48/a4/e548a46f-e55a-d2c1-d83b-5efda82b508a/0x0ss__U00284_U0029.png/360x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id965799573",
+      "shows": "Multi-provider appointment calendar (iPad)"
+    },
+    {
+      "file": "practice-flow-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/6e/c3/a96ec30e-d07e-0cbb-6456-650f49dcb5b0/0x0ss__U00285_U0029.png/360x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id965799573",
+      "shows": "Practice flow board with patient status columns (iPad)"
+    },
+    {
+      "file": "estimate-invoice-ipad.png",
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/80/ce/7b80ce48-820f-bb8c-345d-486fc160fed7/0x0ss__U00286_U0029.png/360x480bb.jpg",
+      "pageUrl": "https://apps.apple.com/us/app/id965799573",
+      "shows": "Estimate and payment screen (iPad)"
+    }
+  ]
+}

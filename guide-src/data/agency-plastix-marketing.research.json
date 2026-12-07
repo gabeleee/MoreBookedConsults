@@ -1,0 +1,99 @@
+{
+  "slug": "plastix-marketing",
+  "name": "Plastix Marketing",
+  "url": "https://plastixmarketing.com/",
+  "checked": "December 2026",
+  "founded": "2019, per the agency's Semrush Agency Partners listing. Not stated on Plastix's own fact sheet or About page. One third-party ranking (First Page Sage) says 2021.",
+  "hq": "Greenville, SC (411 University Ridge Ste 235), per Plastix's fact sheet. Its phone number uses an Atlanta (404) area code.",
+  "teamSize": "'15 Specialists Across Every Channel', per Plastix's About page. Semrush lists 1-9 employees.",
+  "focus": "Per Plastix, a 'full-service growth marketing agency working exclusively with aesthetic practices': plastic surgery, med spas, dermatology, cosmetic dentistry and orthodontics.",
+  "overview": [
+    "Plastix is a small aesthetics-only marketing agency based in Greenville, SC, led by three partners.",
+    "It runs an inbound system of SEO, content, ads, chatbots, CRM automation and sales training, aimed at turning web traffic into booked treatments.",
+    "What stands out is a heavy focus on content and lead capture (eBooks, chatbots, CRM), a $99 per month month-to-month hosting plan, and a stated 3.2-year average client stay."
+  ],
+  "services": [
+    {"name": "SEO", "detail": "Organic SEO with keyword tracking of 'up to 500+ keywords' and monthly ranking reports, per Plastix."},
+    {"name": "AI search optimization", "detail": "AEO and GEO work for AI answers, listed as its own service."},
+    {"name": "Content marketing", "detail": "Blogs, procedure eBooks and landing pages; Plastix says monthly blog posts are part of ongoing work."},
+    {"name": "Google Ads", "detail": "Google Search, Display and SEM campaigns with 'No hidden markups', per Plastix."},
+    {"name": "Meta ads", "detail": "Facebook and Instagram ads; also native ads (Taboola, Outbrain) and geofencing display ads."},
+    {"name": "Social media", "detail": "Social media management, listed as a service; no posting frequency stated."},
+    {"name": "Websites", "detail": "Web design built in the first 90 days of an engagement, on WordPress or Astro, per Plastix."},
+    {"name": "Lead follow-up", "detail": "HIPAA-compliant CRM automation with lead scoring, pipeline tracking and chatbots; certified partner with HubSpot, Keap and SharpSpring, per Plastix."},
+    {"name": "Email and text", "detail": "Monthly email campaigns and automated sequences, such as Botox rebooking for the 3-4 month cycle."},
+    {"name": "Sales training", "detail": "Sales enablement and staff training for patient consultants."},
+    {"name": "Reviews", "detail": "Review-building is listed as part of the med spa program."},
+    {"name": "Branding", "detail": "Branding, listed under Creative and Design."},
+    {"name": "Photo and video", "detail": "Video marketing, listed under Creative and Design; no detail on shoots."},
+    {"name": "Hosting", "detail": "$99 per month per site for hosting, maintenance, backups, security and an ADA widget, month-to-month."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [
+      {"name": "Website hosting", "price": "$99/mo", "setup": null, "includes": ["Hosting for one site", "Platform maintenance and updates", "Monitoring and daily backups", "SSL and Cloudflare firewall", "ADA accessibility widget", "Policy manager"], "adSpend": "n/a"}
+    ],
+    "notes": "No marketing prices are published. The only listed price is $99 per month hosting. The consultation form asks your monthly marketing budget in bands: under $5,000, $5,000-$10,000, $10,000-$20,000 and $20,000+. Plastix says it is not a fit for buyers looking for the cheapest option.",
+    "source": "https://plastixmarketing.com/hosting/"
+  },
+  "contract": "Hosting is month-to-month and cancelable anytime, but 'If you cancel, you need to move your website off our hosting within 48 hours' (Hosting page). Marketing contract terms are not stated.",
+  "ownership": "Hosting page says 'You own it. We manage it.' It does not say who holds the domain or ad accounts. Ad account ownership is not addressed on the ads page.",
+  "reporting": "Monthly SEO ranking report and quarterly strategy planning, per Plastix. CRM reporting on 'lead sources, conversion rates, and ROI'. Client portal at app.plastix.ai.",
+  "tools": "Google Partner badge linking to its Google partner profile. Certified partner with HubSpot, Keap and SharpSpring, per Plastix. Own client portal (app.plastix.ai). Listed as a certified agency partner on the Aesthetix CRM site.",
+  "clientsClaimed": "'100+ projects delivered' on the homepage and '100+ Practices Served' on the reviews page; team has worked with '200+ practices' across their careers; '3.2 average years clients stay', per Plastix",
+  "resultsClaims": [
+    {"claim": "340% average organic traffic growth, per Plastix (no method or time frame given)", "source": "https://plastixmarketing.com/"},
+    {"claim": "3.5x average ROI and $2.4M attributed revenue, per Plastix", "source": "https://plastixmarketing.com/plastix-reviews/"},
+    {"claim": "400+ new leads monthly, shown next to a LUX Med Spa testimonial, per Plastix", "source": "https://plastixmarketing.com/medical-spa-marketing/"},
+    {"claim": "Average client relationship of 3.2 years, per Plastix", "source": "https://plastixmarketing.com/about-us/"}
+  ],
+  "caseStudies": [
+    {"client": "Buckhead Plastic Surgery and LUX Med Spa (Atlanta)", "result": "Over 18 months: 3,500+ new leads, 164% lead increase, $1.2M revenue from organic leads, 806% inbound marketing ROI, LUX Google reviews from 3 to 66, per Plastix.", "source": "https://plastixmarketing.com/portfolio/buckhead-plastic-surgery-case-study/"},
+    {"client": "Beyond Skin Aesthetics (med spa)", "result": "Website and a membership retention email sequence; no metrics shown, per Plastix.", "source": "https://plastixmarketing.com/medical-spa-marketing/"}
+  ],
+  "process": [
+    "Free, non-binding 20-minute consultation with a custom growth assessment of your marketing gaps.",
+    "First 90 days: website design and build, keyword tracking, content production and campaign builds.",
+    "Monthly: SEO rankings report, blog posts, email campaigns and ad campaign changes.",
+    "Quarterly: strategy planning.",
+    "Inbound framework: attract (SEO, content), convert (landing pages, chatbots), close (CRM automation), then turn patients into reviews and referrals."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Led by three partners: Eric Dunn (CEO), Kari Stevison (CMO) and Ethan Rogers (COO), per Plastix's fact sheet.",
+    "'75+ combined years in aesthetics marketing' across the team, per Plastix.",
+    "5.0 Google rating across 21 reviews as of August 2026, per Plastix's fact sheet."
+  ],
+  "caveats": [
+    "No published marketing prices. The budget form starts at 'Under $5,000/mo', so ask what the fee is separate from ad spend.",
+    "Mixed aesthetics niche: plastic surgery, dermatology, cosmetic dentistry and orthodontics as well as med spas. The main case study is a plastic surgery practice with an attached med spa.",
+    "Site numbers do not line up: '100+ projects delivered' vs '100+ Practices Served'; the Buckhead case study says both 3.5x ROI and 806% ROI; homepage says 805%.",
+    "Small team (15 specialists per Plastix; 1-9 per Semrush). Ask who will run your account.",
+    "Hosting can be cancelled anytime, but you must move your site off within 48 hours. Ask for the site files and domain access in writing before you sign.",
+    "Ad account ownership and marketing contract length are not stated.",
+    "Founding year is not on Plastix's own site; third parties say 2019 or 2021."
+  ],
+  "faq": [
+    ["How much does Plastix cost?", "Plastix does not publish marketing prices. Hosting is $99 per month. Its form asks for a budget, with bands from under $5,000 to $20,000+ per month."],
+    ["Does Plastix only work with med spas?", "No. It works only with aesthetic practices, including plastic surgery, dermatology, cosmetic dentistry and orthodontics."],
+    ["Is there a contract?", "Hosting is month-to-month. Marketing contract terms are not published."],
+    ["Do I own my website?", "Plastix says 'You own it. We manage it.' If you cancel hosting, you have 48 hours to move the site."],
+    ["How long do clients stay?", "3.2 years on average, per Plastix."],
+    ["Which CRMs do they use?", "Plastix says it is a certified partner with HubSpot, Keap and SharpSpring."],
+    ["What happens in the first 90 days?", "Website build, keyword tracking setup, content production and campaign builds, per Plastix."]
+  ],
+  "sources": [
+    "https://plastixmarketing.com/",
+    "https://plastixmarketing.com/fact-sheet/",
+    "https://plastixmarketing.com/about-us/",
+    "https://plastixmarketing.com/medical-spa-marketing/",
+    "https://plastixmarketing.com/growth-plan/",
+    "https://plastixmarketing.com/portfolio/buckhead-plastic-surgery-case-study/",
+    "https://plastixmarketing.com/hosting/",
+    "https://plastixmarketing.com/digital-advertising/",
+    "https://plastixmarketing.com/crm-support/",
+    "https://plastixmarketing.com/plastix-reviews/",
+    "https://agencies.semrush.com/evolve-marketing/",
+    "https://firstpagesage.com/seo-blog/the-top-plastic-surgery-marketing-agencies/"
+  ]
+}

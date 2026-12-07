@@ -1,0 +1,100 @@
+{
+  "slug": "digital-med-spa",
+  "name": "Digital Med Spa",
+  "url": "https://www.digitalmedspa.net/",
+  "checked": "December 2026",
+  "founded": null,
+  "hq": "Lexington, SC (per the site's structured data; phone 803-470-5999). The careers page says it is a \"remote first\" agency.",
+  "teamSize": null,
+  "focus": "Med spas, day spas, cosmetic practices, functional and lifestyle medicine clinics, aesthetic surgery centers, wellness studios and PMU studios. Also B2B work for skincare brands, equipment companies, suppliers and aesthetic and massage schools.",
+  "overview": [
+    "Digital Med Spa is a small, remote agency founded by Devon Kirk, a licensed medical aesthetician who owned a day spa for ten years.",
+    "It builds WordPress websites and sells SEO, paid ads, reputation tools, an AI receptionist and chat, social media and reporting to spas and wellness practices, plus marketing for companies that sell to spas.",
+    "What stands out is the founder's hands-on spa background, while much of the software and ad management it offers runs on Vendasta white-label products such as MatchCraft (ads), Local SEO Pro, Reputation AI and Conversations AI."
+  ],
+  "services": [
+    {"name": "Websites", "detail": "Custom or semi-custom WordPress \"Authority Website\" with 5 page templates for up to 20 pages, SEO content with 2 revision rounds, technical SEO, analytics setup, booking integration and an ADA plugin, per Digital Med Spa. A monthly hosting and maintenance plan is required."},
+    {"name": "SEO", "detail": "Two packages, per Digital Med Spa: SEO Standard (10 tracked keywords, 1 GEO-SEO blog and 5 pages optimized a month, 10 backlinks a month from month 3, GBP, Bing and Apple listings) and SEO Plus add-on (20 keywords, 2 blogs, 10 pages, 15 backlinks a month, multi-location)."},
+    {"name": "AI search (AEO/GEO)", "detail": "Optimization for Google AI Overviews and ChatGPT built into its SEO packages, with advanced AIO/AEO in SEO Plus, per Digital Med Spa."},
+    {"name": "Google Ads", "detail": "Google search, display and YouTube campaigns run on Vendasta's MatchCraft platform; the site says MatchCraft's trained ad specialists handle setup, optimization and reporting."},
+    {"name": "Meta ads", "detail": "Social and Meta ads managed on the same MatchCraft platform, per Digital Med Spa."},
+    {"name": "Social media", "detail": "Organic social content and posting with AI-assisted tools, per Digital Med Spa."},
+    {"name": "Reviews", "detail": "Reputation AI: automated review requests by email and SMS, AI review replies posted to Google and Facebook, and NPS surveys, per Digital Med Spa."},
+    {"name": "Lead follow-up", "detail": "Conversations AI in three plans: Standard (web chat, WhatsApp, Facebook, Instagram, email), Professional (adds SMS and missed-call text-back) and Premium (adds an AI voice receptionist, 300 minutes a month), per Digital Med Spa. Also a CRM AI that logs calls and meetings."},
+    {"name": "Event lead follow-up", "detail": "Automated follow-up campaigns after events, per Digital Med Spa."},
+    {"name": "Analytics and reporting", "detail": "Monthly custom dashboard with month-over-month comparisons and a plain-English report with next steps, per Digital Med Spa."},
+    {"name": "Business coaching", "detail": "Business and operations consulting, such as membership programs and pricing reviews, per its case studies."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices are published. Every service page says \"contact us for investment levels\" or \"request a proposal\". Known terms: website builds require a minimum 3-month hosting and maintenance plan; the Premium AI plan includes 300 voice minutes a month, with overage of about $0.10 a minute after mid-2026, per Digital Med Spa. An \"AI Rent to Own Website\" item is in the menu, but its page shows the general AI services content with no rent-to-own details.",
+    "source": "https://www.digitalmedspa.net/web-design-cro ; https://www.digitalmedspa.net/ai-conversations"
+  },
+  "contract": "Not stated for marketing services. Websites need at least a 3-month maintenance plan. Its SEO page says campaigns \"benefit from a 6 to 9 month commitment\" but does not call that a contract term.",
+  "ownership": "Not stated as a policy. A case study (Studio Rox) highlights restoring a client's full ownership of a website a past vendor had locked, \"no lock-in\", and its AI page says \"your client data stays yours.\"",
+  "reporting": "Monthly dashboard with month-over-month comparisons plus a plain-English PDF summary; live executive reports for SEO (GA4, Search Console, listings, 10 tracked keywords, updated weekly); live ad dashboard with a 30-minute monthly review with an ads specialist, per Digital Med Spa.",
+  "tools": "Vendasta-based products named on the site: MatchCraft (ads), Local SEO Pro, Executive Report, Reputation AI, Conversations AI, CRM AI and the Business App client portal. Websites built on WordPress. Founder lists Google Ads, Analytics and Tag Manager certifications. Founder is an ISPA member.",
+  "clientsClaimed": null,
+  "resultsClaims": [
+    {"claim": "Homepage shows +46% new website visitors, +148% organic search, +76% website conversions and 5.0 average review score, next to an Activated Beauty and Wellness testimonial. The case study page gives different numbers for that client.", "source": "https://www.digitalmedspa.net/"},
+    {"claim": "Typical 20-40% year-over-year growth in organic leads after 6 to 9 months of SEO, per Digital Med Spa.", "source": "https://www.digitalmedspa.net/seo-local-search"}
+  ],
+  "caseStudies": [
+    {"client": "Activated Beauty and Wellness (holistic aesthetics)", "result": "Per Digital Med Spa: new website with e-commerce and a membership program; 46 new users in the first three weeks; Q1 to Q2 2025 gains such as 61.1% more direct users and 41.3% more pageviews. The case studies page lists larger figures (156% direct visitors, 200% total users).", "source": "https://www.digitalmedspa.net/casestudy-activatedbeautyandwellness"},
+    {"client": "Aspire Health & Nutrition, Raynham, MA (functional nutrition clinic)", "result": "Per Digital Med Spa: redesign, social and GBP setup; 69% more GBP impressions and 102% more website clicks from GBP in month 1.", "source": "https://www.digitalmedspa.net/case-studies"},
+    {"client": "Studio Rox, Northern Arizona (plasma fibroblast studio)", "result": "Per Digital Med Spa: rebuilt website after a past vendor locked the owner out, 8 new pages, Vagaro booking embedded; 40% monthly increase in direct visitors.", "source": "https://www.digitalmedspa.net/case-studies"}
+  ],
+  "process": [
+    "Free discovery call (15 to 45 minutes depending on the page). Per the agency, it audits your presence before the call and you keep the insights.",
+    "Custom strategy audit using AI competitive analysis tools.",
+    "Launch and build: website, campaigns, content and systems.",
+    "Grow and optimize: ongoing management and reporting. The agency says owners need little more than a monthly review call.",
+    "For SEO, access to GBP, GA4, Search Console and the website must be shared by the onboarding call."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Founder and CEO Devon Kirk lists an active Texas aesthetician license (#1704207), 10 years owning a clinical day spa, a blow dry bar and an e-commerce skincare brand, and a master's degree in digital marketing (per Digital Med Spa).",
+    "Before the agency, Devon led digital campaigns at Chernoff Newman, a Southeast agency, per Digital Med Spa; several testimonials are from former Chernoff Newman colleagues.",
+    "Co-author of The Little Black Book of the Beauty Biz, Volume 1 (per Digital Med Spa).",
+    "Has a member offer page for the International SPA Association (ISPA)."
+  ],
+  "caveats": [
+    "No published pricing or contract terms for any service.",
+    "None of the published case studies is a med spa. They are a holistic aesthetics studio, a functional nutrition clinic and a plasma fibroblast studio.",
+    "Ads, reputation, AI chat and SEO reporting run on Vendasta white-label tools, and the site says MatchCraft specialists manage ad campaigns. Ask who actually runs your ads and what you keep if you leave.",
+    "Mixed focus: also serves day spas, wellness clinics, schools and vendors that sell to med spas.",
+    "Team size is not stated. Most testimonials are about Devon personally, and the careers page recruits commission-only outside sales contractors.",
+    "Numbers conflict across pages: founder experience is given as 30+ and 35 years; homepage result figures differ from the case study pages.",
+    "The \"AI Rent to Own Website\" offer has no terms or details on its page.",
+    "Website builds require a monthly maintenance plan (minimum 3 months)."
+  ],
+  "faq": [
+    ["Does Digital Med Spa publish prices?", "No. All services are quoted after a discovery call or proposal."],
+    ["Who runs Digital Med Spa?", "Founder and CEO Devon Kirk, a licensed medical aesthetician and former day spa owner, per the agency."],
+    ["Does it have an AI receptionist?", "Yes. Its Premium Conversations AI plan includes an AI voice receptionist with 300 minutes a month, plus chat and text on lower plans."],
+    ["Who manages the ads?", "Per its site, campaigns run on Vendasta's MatchCraft platform and MatchCraft's ad specialists handle setup and optimization, with Digital Med Spa adding industry knowledge."],
+    ["Is there a contract?", "Not stated, except that new websites need at least 3 months of paid maintenance. SEO is pitched as a 6 to 9 month effort."],
+    ["Has it worked with med spas?", "Its published case studies are aesthetic and wellness studios, not med spas. Ask for med spa references."]
+  ],
+  "sources": [
+    "https://www.digitalmedspa.net/",
+    "https://www.digitalmedspa.net/about-us",
+    "https://www.digitalmedspa.net/ai-services",
+    "https://www.digitalmedspa.net/ai-conversations",
+    "https://www.digitalmedspa.net/web-design-cro",
+    "https://www.digitalmedspa.net/copy-of-web-design-cro",
+    "https://www.digitalmedspa.net/seo-local-search",
+    "https://www.digitalmedspa.net/paid-ads",
+    "https://www.digitalmedspa.net/ai-reputation-management",
+    "https://www.digitalmedspa.net/analytics",
+    "https://www.digitalmedspa.net/case-studies",
+    "https://www.digitalmedspa.net/casestudy-activatedbeautyandwellness",
+    "https://www.digitalmedspa.net/copy-of-cast-study-studio-rox",
+    "https://www.digitalmedspa.net/testimonials",
+    "https://www.digitalmedspa.net/contact-us",
+    "https://www.digitalmedspa.net/careers",
+    "https://www.digitalmedspa.net/digtial-med-spa",
+    "https://www.digitalmedspa.net/exclusive-offer-for-ispa-members"
+  ]
+}

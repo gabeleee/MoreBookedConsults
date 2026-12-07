@@ -1,0 +1,714 @@
+{
+ "services": [
+  "Websites",
+  "SEO",
+  "Google Ads",
+  "Meta ads",
+  "Social media",
+  "Email and text",
+  "Lead follow-up",
+  "Branding",
+  "Photo and video",
+  "Reviews"
+ ],
+ "agencies": [
+  {
+   "slug": "etna-interactive",
+   "name": "Etna Interactive",
+   "url": "https://www.etnainteractive.com/",
+   "logo": "etna.png",
+   "score": 4.6,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Aesthetics and plastic surgery",
+   "hq": "Remote team, San Luis Obispo, CA",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Email and text",
+    "Lead follow-up",
+    "Photo and video",
+    "Reviews"
+   ],
+   "oneLiner": "A full-service agency for aesthetic practices since 2002, with its own lead tracking, call tracking and before and after gallery tools.",
+   "bestFor": "Established spas and surgical practices that want one team to run everything.",
+   "pros": [
+    "More than 20 years in aesthetics",
+    "In-house tools for leads, calls and reviews",
+    "Google Premier Partner"
+   ],
+   "cons": [
+    "No published pricing",
+    "Built for bigger budgets, by its own account"
+   ],
+   "claim": "A 10 to 1 average first-year return, based on audited lead data.",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "growth99",
+   "name": "Growth99",
+   "url": "https://growth99.com/",
+   "logo": "growth99.svg",
+   "score": 4.5,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Aesthetics and wellness",
+   "hq": "Not stated",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Email and text",
+    "Lead follow-up",
+    "Reviews"
+   ],
+   "oneLiner": "A marketing platform plus done-for-you services for aesthetic and wellness practices, including a CRM, inbox, texting, reviews and an AI chatbot.",
+   "bestFor": "Spas that want software and marketing from the same company.",
+   "pros": [
+    "Its own CRM, inbox and review tools",
+    "Paid ad tiers sized by ad spend",
+    "Websites included on higher plans"
+   ],
+   "cons": [
+    "No published pricing",
+    "Several add-ons, like multi-location and ADA compliance"
+   ],
+   "claim": "",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "aesthetix-media",
+   "name": "Aesthetix Media",
+   "url": "https://aesthetixmedia.com/",
+   "logo": "aesthetix-media.png",
+   "score": 4.5,
+   "price": "$1,500/mo",
+   "priceNum": 1500,
+   "contract": "Month to month",
+   "mtm": true,
+   "focus": "Med spas only",
+   "hq": "Not stated",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Email and text",
+    "Lead follow-up",
+    "Branding",
+    "Reviews"
+   ],
+   "oneLiner": "A med spa only agency that publishes its packages, from a one-channel Launch plan to multi-channel growth plans.",
+   "bestFor": "Owners who want clear prices and no long contract.",
+   "pros": [
+    "Published prices on every tier",
+    "Month to month",
+    "Says it never marks up your ad spend"
+   ],
+   "cons": [
+    "$500 setup fee and separate ad spend",
+    "Its CRM costs extra ($297 to $797/mo)"
+   ],
+   "claim": "Exclusively med spas.",
+   "priceNote": "Launch plan, one ad channel, plus $500 setup. Suggested ad spend $1,000+/mo.",
+   "badge": ""
+  },
+  {
+   "slug": "incredible-marketing",
+   "name": "Incredible Marketing",
+   "url": "https://www.incrediblemarketing.com/",
+   "logo": "incredible.png",
+   "score": 4.4,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "No long-term contract, 60-day notice",
+   "mtm": true,
+   "focus": "Aesthetics and plastic surgery",
+   "hq": "Lake Forest, CA",
+   "services": [
+    "Websites",
+    "SEO",
+    "Social media"
+   ],
+   "oneLiner": "An aesthetics agency known for custom websites and SEO, with a three-month onboarding and a dedicated team of 3 to 7 people.",
+   "bestFor": "Practices that care most about a custom website and ranking on Google.",
+   "pros": [
+    "No long-term contract",
+    "You own your website and content",
+    "Dedicated team for each client"
+   ],
+   "cons": [
+    "No published pricing",
+    "60 days' notice to cancel",
+    "Paid ads aren't listed as a core service"
+   ],
+   "claim": "More than 1,000 practices helped.",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "aesthera",
+   "name": "Aesthera Marketing",
+   "url": "https://aestheramarketing.com/",
+   "logo": "aesthera.png",
+   "score": 4.3,
+   "price": "$1,500/mo",
+   "priceNum": 1500,
+   "contract": "Month to month",
+   "mtm": true,
+   "focus": "Med spas and aesthetics",
+   "hq": "Los Angeles, CA",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Email and text"
+   ],
+   "oneLiner": "A med spa marketing brand launched in 2026 by an LA agency, with published plans built around paid ads.",
+   "bestFor": "Spas that want ads managed month to month with clear pricing.",
+   "pros": [
+    "Published prices",
+    "Month to month",
+    "Adds AI search optimization on higher plans"
+   ],
+   "cons": [
+    "$2,000 setup fee on the starter plan",
+    "New brand, launched in 2026"
+   ],
+   "claim": "",
+   "priceNote": "Essentials, one paid ad channel, plus $2,000 setup. Recommended ad spend $1,500/mo.",
+   "badge": ""
+  },
+  {
+   "slug": "studio-3-marketing",
+   "name": "Studio 3 Marketing",
+   "url": "https://www.studio3marketing.com/",
+   "logo": "studio-3-marketing.jpg",
+   "score": 4.3,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Aesthetics and plastic surgery",
+   "hq": "Austin, TX",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Email and text",
+    "Lead follow-up",
+    "Branding",
+    "Photo and video"
+   ],
+   "oneLiner": "A large aesthetics agency with its own LeadLoop lead management software and patient acquisition coaching.",
+   "bestFor": "Multi-location spas and surgical practices that want a big team.",
+   "pros": [
+    "Own lead management software",
+    "Coaching for your front desk",
+    "Offices in Austin, LA and Tampa"
+   ],
+   "cons": [
+    "No published pricing",
+    "Large agency, so ask who works on your account"
+   ],
+   "claim": "96% client retention and more than 200 in-house staff.",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "patientgain",
+   "name": "PatientGain",
+   "url": "https://www.patientgain.com/",
+   "logo": "patientgain.png",
+   "score": 4.2,
+   "price": "$799/mo",
+   "priceNum": 799,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Medical and dental, with a med spa plan",
+   "hq": "Not stated",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Email and text",
+    "Lead follow-up",
+    "Reviews"
+   ],
+   "oneLiner": "A practice marketing company with a website and SEO plan, its own CRM and add-on apps for chat, texting and social.",
+   "bestFor": "Budget-minded spas that want a website, SEO and a CRM for under $1,000 a month.",
+   "pros": [
+    "Lowest published starting price here",
+    "No setup fees, per PatientGain",
+    "Add-on apps you can pick"
+   ],
+   "cons": [
+    "Charges 18% of ad spend to manage ads",
+    "Prices differ between its pricing and med spa pages"
+   ],
+   "claim": "",
+   "priceNote": "Gold plan with website and SEO. Ads cost an 18% fee on top of ad spend.",
+   "badge": ""
+  },
+  {
+   "slug": "plastix-marketing",
+   "name": "Plastix Marketing",
+   "url": "https://plastixmarketing.com/",
+   "logo": "plastix.png",
+   "score": 4.2,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Aesthetics and plastic surgery",
+   "hq": "Greenville, SC",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Lead follow-up",
+    "Branding",
+    "Photo and video"
+   ],
+   "oneLiner": "An aesthetics agency with a client portal, automation and CRM support, plus branding and video.",
+   "bestFor": "Practices with $5,000+ a month to spend on marketing.",
+   "pros": [
+    "Client portal to see results",
+    "Branding and video in-house",
+    "Google Partner"
+   ],
+   "cons": [
+    "No published pricing",
+    "Budget bands start at under $5,000/mo"
+   ],
+   "claim": "Clients stay an average of 3.2 years.",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "the-medspa-society",
+   "name": "The MedSpa Society",
+   "url": "https://themedspasociety.com/",
+   "logo": "medspasociety.png",
+   "score": 4.2,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Med spas only",
+   "hq": "Not stated",
+   "services": [
+    "Branding",
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Email and text",
+    "Lead follow-up"
+   ],
+   "oneLiner": "A boutique branding and growth agency that works only with aesthetics and wellness businesses.",
+   "bestFor": "New or rebranding spas that want a strong brand before ads.",
+   "pros": [
+    "Med spa only",
+    "Brand and website first",
+    "Lead follow-up system with missed-call text-back"
+   ],
+   "cons": [
+    "No published pricing",
+    "Apply-to-work-with-us process"
+   ],
+   "claim": "",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "salt-marketing",
+   "name": "Salt Marketing",
+   "url": "https://saltmarketing.co/",
+   "logo": "salt-marketing.png",
+   "score": 4.1,
+   "price": "$2,750/mo",
+   "priceNum": 2750,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Med spas and wellness",
+   "hq": "Not stated",
+   "services": [
+    "Websites",
+    "SEO",
+    "Social media",
+    "Email and text",
+    "Lead follow-up",
+    "Branding",
+    "Photo and video"
+   ],
+   "oneLiner": "A med spa and wellness agency focused on messaging, email and follow-up, with a do-it-yourself membership too.",
+   "bestFor": "Spas that want better messaging and follow-up, not just more ads.",
+   "pros": [
+    "Published starting price",
+    "One practice per market",
+    "Also offers a DIY membership"
+   ],
+   "cons": [
+    "Paid ads aren't listed as a core service",
+    "Contract terms not stated"
+   ],
+   "claim": "",
+   "priceNote": "Full-service Growth Accelerator.",
+   "badge": ""
+  },
+  {
+   "slug": "the-med-spa-agency",
+   "name": "The Med Spa Agency",
+   "url": "https://themedspaagency.com/",
+   "logo": "the-med-spa-agency.jpg",
+   "score": 4.1,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Med spas only",
+   "hq": "Not stated",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Email and text",
+    "Reviews"
+   ],
+   "oneLiner": "A med spa agency led by a former med spa practice manager, offering websites, SEO, ads, social and email.",
+   "bestFor": "Owners who want an agency that knows the front desk side of a spa.",
+   "pros": [
+    "Med spa only",
+    "Run by a former practice manager",
+    "Free marketing budget calculator"
+   ],
+   "cons": [
+    "No published pricing",
+    "Contract terms not stated"
+   ],
+   "claim": "",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "clinicgrower",
+   "name": "ClinicGrower",
+   "url": "https://clinicgrower.com/",
+   "logo": "clinicgrower.png",
+   "score": 4.0,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Aesthetics and plastic surgery",
+   "hq": "Tampa, FL",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Lead follow-up"
+   ],
+   "oneLiner": "An aesthetics agency with a HIPAA-compliant booking call center, plus a coaching program for newer spas.",
+   "bestFor": "Established spas that want help turning leads into booked consults.",
+   "pros": [
+    "Call center to book your leads",
+    "Works with your EMR or scheduling system",
+    "Coaching option for newer spas"
+   ],
+   "cons": [
+    "Claims guaranteed results without stating terms",
+    "No published pricing"
+   ],
+   "claim": "Guaranteed results (no terms given).",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "pronk",
+   "name": "Pronk MedSpa Marketing",
+   "url": "https://pronkmedspamarketing.com/",
+   "logo": "pronk.png",
+   "score": 4.0,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Med spas only",
+   "hq": "Florida",
+   "services": [
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Email and text",
+    "Lead follow-up",
+    "Reviews"
+   ],
+   "oneLiner": "A med spa agency built around Google Business Profile, local SEO and win-back campaigns, taking one practice per city.",
+   "bestFor": "Single-location spas that want to win their local Google results.",
+   "pros": [
+    "One practice per city",
+    "Strong local Google focus",
+    "Free audit with no card needed"
+   ],
+   "cons": [
+    "No published pricing",
+    "Websites aren't listed as a core service"
+   ],
+   "claim": "One practice per city, no exceptions.",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "digital-med-spa",
+   "name": "Digital Med Spa",
+   "url": "https://www.digitalmedspa.net/",
+   "logo": "digital-med-spa.png",
+   "score": 3.9,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Med spas and aesthetics",
+   "hq": "Not stated",
+   "services": [
+    "Websites",
+    "SEO",
+    "Google Ads",
+    "Meta ads",
+    "Social media",
+    "Lead follow-up",
+    "Reviews"
+   ],
+   "oneLiner": "An agency founded by a licensed aesthetician, with its own AI CRM and AI receptionist service.",
+   "bestFor": "Smaller spas that want marketing plus an AI receptionist.",
+   "pros": [
+    "Founder has run a spa",
+    "AI receptionist and CRM included",
+    "Rent-to-own website option"
+   ],
+   "cons": [
+    "No published pricing",
+    "Results it shows aren't tied to named clients"
+   ],
+   "claim": "",
+   "priceNote": "",
+   "badge": ""
+  },
+  {
+   "slug": "medspamarketing",
+   "name": "MedSpaMarketing.com",
+   "url": "https://medspamarketing.com/",
+   "logo": "medspamarketing.png",
+   "score": 3.8,
+   "price": "Quote",
+   "priceNum": null,
+   "contract": "Not stated",
+   "mtm": false,
+   "focus": "Med spas",
+   "hq": "Boca Raton, FL",
+   "services": [
+    "Websites",
+    "Google Ads",
+    "Meta ads",
+    "Email and text"
+   ],
+   "oneLiner": "A paid ads and funnel agency for med spas that offers a lead guarantee.",
+   "bestFor": "Spas that mainly want Facebook and Google ads with landing pages.",
+   "pros": [
+    "Clear lead guarantee with stated terms",
+    "Ads plus landing pages and automation",
+    "Facebook Marketing Partner"
+   ],
+   "cons": [
+    "No published pricing",
+    "Guarantee counts leads, not booked patients"
+   ],
+   "claim": "30 leads a month after 90 days, or a free month and covered ad spend.",
+   "priceNote": "",
+   "badge": ""
+  }
+ ],
+ "quick": [
+  "Google Ads",
+  "Meta ads",
+  "SEO",
+  "Websites",
+  "Social media",
+  "Lead follow-up"
+ ],
+ "picks": [
+  {
+   "slug": "etna-interactive",
+   "badge": "Best full service",
+   "why": "More than 20 years in aesthetics, with its own tools for leads, calls and reviews."
+  },
+  {
+   "slug": "growth99",
+   "badge": "Best software + marketing",
+   "why": "A CRM, inbox and review tools come with the marketing services."
+  },
+  {
+   "slug": "aesthetix-media",
+   "badge": "Best clear pricing",
+   "why": "Med spa only, published prices on every plan, and month to month."
+  },
+  {
+   "slug": "patientgain",
+   "badge": "Best on a budget",
+   "why": "A website, SEO and a CRM from $799 a month."
+  }
+ ],
+ "costIntro": "Most agencies quote after a call, but the ones that publish prices start between $799 and $2,750 a month before ad spend.",
+ "costNotes": [
+  [
+   "Ad spend is separate",
+   "Agency fees don't include what you pay Google or Meta, and several agencies here suggest $1,000 to $1,500 a month in ad spend to start."
+  ],
+  [
+   "Watch for setup fees",
+   "Published setup fees run from $0 to $5,000, depending on the plan."
+  ],
+  [
+   "Ask how ad fees work",
+   "Some agencies charge a percentage of ad spend, like PatientGain's 18%, while others charge a flat fee and say they never mark up your spend."
+  ],
+  [
+   "Websites can be extra",
+   "Several agencies sell websites separately, starting around $5,000 at Aesthetix Media."
+  ]
+ ],
+ "questions": [
+  [
+   "Who will actually work on my account?",
+   "Ask for the names and roles of the people doing the work each month, and how many other spas they handle."
+  ],
+  [
+   "Do I own my ad accounts, website and data?",
+   "You should own your Google Ads, Meta ads, website and patient lists, so you can leave without starting over."
+  ],
+  [
+   "What do you count as a lead, and will you track booked patients?",
+   "A form fill is not a booked patient, so ask how they'll measure consults and revenue, not just clicks."
+  ],
+  [
+   "How long is the contract, and how do I cancel?",
+   "Get the minimum term and notice period in writing before you sign."
+  ],
+  [
+   "What's the total monthly cost, including ad spend and add-ons?",
+   "Add the agency fee, ad spend, setup fees, software and any percentage of spend."
+  ],
+  [
+   "Do you work with other spas near me?",
+   "Some agencies take one practice per market, which keeps them from bidding against you."
+  ],
+  [
+   "How fast do you follow up on leads?",
+   "Ask who calls or texts new leads, how fast, and whether that's included."
+  ],
+  [
+   "Can I talk to two current med spa clients?",
+   "A good agency will connect you with spas like yours, not just send a case study."
+  ]
+ ],
+ "redFlags": [
+  [
+   "Guaranteed rankings or results with no terms.",
+   "Nobody controls Google, so ask exactly what happens if they miss."
+  ],
+  [
+   "They own your ad account or website.",
+   "If you leave, you could lose your ad history or your site."
+  ],
+  [
+   "Long contracts on day one.",
+   "A 12-month lock-in before they've proven anything puts all the risk on you."
+  ],
+  [
+   "Reports full of clicks and impressions.",
+   "You need booked consults and revenue, not vanity numbers."
+  ],
+  [
+   "No med spa clients you can call.",
+   "Med spa ads have strict rules on before and after photos and claims, so experience matters."
+  ],
+  [
+   "A hidden percentage of ad spend.",
+   "Ask whether the fee is flat or grows as you spend more."
+  ]
+ ],
+ "weights": [
+  [
+   "30%",
+   "Med spa focus and results",
+   "How much of their work is med spas, and how they prove results."
+  ],
+  [
+   "20%",
+   "Services",
+   "How much of your marketing they can handle in one place."
+  ],
+  [
+   "20%",
+   "Pricing clarity",
+   "Whether prices, setup fees and ad fees are clear up front."
+  ],
+  [
+   "15%",
+   "Contract terms",
+   "How easy it is to leave if it isn't working."
+  ],
+  [
+   "15%",
+   "Ownership and reporting",
+   "Whether you own your accounts and see booked patients, not just clicks."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does a med spa marketing agency cost?",
+   "Agencies that publish prices start between $799 and $2,750 a month, before ad spend and setup fees. Most agencies quote after a call."
+  ],
+  [
+   "How much should a med spa spend on ads?",
+   "Several agencies here suggest starting with $1,000 to $1,500 a month in ad spend for one channel, on top of the agency fee."
+  ],
+  [
+   "Should I hire a med spa specialist or a general agency?",
+   "A specialist already knows the ad rules for aesthetic treatments and what converts for med spas, which usually means a faster start."
+  ],
+  [
+   "Do med spa agencies require contracts?",
+   "It varies. Aesthetix Media and Aesthera work month to month, Incredible Marketing has no long-term contract with 60 days' notice, and most others don't publish terms."
+  ],
+  [
+   "How do you make money?",
+   "Reading reviews and getting matched is free for owners. Agencies pay us when we introduce them to an owner who asked. None of it changes a score."
+  ]
+ ]
+}

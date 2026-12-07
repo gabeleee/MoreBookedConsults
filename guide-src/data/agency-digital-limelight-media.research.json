@@ -1,0 +1,118 @@
+{
+  "slug": "digital-limelight-media",
+  "name": "Digital Limelight Media",
+  "url": "https://dlmconversion.com/",
+  "checked": "December 2026",
+  "fit": "skip",
+  "founded": "2012, per its med spa page ('Medical practices only, since 2012'). Its About page says 'established over 14 Years.'",
+  "hq": "601 5th St. NW, Unit 201, Grand Rapids, MI 49504, with remote staff in Michigan, per its site.",
+  "teamSize": "36 people listed on its Meet the Team page (3 owners, 5 managers, 28 specialists).",
+  "focus": "Healthcare practices in general. It lists four industries: Aesthetics (plastic surgery, cosmetic surgery, dermatology, med spa), Medical (audiology, functional medicine), Dental, and Enterprise. Its med spa page says: 'Medical and aesthetic practices only.'",
+  "overview": [
+    "Digital Limelight Media (DLM) is a Grand Rapids, Michigan healthcare marketing agency that serves plastic surgeons, dentists, medical practices and med spas.",
+    "It sells SEO, AI search work, ads, websites, video, social media, email and text, and a CRM, all tied to its own DLM Insight dashboard.",
+    "Its main pitch is revenue reporting: it connects to a practice's EMR (it names Symplast and ModMed) so owners can see which campaigns led to booked treatments."
+  ],
+  "services": [
+    {"name": "SEO", "detail": "Treatment pages, local SEO and Google Business Profile, medical backlinks and technical SEO, with rank-to-booking reporting."},
+    {"name": "AI search (GEO)", "detail": "Schema, llms.txt and content structure meant to get a practice cited in AI Overviews, ChatGPT, Claude and Gemini."},
+    {"name": "Google Ads", "detail": "Campaigns built around high-margin treatments, with calls and forms tied back to bookings."},
+    {"name": "Meta ads", "detail": "Paid social and video on Meta, Instagram, TikTok and YouTube."},
+    {"name": "Websites", "detail": "Custom websites (its case studies list a custom WordPress theme), plus hosting and management."},
+    {"name": "Lead follow-up", "detail": "Its own CRM and IRIS, a HIPAA-minded text inbox inside DLM Insight with automated text drips and reminders."},
+    {"name": "Email and text", "detail": "Email and SMS drip automations and patient reactivation campaigns."},
+    {"name": "Reviews", "detail": "Reputation management and automated review generation."},
+    {"name": "Photo and video", "detail": "Video editing and production; a videographer is on staff."},
+    {"name": "Social media", "detail": "Social media marketing service page; scope not published."},
+    {"name": "Reporting", "detail": "DLM Insight dashboard with EMR integration and call tracking for revenue by source."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices on the site. Pricing is by request form. Its med spa FAQ says the free audit 'gives you a budget built from' local competitor spend, 'not from a package tier.'",
+    "source": "https://dlmconversion.com/request-pricing/"
+  },
+  "contract": "'No long-term contracts,' per its med spa and med spa SEO pages ('What happens if I want to leave? You leave.'). Notice period is not published.",
+  "ownership": null,
+  "reporting": "Monthly report in DLM Insight that it says 'reads like a P&L,' tying ad spend, calls and forms to the booking system and EMR. It says it reports against 90-day booking and revenue targets.",
+  "tools": "DLM Insight (own dashboard and CRM), IRIS text inbox, its own AI it calls 'Core', call tracking, EMR integrations with Symplast and ModMed named.",
+  "clientsClaimed": "'We partner with over 200 Clients' and '2 Million +' lifetime leads, per its About page. Its med spa page says '200+ medical practices grown.'",
+  "resultsClaims": [
+    {"claim": "'95% client retention, with no long-term contracts.'", "source": "https://dlmconversion.com/aesthetic-marketing/med-spa-marketing-agency/"},
+    {"claim": "Google Partner agency (the med spa SEO page says 'Google Premier Partner'). Not checked in Google's directory.", "source": "https://dlmconversion.com/aesthetic-marketing/seo-for-med-spas/"},
+    {"claim": "'Google Ads produce bookings within the first 30 days. SEO and AI search visibility compound over 3 to 6 months.'", "source": "https://dlmconversion.com/aesthetic-marketing/med-spa-marketing-agency/"},
+    {"claim": "Signs a BAA and keeps protected health information away from ad platforms.", "source": "https://dlmconversion.com/aesthetic-marketing/med-spa-marketing-agency/"}
+  ],
+  "caseStudies": [
+    {"client": "Care Plastic Surgery (Cary, NC)", "result": "'4,085% ROI on New Patient Acquisition,' measured with EMR integration; 442% more conversions and 203% more web traffic over 12 months, per DLM.", "source": "https://dlmconversion.com/case-studies/care-plastic-surgery/"},
+    {"client": "Janiga MDs Plastic Surgery and Cosmetic Center (Reno, NV)", "result": "Site lead rate went from 0.50% to 5% of traffic; 'estimated 603% ROI' in 12 months, based on an assumed $459 patient value and 25% lead-to-patient rate, per DLM.", "source": "https://dlmconversion.com/case-studies/janiga-mds/"},
+    {"client": "Grand Street Dental (Brooklyn, NY)", "result": "Ranked #1 for most target dental keywords after 4 months; 543% more conversions and 180% more traffic in 12 months, per DLM.", "source": "https://dlmconversion.com/case-studies/grand-street-dental/"},
+    {"client": "Hello Smooth Med Spa (Jacksonville, FL) and Zi MedSpa (North Tampa, FL)", "result": "Shown on its med spa page as website and local search projects. No results or full case study pages were found.", "source": "https://dlmconversion.com/aesthetic-marketing/med-spa-marketing-agency/"}
+  ],
+  "process": [
+    "Free marketing audit: rankings, ad account, site speed and AI search visibility versus local competitors.",
+    "90-day growth plan with booking and revenue targets that you approve before spend starts.",
+    "Launch campaigns, connect DLM Insight to your booking system, and report monthly."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Revenue reporting tied to the EMR is its main difference; it names Symplast and ModMed integrations.",
+    "Says no long-term contracts and claims 95% client retention.",
+    "Builds its own tools: DLM Insight dashboard, IRIS texting and an in-house AI.",
+    "Named staff of 36 with in-house design, content, paid ads and video."
+  ],
+  "caveats": [
+    "Fit: skip. DLM is a general healthcare agency. Med spa is one sub-page under Aesthetics, next to plastic surgery, dental, audiology, functional medicine and an Enterprise page that mentions Fortune 500 and revenue cycle management. Most of its case studies and reviews are plastic surgery and dental.",
+    "No med spa case study with results. The two med spa clients shown have no numbers or full write-ups.",
+    "The 'Revenue attributed' dashboards on its med spa pages are samples; the site labels them 'illustrative.'",
+    "Small copy slips: the med spa page lists 'Plastic surgery SEO' as its med spa SEO service, and one page says Google Partner while another says Google Premier Partner.",
+    "'Medical practices only' sits next to an Enterprise and corporate marketing page.",
+    "No pricing published."
+  ],
+  "faq": [
+    ["How much does Digital Limelight Media cost?", "It does not publish prices. You request a quote, and it says budgets come from a free audit of your local market, not package tiers."],
+    ["Does DLM require a long-term contract?", "Its med spa pages say no long-term contracts. The notice period is not published."],
+    ["Does DLM only work with med spas?", "No. It serves plastic surgery, dermatology, med spas, dental, other medical practices and enterprise clients."],
+    ["Can DLM track revenue from my EMR?", "It says yes, through its DLM Insight dashboard, and names Symplast and ModMed integrations."],
+    ["Is DLM HIPAA-compliant?", "It says its tracking, CRM and reporting keep protected health information away from ad platforms, and that it signs a BAA."]
+  ],
+  "sources": [
+    "https://dlmconversion.com/",
+    "https://dlmconversion.com/about-us/",
+    "https://dlmconversion.com/about-us/meet-the-team/",
+    "https://dlmconversion.com/about-us/testimonials/",
+    "https://dlmconversion.com/aesthetic-marketing/",
+    "https://dlmconversion.com/aesthetic-marketing/med-spa-marketing-agency/",
+    "https://dlmconversion.com/aesthetic-marketing/seo-for-med-spas/",
+    "https://dlmconversion.com/case-studies/",
+    "https://dlmconversion.com/case-studies/care-plastic-surgery/",
+    "https://dlmconversion.com/case-studies/janiga-mds/",
+    "https://dlmconversion.com/case-studies/grand-street-dental/",
+    "https://dlmconversion.com/reporting-and-retention-services/emr-integration-for-revenue-reporting/",
+    "https://dlmconversion.com/lead-management-services/iris-conversational-ai/",
+    "https://dlmconversion.com/enterprise-corporate-marketing/",
+    "https://dlmconversion.com/request-pricing/",
+    "https://dlmconversion.com/terms-of-service/"
+  ],
+  "listEntry": {
+    "slug": "digital-limelight-media",
+    "name": "Digital Limelight Media",
+    "url": "https://dlmconversion.com/",
+    "logo": "digital-limelight-media.png",
+    "score": null,
+    "price": "Quote",
+    "priceNum": null,
+    "contract": "No long-term contract",
+    "mtm": true,
+    "focus": "Healthcare, incl. aesthetics",
+    "hq": "Grand Rapids, MI",
+    "services": ["Websites", "SEO", "Google Ads", "Meta ads", "Social media", "Email and text", "Lead follow-up", "Photo and video", "Reviews"],
+    "oneLiner": "A Michigan healthcare agency that ties SEO, ads and AI search to booked revenue through its own EMR-linked dashboard.",
+    "bestFor": "Practices that want revenue reporting from their EMR, especially on Symplast or ModMed.",
+    "pros": ["EMR-linked revenue reporting", "No long-term contracts, per DLM", "Large in-house team with video and design"],
+    "cons": ["General healthcare agency; med spas are a small part", "No med spa case study with results", "No published pricing"],
+    "claim": "Med Spa Marketing Agency That Reports on Booked Treatments, Not Clicks",
+    "priceNote": "Quote only, based on a free market audit.",
+    "badge": ""
+  }
+}

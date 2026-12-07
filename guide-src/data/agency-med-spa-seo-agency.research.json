@@ -1,0 +1,244 @@
+{
+ "slug": "med-spa-seo-agency",
+ "name": "Med Spa SEO Agency",
+ "url": "https://www.medspaseoagency.com/",
+ "checked": "December 2026",
+ "fit": "add",
+ "founded": null,
+ "hq": null,
+ "teamSize": "Not stated. Run by Saif Khan, who calls himself a Business Growth Expert and refers to \"my team and I\". The site reads as a small, founder-led shop.",
+ "focus": "SEO for med spas and aesthetic clinics only. In its words: \"The only SEO agency built exclusively for medical spas, aesthetic clinics, and wellness centers.\" Serves clients in the USA, UK, Canada and Australia.",
+ "overview": [
+  "Med Spa SEO Agency is a small, SEO-first shop run by Saif Khan that works only with med spas and aesthetic clinics.",
+  "It does local SEO, Google Business Profile work, treatment pages, link building, reviews and AI search work, and also offers paid ads and web design.",
+  "What stands out is the low published price (from $950 a month, month to month) and a detailed Donna Bella Laser case study that labels every figure with its date window."
+ ],
+ "services": [
+  {
+   "name": "Local SEO and Google Business Profile",
+   "detail": "Profile categories, services, photos and posts, plus map rankings for treatment \"near me\" searches, per Med Spa SEO Agency."
+  },
+  {
+   "name": "Treatment pages",
+   "detail": "One page for each treatment the spa offers, written for how patients search, with internal links, per Med Spa SEO Agency."
+  },
+  {
+   "name": "Technical SEO",
+   "detail": "Crawl paths, indexing, speed, mobile layout and schema on treatment pages, per Med Spa SEO Agency."
+  },
+  {
+   "name": "Link building",
+   "detail": "Manual outreach for links from local and industry sources, plus a toxic link audit, per Med Spa SEO Agency."
+  },
+  {
+   "name": "Reviews",
+   "detail": "Steady review requests after visits and replies that do not confirm a patient's treatment in public, per Med Spa SEO Agency."
+  },
+  {
+   "name": "AI search (AIO, GEO, AEO)",
+   "detail": "Pages that answer treatment questions in plain sentences with a named expert, so ChatGPT, Perplexity and Google AI Overviews can cite them, per Med Spa SEO Agency."
+  },
+  {
+   "name": "PPC and paid ads",
+   "detail": "Google Ads and Meta campaigns on high-intent treatment keywords. The page claims Google Ads and Meta Blueprint certification and $2.4M in annual ad spend managed."
+  },
+  {
+   "name": "Web design",
+   "detail": "Med spa websites with treatment pages, booking integration and before/after galleries, per Med Spa SEO Agency."
+  },
+  {
+   "name": "Reporting",
+   "detail": "A monthly plain-language report on rankings, calls and form fills, plus monthly strategy calls, per Med Spa SEO Agency."
+  }
+ ],
+ "pricing": {
+  "published": true,
+  "plans": [
+   {
+    "name": "Gold",
+    "price": "$950/mo",
+    "setup": null,
+    "includes": [
+     "Google and Apple Maps optimization",
+     "Website SEO plus AI optimization",
+     "2 backlinks a month",
+     "4 Business Profile posts a month",
+     "Basic citations and listings",
+     "Basic web maintenance",
+     "4 blogs a month",
+     "1 press release a month"
+    ],
+    "adSpend": null
+   },
+   {
+    "name": "Platinum",
+    "price": "$1,499/mo",
+    "setup": null,
+    "includes": [
+     "Google and Apple Maps optimization",
+     "Website SEO plus AI optimization",
+     "3 backlinks a month",
+     "8 Business Profile posts a month",
+     "Manual citations",
+     "Basic web maintenance",
+     "6 blogs a month",
+     "1 press release a month"
+    ],
+    "adSpend": null
+   }
+  ],
+  "notes": "The homepage lists Gold at $950 a month (shown as down from a $1,200 regular price) and Platinum at $1,499 a month (down from $1,800). The homepage FAQ says all plans are month to month with no long-term contracts and mentions an Enterprise plan for multi-location spas, but no Enterprise price is shown. Other pages disagree: the web design page shows plans at $749, $1,337, $2,449 and $5,000+ a month, and its FAQ says Starter $500, Growth $1,500 and Enterprise $3,000. Ask for the current price in writing.",
+  "source": "https://www.medspaseoagency.com/ ; https://www.medspaseoagency.com/med-spa-web-design/"
+ },
+ "contract": "Month to month. The homepage FAQ says no long-term contracts, and the terms of service say website prices are month to month unless the written proposal says otherwise.",
+ "ownership": "Per its terms, you keep your trademarks and existing content, and once a deliverable's invoice is paid you get the right to use that deliverable for the practice. The agency keeps its methods and templates. The terms do not say who owns the Google Business Profile or analytics accounts.",
+ "reporting": "A monthly plain-language report on rankings, calls and form fills where tracking is clean, plus what comes next. The homepage also promises monthly strategy calls and a direct line to an account manager.",
+ "tools": "Case studies cite Google Search Console, Ahrefs and local map-grid rank tracking. Saif Khan lists certifications from Google, Coursera, HubSpot, Gotch SEO Academy, Semrush, Ahrefs and Anthropic (Claude).",
+ "clientsClaimed": "200+ clients served (Saif Khan's total, including agency clients he served while employed elsewhere, per the about page). 39 five-star Upwork reviews, Top Rated Plus.",
+ "resultsClaims": [
+  {
+   "claim": "Homepage says clients who keep SEO for 6+ months see an average 276% organic traffic increase and 189% growth in consultation requests, tracked in Google Analytics and Search Console across active clients.",
+   "source": "https://www.medspaseoagency.com/"
+  },
+  {
+   "claim": "Homepage claims 1,600+ keywords ranked across all clients and 115 monthly consultation requests for one client.",
+   "source": "https://www.medspaseoagency.com/"
+  },
+  {
+   "claim": "Case studies page shows 17.6% more local search visibility, 15.4% more clicks from Google and 15.1% more Business Profile actions (no client or date given).",
+   "source": "https://www.medspaseoagency.com/case-studies/"
+  }
+ ],
+ "caseStudies": [
+  {
+   "client": "Donna Bella Laser Medspa (Rockville, MD and Ashburn, VA)",
+   "result": "Per the agency: Search Console clicks for the last 12 months went from 3.41K in the September 2024 report to 14.7K in the March 2025 report. The Rockville page for \"laser hair removal\" moved from #6 in August 2024 to #1 by September 2024. Ahrefs organic keywords grew from 102 at the April 2024 audit to 4.3K by November 2024.",
+   "source": "https://www.medspaseoagency.com/case-studies/donna-bella-laser/"
+  },
+  {
+   "client": "Laser Treat Med Spa",
+   "result": "Per the agency: after 6 months, 75% more website traffic, 50% more local search visibility, 40% more bookings and consultation requests, and 30% more revenue.",
+   "source": "https://www.medspaseoagency.com/about-us/"
+  }
+ ],
+ "process": [
+  "Send your website through the contact form. The team reviews rankings, the Business Profile and technical issues, then reaches out.",
+  "Strategy call with a med spa SEO specialist, who builds a 90-day plan around your treatments, location and competitors.",
+  "The team does treatment pages, Business Profile work, content, links, reviews and AI search work on the proposal's schedule.",
+  "A monthly plain-language report on what changed and what is next."
+ ],
+ "guarantees": "None. The terms say it does not guarantee a ranking, map position, traffic number, lead count or revenue.",
+ "notable": [
+  "One of the few med spa SEO shops that publishes prices on its homepage.",
+  "The Donna Bella Laser case study names the client, shows map grids and keeps each figure tied to its own report date, which is rarer than it should be.",
+  "Saif Khan has a 5.0 rating from 39 reviews and Top Rated Plus status on Upwork, per the agency.",
+  "Appears in three of the listicles we read (Web Tonic, SEO Link Building Mastery and KKV Labs)."
+ ],
+ "caveats": [
+  "Prices conflict across pages ($950 and $1,499 on the homepage, $749 to $5,000+ on the web design page, $500 to $3,000 in another FAQ). Get the price in writing.",
+  "Experience claims do not line up: the homepage says 15+ years, the about page says 7 years on Upwork, and the PPC page says 8 years.",
+  "No address, founding year or team list. It reads as a one-person or very small operation.",
+  "The 200+ client count includes clients Saif Khan served while employed by other agencies, per his own about page.",
+  "The homepage \"As featured in\" logos (Search Engine Journal, Modern Aesthetics and others) are not linked to any article.",
+  "Terms do not say who owns your Google Business Profile or analytics accounts."
+ ],
+ "faq": [
+  [
+   "How much does Med Spa SEO Agency cost?",
+   "Its homepage lists Gold at $950 a month and Platinum at $1,499 a month. Other pages on the same site show different numbers, so confirm the price in your proposal."
+  ],
+  [
+   "Is there a contract?",
+   "No long-term contract. Plans are month to month unless your written proposal says otherwise."
+  ],
+  [
+   "Who does the work?",
+   "Founder Saif Khan and a small team. The site does not list other team members."
+  ],
+  [
+   "Does it guarantee rankings?",
+   "No. Its terms say it does not guarantee rankings, map positions, leads or revenue."
+  ],
+  [
+   "Does it do ads or websites too?",
+   "Yes. It also offers Google and Meta ads and med spa web design, but SEO is the core service."
+  ]
+ ],
+ "sources": [
+  "https://www.medspaseoagency.com/",
+  "https://www.medspaseoagency.com/about-us/",
+  "https://www.medspaseoagency.com/case-studies/",
+  "https://www.medspaseoagency.com/case-studies/donna-bella-laser/",
+  "https://www.medspaseoagency.com/med-spa-seo-services/",
+  "https://www.medspaseoagency.com/med-spa-web-design/",
+  "https://www.medspaseoagency.com/ppc-paid-ads/",
+  "https://www.medspaseoagency.com/terms-of-service/",
+  "https://www.medspaseoagency.com/contact-us/"
+ ],
+ "listEntry": {
+  "slug": "med-spa-seo-agency",
+  "name": "Med Spa SEO Agency",
+  "url": "https://www.medspaseoagency.com/",
+  "logo": "med-spa-seo-agency.png",
+  "score": null,
+  "price": "$950/mo",
+  "priceNum": 950,
+  "contract": "Month to month",
+  "mtm": true,
+  "focus": "SEO for med spas only",
+  "hq": "Not stated",
+  "services": [
+   "SEO",
+   "Reviews",
+   "Google Ads",
+   "Meta ads",
+   "Websites"
+  ],
+  "oneLiner": "A small, founder-led SEO shop for med spas with published prices from $950 a month and no contract.",
+  "bestFor": "Single-location med spas that want affordable local SEO without a long contract.",
+  "pros": [
+   "Published prices, month to month",
+   "SEO for med spas and aesthetic clinics only",
+   "Detailed, named case study with dated figures"
+  ],
+  "cons": [
+   "Prices and experience claims conflict across its own pages",
+   "Very small team with no address or team list",
+   "Account ownership is not spelled out"
+  ],
+  "claim": "Donna Bella Laser went from #6 to #1 for \"laser hair removal\" in Rockville, per the agency.",
+  "priceNote": "Homepage price. Other pages show $500 to $5,000+.",
+  "badge": ""
+ },
+ "seo": {
+  "seoPage": "https://www.medspaseoagency.com/med-spa-seo-services/",
+  "seoOnly": true,
+  "price": "$950 to $1,499/mo",
+  "priceNum": 950,
+  "minTerm": "Month to month",
+  "includes": {
+   "localSeo": true,
+   "googleBusinessProfile": true,
+   "treatmentPages": true,
+   "blogContent": true,
+   "linkBuilding": true,
+   "technicalSeo": true,
+   "aiSearch": true,
+   "citations": true,
+   "reviewsForSeo": true
+  },
+  "reporting": "Monthly plain-language report on rankings, calls and form fills, plus monthly strategy calls.",
+  "approach": "Audit first, then fix the Business Profile, location and treatment pages, reviews and tracking, then build content and links. Local SEO comes first, national later for multi-location brands.",
+  "result": {
+   "claim": "Donna Bella Laser: last-12-month Search Console clicks grew from 3.41K (September 2024 report) to 14.7K (March 2025 report), per the agency.",
+   "source": "https://www.medspaseoagency.com/case-studies/donna-bella-laser/"
+  },
+  "watchOut": "Prices differ from page to page on its own site. Get the plan, price and deliverables in writing before you start.",
+  "sources": [
+   "https://www.medspaseoagency.com/",
+   "https://www.medspaseoagency.com/med-spa-seo-services/",
+   "https://www.medspaseoagency.com/case-studies/donna-bella-laser/",
+   "https://www.medspaseoagency.com/terms-of-service/"
+  ]
+ }
+}

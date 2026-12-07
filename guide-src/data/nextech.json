@@ -1,0 +1,228 @@
+{
+ "name": "Nextech",
+ "url": "https://www.nextech.com/",
+ "by": "Aesthetic charting and practice software by",
+ "cat": "EMR & charting",
+ "catHref": "emr.html",
+ "metaDesc": "Our Nextech review for med spa owners: Aesthetic Charting, Practice+ and TouchMD, pricing, pros and cons, and alternatives.",
+ "badge": "",
+ "tags": [
+  "EHR and charting",
+  "TouchMD photos",
+  "Multi-specialty"
+ ],
+ "score": 4.1,
+ "take": "A big specialty EHR company with a med spa product.",
+ "takeRest": "Aesthetic Charting, Practice+ and TouchMD photos, sold by demo and quote.",
+ "facts": [
+  [
+   "Starting price",
+   "Quote only"
+  ],
+  [
+   "Products",
+   "Aesthetic Charting, Practice+, TouchMD"
+  ],
+  [
+   "Practices",
+   "5,500+, per Nextech"
+  ],
+  [
+   "HQ",
+   "Tampa, Florida"
+  ],
+  [
+   "Free trial",
+   "Demo only"
+  ],
+  [
+   "Best for",
+   "Practices with several specialties"
+  ],
+  [
+   "HIPAA",
+   "Yes, per Nextech"
+  ]
+ ],
+ "factsNote": "From Nextech's website, checked December 2026. Nextech does not publish prices.",
+ "overview": [
+  "Nextech makes EHR and practice software for specialties like plastic surgery, dermatology, ophthalmology and med spas.",
+  "Its med spa setup pairs Aesthetic Charting, a single-page chart, with Practice+ for scheduling, billing, payments and memberships.",
+  "TouchMD adds guided photo capture, comparisons and visual consultations."
+ ],
+ "shots": [
+  {
+   "src": "img/nextech/shot-1.webp",
+   "cap": "Today's appointments on iPad"
+  },
+  {
+   "src": "img/nextech/shot-2.webp",
+   "cap": "Consents in TouchMD"
+  },
+  {
+   "src": "img/nextech/shot-3.webp",
+   "cap": "Guided photo capture in TouchMD"
+  },
+  {
+   "src": "img/nextech/shot-4.webp",
+   "cap": "CRM overview"
+  },
+  {
+   "src": "img/nextech/shot-5.webp",
+   "cap": "Appointments on iPhone"
+  }
+ ],
+ "shotCredit": "Nextech (App Store)",
+ "whoFor": [
+  "Nextech fits practices that already use it for another specialty, like dermatology or plastic surgery, and want to add a med spa.",
+  "Standalone med spas will usually get more for less from tools built only for aesthetics."
+ ],
+ "verdict": "If your practice already runs on Nextech, adding Aesthetic Charting is the easy path. If you're starting fresh as a med spa, look at aesthetics-first tools first.",
+ "rank": "",
+ "ratings": {
+  "Charting": 4.2,
+  "Injection mapping": 3.8,
+  "Photos": 4.4,
+  "Ease of use": 3.8,
+  "Customer support": 4.0,
+  "Value for money": 3.8
+ },
+ "pros": [
+  "Single-page aesthetic chart with templates",
+  "TouchMD photos with AI camera guides",
+  "Good faith exam and delegation support",
+  "Scales across providers and locations",
+  "Backed by a large specialty EHR company"
+ ],
+ "cons": [
+  "No published pricing",
+  "Injection mapping isn't described",
+  "Several separate products to buy",
+  "Built for many specialties, not just med spas"
+ ],
+ "pricing": {
+  "lead": "Nextech doesn't publish prices for its med spa products.",
+  "nopub": "<b>Demo and quote only.</b> Aesthetic Charting, Practice+, Nextech CRM and TouchMD are sold together or separately after a demo. Ask which products are in your quote and what each costs per month.",
+  "plans": [],
+  "src": "Source: Nextech's med spa pages (nextech.com/specialties/med-spa), checked December 2026."
+ },
+ "features": {
+  "Aesthetic Charting": [
+   "Single-page customizable chart",
+   "Client summary page",
+   "Charting knowledge base",
+   "Provider treatment templates",
+   "Good faith exam and delegation support",
+   "Standard consents"
+  ],
+  "Photos (TouchMD)": [
+   "Photos in the client record",
+   "Side-by-side comparisons",
+   "AI camera guides on iPhone and iPad",
+   "Visual consultations and treatment plans"
+  ],
+  "Practice+ and payments": [
+   "Scheduling, intake and billing",
+   "Memberships",
+   "Notes and suggested services sent to the front desk",
+   "Nextech Payments",
+   "Role-based access and reports"
+  ],
+  "CRM and services": [
+   "Nextech CRM for lead follow-up",
+   "Automated follow-up",
+   "Billing services",
+   "Consulting"
+  ]
+ },
+ "fit": [
+  [
+   "Charting",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "Before and after photos",
+   "yes",
+   "Yes, TouchMD"
+  ],
+  [
+   "ePrescribe",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "Memberships",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "Online booking",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ]
+ ],
+ "alts": [
+  [
+   "aesthetic-record",
+   4.6,
+   "$15/user",
+   "Built only for med spas."
+  ],
+  [
+   "patientnow",
+   4.3,
+   "Quote",
+   "EMR with RxPhoto and marketing."
+  ],
+  [
+   "symplast",
+   4.2,
+   "Quote",
+   "Mobile EHR for plastic surgery."
+  ],
+  [
+   "zenoti",
+   4.3,
+   "Quote",
+   "Booking-first with charting, for chains."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Nextech cost for a med spa?",
+   "Nextech doesn't publish prices. Its med spa products are quoted after a demo."
+  ],
+  [
+   "What is Nextech Aesthetic Charting?",
+   "It's Nextech's med spa chart: a single customizable page with a client summary, photos and a built-in charting library."
+  ],
+  [
+   "What is TouchMD?",
+   "TouchMD is Nextech's photo and consultation tool, with AI camera guides, comparisons and visual treatment plans."
+  ],
+  [
+   "Is Nextech HIPAA compliant?",
+   "Nextech says its platform is fully HIPAA compliant, with audit trails and role-based access. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Where is Nextech based?",
+   "Nextech is based in Tampa, Florida, and says it serves more than 5,500 practices."
+  ]
+ ]
+}

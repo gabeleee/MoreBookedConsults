@@ -1,0 +1,103 @@
+{
+  "slug": "clinicgrower",
+  "name": "ClinicGrower",
+  "url": "https://clinicgrower.com/",
+  "checked": "December 2026",
+  "founded": "2017, per ClinicGrower (\"Since 2017 we have been focused on serving practices\"). Its website design page instead says it \"launched over 5 years ago\".",
+  "hq": "Tampa, FL. Legal name Practice Growth Partners, LLC dba ClinicGrower, 503 E Jackson St, Suite 203, Tampa, FL 33602 (per its Terms page).",
+  "teamSize": "About page counter says 40+ experts and the website page says its Creative team has \"40+ team members\" (per ClinicGrower). The About page names 10 people.",
+  "focus": "Medical and aesthetic practices. In its words it partners with \"Cosmetic & Plastic Surgeons, Established Medical Spas, Vein & Vascular Centers\". Also has a separate program for newer med spas doing under $30k a month.",
+  "overview": [
+    "ClinicGrower is a Tampa marketing agency for med spas, plastic surgeons and vein clinics.",
+    "It runs ads, SEO, social and websites, and adds an in-house team that calls, texts, qualifies and books your leads, plus sales coaching for your staff.",
+    "What is different is the booking call center and the clinical side: co-owner Brad Ferris is a nurse, and the agency pushes pre-paid consults so new patients put money down before they come in."
+  ],
+  "services": [
+    {"name": "Websites", "detail": "Custom websites built with its creative and performance teams, plus website maintenance and migration (domain and hosting moves), per ClinicGrower."},
+    {"name": "SEO", "detail": "SEO and local map rankings, including what it calls a local SEO \"Heatmap Strategy\", per ClinicGrower."},
+    {"name": "Google Ads", "detail": "Paid search campaigns targeted by procedure and location, managed across platforms, per ClinicGrower."},
+    {"name": "Meta ads", "detail": "Social media ad campaigns with ad design, video ads and copywriting, per ClinicGrower."},
+    {"name": "Lead follow-up", "detail": "Appointment Booking Concierge (ABC): a HIPAA-compliant team that answers and calls leads by phone, email and SMS, qualifies them, books them into your schedule, collects deposits and covers nights and weekends; bilingual agents available, per ClinicGrower."},
+    {"name": "AI chat and automation", "detail": "AI and automation tools for lead follow-up; a Google review on its site names its chatbot \"Kate\"."},
+    {"name": "Coaching", "detail": "Practice growth coaching and sales training for staff, including private 1-on-1 consulting with co-owner Brad Ferris, RN, per ClinicGrower."},
+    {"name": "Aesthetics Growth Accelerator", "detail": "A done-with-you course plus coaching for newer practices or med spas under $30k a month, aiming to reach $50k, per ClinicGrower."},
+    {"name": "Branding", "detail": "Branding is listed as part of its website design work, per ClinicGrower."},
+    {"name": "Photo and video", "detail": "Photo and video production is listed with website design, and video ads with its aesthetics program, per ClinicGrower."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [],
+    "notes": "No prices published. Its FAQ mentions a client referral program worth up to 30% off monthly management fees. Prices for the Aesthetics Growth Accelerator are not shown.",
+    "source": "https://clinicgrower.com/"
+  },
+  "contract": null,
+  "ownership": null,
+  "reporting": "An \"All-In-One Dashboard\" that tracks campaign metrics plus leads, schedules, shows and sales, along with regular performance reports, per ClinicGrower. A client review on its site mentions monthly strategy meetings with a client success manager.",
+  "tools": "\"Proud Google Partner\" in its site footer (not checked against Google's Partner directory). Says leads are booked directly into the practice's EMR, PM or scheduling system. Own AI chatbot and automation. No CRM vendor named.",
+  "clientsClaimed": "Conflicting counts on its own site: \"400+ practices\" and \"400+ doctors\" (most pages), \"over 267 practices\" (booking and coaching pages) and \"150+ practices\" (aesthetics page), all per ClinicGrower.",
+  "resultsClaims": [
+    {"claim": "\"Our average client receives a 7:1 ROI\" and \"we would consider 2:1 ROI to be on the low side,\" per ClinicGrower.", "source": "https://clinicgrower.com/"},
+    {"claim": "277% average increase in new patient consults, 39 hours a month saved, and 40x ROI from its top aesthetic practices, per ClinicGrower.", "source": "https://clinicgrower.com/aesthetic/"},
+    {"claim": "About page counters show $100M+ ad spend managed and 20+ years of leadership experience, per ClinicGrower (older notes recorded $10M+, which is the counter's starting value).", "source": "https://clinicgrower.com/about/"},
+    {"claim": "Homepage step 1 promises \"GUARANTEED Results for your business\" and the Tampa page has a \"Results Guaranteed\" heading. No terms are given.", "source": "https://clinicgrower.com/ ; https://clinicgrower.com/med-spa-marketing-tampa/"}
+  ],
+  "caseStudies": [
+    {"client": "Spa Black (Dr. Samanta Evans), San Antonio, TX, med spa", "result": "Per ClinicGrower: started with no patients, booked 3-4 weeks out after 9 months; aesthetics page also says 357% more new patients and a 28:1 ROI (the doctor's quote).", "source": "https://go.clinicgrower.co/casestudy-dr-evans-spa-black"},
+    {"client": "Forever 30 Med Spa (Shreya Patel), Prosper, TX", "result": "Per ClinicGrower: went to #1 on Google Maps for searches like \"Best MedSpa\" and \"Best Botox\" in under 90 days, plus sales training. No revenue numbers.", "source": "https://go.clinicgrower.co/casestudy-forever30-shreya-patel"},
+    {"client": "Perfectly Made Aesthetic Boutique, Prosper, TX", "result": "Per ClinicGrower: better quality, higher-spending patients within 6 months using social ads, website and the booking concierge. No numbers given.", "source": "https://go.clinicgrower.co/casestudy-aesthetics-perfectly-made"},
+    {"client": "Dr. T. Jeneby (plastic surgery, TX)", "result": "Per ClinicGrower: 88% more patient acquisition; case study title says over $3,000,000 new revenue in 12 months; quote says over $1.3M.", "source": "https://clinicgrower.com/case-studies/"}
+  ],
+  "process": [
+    "Discovery: a 20-30 minute call with a Growth Associate about your goals and current marketing.",
+    "Research: if you are a fit, the team looks for growth opportunities and bottlenecks in your market.",
+    "Demo and strategy session: a 45-minute Zoom where a Growth Consultant presents findings and a plan.",
+    "If they make an offer to enroll in a Growth Program, onboarding follows before campaigns launch.",
+    "Ongoing: campaign management, lead management and direct patient scheduling, with continuous optimization (all per ClinicGrower)."
+  ],
+  "guarantees": "Homepage says \"GUARANTEED Results\" and the Tampa page says \"Results Guaranteed\", but no guarantee terms are published.",
+  "notable": [
+    "Owned by founder and CEO Bref McHugh and co-owner and Chief Clinical Officer Brad Ferris, RN; the site says each has over 20 years of experience in marketing, sales, clinical research and practice management.",
+    "Publishes a book (\"Our Book\" link), a podcast and a Learning Lounge resource hub, and writes guides to industry conferences.",
+    "Homepage shows Google reviews (via Trustindex) that praise the booking team and named client success managers."
+  ],
+  "caveats": [
+    "No published pricing or contract terms.",
+    "Mixed niche: plastic surgeons and vein clinics are core clients, and many case studies are not med spas.",
+    "Client counts conflict across its own pages (150+, 267, 400+).",
+    "Founding date conflicts: \"since 2017\" vs \"launched over 5 years ago\".",
+    "Claims \"guaranteed results\" with no written terms. Ask what is guaranteed and what happens if it is missed.",
+    "Ownership of website, domain, ad accounts and content if you leave is not stated.",
+    "One case study featured on its case study page (Impact Family Wellness, 273 to 612 members) is a direct primary care practice, not a med spa.",
+    "The Terms page says the company is in Tampa but that California law governs. Ask which state's law your service contract uses.",
+    "The aesthetics page talks about pre-paid consults collected by its booking team. Ask how deposits are handled and refunded."
+  ],
+  "faq": [
+    ["Does ClinicGrower publish prices?", "No. You get a plan after a discovery call and a 45-minute strategy session. Its FAQ mentions referral discounts up to 30% off management fees."],
+    ["Will ClinicGrower answer and book my leads?", "Yes, per ClinicGrower. Its Appointment Booking Concierge team calls, texts and emails leads, qualifies them, books them into your schedule and can collect deposits, including nights and weekends."],
+    ["Does it only work with med spas?", "No. It serves established med spas, plastic and cosmetic surgeons, and vein and vascular centers."],
+    ["Is there a guarantee?", "The site says \"guaranteed results\" but gives no terms. Ask for them in writing."],
+    ["What if my med spa is new or small?", "ClinicGrower offers an Aesthetics Growth Accelerator course and coaching program for practices under $30k a month."],
+    ["How will I see results?", "Per ClinicGrower, an all-in-one dashboard tracks leads, schedules, shows and sales, plus regular reports."]
+  ],
+  "sources": [
+    "https://clinicgrower.com/",
+    "https://clinicgrower.com/about/",
+    "https://clinicgrower.com/what-we-do/",
+    "https://clinicgrower.com/aesthetic/",
+    "https://clinicgrower.com/results/",
+    "https://clinicgrower.com/case-studies/",
+    "https://clinicgrower.com/services-booking-center/",
+    "https://clinicgrower.com/services-coaching/",
+    "https://clinicgrower.com/services-seo/",
+    "https://clinicgrower.com/services-paid-ads/",
+    "https://clinicgrower.com/social-media/",
+    "https://clinicgrower.com/website-design/",
+    "https://clinicgrower.com/grow-method/",
+    "https://clinicgrower.com/med-spa-marketing-tampa/",
+    "https://clinicgrower.com/terms-and-conditions/",
+    "https://go.clinicgrower.co/casestudy-dr-evans-spa-black",
+    "https://go.clinicgrower.co/casestudy-forever30-shreya-patel",
+    "https://go.clinicgrower.co/casestudy-aesthetics-perfectly-made",
+    "https://go.clinicgrower.co/casestudy-monica"
+  ]
+}

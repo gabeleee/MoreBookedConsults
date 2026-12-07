@@ -1,0 +1,239 @@
+{
+ "name": "Moxie",
+ "url": "https://joinmoxie.com/",
+ "by": "Med spa software and business support by",
+ "cat": "Booking software",
+ "catHref": "software.html",
+ "metaDesc": "Our Moxie review for med spa owners: what Moxie Suite includes, coaching and medical director matching, pricing, pros and cons, and alternatives.",
+ "badge": "Best all-in-one",
+ "tags": [
+  "EMR and booking",
+  "Business coaching",
+  "Medical director matching"
+ ],
+ "score": 4.1,
+ "take": "Software plus hands-on help running your spa.",
+ "takeRest": "Booking, charting and payments come bundled with coaching, compliance help and supply savings.",
+ "facts": [
+  [
+   "Starting price",
+   "Quote only"
+  ],
+  [
+   "Free trial",
+   "Strategy call or demo"
+  ],
+  [
+   "Founded",
+   "2022"
+  ],
+  [
+   "E-prescribe",
+   "Yes, via Surescripts"
+  ],
+  [
+   "Support",
+   "Practice Success Manager"
+  ],
+  [
+   "Best for",
+   "New and first-time owners"
+  ],
+  [
+   "HIPAA",
+   "Attested, per Moxie"
+  ]
+ ],
+ "factsNote": "From Moxie's website, checked December 2026. Moxie does not publish prices.",
+ "overview": [
+  "Moxie sells Moxie Suite, a med spa platform for booking, charting, payments, inventory, memberships and e-prescribing.",
+  "It comes with people, too: a Practice Success Manager, business coaching, medical director matching, launch help and discounted supply ordering.",
+  "Moxie says it has helped scale more than 700 med spas."
+ ],
+ "shots": [
+  {
+   "src": "img/moxie/shot-1.webp",
+   "cap": "AI Scribe SOAP note with products used"
+  },
+  {
+   "src": "img/moxie/shot-2.webp",
+   "cap": "Online booking on the phone"
+  },
+  {
+   "src": "img/moxie/shot-3.webp",
+   "cap": "Multi-provider appointment"
+  },
+  {
+   "src": "img/moxie/shot-4.webp",
+   "cap": "Product lot details in the chart"
+  },
+  {
+   "src": "img/moxie/shot-5.webp",
+   "cap": "Online store for packages and gift cards"
+  },
+  {
+   "src": "img/moxie/shot-6.webp",
+   "cap": "Inventory on a tablet"
+  },
+  {
+   "src": "img/moxie/shot-7.webp",
+   "cap": "Invoices and payments"
+  }
+ ],
+ "shotCredit": "Moxie",
+ "whoFor": [
+  "Moxie fits nurse injectors and first-time owners who want help opening and growing a spa, not just software.",
+  "Established spas that already have a medical director, suppliers and a marketing plan may be paying for help they don't need."
+ ],
+ "verdict": "If you are opening your first spa, Moxie can save you months of figuring things out. If you already run a busy spa, compare the software alone against Boulevard or Mangomint and get a quote in writing.",
+ "rank": "Ranked #6 of 6",
+ "ratings": {
+  "Client booking": 4.1,
+  "Charting": 4.3,
+  "Ease of use": 4.2,
+  "Customer support": 4.6,
+  "Value for money": 3.8,
+  "Reporting": 4.0
+ },
+ "pros": [
+  "Coaching, compliance and launch help included",
+  "Medical director matching",
+  "AI Scribe drafts SOAP notes for you",
+  "E-prescribing through Surescripts",
+  "Supply ordering with VIP pricing"
+ ],
+ "cons": [
+  "No published pricing",
+  "You pay for support you may not need",
+  "Fewer integrations than older platforms",
+  "Injection face charting isn't described on the site"
+ ],
+ "pricing": {
+  "lead": "Moxie doesn't publish prices on its website.",
+  "nopub": "<b>Quote only.</b> Moxie sells its software together with coaching and support, and prices it on a call. Ask what's included, whether there is a contract, and what card processing costs, and get the quote in writing.",
+  "plans": [],
+  "src": "Source: joinmoxie.com, checked December 2026. No pricing page was found. Moxie says supply VIP pricing can save up to 55% on some products."
+ },
+ "features": {
+  "Charting and EMR": [
+   "Customizable charting",
+   "Treatment plans",
+   "AI Scribe that drafts SOAP notes",
+   "Good faith exams",
+   "E-prescribe via Surescripts",
+   "Photo editing on any device"
+  ],
+  "Booking and payments": [
+   "Online booking and intake forms",
+   "Per-injector booking menus",
+   "Multi-provider appointments",
+   "Automated reminders",
+   "Card terminal, buy now pay later and patient financing",
+   "Alle and Aspire integrations"
+  ],
+  "Revenue and retention": [
+   "Memberships and packages",
+   "Online store for packages and gift cards",
+   "Upsell prompts at booking and checkout",
+   "Membership revenue reports"
+  ],
+  "Business support": [
+   "Practice Success Manager",
+   "Business coaching and marketing services",
+   "Medical director matching",
+   "State compliance checklists",
+   "Inventory and supply ordering",
+   "Payroll and benefits"
+  ]
+ },
+ "fit": [
+  [
+   "Memberships and packages",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Deposits and no-show fees",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "Charting and SOAP notes",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Injection mapping",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "Before and after photos",
+   "ask",
+   "Check in demo"
+  ],
+  [
+   "ePrescribe",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Medical director matching",
+   "yes",
+   "Yes"
+  ],
+  [
+   "Multiple locations",
+   "yes",
+   "Yes"
+  ]
+ ],
+ "alts": [
+  [
+   "boulevard",
+   4.7,
+   "$143/mo",
+   "Our top pick for growing spas."
+  ],
+  [
+   "mangomint",
+   4.6,
+   "$120/mo",
+   "Easy to learn, with published pricing."
+  ],
+  [
+   "glossgenius",
+   4.4,
+   "$24/mo",
+   "The budget pick for solo injectors."
+  ],
+  [
+   "aesthetic-record",
+   4.6,
+   "Quote",
+   "Deeper charting for injectors."
+  ]
+ ],
+ "faq": [
+  [
+   "How much does Moxie cost?",
+   "Moxie doesn't publish prices. You get a quote after a demo or strategy call, so ask for everything in writing, including card processing rates."
+  ],
+  [
+   "What do you get with Moxie besides software?",
+   "Moxie includes a Practice Success Manager, business coaching, medical director matching, launch help and discounted supply ordering."
+  ],
+  [
+   "Does Moxie have e-prescribing?",
+   "Yes. Moxie offers e-prescribing through Surescripts for providers who can prescribe, such as NPs, PAs and MDs."
+  ],
+  [
+   "Is Moxie HIPAA compliant?",
+   "Moxie says it is HIPAA attested. Ask for a signed business associate agreement (BAA) before you store client health information."
+  ],
+  [
+   "Can Moxie help me open a med spa?",
+   "Yes. Helping new owners launch is a core part of Moxie, including medical director matching and state compliance checklists."
+  ]
+ ]
+}

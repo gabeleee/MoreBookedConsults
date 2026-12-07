@@ -1,0 +1,103 @@
+{
+  "slug": "growth99",
+  "name": "Growth99",
+  "url": "https://growth99.com/",
+  "checked": "December 2026",
+  "founded": "2017",
+  "hq": "Salt Lake City, UT (4760 S Highland Drive #115, per its AI info page)",
+  "teamSize": null,
+  "focus": "Cash-pay aesthetic and elective wellness practices in the US and Canada (excluding Quebec): med spas, plastic surgery, dermatology, cosmetic dental, IV therapy, wellness, longevity, laser hair removal and salons.",
+  "overview": [
+    "Growth99 is a marketing software company plus done-for-you marketing team for aesthetic and wellness practices, founded in 2017 and run by CEO Rob Pickell since 2024.",
+    "Every plan is built on its own platform (a shared lead inbox, email and text automation, an AI chatbot, forms and review requests), with websites, SEO, paid ads and social graphics added on top.",
+    "What is different is the software: its Gia AI assistant answers new leads from forms, texts, Facebook and Instagram in under 60 seconds, per Growth99, and the platform hands booked patients off to Boulevard, Zenoti or your existing EMR."
+  ],
+  "services": [
+    {"name": "Websites", "detail": "Custom WordPress websites with hosting, maintenance and unlimited edits, up to 15 pages on Accelerator and up to 20 or 25 pages on Elite (the pricing page shows both numbers)."},
+    {"name": "SEO", "detail": "On the Elite plan: local SEO, Google Business Profile work, monthly backlinks, AI search (GEO) work, one blog post a month and quarterly strategy meetings."},
+    {"name": "Google Ads", "detail": "Paid media add-on covering Google Ads, in three tiers that manage up to $1,500, $3,500 or $8,000 a month in ad spend."},
+    {"name": "Meta ads", "detail": "The same paid media tiers cover Facebook and Instagram ads, with landing pages and call tracking included."},
+    {"name": "Social media", "detail": "Social media graphic design add-on (9 or 17 designs a month, reels on the higher tier) plus an in-app post scheduler; it is graphics, not full account management."},
+    {"name": "Email and text", "detail": "Email and SMS automation on every plan, including follow-ups, reminders and review requests."},
+    {"name": "Lead follow-up", "detail": "Shared inbox for forms, texts and social messages, an AI chatbot on every plan, and Gia, an AI front desk agent that Growth99's AI info page calls a premium add-on."},
+    {"name": "Reviews", "detail": "A '5-star review generator' on Accelerator and Elite that sends feedback to a landing page and, per Growth99, 'prevents negative reviews by directing feedback to practice management'."},
+    {"name": "Website accessibility", "detail": "ADA compliance add-on: accessibility audit, widget, monitoring and updates."}
+  ],
+  "pricing": {
+    "published": false,
+    "plans": [
+      {"name": "Essentials", "price": null, "setup": null, "includes": ["Email and SMS automation", "Patient self-assessment tool", "AI chatbot", "Form builder", "Reporting dashboard", "Onboarding and tech support"], "adSpend": "No ads included"},
+      {"name": "Accelerator", "price": null, "setup": null, "includes": ["Everything in Essentials", "Review generator", "Custom website up to 15 pages with hosting and unlimited edits", "Landing page templates", "In-app social media manager"], "adSpend": "Paid media is an add-on"},
+      {"name": "Elite", "price": null, "setup": null, "includes": ["Everything in Accelerator", "Larger website", "Full SEO and AI search work", "Google Business Profile optimization", "1 blog post a month", "Looker Studio reporting", "Dedicated account manager", "Monthly strategy consultations"], "adSpend": "Paid media is an add-on"},
+      {"name": "Basic Paid Media (add-on)", "price": null, "setup": null, "includes": ["Google and Meta", "1 campaign per platform", "1 landing page", "Call tracking: 4 numbers, 125 minutes", "Monthly strategy calls"], "adSpend": "Manages up to $1,500/mo, ad spend separate"},
+      {"name": "Advanced Paid Media (add-on)", "price": null, "setup": null, "includes": ["2 campaigns per platform", "Lookalike audiences", "4 landing page templates", "Call tracking: 4 numbers, 175 minutes", "30-60-90 day planning"], "adSpend": "Manages up to $3,500/mo, ad spend separate"},
+      {"name": "Premium Paid Media (add-on)", "price": null, "setup": null, "includes": ["3 campaigns per platform", "Retargeting", "6 custom landing pages", "Call tracking: 4 numbers, 200 minutes", "Bi-weekly calls"], "adSpend": "Manages up to $8,000/mo, ad spend separate"}
+    ],
+    "notes": "Plans and features are listed, but every price says 'Pricing available upon request'. Add-ons include paid media, social media graphics (Basic 9 designs/mo, Boutique 17 designs/mo), multi-location, ADA compliance, e-commerce and premium reporting. Its AI info page says Growth99 fits practices 'spending $5,000+/month on marketing across fragmented vendors'.",
+    "source": "https://growth99.com/pricing/"
+  },
+  "contract": "Per its published terms: a 1-year term that renews automatically for another year unless either side gives notice at least 60 days before the end of the term. Ending early by mutual agreement means paying 80% of the remaining Service Order fee. Cancellations must go to accounting@growth99.com. You cannot downgrade during the first term. No refunds. The paid media lead generation add-on needs 30 days' written notice to cancel and runs on a 90-day ramp period.",
+  "ownership": "Per its terms, the custom website front end is assigned to you only once it is paid in full. Growth99 keeps ownership of its templates, tools and reusable code; you get a license to use them with the site. You own your content, but after termination Growth99 may delete it and it is your job to download it first. Ad account ownership is not stated.",
+  "reporting": "A reporting dashboard on all plans. Elite adds a live Looker Studio report with quarterly analytics sessions. Paid media tiers include monthly or bi-weekly strategy calls and 24/7 dashboard access.",
+  "tools": "Own platform (not white-labeled, per Growth99): CRM, unified inbox, email and SMS automation, AI chatbot, review generator, Gia AI front desk agent. Integrations listed include Boulevard, Zenoti, Aesthetic Record, Mindbody, Nextech, ModMed, Meevo, Phorest, Podium, HubSpot, GoHighLevel and CallRail.",
+  "clientsClaimed": "1,000+ practices and 2,300+ owners, providers and staff, per Growth99",
+  "resultsClaims": [
+    {"claim": "6 to 10x return on ad spend at 6 months as a med spa baseline, per Growth99.", "source": "https://growth99.com/med-spa-marketing/"},
+    {"claim": "Gia responds to every lead on every channel in under 60 seconds, per Growth99.", "source": "https://growth99.com/products/gia-ai-front-desk-for-aesthetic-practices/"},
+    {"claim": "99% average customer satisfaction and an 8 week average go-live time, per Growth99.", "source": "https://growth99.com/success-stories/"},
+    {"claim": "Average client relationship of 3 to 4+ years, and 'over 10% of total market share', per Growth99.", "source": "https://growth99.com/ai-info-page/"}
+  ],
+  "caseStudies": [
+    {"client": "GFace MD (Wellesley, MA, med spa)", "result": "#1 organic rankings for core services and 'significant' traffic growth after a new site, local SEO and Google Ads on the Elite plan, per Growth99. No numbers given.", "source": "https://growth99.com/success-stories/gfacemd-seo-number-one-rankings/"},
+    {"client": "RUMA Medical (Lehi, UT, med spa)", "result": "Rebuilt website, local SEO, email and membership tools; client for 5 years, per Growth99. No numbers given.", "source": "https://growth99.com/success-stories/ruma-medical-digital-transformation/"},
+    {"client": "Dahlia Aesthetics (Bentonville, AR)", "result": "Higher search rankings, more reviews and wider reach on the Accelerator plan, per Growth99. No numbers given.", "source": "https://growth99.com/success-stories/dahlia-aesthetics-traffic-to-bookings/"}
+  ],
+  "process": [
+    "Book a consult with a 'Growth Expert' to get pricing.",
+    "Sign a Service Order under its master terms.",
+    "Onboarding takes 8 to 10 weeks on the med spa page (integration, automation set-up and team training). The AI info page says 30 to 60 days for the platform and 8 to 12 weeks for a website.",
+    "Ongoing work runs through the platform, with strategy calls set by plan and a dedicated account manager on Elite."
+  ],
+  "guarantees": "None. Its AI info page says it 'makes no volume guarantees', and its terms say no refunds and no money-back guarantee.",
+  "notable": [
+    "New investors and owners came in during 2024, and Rob Pickell became CEO that year, per Growth99's About page.",
+    "Publishes a yearly aesthetic and wellness marketing benchmark report and runs the Medical Millionaire podcast, per Growth99.",
+    "Has a distributed team across the Americas, Europe, Africa and Asia Pacific, per its About page."
+  ],
+  "caveats": [
+    "Prices are not published. Every plan and add-on says 'pricing available upon request'.",
+    "Its standard terms are strict: 1-year auto-renewing contract, 60 days' notice before renewal, 80% of the remaining fee due to end early, no downgrades in year one, no refunds. Read the Service Order before signing.",
+    "The terms include a non-disparagement clause that bars the customer from saying things that 'may disparage Growth99', and a 24-month non-solicitation clause.",
+    "You own the website only after paying for it in full, and Growth99 keeps its templates and code. Ask how a site moves to new hosting if you leave.",
+    "The review tool is described as steering unhappy patients away from public reviews. Google's policies prohibit selectively asking only happy customers for reviews, so ask how it works.",
+    "Social media is graphics plus a scheduler, not full social management.",
+    "Med spas are one of many niches: the site also targets dental, salons, functional medicine and longevity. The med spa page says 'we only serve aesthetic practices', which does not match that list.",
+    "Case studies give no numbers, and two of them show 'Medical Weight Loss Utah' as the practice name in the summary box, a template error.",
+    "Elite website size is listed as 25 pages in one table and 20 pages in another on the same pricing page.",
+    "Founded in 2017, but the owners and leadership changed in 2024."
+  ],
+  "faq": [
+    ["How much does Growth99 cost?", "It does not publish prices. Plans and add-ons are quoted on a call."],
+    ["Is Growth99 month to month?", "Not by default. Its published terms set a 1-year contract that auto-renews unless you give 60 days' notice."],
+    ["Can I cancel Growth99 early?", "Per its terms, ending early by mutual agreement means paying 80% of the remaining contract fee, and there are no refunds."],
+    ["Does Growth99 include ad spend?", "No. Paid media tiers manage up to $1,500, $3,500 or $8,000 a month in ad spend, which you pay separately."],
+    ["Do I own my Growth99 website?", "Per its terms, the website is assigned to you once it is paid in full, but Growth99 keeps its templates and code."],
+    ["Does Growth99 replace my booking software?", "No. It works alongside Boulevard, Zenoti, Aesthetic Record and other EMRs, per Growth99."],
+    ["How long does setup take?", "8 to 10 weeks for onboarding, per its med spa page, and 8 to 12 weeks for a website, per its AI info page."]
+  ],
+  "sources": [
+    "https://growth99.com/",
+    "https://growth99.com/pricing/",
+    "https://growth99.com/about-us/",
+    "https://growth99.com/ai-info-page/",
+    "https://growth99.com/med-spa-marketing/",
+    "https://growth99.com/success-stories/",
+    "https://growth99.com/success-stories/gfacemd-seo-number-one-rankings/",
+    "https://growth99.com/success-stories/ruma-medical-digital-transformation/",
+    "https://growth99.com/success-stories/dahlia-aesthetics-traffic-to-bookings/",
+    "https://growth99.com/products/gia-ai-front-desk-for-aesthetic-practices/",
+    "https://growth99.com/strategic-partners/",
+    "https://growth99.com/terms-and-conditions/",
+    "https://growth99.com/contact-us/"
+  ]
+}

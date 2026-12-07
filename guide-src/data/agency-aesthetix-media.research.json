@@ -1,0 +1,103 @@
+{
+  "slug": "aesthetix-media",
+  "name": "Aesthetix Media",
+  "url": "https://aesthetixmedia.com/",
+  "checked": "December 2026",
+  "founded": "2014, per its About page (Clutch lists 2019; the domain was registered in November 2024, per WHOIS)",
+  "hq": "Distributed team with offices listed in Milan (Italy), Florida (USA) and Toronto (Canada). No street address given.",
+  "teamSize": "20 specialists, per its Team page",
+  "focus": "Med spas only, in its words: 'The only marketing agency built exclusively for med spas.' Serves the US and Canada.",
+  "overview": [
+    "Aesthetix Media is a marketing agency that says it works only with med spas, run by a distributed team in Italy, Florida and Canada.",
+    "It runs Google and Meta ads, SEO, websites, social media, email and text, branding and automations, and sells its own CRM, Aesthetix Hub, as a separate product.",
+    "What stands out is fully published pricing on every package and single service, plus month-to-month terms with 30 days' notice to cancel."
+  ],
+  "services": [
+    {"name": "Google Ads", "detail": "Search, display and local campaigns with conversion tracking, from the Launch plan up, or standalone with Meta from $2,500/mo."},
+    {"name": "Meta ads", "detail": "Facebook and Instagram ads with retargeting and creative testing; included from the Starter plan."},
+    {"name": "SEO", "detail": "Local SEO from $1,500/mo: keyword research, on-page and technical SEO, Google Business Profile, citations and monthly reports."},
+    {"name": "Websites", "detail": "Custom med spa websites from $5,000 one-time, with booking integration and SEO setup; its partners page names Webflow as its platform."},
+    {"name": "Social media", "detail": "Instagram and TikTok management with 3 to 4 posts a week, UGC-style video and a content calendar, from $1,500/mo or in the Growth plan."},
+    {"name": "Email and text", "detail": "Email and SMS nurture, rebooking and promo campaigns from $800/mo."},
+    {"name": "Lead follow-up", "detail": "Instant lead follow-up and missed-call text-back on every package, run through its Aesthetix Hub CRM."},
+    {"name": "Reviews", "detail": "Review request automation and monitoring, from $600/mo standalone or in the Growth plan."},
+    {"name": "Branding", "detail": "Brand positioning, logo and brand guidelines from $3,500 one-time."},
+    {"name": "Content marketing", "detail": "4 SEO blog posts a month from $1,500/mo."}
+  ],
+  "pricing": {
+    "published": true,
+    "plans": [
+      {"name": "Launch", "price": "$1,500/mo", "setup": "$500 one-time", "includes": ["One paid channel: Google Ads or Meta Ads", "One landing page", "Instant lead follow-up automation", "Missed-call text-back", "Call and form tracking", "Monthly report", "Email support"], "adSpend": "Separate; suggested $1,000+/mo"},
+      {"name": "Starter", "price": "$3,000/mo", "setup": null, "includes": ["Google Ads and Meta Ads", "Ad creative and copy", "Conversion tracking", "Monthly reporting", "Dedicated account manager"], "adSpend": "Separate; suggested $3,000+/mo"},
+      {"name": "Growth", "price": "$6,500/mo", "setup": null, "includes": ["Everything in Starter", "Social media management, 3 to 4 posts a week", "UGC-style content", "Aesthetix Hub automations, email and SMS nurture", "Review request automation", "Bi-weekly strategy calls"], "adSpend": "Separate; suggested $5,000+/mo"},
+      {"name": "Scale", "price": "$9,500/mo", "setup": null, "includes": ["Everything in Growth", "Full reporting dashboard", "Weekly strategy calls", "Funnels and CRO", "Lead scoring", "Competitor monitoring", "Quarterly business reviews", "Slack access"], "adSpend": "Separate; suggested $8,000+/mo"},
+      {"name": "Enterprise", "price": "from $12,000/mo", "setup": null, "includes": ["Multi-location campaigns", "Per-location reporting", "Dedicated growth team", "Custom EMR and booking integrations"], "adSpend": "Separate"}
+    ],
+    "notes": "Single services: paid media (Google + Meta) from $2,500/mo, local SEO from $1,500/mo, content from $1,500/mo, social from $1,500/mo, email and SMS from $800/mo, automation from $1,200/mo, reputation from $600/mo, lead generation from $1,500/mo. One-time: funnel from $1,500, website from $5,000, branding from $3,500. Add-ons: +$1,000/mo per extra location, +$750/mo for TikTok or LinkedIn ads, +$750/mo for 8+ posts a week. Ad spend is billed to your own ad accounts and, per Aesthetix, never marked up. Most clients spend $2,000 to $5,000/mo on ads, per its FAQ. Its Aesthetix Hub CRM is sold separately at $297, $497 or $797/mo with a 14-day free trial.",
+    "source": "https://aesthetixmedia.com/pricing"
+  },
+  "contract": "Month to month, no long-term contract. Cancel with 30 days' notice. It recommends at least 90 days for a strategy to ramp. Upgrades and downgrades allowed anytime with no penalty, per its pricing FAQ.",
+  "ownership": "Ad spend is billed directly to 'your Google and Meta ad accounts', per Aesthetix, which suggests the ad accounts are yours. Ownership of the website, domain and content if you leave is not stated, though one-time projects are pitched as 'Build it once, own it.'",
+  "reporting": "Live dashboards updated every 24 hours, weekly reporting and quarterly strategy reviews, per its Results and Process pages. The Launch and Starter plans list a monthly performance report.",
+  "tools": "Own CRM, Aesthetix Hub (booking, follow-ups, review flows, reporting). Shows a Google Partner badge plus Meta, GoHighLevel, Zenoti, TikTok, LinkedIn and Webflow as platforms it uses.",
+  "clientsClaimed": "200+ med spas served across the US and Canada, per Aesthetix Media",
+  "resultsClaims": [
+    {"claim": "2,438,359 leads and $47M+ in revenue driven for med spa clients, per Aesthetix Media.", "source": "https://aesthetixmedia.com/about/results"},
+    {"claim": "5 to 8x average ROI and 97% client retention past month 6, per Aesthetix Media.", "source": "https://aesthetixmedia.com/about/results"},
+    {"claim": "+247% average organic traffic in 6 months and 38% lower cost per lead after 90 days, per Aesthetix Media.", "source": "https://aesthetixmedia.com/about/results"},
+    {"claim": "+296% more qualified consultations after using Aesthetix Hub lead management, per Aesthetix Media.", "source": "https://aesthetixmedia.com/"},
+    {"claim": "95% client satisfaction, 3x monthly bookings and 70% lower cost per lead, per its Team page.", "source": "https://aesthetixmedia.com/about/team"}
+  ],
+  "caseStudies": [
+    {"client": "Belleza Aesthetics (Los Angeles)", "result": "Monthly consultations from 31 to 94, cost per consultation down 59% ($387 to $159) and 6.3x Google Ads ROAS, per Aesthetix Media.", "source": "https://aesthetixmedia.com/case-studies/belleza-aesthetics"},
+    {"client": "Revolution MedSpa", "result": "Annual revenue from $1.2M to $3.8M and lead response time from 4.2 hours to 73 seconds, per Aesthetix Media.", "source": "https://aesthetixmedia.com/"},
+    {"client": "Luxe Medical Aesthetics", "result": "Monthly revenue from $145K to $312K, per Aesthetix Media.", "source": "https://aesthetixmedia.com/"},
+    {"client": "Elevate Wellness", "result": "Annual revenue from $720K to $1.38M, per Aesthetix Media.", "source": "https://aesthetixmedia.com/"},
+    {"client": "Radiance Network (4 locations)", "result": "Network revenue from $4.8M to $7.2M a year and cost per lead from $94 to $65, per Aesthetix Media.", "source": "https://aesthetixmedia.com/"},
+    {"client": "Vitality Medspa", "result": "New patients a month from 18 to 52, per Aesthetix Media.", "source": "https://aesthetixmedia.com/"},
+    {"client": "Pure Aesthetics", "result": "$980K revenue in its first year from pre-launch, per Aesthetix Media.", "source": "https://aesthetixmedia.com/"}
+  ],
+  "process": [
+    "Free 30-minute strategy call with an audit of your current marketing.",
+    "A tailored plan and 90-day roadmap within 48 hours.",
+    "Week 1: discovery and audit (ads, SEO, website, social, tech stack).",
+    "Week 2: strategy and 90-day roadmap that you approve before anything is built.",
+    "Weeks 3 to 4: build and launch campaigns, landing pages, automations and tracking. You approve everything before it goes live.",
+    "Months 2 to 3 onward: optimize weekly, with quarterly strategy reviews. Paid ads typically start producing leads within 2 weeks, per Aesthetix."
+  ],
+  "guarantees": null,
+  "notable": [
+    "Founder and CEO is named as Razvan Claudio Ivanescu on the About page and 'Razvan Claudiu' on the Team page, per Aesthetix Media."
+  ],
+  "caveats": [
+    "Founding date does not line up: the About page says 2014, Clutch says 2019, and the domain was first registered in November 2024. Ask how long it has served med spas under this name.",
+    "Case study clients are not linked to real websites or named owners, so the results cannot be checked. Ask for references you can call.",
+    "Its own figures conflict: 97% client retention on the Results page vs 95% client satisfaction on the Team page, and different cost-per-lead drops (38% vs 70%).",
+    "'Exclusively med spas' is the headline, but the footer lists plastic surgery, cosmetic surgery, dermatology and medical practices, and the blog covers orthodontists.",
+    "The pricing page header says 'No setup fees', but the Launch plan has a $500 one-time setup fee.",
+    "The Aesthetix Hub CRM is a separate monthly cost ($297 to $797/mo) outside the Launch and Starter plans.",
+    "Website and content ownership if you leave is not stated in writing on the site.",
+    "No terms of service page was found on the site to confirm the 30-day cancellation in writing."
+  ],
+  "faq": [
+    ["How much does Aesthetix Media cost?", "Packages run from $1,500/mo (Launch, plus $500 setup) to $9,500/mo, with Enterprise from $12,000/mo. Ad spend is extra."],
+    ["Is there a contract?", "Per Aesthetix, it is month to month with 30 days' notice to cancel."],
+    ["Is ad spend included?", "No. You pay Google and Meta directly, and Aesthetix says it never marks it up."],
+    ["Do I need to pay for its CRM?", "On Growth and higher, automations run through Aesthetix Hub as part of the plan. On its own, the Hub costs $297 to $797/mo."],
+    ["How fast can it launch?", "Per Aesthetix, onboarding takes under a week and ads usually start producing leads within 2 weeks."],
+    ["Does it only work with med spas?", "It says so, though its footer also lists plastic surgery, dermatology and other medical practices."]
+  ],
+  "sources": [
+    "https://aesthetixmedia.com/",
+    "https://aesthetixmedia.com/pricing",
+    "https://aesthetixmedia.com/about",
+    "https://aesthetixmedia.com/about/team",
+    "https://aesthetixmedia.com/about/process",
+    "https://aesthetixmedia.com/about/results",
+    "https://aesthetixmedia.com/about/contact",
+    "https://aesthetixmedia.com/about/partners",
+    "https://aesthetixmedia.com/case-studies/belleza-aesthetics",
+    "https://clutch.co/profile/aesthetix-media",
+    "WHOIS record for aesthetixmedia.com (creation date 2024-11-12)"
+  ]
+}
