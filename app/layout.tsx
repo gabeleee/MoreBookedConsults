@@ -7,8 +7,7 @@ import {
 import "./globals.css";
 import { SITE } from "@/lib/site";
 import SvgDefs from "@/components/SvgDefs";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import { GuideNote, GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 import PetalParallax from "@/components/PetalParallax";
 import OrgSchema from "@/components/OrgSchema";
 import MetaPixel from "@/components/MetaPixel";
@@ -43,7 +42,7 @@ const splineMono = Spline_Sans_Mono({
 });
 
 const TITLE_DEFAULT =
-  "More Booked Consults, CRO, Local SEO & Paid Ads for Medspas & Plastic Surgeons";
+  "More Booked Consults: Honest Reviews for Med Spa Owners";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -83,9 +82,10 @@ export default function RootLayout({
       <body>
         <OrgSchema />
         <SvgDefs />
-        <Header />
+        <GuideNote />
+        <GuideHeader />
         {children}
-        <Footer />
+        <GuideFooter />
         <PetalParallax />
         <MetaPixel />
         <Script

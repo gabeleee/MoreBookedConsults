@@ -6,7 +6,7 @@ export const SITE = {
   email: "hello@morebookedconsults.com",
   gaId: "G-FS79BPHH7X", // GA4 property, added 2026-09-25
   description:
-    "Conversion optimization and local SEO, exclusively for medspas, plastic surgeons, and other aesthetic practices.",
+    "Honest reviews of the software, marketing agencies and partners med spa owners hire, plus free matching.",
   founder: {
     name: "Gabe Meierotto",
     jobTitle: "Founder",

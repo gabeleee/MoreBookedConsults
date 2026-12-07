@@ -1680,9 +1680,7 @@ a.tg-card:hover{transform:translateY(-3px);box-shadow:0 32px 70px -30px rgba(47,
 
 /* Header: fixed on every page (2026-11-04), so the scroll shrink no longer pulls the page up ~24px.
    The homepage hero sits under the header on purpose (home-v2.css); every other page gets a spacer. */
-body:not(:has(.hv-hero)) header{position:fixed;top:0;left:0;right:0}
-body:not(:has(.hv-hero)){padding-top:var(--hdr-h,78px)}
-@media (max-width:640px){body:not(:has(.hv-hero)){--hdr-h:74px}}
+/* 2026-12-07: retired. The guide header (components/guide) is a sticky wrapper in normal flow, so no fixed header and no spacer. */
 /* small phones: brand + demo button + menu button must fit inside 16px gutters (2026-11-04) */
 @media (max-width:520px){
   header .wrap.nav{padding-left:16px;padding-right:16px;gap:10px}
