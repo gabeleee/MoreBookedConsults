@@ -235,7 +235,7 @@ def page(d):
       <div class="rev-empty">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
         <div><b>No owner reviews yet</b><p>We only publish reviews from verified med spa owners and managers. Using {n} at your spa? Tell other owners what it's really like.</p></div>
-        <a class="btn" href="#">Write a review</a>
+        <a class="btn" href="mailto:hello@morebookedconsults.com?subject={__import__('urllib.parse').parse.quote('Owner review: '+n)}">Write a review</a>
       </div>
     </section>
 

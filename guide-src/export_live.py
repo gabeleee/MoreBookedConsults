@@ -27,6 +27,7 @@ URL = {
     'agencies.html': '/best-med-spa-marketing-agencies/',
     'best-med-spa-seo-companies.html': '/best-med-spa-seo-companies/',
     'stats.html': '/med-spa-software-statistics/',
+    'about.html': '/about/',
     'compare.html': '/compare/',
 }
 for s in SOFT:
