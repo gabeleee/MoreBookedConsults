@@ -6,9 +6,9 @@ import { blogEmoji } from "@/lib/blog-emoji";
 import PrismBackground from "@/components/PrismBackground";
 
 export const metadata: Metadata = {
-  title: "Blog",
+  title: "Guides for Med Spa Owners",
   description:
-    "Guides on aesthetic practice marketing, CRO and local SEO playbooks for medspas and plastic surgeons.",
+    "Free guides for med spa and aesthetic practice owners: marketing, local SEO, ads, booking, pricing and running the practice.",
   alternates: { canonical: "/blog/" },
 };
 
@@ -59,10 +59,9 @@ export default function BlogIndex() {
       <section className="page-hero">
         <PrismBackground tone="light" gain={1.3} tilt={0.38} phase={85} />
         <div className="wrap" data-prism-calm="0.5">
-          <p className="eyebrow">Blog</p>
-          <h1>Guides on aesthetic practice marketing.</h1>
+          <h1>Guides for med spa owners</h1>
           <p className="lede">
-            CRO and local SEO playbooks for medspas and plastic surgeons.
+            Plain-English playbooks on marketing, local SEO, ads, booking and running the practice.
           </p>
         </div>
       </section>

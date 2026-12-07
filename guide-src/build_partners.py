@@ -239,9 +239,20 @@ cards = ''.join(f'<a href="{PAGES[k]["file"]}"><h2>{PAGES[k]["nav"]}</h2><p>{BLU
 hub = head('Med Spa Partners: Medical Directors, Good Faith Exams, Consultants and Insurance',
            'Compare the partners med spa owners hire to run the practice: medical director services, good faith exam services, consultants and insurance.') + f'''
 <div class="wrap crumbs"><a href="index.html">Home</a><span>›</span>Partners</div>
-<section class="sec" style="padding-top:30px">
+<section class="ph">
   <div class="wrap">
-    <div class="sec-h" style="text-align:left;margin-left:0"><h2 style="font-size:clamp(34px,4.4vw,52px)">Partners for running your med spa</h2><p>The services most spas need besides software and marketing, compared on price, coverage and terms.</p></div>
+    <div class="ph-box">
+      <div class="ph-in" style="grid-template-columns:1fr">
+        <div>
+          <h1>Partners for running <span>your med spa</span></h1>
+          <p class="ph-sub">The services most spas need besides software and marketing, compared on price, coverage and terms.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec" style="padding-top:40px">
+  <div class="wrap">
     <div class="hub">{cards}</div>
     <div class="mid-cta" style="margin-top:28px"><div><b>Not sure where to start?</b><p>Tell us your state and what you need, and we'll introduce 3 options that fit, free.</p></div><a class="btn btn-pink" href="index.html#match">Get matched free</a></div>
   </div>

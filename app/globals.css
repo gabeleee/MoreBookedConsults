@@ -10,24 +10,26 @@
  * Font families resolve to next/font CSS variables set on <html> in app/layout.tsx.
  */
 :root{
-  --paper:#F8F8FD;
-  --lilac:#FAEAEE;
-  --mist:#F5EAF5;
-  --line:#EED7DD;
-  --ink:#391A29;
-  --soft:#8A6070;
-  --violet:#C32E84;
-  --violet-deep:#A91573;
-  --blue:#BF69D2;
-  --deep:#2F1220;
-  --card:#FFFFFF;
+  /* 2026-12-07: retuned to the buyer's guide palette + fonts (guide-src/site.css), so blog and
+     older guide pages match the static guide. Token names kept so component CSS still works. */
+  --paper:#F9F4F1;
+  --lilac:#F5E4EE;
+  --mist:#F3EAEC;
+  --line:#EADDE2;
+  --ink:#2A1426;
+  --soft:#6B5466;
+  --violet:#6E2A5E;
+  --violet-deep:#561F49;
+  --blue:#C27BB4;
+  --deep:#3D1838;
+  --card:#FFFCFA;
   --maxw:1080px;
-  --display:"Satoshi",var(--font-instrument),system-ui,sans-serif;
-  --serif:var(--font-dm-serif),Georgia,serif;
-  --dw:700;
-  --dls:-.025em;
+  --display:var(--font-young),Georgia,serif;
+  --serif:var(--font-young),Georgia,serif;
+  --dw:400;
+  --dls:-.01em;
   --body:var(--font-instrument),system-ui,sans-serif;
-  --mono:var(--font-spline-mono),ui-monospace,monospace;
+  --mono:var(--font-instrument),system-ui,sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -44,7 +46,7 @@ a{color:inherit}
 a[href*="laseraway.com"]{color:#E0518A;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 a[href*="laseraway.com"]:hover,a[href*="laseraway.com"]:focus-visible{color:#E0518A;text-decoration-thickness:2px}
 ::selection{background:var(--violet);color:#fff}
-h1,h2,h3{font-family:var(--display);font-weight:var(--dw);letter-spacing:var(--dls);text-transform:capitalize}
+h1,h2,h3{font-family:var(--display);font-weight:var(--dw);letter-spacing:var(--dls)}
 h2{font-size:clamp(29px,4.2vw,42px);line-height:1.15;margin:16px 0 12px}
 h1{font-size:clamp(29px,4.2vw,42px);line-height:1.12;margin:16px 0 12px}
 h2 em,h1 em{font-style:italic;color:var(--violet);margin-right:.1em}
@@ -1688,3 +1690,6 @@ a.tg-card:hover{transform:translateY(-3px);box-shadow:0 32px 70px -30px rgba(47,
   .nav .logo-mark{width:22px;height:22px;flex-basis:22px}
   .nav-cta{padding:8px 12px;font-size:12.5px}
 }
+
+/* 2026-12-07 guide look: no eyebrow labels above headings (guide style) */
+.article-hero .eyebrow,.page-hero .eyebrow{display:none}

@@ -83,7 +83,7 @@ export default async function BlogPost({ params }: Params) {
             <Breadcrumbs
               items={[
                 { name: "Home", href: "/" },
-                { name: "Blog", href: "/blog/" },
+                { name: "Guides", href: "/blog/" },
                 { name: frontmatter.title, href: url },
               ]}
             />

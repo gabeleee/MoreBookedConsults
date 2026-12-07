@@ -21,7 +21,7 @@
       <a href="agencies.html">Agencies</a>
       <a href="partners.html">Partners</a>
       <a href="compare.html">Compare</a>
-      <a href="stats.html">Data</a>
+      <a href="/blog/">Guides</a>
     </nav>
     <div class="nav-right">
       <a class="vend" href="about.html#vendors">For vendors</a>
@@ -138,10 +138,10 @@
         <p>Honest reviews of the software, agencies and partners med spa owners hire, plus free matching.</p>
         <a class="btn btn-pink" href="#match">Get matched free</a>
       </div>
-      <div><b>Software</b><a href="software.html">Booking software</a><a href="emr.html">EMR and charting</a><a href="financing.html">Patient financing</a><a href="compare.html">Comparisons</a></div>
+      <div><b>Software</b><a href="software.html">Booking software</a><a href="emr.html">EMR and charting</a><a href="financing.html">Patient financing</a><a href="compare.html">Comparisons</a><a href="stats.html">Software statistics</a></div>
       <div><b>Agencies</b><a href="agencies.html">Marketing agencies</a><a href="best-med-spa-seo-companies.html">SEO companies</a><a href="index.html#agencies">Agency picks</a><a href="index.html#match">Match me with an agency</a></div>
       <div><b>Partners</b><a href="med-spa-medical-director.html">Medical directors</a><a href="good-faith-exam-services.html">Good faith exams</a><a href="med-spa-insurance.html">Insurance</a><a href="best-med-spa-consultants.html">Consultants</a></div>
-      <div><b>Company</b><a href="about.html">About</a><a href="about.html#how-we-review">How we review</a><a href="about.html#money">How we make money</a><a href="about.html#vendors">For vendors</a><a href="about.html#contact">Contact</a></div>
+      <div><b>Company</b><a href="about.html">About</a><a href="/blog/">Guides</a><a href="about.html#how-we-review">How we review</a><a href="about.html#money">How we make money</a><a href="about.html#vendors">For vendors</a><a href="about.html#contact">Contact</a></div>
     </div>
     <div class="f-bot">
       <span>© 2026 More Booked Consults</span>
@@ -393,5 +393,6 @@ document.addEventListener('click', e => {
 });
 if (location.hash === '#match') { history.replaceState(null, '', location.pathname + location.search); window.addEventListener('load', () => { goMatch(false); setTimeout(() => goMatch(false), 300); }); }
 </script>
+<script src="prism.js" defer></script>
 </body>
 </html>
