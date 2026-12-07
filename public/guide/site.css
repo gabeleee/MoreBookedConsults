@@ -18,6 +18,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
 /* header */
 .note{background:var(--accent-soft);color:var(--ink);font-size:13px;text-align:center;padding:7px 16px}
 .note a{text-decoration:underline;font-weight:600}
+html{scroll-padding-top:96px}
 header{background:var(--bg);position:sticky;top:0;z-index:10}
 .nav{display:flex;align-items:center;gap:30px;height:70px}
 .logo{display:flex;align-items:center;gap:8px;font-family:"DM Serif Display",Georgia,serif;font-size:23px;white-space:nowrap;letter-spacing:-.01em}

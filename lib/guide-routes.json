@@ -28,6 +28,10 @@
   "file": "stats.html"
  },
  {
+  "url": "/about/",
+  "file": "about.html"
+ },
+ {
   "url": "/compare/",
   "file": "compare.html"
  },

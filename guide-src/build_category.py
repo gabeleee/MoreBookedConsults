@@ -11,8 +11,7 @@ from build_compare import ALIAS, PAIRS, slug as vs_slug
 
 SRC = open('_software.src.html').read()
 STYLE = SRC[SRC.index('<style>'):SRC.index('</style>') + 8]
-SUBCATS = [('software.html', 'Booking software'), ('emr.html', 'EMR and charting'), ('financing.html', 'Patient financing'),
-           ('#', 'Phones and AI receptionists'), ('#', 'Memberships')]
+SUBCATS = [('software.html', 'Booking software'), ('emr.html', 'EMR and charting'), ('financing.html', 'Patient financing')]
 
 
 def subcats(cur):

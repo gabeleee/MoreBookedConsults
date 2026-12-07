@@ -144,7 +144,7 @@ page = f'''<!doctype html>
         <p class="sec-note" style="text-align:left"><span class="sample">Sample scores, pros and cons</span> Prices, contracts and services come from each agency's website, checked December 2026.</p>
         <div class="prods" id="prods">{rows}</div>
         <div class="empty" id="empty" hidden>No agencies match those filters. <button class="f-clear" onclick="document.getElementById('fclear').click()">Clear filters</button></div>
-        <div class="vend-cta"><div><b>Run a med spa agency?</b><p>Get listed for free, or ask about a labeled Featured spot.</p></div><a class="btn-o" href="#">For agencies</a></div>
+        <div class="vend-cta"><div><b>Run a med spa agency?</b><p>Get listed for free, or ask about a labeled Featured spot.</p></div><a class="btn-o" href="about.html#vendors">For agencies</a></div>
       </div>
     </div>
   </div>

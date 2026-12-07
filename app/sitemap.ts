@@ -4,7 +4,7 @@ import { getPublishedBlogPosts, getPublishedMoneyPages } from "@/lib/content";
 import guideRoutes from "@/lib/guide-routes.json";
 
 // Fixed routes that aren't content-driven.
-const STATIC_ROUTES = ["/", "/free-website/", "/results/", "/pricing/", "/blog/", "/medspa-ad-checker/", "/medspa-offer-builder/", "/tools/", "/booking-systems/", "/sienna-ai/", "/rave-loop/", "/consult-magnet/", "/lift-lab/", "/spotlight-ads/", "/local-seo/", "/about/"];
+const STATIC_ROUTES = ["/", "/free-website/", "/results/", "/pricing/", "/blog/", "/medspa-ad-checker/", "/medspa-offer-builder/", "/tools/", "/booking-systems/", "/sienna-ai/", "/rave-loop/", "/consult-magnet/", "/lift-lab/", "/spotlight-ads/", "/local-seo/"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticEntries = STATIC_ROUTES.map((path) => ({
