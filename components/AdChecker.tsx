@@ -236,11 +236,11 @@ export default function AdChecker() {
             <div>
               <p className="ac-cta-title">Passing review is the easy part. Getting booked consults is the hard part.</p>
               <p>
-                Get a free website built to turn ad clicks into booked consults. You pay only for the new clients it books.
+                Need help running ads that book? Tell us what your med spa needs and we&apos;ll introduce 3 vetted agencies, free.
               </p>
             </div>
-            <AuditCtaLink href="/free-website/" location="ad_checker" className="btn">
-              Get a free website
+            <AuditCtaLink href="/#match" native location="ad_checker" className="btn">
+              Get matched free
             </AuditCtaLink>
           </div>
         </div>

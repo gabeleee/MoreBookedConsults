@@ -36,7 +36,7 @@ const nextConfig: NextConfig = {
       // no search history redirect to the closest guide page; pages that ever got clicks or real
       // impressions keep their URL and were rewritten instead. Query strings (utm_*) carry over.
       ...["/demo/", "/free-audit/", "/get-leads/", "/convert-more/", "/rank-higher/", "/booking-audit/", "/more-bookings/",
-        "/free-website/", "/free-website/:path*", "/consult-magnet/", "/sienna-ai/", "/lift-lab/", "/rave-loop/"].map((source) => ({
+        "/free-website/", "/free-website/start/", "/consult-magnet/", "/sienna-ai/", "/lift-lab/", "/rave-loop/"].map((source) => ({
         source,
         destination: "/",
         permanent: true,

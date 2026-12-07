@@ -103,12 +103,9 @@ export default function OfferBuilderPage() {
           </Checklist>
 
           <p>
-            Want this running as Meta ads with a landing page built for it? That&apos;s what our{" "}
-            <Link href="/medspa-advertising/">managed ads</Link> service does.
-          </p>
-
-          <p>
-            Or get a <Link href="/free-website/">free website</Link> built to book consults: you pay only for the new clients it brings in.
+            Want an agency to run this offer as Meta ads? Compare the{" "}
+            <Link href="/best-med-spa-facebook-ads-agencies/">best med spa Facebook ads agencies</Link>, or{" "}
+            <a href="/#match">get matched with 3 free</a>.
           </p>
         </div>
       </section>

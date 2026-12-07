@@ -28,6 +28,7 @@ URL = {
     'best-med-spa-seo-companies.html': '/best-med-spa-seo-companies/',
     'stats.html': '/med-spa-software-statistics/',
     'about.html': '/about/',
+    'pricing.html': '/pricing/',
     'compare.html': '/compare/',
 }
 for s in SOFT:
@@ -98,6 +99,14 @@ shutil.copytree('img', os.path.join(out, 'img'), ignore=shutil.ignore_patterns('
 open(os.path.join(out, 'track.js'), 'w').write(TRACK_JS)
 routes = [{'url': u, 'file': f} for f, u in URL.items()]
 json.dump(routes, open(os.path.join(REPO, 'lib/guide-routes.json'), 'w'), indent=1)
+
+# shared chrome for the Next.js pages (blog, old money pages, tools): same note bar, header and footer as the guide
+ab = open(os.path.join(pages, 'about.html')).read()
+note = re.search(r'<div class="note">.*?</div>', ab, re.S).group(0)
+head = re.search(r'<header>.*?</header>', ab, re.S).group(0)
+foot = re.search(r'<footer class="foot">.*?</footer>', ab, re.S).group(0)
+head = head.replace(' style="color:var(--accent)"', '')
+json.dump({'note': note, 'header': head, 'footer': foot}, open(os.path.join(REPO, 'lib/guide-chrome.json'), 'w'))
 # sanity: any leftover local .html links or relative assets?
 left = set()
 for f in URL:
