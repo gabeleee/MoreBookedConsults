@@ -42,6 +42,12 @@ for a in D['agencies']:
     URL[f'{a["slug"]}-review.html'] = f'/{a["slug"]}-review/'
 for p in COMPARE:
     URL[f'{p["a"]}-vs-{p["b"]}.html'] = f'/{p["a"]}-vs-{p["b"]}/'
+# drip-scheduled static pages (data/schedule.json): exported only on/after their liveOn date
+import datetime, zoneinfo
+_today = datetime.datetime.now(zoneinfo.ZoneInfo('America/Chicago')).strftime('%Y-%m-%d')
+for f, s in json.load(open('data/schedule.json')).items():
+    if not f.startswith('_') and s['liveOn'] <= _today:
+        URL[f] = s['url']
 missing = [f for f in URL if not os.path.exists(f)]
 assert not missing, missing
 
@@ -62,6 +68,10 @@ def fix(html, file):
     # same links inside JS template strings / JS-built hrefs: `${k}.html`, `${p.k}.html`, "${RV(k)}"
     html = html.replace('href="${p.k}.html"', 'href="/${p.k}-review/"').replace('href="${k}-review.html"', 'href="/${k}-review/"')
     html = re.sub(r'href="\$\{([a-zA-Z_.]+)\}\.html"', r'href="/${\1}-review/"', html)
+    # page filenames inside JS strings/arrays (e.g. homepage partner tabs ["med-spa-insurance.html", ...])
+    html = re.sub(r'"([a-z0-9][a-z0-9\-]*\.html)(#[^"]*)?"', lambda m: f'"{URL[m.group(1)]}{m.group(2) or ""}"' if m.group(1) in URL else m.group(0), html)
+    # homepage software cards build review links in JS: RV(k) -> clean review URL
+    html = html.replace("const RV = k => (k==='aesthetic'?'aesthetic-record':k)+'.html';", "const RV = k => '/'+(k==='aesthetic'?'aesthetic-record':k)+'-review/';")
     # assets
     for a in ASSETS:
         v = f'?v={VER[a]}' if a in VER else ''   # cache-bust css/js: browsers keep /guide/* for 4 hours
@@ -122,3 +132,4 @@ for f in URL:
     left |= set(re.findall(r'href="([a-z0-9][a-z0-9\-]*\.html[^"]*)"', t))
     left |= set(re.findall(r'(?:src|href)="((?:logos|img)/[^"]*)"', t))
 print(f'exported {len(URL)} pages to {pages}; leftover relative refs: {sorted(left)[:10]}')
+assert not left, f'pages link to files that are not exported (preview build? unreleased page?): {sorted(left)[:10]}'

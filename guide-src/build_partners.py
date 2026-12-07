@@ -40,8 +40,33 @@ PAGES = {
         sub='We compared {n} carriers, programs and brokers that cover med spas, on what they write, who they cover and how to get a quote.',
         meta='Compare {n} med spa insurance options: malpractice, general liability and business coverage for owners and providers, plus what to ask before you buy. Checked December 2026.',
         logos={'cmf-group': 'cmf.png', 'cmf': 'cmf.png', 'heffernan': 'heffernan.png', 'heffernan-insurance-brokers': 'heffernan.png', 'hiscox': 'hiscox.png'}),
+    'supplies': dict(file='med-spa-supply-companies.html', url='/med-spa-supply-companies/', nav='Supply companies',
+        title='Med Spa Supply Companies', h1='Med spa supply companies <span>compared</span>',
+        noun='med spa supplier', plural='med spa supply companies', short='suppliers',
+        sub='We compared {n} manufacturers, distributors and skincare brands med spas buy from, on how to open an account, what they require and what to watch for.',
+        meta='Compare {n} med spa supply companies: injectable manufacturer accounts, medical distributors and backbar skincare, plus what to ask before you order. Checked December 2026.',
+        logos={}),
+    'franchises': dict(file='med-spa-franchises.html', url='/med-spa-franchises/', nav='Franchises',
+        title='Med Spa Franchises: Costs and Terms Compared', h1='Med spa franchises <span>compared</span>',
+        noun='med spa franchise', plural='med spa franchises', short='franchises',
+        sub='We compared {n} med spa franchise brands on startup cost, franchise fee and royalty, using each brand\'s own franchise disclosure numbers.',
+        meta='Compare {n} med spa franchises: initial investment, franchise fee, royalty and terms from each brand\'s disclosure documents, plus what to ask. Checked December 2026.',
+        logos={}),
+    'website-design': dict(hub=False, parent=('agencies.html', 'Marketing agencies'), file='best-med-spa-website-design-companies.html', url='/best-med-spa-website-design-companies/', nav='Website designers',
+        title='Best Med Spa Website Design Companies', h1='Best med spa website design companies <span>for 2026</span>',
+        noun='med spa website designer', plural='med spa website design companies', short='website designers',
+        sub='We compared {n} companies that build med spa websites on price, platform, who owns the site and how long the build takes.',
+        meta='Compare {n} med spa website design companies: build price, platform, site ownership and launch time, plus what to ask before you sign. Checked December 2026.',
+        logos={}),
 }
-DATA = {c: json.load(open(f'data/partner-{c}.json')) for c in PAGES if os.path.exists(f'data/partner-{c}.json')}
+AGLOGO = {a['slug']: a.get('logo') for a in json.load(open('data/agencies.json'))['agencies']}
+import datetime, zoneinfo
+TODAY = datetime.datetime.now(zoneinfo.ZoneInfo('America/Chicago')).strftime('%Y-%m-%d')
+SCHED = json.load(open('data/schedule.json'))
+PREVIEW = os.environ.get('PREVIEW') == '1'   # PREVIEW=1 builds pages before their liveOn date (local review only)
+# a page with a liveOn date (drip schedule) is only built, linked and exported from that day on
+DATA = {c: json.load(open(f'data/partner-{c}.json')) for c in PAGES
+        if os.path.exists(f'data/partner-{c}.json') and (PREVIEW or SCHED.get(PAGES[c]['file'], {}).get('liveOn', '') <= TODAY)}
 
 STYLE = '''<style>
 .lg.ini{display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:18px;font-family:var(--sans)}
@@ -86,7 +111,7 @@ def head(title, desc, ld=''):
 
 
 def logo(cfg, c):
-    f = cfg['logos'].get(c['slug'])
+    f = cfg['logos'].get(c['slug']) or AGLOGO.get(c['slug'])
     if f and os.path.exists(f'logos/{f}'):
         return f'<span class="lg"><img src="logos/{f}" alt="{esc(c["name"])} logo"></span>'
     ini = ''.join(w[0] for w in c['name'].replace('&', ' ').split() if w[:1].isalnum())[:2].upper()
@@ -109,7 +134,7 @@ def card(cfg, c):
     <div class="cons"><h4>Ask about</h4><ul>{"".join(f"<li>{XX}{esc(x)}</li>" for x in asks)}</ul></div></div>
     {claims}
   </div>
-  <div class="p-act"><a class="btn" href="index.html#match">Request an intro</a><a class="btn-o" href="{esc(c["url"])}" target="_blank" rel="nofollow noopener">Visit website ↗</a></div>
+  <div class="p-act"><a class="btn" href="index.html#match">Request an intro</a>{f'<a class="btn-o" href="{c["slug"]}-review.html">Read our review</a>' if os.path.exists(f'{c["slug"]}-review.html') else ''}<a class="btn-o" href="{esc(c["url"])}" target="_blank" rel="nofollow noopener">Visit website ↗</a></div>
 </article>'''
 
 
@@ -141,9 +166,13 @@ def build(cat, cfg, d):
     ld = json.dumps([{"@context": "https://schema.org", "@type": "ItemList", "name": cfg['title'], "itemListElement": [
         {"@type": "ListItem", "position": i, "name": c['name'], "url": c['url']} for i, c in enumerate(cos, 1)]},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f['q'], "acceptedAnswer": {"@type": "Answer", "text": f['a']}} for f in d.get('faq', [])]}])
-    others = ''.join(f'<a href="{PAGES[k]["file"]}">{PAGES[k]["nav"]}</a>' for k in PAGES if k != cat and k in DATA)
-    page = head(cfg['title'], cfg['meta'].replace('{n}', str(n)), ld) + f'''
-<div class="wrap crumbs"><a href="index.html">Home</a><span>›</span><a href="partners.html">Partners</a><span>›</span>{esc(cfg["nav"])}</div>
+    others = ''.join(f'<a href="{PAGES[k]["file"]}">{PAGES[k]["nav"]}</a>' for k in PAGES if k != cat and k in DATA and PAGES[k].get('hub', True) == cfg.get('hub', True))
+    par = cfg.get('parent', ('partners.html', 'Partners'))
+    page = head(cfg['title'], cfg['meta'].replace('{n}', str(n)), ld)
+    if cfg.get('parent'):
+        page = page.replace('href="partners.html" style="color:var(--accent)"', 'href="partners.html"').replace('<a href="agencies.html">Agencies</a>', '<a href="agencies.html" style="color:var(--accent)">Agencies</a>', 1)
+    page += f'''
+<div class="wrap crumbs"><a href="index.html">Home</a><span>›</span><a href="{par[0]}">{par[1]}</a><span>›</span>{esc(cfg["nav"])}</div>
 
 <section class="ph">
   <div class="wrap">
@@ -165,7 +194,7 @@ def build(cat, cfg, d):
           </ol>
         </div>
       </div>
-      <div class="subcats"><a href="partners.html">All partners</a>{others}</div>
+      <div class="subcats"><a href="{par[0]}">All {par[1].lower()}</a>{others}</div>
     </div>
   </div>
 </section>
@@ -234,8 +263,11 @@ BLURB = {
     'good-faith-exams': 'Telehealth exams that clear new clients before treatment, priced per exam.',
     'consultants': 'Business help with opening a med spa, or fixing operations and growth.',
     'insurance': 'Malpractice, liability and business coverage for owners and providers.',
+    'supplies': 'Injectable accounts, medical distributors and backbar skincare.',
+    'franchises': 'Startup cost, fees and royalties for med spa franchise brands.',
+    'website-design': 'Website builders for med spas, compared on price, platform and ownership.',
 }
-cards = ''.join(f'<a href="{PAGES[k]["file"]}"><h2>{PAGES[k]["nav"]}</h2><p>{BLURB[k]}</p><span>Compare {len(DATA[k]["companies"])} options →</span></a>' for k in PAGES if k in DATA)
+cards = ''.join(f'<a href="{PAGES[k]["file"]}"><h2>{PAGES[k]["nav"]}</h2><p>{BLURB[k]}</p><span>Compare {len(DATA[k]["companies"])} options →</span></a>' for k in PAGES if k in DATA and PAGES[k].get('hub', True))
 hub = head('Med Spa Partners: Medical Directors, Good Faith Exams, Consultants and Insurance',
            'Compare the partners med spa owners hire to run the practice: medical director services, good faith exam services, consultants and insurance.') + f'''
 <div class="wrap crumbs"><a href="index.html">Home</a><span>›</span>Partners</div>
