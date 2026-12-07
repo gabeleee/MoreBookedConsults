@@ -46,6 +46,8 @@ missing = [f for f in URL if not os.path.exists(f)]
 assert not missing, missing
 
 ASSETS = ['prism.js', 'site.css', 'review.css', 'list.css', 'compare.css', 'stats.css', 'agency-review.css', 'gabe.webp']
+import hashlib
+VER = {a: hashlib.md5(open(a, 'rb').read()).hexdigest()[:8] for a in ASSETS if a.endswith(('.css', '.js'))}
 TRACK = '<script src="/guide/track.js" defer></script>'
 
 
@@ -62,7 +64,8 @@ def fix(html, file):
     html = re.sub(r'href="\$\{([a-zA-Z_.]+)\}\.html"', r'href="/${\1}-review/"', html)
     # assets
     for a in ASSETS:
-        html = html.replace(f'href="{a}"', f'href="/guide/{a}"').replace(f'src="{a}"', f'src="/guide/{a}"')
+        v = f'?v={VER[a]}' if a in VER else ''   # cache-bust css/js: browsers keep /guide/* for 4 hours
+        html = html.replace(f'href="{a}"', f'href="/guide/{a}{v}"').replace(f'src="{a}"', f'src="/guide/{a}{v}"')
     html = re.sub(r'(src|href|data-src)="(logos|img)/', r'\1="/guide/\2/', html)
     html = html.replace('`logos/', '`/guide/logos/').replace("'logos/", "'/guide/logos/").replace('"logos/', '"/guide/logos/')
     html = html.replace('src="gabe.webp"', 'src="/guide/gabe.webp"')
