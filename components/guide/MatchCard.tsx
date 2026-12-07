@@ -6,8 +6,8 @@ const NEEDS = ["Booking software", "EMR and charting", "Marketing agency", "New 
 export default function MatchCard() {
   return (
     <div className="gx gx-match">
-      <b className="gx-match-h">Get matched with 3</b>
-      <p>Tell us what your med spa needs, and we&apos;ll introduce 3 vetted options that fit. Free for owners.</p>
+      <b className="gx-match-h">Find 3 vetted vendors for free</b>
+      <p>Software, agencies or partners that fit your spa. Tell us what you need and we&apos;ll email you 3 options within 1 business day.</p>
       <div className="gx-match-needs">
         {NEEDS.map((n) => (
           <a key={n} href="/#match">{n}</a>

@@ -136,6 +136,8 @@ def page(p):
         <div class="dl"><b>{b['ratings'][r]:.1f}</b><span class="t"><i style="width:{b['ratings'][r] / 5 * 100:.0f}%"{' class="w"' if b['ratings'][r] >= a['ratings'][r] else ''}></i></span></div></div>''' for r in shared)
 
     faq = ''.join(f'<details><summary>{q}</summary><p>{x}</p></details>' for q, x in p['faq'])
+    # optional in-depth sections (e.g. merged from an older long-form blog post): [{"id","h2","html"}]
+    deep = ''.join(f'<section class="blk deep" id="{d["id"]}"><h2>{d["h2"]}</h2>{d["html"]}</section>' for d in p.get('deep', []))
     ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in p['faq']]})
 
@@ -164,7 +166,7 @@ def page(p):
 
 <nav class="ptabs" id="ptabs">
   <div class="wrap">
-    <a href="#choose" class="on">Which to choose</a><a href="#glance">At a glance</a><a href="#features">Features</a><a href="#pricing">{'Costs' if fin else 'Pricing'}</a><a href="#pros">Pros and cons</a><a href="#ratings">Ratings</a><a href="#faq">FAQ</a>
+    <a href="#choose" class="on">Which to choose</a><a href="#glance">At a glance</a><a href="#features">Features</a><a href="#pricing">{'Costs' if fin else 'Pricing'}</a><a href="#pros">Pros and cons</a><a href="#ratings">Ratings</a>{'<a href="#' + p["deep"][0]["id"] + '">In depth</a>' if p.get("deep") else ""}<a href="#faq">FAQ</a>
   </div>
 </nav>
 
@@ -207,6 +209,7 @@ def page(p):
       <div class="duels">{rbars}</div>
     </section>
 
+    {deep}
     <section class="blk faq2" id="faq">
       <h2>{na} vs {nb} FAQ</h2>
       {faq}
