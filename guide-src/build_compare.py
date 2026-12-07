@@ -248,7 +248,7 @@ def hub():
         if not ps:
             continue
         secs += f'<h2 class="hub-h">{g}</h2><div class="hub">{cards}</div>'
-    return head('Compare Med Spa Software', 'Head-to-head comparisons of the software and patient financing med spas use most.') + f'''
+    return head('Compare Med Spa Software', 'Head-to-head comparisons of the software and patient financing med spas use most.').replace(' style="color:var(--accent)"', '').replace('<a href="compare.html">Compare</a>', '<a href="compare.html" style="color:var(--accent)">Compare</a>', 1) + f'''
 <div class="wrap crumbs"><a href="index.html">Home</a><span>›</span>Compare</div>
 <section class="pp"><div class="wrap"><div class="vs-box">
   <h1>Compare med spa software, <span>head to head</span></h1>

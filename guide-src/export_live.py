@@ -45,7 +45,7 @@ for p in COMPARE:
 missing = [f for f in URL if not os.path.exists(f)]
 assert not missing, missing
 
-ASSETS = ['site.css', 'review.css', 'list.css', 'compare.css', 'stats.css', 'agency-review.css', 'gabe.webp']
+ASSETS = ['prism.js', 'site.css', 'review.css', 'list.css', 'compare.css', 'stats.css', 'agency-review.css', 'gabe.webp']
 TRACK = '<script src="/guide/track.js" defer></script>'
 
 
@@ -109,7 +109,7 @@ json.dump(routes, open(os.path.join(REPO, 'lib/guide-routes.json'), 'w'), indent
 ab = open(os.path.join(pages, 'about.html')).read()
 note = re.search(r'<div class="note">.*?</div>', ab, re.S).group(0)
 head = re.search(r'<header>.*?</header>', ab, re.S).group(0)
-foot = re.search(r'<footer class="foot">.*?</footer>', ab, re.S).group(0)
+foot = re.search(r'<footer class="foot">.*?</footer>', ab, re.S).group(0)  # (prism script sits after </footer>, so it is not copied)
 head = head.replace(' style="color:var(--accent)"', '')
 json.dump({'note': note, 'header': head, 'footer': foot}, open(os.path.join(REPO, 'lib/guide-chrome.json'), 'w'))
 # sanity: any leftover local .html links or relative assets?
