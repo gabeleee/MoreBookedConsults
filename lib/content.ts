@@ -22,6 +22,7 @@ export type Frontmatter = {
   queries?: string[];
   status: ContentStatus;
   date?: string; // ISO, for blog nodes
+  publishOn?: string; // YYYY-MM-DD (Chicago): hidden until this day, see isPublished
   needsResearch?: boolean;
   // money-page hero (the template renders these above the MDX body)
   eyebrow?: string;
@@ -59,7 +60,16 @@ function readDir(dir: string): ContentDoc[] {
     });
 }
 
-const isPublished = (d: ContentDoc) => d.frontmatter.status === "published";
+// Drip release (2026-12-07): a published post with a future `publishOn` date (YYYY-MM-DD, Chicago)
+// stays hidden (404, out of the sitemap and the Guides index) until that day. pipeline1's nightly
+// site-release rebuilds MBC at 2:30 AM Chicago, so each day's posts go live on their own.
+const todayChicago = () =>
+  new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
+export const isScheduled = (d: ContentDoc) =>
+  d.frontmatter.status === "published" && !!d.frontmatter.publishOn && String(d.frontmatter.publishOn) > todayChicago();
+const isPublished = (d: ContentDoc) =>
+  d.frontmatter.status === "published" &&
+  (!d.frontmatter.publishOn || String(d.frontmatter.publishOn) <= todayChicago());
 // Drafts render in dev for preview, but 404 / drop out of the sitemap in prod.
 export const showDrafts = process.env.NODE_ENV !== "production";
 

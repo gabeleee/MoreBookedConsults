@@ -53,8 +53,10 @@ header{background:var(--bg);position:sticky;top:0;z-index:10}
 /* match card */
 .match{background:var(--card);color:var(--ink);border-radius:26px;padding:26px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
 .m-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
-.m-top b{font-family:var(--serif);font-weight:400;font-size:22px}
-.m-top span{font-size:13px;color:var(--faint);font-weight:600}
+.m-top b{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.2}
+.m-top span{font-size:13px;color:var(--faint);font-weight:600;white-space:nowrap}
+.m-top{gap:12px}
+.m-lede{font-size:14.5px;color:var(--soft);margin:-4px 0 14px}
 .m-bar{height:5px;background:#F0E4E9;border-radius:5px;overflow:hidden;margin-bottom:18px}
 .m-bar i{display:block;height:100%;width:16%;background:var(--accent);border-radius:5px;transition:width .35s}
 .m-q{font-weight:700;font-size:17px;margin-bottom:12px}

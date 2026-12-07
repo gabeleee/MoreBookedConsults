@@ -113,3 +113,14 @@
   .vs-t thead th{font-size:13px;padding:0 8px 12px}
   .vs-t thead th .lg{width:28px;height:28px;display:grid;margin:0 0 6px}
 }
+
+/* in-depth sections (pairs with a "deep" list in data/compare.json) */
+.deep h3{font-size:21px;margin:22px 0 8px}
+.deep p{font-size:16px;margin-top:10px}
+.deep ul{margin:10px 0 0 20px;display:flex;flex-direction:column;gap:6px;font-size:16px}
+.deep li::marker{color:var(--accent)}
+.deep a{color:var(--accent);font-weight:600}
+.deep table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+.deep th,.deep td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.deep th{font-weight:700;background:#F7EFF1}
+.deep .tbl{overflow-x:auto}

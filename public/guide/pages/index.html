@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Serif+Display&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/guide/site.css?v=dabe7883">
+<link rel="stylesheet" href="/guide/site.css?v=f32afa3a">
 <link rel="canonical" href="https://morebookedconsults.com/">
 <link rel="icon" href="/icon.svg">
 <meta property="og:url" content="https://morebookedconsults.com/">
@@ -54,7 +54,8 @@
           </div>
         </div>
         <div class="match" id="match">
-          <div class="m-top"><b>Get matched with 3</b><span id="mStep">Step 1 of 5</span></div>
+          <div class="m-top"><b>Find 3 vetted vendors for free</b><span id="mStep">Step 1 of 5</span></div>
+          <p class="m-lede">Software, agencies or partners that fit your spa. We email you their info within 1 business day.</p>
           <div class="m-bar"><i id="mBar"></i></div>
           <div id="mBody"></div>
         </div>
@@ -243,7 +244,7 @@ function renderMatch(){
     return;
   }
   mb.innerHTML = `<p class="m-q">${s.q}</p><div class="m-opts${s.one?' one':''}">${s.o.map(o=>Array.isArray(o)?`<button><i>${svg(o[1])}</i>${o[0]}</button>`:`<button>${o}</button>`).join('')}</div>`
-    + (si ? `<button class="m-back" onclick="si--;renderMatch()">Back</button>` : `<p class="m-note">${lock}Free for owners. Takes about a minute.</p>`);
+    + (si ? `<button class="m-back" onclick="si--;renderMatch()">Back</button>` : `<p class="m-note">${lock}100% free for owners. Takes about a minute.</p>`);
   mb.querySelectorAll('.m-opts button').forEach(b=>b.onclick=()=>{ans[si]=b.textContent.trim();si++;renderMatch();});
 }
 const STATES=["Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","District of Columbia","Florida","Georgia","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"];

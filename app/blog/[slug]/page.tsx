@@ -8,7 +8,7 @@ import { mdxComponents, FAQ, Related } from "@/components/mdx/MdxComponents";
 import MatchCard from "@/components/guide/MatchCard";
 import "@/app/demo/demo.css";
 import "@/app/free-website/start/fs.css";
-import { getBlogPost, getAllBlogPosts } from "@/lib/content";
+import { getBlogPost, getAllBlogPosts, isScheduled, showDrafts } from "@/lib/content";
 import { SITE } from "@/lib/site";
 import PrismBackground from "@/components/PrismBackground";
 
@@ -23,7 +23,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const post = getBlogPost(slug);
-  if (!post) return {};
+  if (!post || (isScheduled(post) && !showDrafts)) return {};
   const draft = post.frontmatter.status !== "published";
   return {
     title: post.frontmatter.title,
@@ -48,7 +48,8 @@ function formatDate(iso?: string) {
 export default async function BlogPost({ params }: Params) {
   const { slug } = await params;
   const post = getBlogPost(slug);
-  if (!post) notFound();
+  // scheduled (future publishOn) posts 404 in production until their day
+  if (!post || (isScheduled(post) && !showDrafts)) notFound();
   const { frontmatter, body } = post;
   const url = `/blog/${slug}/`;
   const date = formatDate(frontmatter.date);
