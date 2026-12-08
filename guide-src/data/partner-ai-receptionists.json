@@ -1,0 +1,405 @@
+{
+ "category": "ai-receptionists",
+ "checked": "2026-12-07",
+ "keyword": "ai receptionist for med spa",
+ "supportingKeywords": [
+  "ai receptionist for clinics",
+  "med spa answering service",
+  "med spa ai receptionist",
+  "ai phone answering for med spas"
+ ],
+ "companies": [
+  {
+   "slug": "boulevard-ai-receptionist",
+   "name": "Boulevard AI Receptionist (Beau)",
+   "url": "https://www.joinblvd.com/",
+   "model": "AI voice receptionist built into Boulevard that answers calls 24/7 or after hours and books into the Boulevard calendar",
+   "bestFor": "Med spas already running on Boulevard that want missed and after-hours calls booked",
+   "price": "$149 per location/mo with 100 minutes, then $0.50/min ($49/mo early adopter rate if turned on by Dec 31, 2026)",
+   "priceNum": 149,
+   "priceUnit": "per month",
+   "contract": null,
+   "coverage": "Boulevard customers",
+   "integrations": [
+    "Boulevard"
+   ],
+   "highlights": [
+    "Books only into Boulevard; complex bookings transfer to your team",
+    "Can open clinical calls with an emergency 911 disclaimer",
+    "Can transfer callers to a configured medical director",
+    "Texting reply is a pilot, billed at standard text rates",
+    "Labeled beta pricing; billed per location only in months it takes calls"
+   ],
+   "watchOut": "Pricing is labeled beta and only simple appointments book on the call, so ask which of your services it can book and whether Boulevard's BAA covers the AI receptionist.",
+   "claims": [],
+   "sources": [
+    "https://support.boulevard.io/en/articles/16102622-ai-receptionist-beta-pricing",
+    "https://intercom.help/joinboulevard/en/articles/16105111-ai-receptionist-setting-up-ai-receptionist",
+    "https://www.joinblvd.com/blog/virtual-receptionist-software"
+   ]
+  },
+  {
+   "slug": "zenoti-ai-receptionist",
+   "name": "Zenoti AI Receptionist",
+   "url": "https://www.zenoti.com/platform/ai-receptionist",
+   "model": "AI voice agent inside Zenoti that answers calls, books, reschedules and confirms by voice or text",
+   "bestFor": "Multi-location med spas already on Zenoti that want deposits enforced on the call",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "Zenoti customers",
+   "integrations": [
+    "Zenoti"
+   ],
+   "highlights": [
+    "Books only into Zenoti; requires the AI Plus package",
+    "Collects deposits by text link during the call before booking",
+    "Checks consult prerequisites and books bookable consults on the call",
+    "Routes medical history or reaction questions to staff",
+    "Voice usage billed by consumption with optional base packs"
+   ],
+   "watchOut": "Zenoti publishes no price for the AI Receptionist and bills voice by usage, so get the AI Plus fee and per-minute rates in writing.",
+   "claims": [
+    "Converts 1 in 3 missed calls into appointments, per Zenoti"
+   ],
+   "sources": [
+    "https://www.zenoti.com/platform/ai-receptionist",
+    "https://www.zenoti.com/pricing",
+    "https://www.zenoti.com/blog/medspa-ai-receptionist"
+   ]
+  },
+  {
+   "slug": "mangomint-mira",
+   "name": "Mira by Mangomint",
+   "url": "https://www.meetmira.com/",
+   "model": "AI receptionist that answers calls and texts and books directly on the Mangomint calendar",
+   "bestFor": "Single-location med spas on Mangomint that want flat pricing with no usage caps",
+   "price": "$300/mo per single location, unlimited calls and texts",
+   "priceNum": 300,
+   "priceUnit": "per month",
+   "contract": "Mangomint lists no contracts; Mira is billed separately",
+   "coverage": "Mangomint customers",
+   "integrations": [
+    "Mangomint"
+   ],
+   "highlights": [
+    "Requires a Mangomint account and uses its live calendar",
+    "Books, reschedules and cancels while checking provider schedules and gap rules",
+    "Unlimited calls and texts with no usage caps on single location",
+    "Multi-location and solo provider pricing is custom",
+    "Mangomint phone system add-on is $70/mo per line"
+   ],
+   "watchOut": "HIPAA and BAA terms are not mentioned on the Mira site, so ask Mangomint in writing before it handles patient details.",
+   "claims": [],
+   "sources": [
+    "https://www.meetmira.com/",
+    "https://www.mangomint.com/pricing/",
+    "https://www.mangomint.com/features/phone/"
+   ]
+  },
+  {
+   "slug": "patientnow-recura",
+   "name": "PatientNow Recura",
+   "url": "https://patientnow.com/recura",
+   "model": "AI receptionist that handles calls, texts, web chat and form fills inside the PatientNow EMR and practice platform",
+   "bestFor": "Aesthetic practices that use or are moving to PatientNow as their EMR",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "PatientNow customers",
+   "integrations": [
+    "PatientNow"
+   ],
+   "highlights": [
+    "Bookings, reschedules and cancellations sync to the PatientNow calendar",
+    "Calls back new leads in under 30 seconds",
+    "Records and transcribes calls automatically",
+    "Supports voice cloning and multilingual replies",
+    "Webchat can book consultations during the chat"
+   ],
+   "watchOut": "Recura works with the PatientNow calendar, so a spa on Boulevard or Zenoti would need to switch systems; ask for the add-on price and BAA terms.",
+   "claims": [],
+   "sources": [
+    "https://patientnow.com/recura",
+    "https://www.patientnow.com/resources/compare/ai-receptionist-wellness-medical"
+   ]
+  },
+  {
+   "slug": "podium-avery",
+   "name": "Podium (Avery AI Employee)",
+   "url": "https://aesthetics.podium.com/",
+   "model": "AI employee inside Podium's aesthetics platform that answers calls, texts and social messages and books into its calendar",
+   "bestFor": "Practices open to moving EMR, inbox and marketing onto one Podium platform",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "US and Canada",
+   "integrations": [
+    "Podium EMR and calendar"
+   ],
+   "highlights": [
+    "Books by room, device, equipment and provider availability",
+    "Follows up on missed calls instantly by text",
+    "Calls, texts, email and social in one inbox",
+    "Podium states it complies with HIPAA",
+    "Avery 2.0 launched January 20, 2026 for aesthetic practices"
+   ],
+   "watchOut": "Podium's aesthetics page names no outside booking systems, so ask whether Avery can write into Boulevard, Zenoti or your current EMR before signing.",
+   "claims": [
+    "Responds to every lead in under one minute on average, per Podium"
+   ],
+   "sources": [
+    "https://aesthetics.podium.com/",
+    "https://americanmedspa.org/news/podium-launches-industrys-first-ai-operating-system-for-aesthetic-practices-with-avery-2-0"
+   ]
+  },
+  {
+   "slug": "abby",
+   "name": "Abby",
+   "url": "https://www.abby.com/",
+   "model": "Answering service mixing AI and live US-based receptionists on one plan, booking into some salon and spa systems",
+   "bestFor": "Boulevard spas that want a live human backup alongside AI",
+   "price": "From $164/mo (50 Abby Minutes; AI uses half a minute per minute)",
+   "priceNum": 164,
+   "priceUnit": "per month",
+   "contract": "Month to month, no setup fee, free trial",
+   "coverage": "US",
+   "integrations": [
+    "Boulevard",
+    "Zenoti",
+    "Meevo",
+    "Mindbody",
+    "Vagaro (request only)"
+   ],
+   "highlights": [
+    "Books from live Boulevard availability with the right provider",
+    "Vagaro: captures requests, your team finishes booking",
+    "Live US receptionists available on the same plan",
+    "HIPAA options listed for human answering only",
+    "Plans from $164 to $1,380/mo, Enterprise custom"
+   ],
+   "watchOut": "Abby lists HIPAA options for human answering only, not AI, so confirm how patient details are handled before using the AI side.",
+   "claims": [],
+   "sources": [
+    "https://www.abby.com/integration/boulevard/",
+    "https://www.abby.com/integration/vagaro/",
+    "https://www.abby.com/pricing/"
+   ]
+  },
+  {
+   "slug": "callpad",
+   "name": "CallPad",
+   "url": "https://callpad.ai/",
+   "model": "AI receptionist for salons, spas and clinics that answers calls and texts and books into your booking software",
+   "bestFor": "Spas on Zenoti, Vagaro or Boulevard that want flat per-location pricing",
+   "price": "From $150/mo per location, all minutes included",
+   "priceNum": 150,
+   "priceUnit": "per month",
+   "contract": "Cancel any time with no cancellation penalty",
+   "coverage": "US, UK, Canada, Australia, New Zealand, EU",
+   "integrations": [
+    "Zenoti",
+    "Vagaro",
+    "Boulevard",
+    "Mindbody",
+    "Booker",
+    "GlossGenius",
+    "Square",
+    "Acuity",
+    "Meevo"
+   ],
+   "highlights": [
+    "Books into Zenoti, Vagaro, Boulevard, Mindbody, GlossGenius and more",
+    "Offers a BAA for US clinics",
+    "Takes deposits and sells gift cards on calls",
+    "First month free on new accounts"
+   ],
+   "watchOut": "Identifying data is stored in AWS data centers in Stockholm, Sweden, so ask whether that fits your HIPAA policies and counsel's advice. Mangomint is not listed; Jane and Pabau not yet integrated.",
+   "claims": [],
+   "sources": [
+    "https://callpad.ai/",
+    "https://www.callpad.ai/pricing"
+   ]
+  },
+  {
+   "slug": "agentzap",
+   "name": "AgentZap",
+   "url": "https://agentzap.ai/",
+   "model": "AI phone receptionist that checks live availability and books into salon and spa software",
+   "bestFor": "Mangomint, Boulevard or Vagaro spas that want a standalone voice agent",
+   "price": "From $109/mo (150 minutes) plus $499 setup",
+   "priceNum": 109,
+   "priceUnit": "per month",
+   "contract": "Month to month with 30 days' notice; 6-month and annual terms optional",
+   "coverage": "US",
+   "integrations": [
+    "Mangomint",
+    "Boulevard",
+    "Vagaro",
+    "Booker by Mindbody",
+    "Mindbody"
+   ],
+   "highlights": [
+    "Checks Mangomint availability on the call and writes bookings",
+    "Overage $0.70 to $0.85 per minute depending on plan",
+    "Some integrations are quoted separately outside the Managed plan",
+    "Deposits go through a secure link after the call",
+    "30-day money-back guarantee on every plan"
+   ],
+   "watchOut": "Integration fees can be extra and a BAA is not mentioned on the pricing page, so get both in the quote.",
+   "claims": [],
+   "sources": [
+    "https://agentzap.ai/integrations/mangomint",
+    "https://agentzap.ai/pricing"
+   ]
+  },
+  {
+   "slug": "goodcall",
+   "name": "Goodcall",
+   "url": "https://www.goodcall.com/",
+   "model": "Self-serve AI phone agent priced by unique callers per month, with connectors to spa booking tools",
+   "bestFor": "Budget-minded spas on Zenoti that want a low flat monthly start",
+   "price": "From $79/mo (100 unique customers)",
+   "priceNum": 79,
+   "priceUnit": "per month",
+   "contract": null,
+   "coverage": "US",
+   "integrations": [
+    "Zenoti",
+    "Boulevard (via API or Zapier)",
+    "Google Calendar"
+   ],
+   "highlights": [
+    "Syncs confirmed appointments into the Zenoti calendar",
+    "Pricing counts unique callers, not minutes",
+    "Overage 15 to 79 cents per extra customer",
+    "Says it provides a BAA on all plans",
+    "Free demo agent before connecting a phone number"
+   ],
+   "watchOut": "Goodcall's Boulevard pages describe data access, not booking, so test whether it writes appointments into your system before going live.",
+   "claims": [],
+   "sources": [
+    "https://www.goodcall.com/pricing",
+    "https://www.goodcall.com/answering-service/zenoti",
+    "https://www.goodcall.com/answering-services/boulevard-blvd"
+   ]
+  },
+  {
+   "slug": "keragon",
+   "name": "Keragon",
+   "url": "https://www.keragon.com/",
+   "model": "HIPAA-focused automation platform with an AI receptionist agent that answers forms and texts and books into Boulevard",
+   "bestFor": "Spas that want missed-call text-back and form follow-up under a BAA",
+   "price": "From $99/mo billed annually ($149 month to month)",
+   "priceNum": 99,
+   "priceUnit": "per month",
+   "contract": "Monthly or annual; cancel anytime, no cancellation fee",
+   "coverage": "US",
+   "integrations": [
+    "Boulevard",
+    "PatientNow",
+    "Nextech",
+    "Phorest",
+    "Booker",
+    "Aesthetix CRM"
+   ],
+   "highlights": [
+    "Standard BAA on every paid plan",
+    "Can create, update and cancel Boulevard appointments",
+    "SOC 2 Type II, per its pricing page",
+    "14-day free trial, no card required"
+   ],
+   "watchOut": "Keragon says it is not a phone system, so ask what voice provider answers the calls and whether that provider also signs a BAA. Not a phone system; calls run through connected voice AI.",
+   "claims": [],
+   "sources": [
+    "https://www.keragon.com/pricing",
+    "https://www.keragon.com/integrations/boulevard",
+    "https://www.keragon.com/blog/ai-receptionist-med-spa"
+   ]
+  },
+  {
+   "slug": "twig",
+   "name": "Twig (Sera)",
+   "url": "https://twig.so/industries/medspa",
+   "model": "AI receptionist for phone, chat, text and email that books consults and quotes price ranges from your menu",
+   "bestFor": "Spas that want a low-cost trial and handle booking questions only, not patient health details",
+   "price": "From $49/mo; Growth with booking and 300 voice minutes $499/mo",
+   "priceNum": 49,
+   "priceUnit": "per month",
+   "contract": "Monthly, cancel anytime; 15-day free trial",
+   "coverage": null,
+   "integrations": [
+    "Platform confirmed case by case"
+   ],
+   "highlights": [
+    "Booking and missed-call text-back are on the $499 Growth plan",
+    "Hands clinical and complaint calls to your team",
+    "Direct booking depends on your platform, confirmed before setup",
+    "SOC 2 Type II certified"
+   ],
+   "watchOut": "Twig does not sign a BAA, so it should not collect any patient health information. Not HIPAA compliant yet and does not sign BAAs.",
+   "claims": [],
+   "sources": [
+    "https://twig.so/industries/medspa"
+   ],
+   "noBaa": true
+  }
+ ],
+ "costIntro": "Published AI receptionist prices for med spas run from about $49 to $300 per location per month, with usage plans adding $0.50 to $0.85 per extra minute and some vendors (Zenoti, Podium, PatientNow) quoting only on request.",
+ "howToChoose": [
+  "Start with the AI receptionist built into your booking software, since it books into your real calendar with no sync to break.",
+  "If you use a standalone tool, confirm it writes appointments into your system and does not just text a link or create a request.",
+  "Ask for a signed BAA before the tool handles any patient health details, and confirm it covers the AI, not only human answering.",
+  "Compare pricing on your real call volume, because per-minute, per-caller and flat plans land very differently.",
+  "Check that it can collect deposits or card on file during the call so no-show rules still apply.",
+  "Make sure clinical questions, reactions and complaints transfer to a person or a medical director.",
+  "Place several test calls for your top treatments before forwarding your main line."
+ ],
+ "questions": [
+  "Does it book directly into our booking software, and which services can it book on the call?",
+  "Will you sign a BAA that covers the AI receptionist, and where is call data stored?",
+  "What is included per month, and what does each extra minute, caller or text cost?",
+  "Is there a setup fee, contract term or notice period to cancel?",
+  "How does it handle deposits, card on file and our cancellation policy?",
+  "How are clinical questions and urgent calls routed to staff or our medical director?",
+  "Can we hear call recordings and transcripts, and how long are they kept?",
+  "Can it run only on missed or after-hours calls while our front desk answers first?"
+ ],
+ "redFlags": [
+  "The vendor will not sign a BAA but still asks callers about treatments and health history.",
+  "\"Integrates with\" your booking software turns out to mean it sends a booking link or a request your staff must enter.",
+  "Usage pricing with no published overage rate or usage alerts.",
+  "No way to transfer clinical or urgent calls to a person.",
+  "No call recordings or transcripts you can review.",
+  "Long contract terms or setup fees with no trial or refund period."
+ ],
+ "faq": [
+  {
+   "q": "What does an AI receptionist do for a med spa?",
+   "a": "It answers calls and texts when your front desk can't, answers common questions, and books, reschedules or cancels appointments. The better ones book straight into your booking software and hand clinical questions to your team."
+  },
+  {
+   "q": "How much does an AI receptionist cost for a med spa?",
+   "a": "Published prices in this guide range from about $49 to $300 per location per month. Some charge by the minute or caller on top of a base fee, and Zenoti, Podium and PatientNow quote on request."
+  },
+  {
+   "q": "Is an AI receptionist HIPAA compliant?",
+   "a": "It depends on the vendor and how you use it. Some vendors sign a BAA and some state they do not, so get the BAA in writing before it handles patient health details. Rules vary by state, so check with a healthcare attorney if you are unsure."
+  },
+  {
+   "q": "Can an AI receptionist book into Boulevard, Zenoti, Vagaro or Mangomint?",
+   "a": "Boulevard, Zenoti and Mangomint each sell their own AI receptionist that books into their calendar. Standalone tools vary, so check each vendor's integration page and test a real booking before going live."
+  },
+  {
+   "q": "Is an AI receptionist better than a med spa answering service?",
+   "a": "An AI receptionist can book into your calendar at any hour for a flat or usage fee. A human answering service often costs more and may only take messages, though some vendors offer both on one plan."
+  },
+  {
+   "q": "Will patients know they are talking to AI?",
+   "a": "Some vendors tell callers they are speaking with an AI by default. Disclosure and call recording consent rules vary by state, so check your state's rules before turning on recording."
+  }
+ ]
+}

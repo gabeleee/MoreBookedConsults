@@ -60,6 +60,30 @@ PAGES = {
         sub='We compared {n} companies that build med spa websites on price, platform, who owns the site and how long the build takes.',
         meta='Compare {n} med spa website design companies: build price, platform, site ownership and launch time, plus what to ask before you sign. Checked December 2026.',
         logos={}),
+    'ai-receptionists': dict(sort='baa', sortNote='Tools that sign a HIPAA business associate agreement come first. Within that, published prices come first, cheapest first.', hub=False, parent=('software.html', 'Software'), file='best-ai-receptionist-for-med-spas.html', url='/best-ai-receptionist-for-med-spas/', nav='AI receptionists',
+        title='Best AI Receptionist for Med Spas', h1='Best AI receptionists <span>for med spas</span>',
+        noun='AI receptionist', plural='AI receptionists for med spas', short='AI receptionists',
+        sub='We compared {n} AI phone and text receptionists on price, which booking systems they connect to and what happens when they can\'t answer.',
+        meta='Compare {n} AI receptionists for med spas: price, booking software integrations, call handling and what to ask before you sign. Checked December 2026.',
+        logos={}),
+    'iv-marketing': dict(hub=False, parent=('agencies.html', 'Marketing agencies'), file='best-iv-therapy-marketing-agencies.html', url='/best-iv-therapy-marketing-agencies/', nav='IV therapy marketing',
+        title='Best IV Therapy Marketing Agencies', h1='Best IV therapy marketing agencies <span>for 2027</span>',
+        noun='IV therapy marketing agency', plural='IV therapy marketing agencies', short='agencies',
+        sub='We compared {n} marketing agencies that work with IV therapy and hydration clinics, on services, price and contract terms.',
+        meta='Compare {n} IV therapy marketing agencies: services, published prices, contract terms and what to ask before you hire one.',
+        logos={}),
+    'weight-loss-marketing': dict(hub=False, parent=('agencies.html', 'Marketing agencies'), file='best-weight-loss-clinic-marketing-agencies.html', url='/best-weight-loss-clinic-marketing-agencies/', nav='Weight loss clinic marketing',
+        title='Best Weight Loss Clinic Marketing Agencies', h1='Best weight loss clinic marketing agencies <span>for 2027</span>',
+        noun='weight loss clinic marketing agency', plural='weight loss clinic marketing agencies', short='agencies',
+        sub='We compared {n} agencies that market medical weight loss clinics, on services, price, contract terms and how they handle ad rules.',
+        meta='Compare {n} weight loss clinic marketing agencies: services, prices, contracts and ad-policy experience, plus what to ask before you hire.',
+        logos={}),
+    'ps-website-design': dict(hub=False, parent=('agencies.html', 'Marketing agencies'), file='best-plastic-surgery-website-design-companies.html', url='/best-plastic-surgery-website-design-companies/', nav='Plastic surgery websites',
+        title='Best Plastic Surgery Website Design Companies', h1='Best plastic surgery website design companies <span>for 2027</span>',
+        noun='plastic surgery website designer', plural='plastic surgery website design companies', short='website designers',
+        sub='We compared {n} companies that build plastic surgery websites on price, platform, who owns the site and how long the build takes.',
+        meta='Compare {n} plastic surgery website design companies: build price, platform, ownership and launch time, plus what to ask before you sign.',
+        logos={}),
 }
 AGLOGO = {a['slug']: a.get('logo') for a in json.load(open('data/agencies.json'))['agencies']}
 import datetime, zoneinfo
@@ -145,6 +169,8 @@ def build(cat, cfg, d):
     # nationwide before regional; within each, published price first (cheapest first), then quote-only in research order
     regional = lambda c: 'regional' in (c.get('coverage') or '').lower() or 'regional' in (c.get('bestFor') or '').lower()
     cos = sorted(cos, key=lambda c: (regional(c), c.get('priceNum') is None, c.get('priceNum') or 0))
+    if cfg.get('sort') == 'baa':
+        cos = sorted(cos, key=lambda c: bool(c.get('noBaa')))   # stable: keeps the price order inside each group
     if cfg.get('sort') == 'units':
         cos = sorted(d['companies'], key=lambda c: -((c.get('fdd') or {}).get('unitsOpen') or 0))
     n = len(cos)
@@ -174,7 +200,8 @@ def build(cat, cfg, d):
     par = cfg.get('parent', ('partners.html', 'Partners'))
     page = head(cfg['title'], cfg['meta'].replace('{n}', str(n)), ld)
     if cfg.get('parent'):
-        page = page.replace('href="partners.html" style="color:var(--accent)"', 'href="partners.html"').replace('<a href="agencies.html">Agencies</a>', '<a href="agencies.html" style="color:var(--accent)">Agencies</a>', 1)
+        top = {'agencies.html': 'Agencies', 'software.html': 'Software'}[cfg['parent'][0]]
+        page = page.replace('href="partners.html" style="color:var(--accent)"', 'href="partners.html"').replace(f'<a href="{cfg["parent"][0]}">{top}</a>', f'<a href="{cfg["parent"][0]}" style="color:var(--accent)">{top}</a>', 1)
     page += f'''
 <div class="wrap crumbs"><a href="index.html">Home</a><span>›</span><a href="{par[0]}">{par[1]}</a><span>›</span>{esc(cfg["nav"])}</div>
 

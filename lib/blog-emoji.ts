@@ -3,6 +3,14 @@
 export const DEFAULT_EMOJI = "✨";
 
 export const BLOG_EMOJI: Record<string, string> = {
+  "how-to-offer-patient-financing": "💳",
+  "med-spa-software-cost": "💻",
+  "med-spa-website-cost": "🖥️",
+  "med-spa-emr-requirements": "🗂️",
+  "med-spa-compliance-checklist": "✅",
+  "how-to-start-an-iv-therapy-business": "💧",
+  "med-spa-conferences": "🎟️",
+  "how-to-open-a-weight-loss-clinic": "⚖️",
   "what-is-a-good-faith-exam": "🩺",
   "how-to-open-a-med-spa": "🏗️",
   "med-spa-business-plan": "📋",
