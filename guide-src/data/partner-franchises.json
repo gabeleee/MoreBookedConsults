@@ -1,0 +1,271 @@
+{
+  "category": "franchises",
+  "checked": "2026-12-07",
+  "keyword": "med spa franchise",
+  "supportingKeywords": ["med spa franchises", "med spa franchise opportunities", "best med spa franchise", "med spa franchise cost"],
+  "method": "Every cost, fee, royalty and unit number below is read from the brand's own Franchise Disclosure Document (FDD), with the issue date and Item number. Aggregator sites were used only to find brand names. Default sort is total units open at the end of the last fiscal year (Item 20).",
+  "companies": [
+    {
+      "slug": "4ever-young",
+      "name": "4Ever Young Anti-Aging Solutions",
+      "url": "https://www.4everyoungantiaging.com",
+      "model": "Franchised anti-aging centers offering injectables, aesthetics and wellness services through licensed providers",
+      "bestFor": "Owners who want a large system with Item 19 revenue data by month of operation",
+      "price": "$522,650 to $807,400 initial investment (2026 FDD, Item 7)",
+      "priceNum": 522650,
+      "priceUnit": "investment",
+      "contract": "7% royalty with a monthly minimum, $60,000 franchise fee, 10-year term",
+      "coverage": "Franchised outlets in 17 states per Item 20, including FL, TX, GA, AZ and NJ",
+      "fdd": {
+        "year": 2026,
+        "issued": "2026-04-30",
+        "franchiseFee": "$60,000 (Item 5); $2,500 off the first unit for qualified veterans",
+        "royalty": "7% of Gross Revenue or a minimum of $2,500/mo (months 7 to 12) and $5,000/mo after (Item 6)",
+        "adFund": "2% of Gross Revenue to the brand development fund (Item 6)",
+        "investmentLow": 522650,
+        "investmentHigh": 807400,
+        "unitsOpen": 68,
+        "unitsNote": "65 franchised + 3 affiliate-owned at end of 2025 (Item 20)",
+        "openings2025": 10,
+        "closures2025": 1,
+        "term": "10 years (Item 17)",
+        "item19": "Yes: gross revenue for affiliate and franchised centers, including monthly averages for the first 24 months",
+        "source": "https://storage.googleapis.com/franchiseindx_fdds/Healthcare/4Ever%20Young_2026_HsXK2Dnc"
+      },
+      "highlights": [
+        "68 centers open at the end of 2025 per Item 20",
+        "Injectables listed include Botox, Dysport, Juvederm, Restylane and Sculptra",
+        "Item 7 includes $130,000 to $150,000 for three months of additional funds",
+        "Development agreements available for two or more centers"
+      ],
+      "watchOut": "The royalty has a minimum of $2,500 a month from month 7 and $5,000 a month from month 13 regardless of sales, and the FDD lists spousal liability as a special risk.",
+      "claims": [
+        "53 franchised centers opened since 2022 averaged $722,613 gross revenue in their first 12 months, per the 2026 4Ever Young FDD Item 19"
+      ],
+      "sources": [
+        "https://storage.googleapis.com/franchiseindx_fdds/Healthcare/4Ever%20Young_2026_HsXK2Dnc"
+      ]
+    },
+    {
+      "slug": "vio-med-spa",
+      "name": "VIO Med Spa",
+      "url": "https://viomedspafranchise.com",
+      "model": "Med spa franchise run as a spa or as a management business serving a medical practice, depending on state rules",
+      "bestFor": "Owners who want the most-opened med spa brand and a format built for CPOM states",
+      "price": "$642,722 to $1,109,954 initial investment (2026 FDD, Item 7)",
+      "priceNum": 642722,
+      "priceUnit": "investment",
+      "contract": "6% royalty, $50,000 franchise fee, 10-year term with one 10-year renewal",
+      "coverage": "Franchised outlets in 21 states per Item 20, including OH, FL, TX, CA and NY",
+      "fdd": {
+        "year": 2026,
+        "issued": "2026-03-13",
+        "franchiseFee": "$50,000 (Item 5)",
+        "royalty": "6% of Gross Sales (Item 6)",
+        "adFund": "Up to 2% of Gross Sales to the brand development fund, currently 1.5% (Item 6)",
+        "investmentLow": 642722,
+        "investmentHigh": 1109954,
+        "unitsOpen": 64,
+        "unitsNote": "62 franchised + 2 company-owned at end of 2025 (Item 20)",
+        "openings2025": 12,
+        "closures2025": 3,
+        "term": "10 years, one 10-year renewal (Item 17)",
+        "item19": "Yes: 2025 gross sales by quartile for 51 operational franchise outlets",
+        "source": "https://storage.googleapis.com/franchiseindx_fdds/Beauty/VIO%20Med%20Spa_2026_TLcLHG2d"
+      },
+      "highlights": [
+        "64 outlets open at the end of 2025 per Item 20",
+        "Two formats: spa location or management business for a medical practice",
+        "Local marketing spend of 6% of Gross Sales, reducible after 24 months",
+        "Item 7 includes $40,000 to $120,000 for three months of additional funds"
+      ],
+      "watchOut": "Add the required 6% local marketing spend to the 6% royalty and brand fund, and note the FDD flags spousal liability and many signed but unopened franchises as special risks.",
+      "claims": [
+        "51 operational franchise outlets averaged $1,254,631 in 2025 gross sales (median $1,125,341), per the 2026 VIO Med Spa FDD Item 19"
+      ],
+      "sources": [
+        "https://storage.googleapis.com/franchiseindx_fdds/Beauty/VIO%20Med%20Spa_2026_TLcLHG2d"
+      ]
+    },
+    {
+      "slug": "dermani-medspa",
+      "name": "dermani MEDSPA",
+      "url": "https://www.dermanimedspa.com",
+      "model": "Membership-based med spa management system; services provided by physicians or physician-supervised staff",
+      "bestFor": "Owners who want the lowest royalty in this list and a membership model",
+      "price": "$491,792 to $906,189 initial investment (2026 FDD, Item 7)",
+      "priceNum": 491792,
+      "priceUnit": "investment",
+      "contract": "5% royalty, $55,000 franchise fee, 10-year term with up to two 5-year renewals",
+      "coverage": "Franchised outlets in 8 states per Item 20, mostly Georgia",
+      "fdd": {
+        "year": 2026,
+        "issued": "2026-04-22",
+        "franchiseFee": "$55,000 (Item 5); $35,000 for each later unit under an area development agreement",
+        "royalty": "5% of Gross Revenue (Item 6)",
+        "adFund": "Up to 2% of Gross Revenue to the system marketing fund, currently 0.25% (Item 6)",
+        "investmentLow": 491792,
+        "investmentHigh": 906189,
+        "unitsOpen": 30,
+        "unitsNote": "25 franchised + 5 company-owned at end of 2025 (Item 20)",
+        "openings2025": 3,
+        "closures2025": 0,
+        "term": "10 years, up to two 5-year renewals (Item 17)",
+        "item19": "Yes: 2025 gross revenue for 5 company-owned and 23 franchised locations",
+        "source": "https://storage.googleapis.com/franchiseindx_fdds/Beauty/dermani%20MEDSPA_2026_29PqRlQE"
+      },
+      "highlights": [
+        "30 outlets open at the end of 2025 per Item 20",
+        "Services include injectables, skin rejuvenation and laser hair removal",
+        "Monthly fees: $300 social media/technology, $440 software, $985 online management",
+        "No franchised closures reported in 2023 to 2025"
+      ],
+      "watchOut": "The FDD lists the franchisor's financial condition and signed but unopened franchises as special risks, so read the Item 21 financial statements with an accountant.",
+      "claims": [
+        "Five company-owned Atlanta-area locations reported 2025 gross revenue from $1,055,538 to $2,328,130, per the 2026 dermani MEDSPA FDD Item 19"
+      ],
+      "sources": [
+        "https://storage.googleapis.com/franchiseindx_fdds/Beauty/dermani%20MEDSPA_2026_29PqRlQE"
+      ]
+    },
+    {
+      "slug": "serotonin-centers",
+      "name": "Serotonin Centers",
+      "url": "https://serotonincenters.com/franchising/",
+      "model": "Anti-aging center franchise offering injectables, hormone therapy, medical weight loss and IV infusions",
+      "bestFor": "Owners who want injectables plus wellness services under one brand and have a larger budget",
+      "price": "$905,284 to $1,820,879 initial investment (2026 FDD, Item 7)",
+      "priceNum": 905284,
+      "priceUnit": "investment",
+      "contract": "7% royalty or $2,500/mo minimum, $59,000 franchise fee, 10-year term with two 5-year renewals",
+      "coverage": "Franchised outlets in 6 states per Item 20: FL, TX, TN, VA, CT and MO",
+      "fdd": {
+        "year": 2026,
+        "issued": "2026-04-20",
+        "franchiseFee": "$59,000 (Item 5)",
+        "royalty": "7% of Gross Revenue or $2,500/mo, whichever is greater (Item 6)",
+        "adFund": "2% of Gross Revenue, capped at 3% (Item 6)",
+        "investmentLow": 905284,
+        "investmentHigh": 1820879,
+        "unitsOpen": 11,
+        "unitsNote": "8 franchised + 3 affiliate-owned at end of 2025 (Item 20)",
+        "openings2025": 7,
+        "closures2025": 5,
+        "term": "10 years, two 5-year renewals (Item 17)",
+        "item19": "Yes: 2021 to 2025 gross revenue for 3 affiliate-owned and 3 franchised centers",
+        "source": "https://storage.googleapis.com/franchiseindx_fdds/Healthcare/Serotonin_2026_tg90od77"
+      },
+      "highlights": [
+        "11 centers open at the end of 2025 per Item 20",
+        "Local marketing minimum of $5,000 per month",
+        "Call center fee currently $995 per month",
+        "Item 7 includes $118,000 to $354,000 for six months of additional funds"
+      ],
+      "watchOut": "The FDD's special risks say more than 42% of franchised outlets were terminated in the last year and the franchisor's financial condition calls its support into question.",
+      "claims": [
+        "The first affiliate center (Windermere) reported $1,841,335 gross revenue in 2025, per the 2026 Serotonin FDD Item 19"
+      ],
+      "sources": [
+        "https://storage.googleapis.com/franchiseindx_fdds/Healthcare/Serotonin_2026_tg90od77"
+      ]
+    },
+    {
+      "slug": "byou-laser-clinic",
+      "name": "BYou Laser Clinic",
+      "url": "https://byoulaserclinic.com/franchise/",
+      "model": "Medical spa franchise built around laser hair removal, injections and skin treatments",
+      "bestFor": "Owners near New York who want a laser-led med spa with a short first term",
+      "price": "$488,700 to $915,000 initial investment (2025 FDD, Item 7)",
+      "priceNum": 488700,
+      "priceUnit": "investment",
+      "contract": "7% royalty or $500 biweekly minimum, $45,000 franchise fee plus $15,000 training fee, 5-year term",
+      "coverage": "Franchised outlets in NY, NJ and TN per Item 20",
+      "fdd": {
+        "year": 2025,
+        "issued": "2025-04-26",
+        "franchiseFee": "$45,000 plus a $15,000 initial training fee (Item 5)",
+        "royalty": "7% of Gross Revenues or $500 per two weeks, whichever is greater (Item 6)",
+        "adFund": "Up to 3% of Gross Revenues, not currently required; 2% local marketing required (Item 6)",
+        "investmentLow": 488700,
+        "investmentHigh": 915000,
+        "unitsOpen": 6,
+        "unitsNote": "4 franchised + 2 company-owned at end of 2024 (Item 20)",
+        "openings2025": null,
+        "closures2025": null,
+        "openingsLastYear": "2 opened and 2 terminated in 2024 (Item 20)",
+        "term": "5 years from opening, one 5-year renewal (Item 17)",
+        "item19": "Yes: 2021 to 2023 gross revenues for 2 company-owned clinics and 1 franchised clinic",
+        "source": "https://storage.googleapis.com/franchiseindx_fdds/Healthcare/BYou%20Laser%20Clinic_2025_jt46dz89"
+      },
+      "highlights": [
+        "6 clinics open at the end of 2024 per Item 20",
+        "Services include laser hair removal, cosmetic injections and skin treatments",
+        "Medical director must be approved by the franchisor",
+        "Item 7 includes $25,000 to $80,000 for three months of additional funds"
+      ],
+      "watchOut": "The newest FDD we could read is the 2025 issue with 2024 data, the term is only 5 years, and disputes must be resolved in New York, so ask for the current FDD first.",
+      "claims": [
+        "One franchised clinic (Oceanside, NY) reported $868,206.76 gross revenue in 2023, per the 2025 BYou FDD Item 19"
+      ],
+      "sources": [
+        "https://storage.googleapis.com/franchiseindx_fdds/Healthcare/BYou%20Laser%20Clinic_2025_jt46dz89"
+      ]
+    }
+  ],
+  "notVerified": [
+    {"name": "Facial Mania Med Spa", "reason": "Listed by franchise directories as a med spa franchise, but we could not get its FDD or an official franchise page (facialmania.com redirects to an unrelated site); aggregator numbers conflict ($39,000 to $69,000 fee)."},
+    {"name": "Alexis Lauren", "reason": "Miami med spa that began franchising in 2026; its franchise page shows placeholder $0 figures and we could not get the FDD."},
+    {"name": "Always You Med Spa", "reason": "Listed on Entrepreneur since 2024; no franchise site or FDD found."},
+    {"name": "Solana MedSpas", "reason": "Directory listings only; no current franchise site or FDD found."},
+    {"name": "Natural Rejuvenation MedSpa", "reason": "Directory listing only (1 unit as of 2024); no franchise site or FDD found."},
+    {"name": "The Natural Place Med Spa", "reason": "Directory listings with conflicting figures; no FDD found."},
+    {"name": "Skinovatio Medical Spa", "reason": "Newest FDD found is dated May 28, 2024 ($196,900 to $439,970 Item 7), older than the 2025 cutoff, and its website shows no franchising page."},
+    {"name": "medspa810", "reason": "Newest FDD found is dated April 27, 2023 ($475,950 to $867,950 Item 7, 1 unit then); no 2025 or 2026 FDD found."}
+  ],
+  "excluded": [
+    {"name": "The Tox", "reason": "Despite the name, its 2026 FDD describes lymphatic-based body sculpting, not injectables."},
+    {"name": "Bodenvy", "reason": "2025 FDD describes body sculpting, weight management and skin tightening, with no injectables."},
+    {"name": "Skin Experts by Brentwood Spa", "reason": "2025 FDD describes a skincare services business."},
+    {"name": "Array Skin Therapy", "reason": "2026 FDD describes phototherapy and laser treatment for skin conditions, not a med spa."},
+    {"name": "Relive Health", "reason": "2026 FDD describes a hormone, IV and ozone-led health center with medical aesthetics as one add-on."},
+    {"name": "GLO30, IV bars, Hand & Stone, Massage Envy", "reason": "Facial-only, IV-only or day spa concepts."},
+    {"name": "LaserAway, SkinSpirit, Ever/Body", "reason": "Company-owned chains that do not sell franchises."}
+  ],
+  "costIntro": "The med spa franchises above require a total initial investment of $488,700 to $1,820,879 per their latest FDDs, with franchise fees of $45,000 to $60,000 and royalties of 5% to 7% of gross sales.",
+  "howToChoose": [
+    "Compare the full Item 7 range, not the franchise fee, because the fee is under 12% of the low-end investment for every brand here.",
+    "Add royalty, brand fund and required local marketing together to see what share of every sale leaves your business.",
+    "Check for monthly minimum royalties, which you pay even in slow early months.",
+    "Read Item 20 for closures and terminations, not just openings, and call former franchisees listed in the FDD.",
+    "Confirm how the brand handles medical ownership in your state, such as a management company model with a physician-owned practice.",
+    "Read the FDD's special risks page, which flags issues like franchisor financial condition or high turnover.",
+    "Treat Item 19 numbers as gross revenue, not profit, and ask which locations were left out."
+  ],
+  "questions": [
+    "Which Item 8 equipment, products and software must I buy from you or your approved suppliers, and do you earn rebates on them?",
+    "How is the medical director arranged in my state, and who pays for it?",
+    "How many outlets closed, were terminated or transferred in the last three years, and why?",
+    "What territory protection do I get, and can you open or sell another unit near me?",
+    "Which locations are included in and excluded from your Item 19, and is the data gross revenue or profit?",
+    "Is there a minimum royalty or minimum local marketing spend, and when does it start?",
+    "What does renewal cost, and what remodel or equipment upgrades can you require at renewal?",
+    "Can I sell or transfer the franchise, and what fee and approval does that take?"
+  ],
+  "redFlags": [
+    "A special risk in the FDD saying the franchisor's financial condition calls its support into question.",
+    "A high share of franchised outlets terminated or closed in the last year per Item 20.",
+    "A salesperson quoting earnings that are not in Item 19 of the FDD.",
+    "Pressure to sign or pay before you have had the FDD for 14 calendar days.",
+    "Large numbers of signed franchises that have not opened, which the FDD may list as a special risk.",
+    "No clear plan for medical director coverage or physician ownership in your state."
+  ],
+  "faq": [
+    {"q": "How much does a med spa franchise cost?", "a": "In the latest FDDs of the brands above, the total initial investment runs from $488,700 to $1,820,879. Franchise fees run from $45,000 to $60,000, and the rest covers buildout, equipment, inventory, marketing and working capital."},
+    {"q": "What is the royalty on a med spa franchise?", "a": "The brands above charge 5% to 7% of gross sales, plus a brand or ad fund of up to 2% to 3%. Some also set a monthly minimum royalty or a required local marketing spend."},
+    {"q": "Can you own a med spa franchise without being a nurse or doctor?", "a": "In many states a non-clinician can buy a med spa franchise, but rules vary by state. In corporate practice of medicine states, the franchisee often owns a management company that serves a physician-owned practice. Check with your state medical board or a healthcare attorney before you sign."},
+    {"q": "What franchise can I open with $50,000?", "a": "None of the med spa franchises above fit a $50,000 budget, since the lowest Item 7 low end is $488,700. A $50,000 budget is closer to a single franchise fee in this category."},
+    {"q": "Where can I get a med spa franchise's FDD?", "a": "Ask the franchisor for its current FDD, which it must give you at least 14 calendar days before you sign or pay. Many FDDs can also be downloaded from state franchise registries such as California, Wisconsin and Minnesota."},
+    {"q": "Do med spa franchises share earnings numbers?", "a": "Only if the FDD has an Item 19 financial performance representation, and all five brands above include one in their latest FDD. These figures are usually gross revenue, not profit, and your results may differ."},
+    {"q": "What is the largest med spa franchise?", "a": "Among the brands above, 4Ever Young reported 68 centers and VIO Med Spa reported 64 outlets open at the end of 2025 in their 2026 FDDs."}
+  ]
+}

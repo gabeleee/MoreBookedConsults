@@ -1,0 +1,355 @@
+{
+ "category": "supplies",
+ "checked": "2026-12-07",
+ "keyword": "med spa supplies",
+ "keywords": [
+  "med spa supplies",
+  "medical spa supplies",
+  "med spa supply companies",
+  "botox supplier",
+  "botox wholesale price",
+  "allergan account",
+  "how to buy botox wholesale",
+  "where do med spas buy botox"
+ ],
+ "companies": [
+  {
+   "slug": "allergan-aesthetics",
+   "name": "Allergan Aesthetics",
+   "url": "https://www.allerganaesthetics.com/",
+   "model": "Manufacturer direct account for Botox Cosmetic, Juvederm, Kybella and SkinMedica, ordered online, by phone or EDI",
+   "bestFor": "Practices that want Botox Cosmetic and Juvederm straight from the maker",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "United States",
+   "highlights": [
+    "Says AbbVie and Allergan Aesthetics are the only authorized Botox suppliers",
+    "Apply online or call the One Team at 1-844-NEW-2AGN",
+    "Application asks for a practitioner's state license number and medical ship-to address",
+    "Orders placed in Allergan Direct via Allergan Advantage, or at 1-800-377-7790",
+    "Brands include Botox Cosmetic, Juvederm, SkinVive, Kybella, SkinMedica and Latisse"
+   ],
+   "watchOut": "Wholesale prices and loyalty tiers are not published, so ask your rep for the tier pricing and any opening offer in writing.",
+   "claims": [],
+   "sources": [
+    "https://www.allerganaesthetics.com/providers",
+    "https://www.allerganaesthetics.com/providers/placing-an-order",
+    "https://cc1-allergan.my.site.com/new2agn",
+    "https://news.allerganaesthetics.com/media/response-to-suspected-counterfeit-botox-reports"
+   ]
+  },
+  {
+   "slug": "galderma",
+   "name": "Galderma Aesthetics",
+   "url": "https://www.galderma.com/us",
+   "model": "Manufacturer account for Dysport, Restylane, Sculptra and Alastin skincare, opened through Galderma sales",
+   "bestFor": "Practices that want Dysport and the Restylane filler line under one account",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "United States",
+   "highlights": [
+    "US aesthetic brands are Dysport, Restylane, Sculptra and Alastin Skincare",
+    "Galderma Sales line is 1-866-735-4137, weekdays 8 AM to 5 PM CT",
+    "ASPIRE Galderma Practice Rewards offers savings on Galderma products",
+    "ASPIRE practice support line is 888-675-3596",
+    "Alastin is sold as physician-dispensed skincare"
+   ],
+   "watchOut": "Account documents, minimums and payment terms are not published, so ask sales what they need before you apply.",
+   "claims": [],
+   "sources": [
+    "https://www.galderma.com/index.php/us-en/united-states",
+    "https://www.restylaneusa.com/hcp"
+   ]
+  },
+  {
+   "slug": "evolus",
+   "name": "Evolus",
+   "url": "https://www.evolus.com/",
+   "model": "Manufacturer account for Jeuveau and Evolysse fillers, managed in the Evolus Practice App or web portal",
+   "bestFor": "Practices that want a toxin brand with a subscription option and co-branded marketing",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": "Signature Subscription has a three-month initial term",
+   "coverage": "United States",
+   "highlights": [
+    "Sells Jeuveau and Evolysse Form and Smooth fillers",
+    "Practices create an account online and sign in to the myevolus portal",
+    "Evolux rewards: 2 points per Jeuveau vial, 1 per Evolysse syringe",
+    "Signature Subscription tiers are 10, 20 or 50 vials a month",
+    "Terms bar reselling products to other providers without written consent"
+   ],
+   "watchOut": "Program terms count purchases from Evolus or an authorized distributor it names in writing, so confirm any third-party source with Evolus first.",
+   "claims": [],
+   "sources": [
+    "https://www.evolus.com/for-practices/",
+    "https://evolus.com/program-terms"
+   ]
+  },
+  {
+   "slug": "merz-aesthetics",
+   "name": "Merz Aesthetics",
+   "url": "https://us.merzaesthetics.com/",
+   "model": "Manufacturer account for Xeomin, Radiesse, Belotero and Neocutis, with Xperience+ provider rewards",
+   "bestFor": "Practices that want Xeomin plus biostimulator and filler lines from one maker",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": "Payment due on receipt unless agreed otherwise in writing",
+   "coverage": "United States",
+   "highlights": [
+    "Sells Xeomin, Radiesse, Belotero and Neocutis; also sells Ultherapy devices",
+    "Some products carry a minimum order, or a shipping fee applies",
+    "Xperience+ levels are set by purchases in each six-month semester",
+    "Xeomin counts toward level but earns no discounts or rebate credits",
+    "Terms ban selling Merz products online, except Neocutis by written agreement"
+   ],
+   "watchOut": "Past-due invoices at semester end forfeit rebate credits, so check your payment setup before counting on rebates.",
+   "claims": [],
+   "sources": [
+    "https://us.merzaesthetics.com/app/uploads/2026/07/Terms-and-Conditions-Applicable-to-Merz-Aesthetics-Products_01July2026.pdf"
+   ]
+  },
+  {
+   "slug": "pipeline-medical",
+   "name": "Pipeline Medical",
+   "url": "https://pipelinemedical.com/",
+   "model": "Provider-only online marketplace and group purchasing platform for aesthetic, medical-surgical and pharmacy products",
+   "bestFor": "Practices that want injectables, skincare and disposables on one invoice",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": null,
+   "highlights": [
+    "Lists Botox Cosmetic, Jeuveau, Letybo, Juvederm and Evolysse for eligible practices",
+    "Also lists SkinMedica, disposables and clinic equipment",
+    "Open only to licensed professionals and authorized practice staff",
+    "Member pricing shows only after license review and approval",
+    "One consolidated invoice with bulk upload and automated reordering"
+   ],
+   "watchOut": "Allergan says only AbbVie and Allergan are authorized Botox suppliers, so ask Pipeline who ships each Rx brand and get it confirmed by the manufacturer.",
+   "claims": [
+    "Savings of 20% to 50% on medical and surgical supplies, per Pipeline Medical"
+   ],
+   "sources": [
+    "https://pipelinemedical.com/",
+    "https://pipelinemedical.com/botox-cosmetic/",
+    "https://pipelinemedical.com/medical-spa-supplies"
+   ]
+  },
+  {
+   "slug": "mckesson-medical-surgical",
+   "name": "McKesson Medical-Surgical",
+   "url": "https://mms.mckesson.com/",
+   "model": "National medical-surgical distributor with a business account and SupplyManager online ordering",
+   "bestFor": "Practices that want exam room supplies, Rx topicals and disposables from a large distributor",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "United States",
+   "highlights": [
+    "Dermatology catalog lists Botox Cosmetic and Daxxify among Rx injectables",
+    "Also sells professional skincare, esthetician essentials and exam room supplies",
+    "Orders run through the SupplyManager platform",
+    "Customer service line is 855-571-2100"
+   ],
+   "watchOut": "Account eligibility rules are not published, so ask which license the account needs and which Rx brands it can actually ship to a med spa.",
+   "claims": [],
+   "sources": [
+    "https://mms.mckesson.com/content/dermatology/"
+   ]
+  },
+  {
+   "slug": "medical-purchasing-resource",
+   "name": "Medical Purchasing Resource",
+   "url": "https://www.medpurchasing.com/",
+   "model": "Online aesthetic supply store with no sales reps, carrying consumables from many brands",
+   "bestFor": "Practices restocking microneedling, dermaplaning, peels and injector supplies online",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "Nationwide, per its site",
+   "highlights": [
+    "Carries 80 plus brands of aesthetic consumables",
+    "Categories include injector supplies, microneedling, peels, skincare and regenerative products",
+    "Brand list includes Allergan Aesthetics, Galderma and Crown Aesthetics",
+    "Became an AmSpa Platinum Vendor Affiliate in May 2026",
+    "AmSpa members get 10% off a first order of $500 or more"
+   ],
+   "watchOut": "The site does not publish how it verifies licenses or which Rx brands it is authorized for, so ask before ordering anything prescription.",
+   "claims": [
+    "Serves over 7,500 med spas nationwide, per Medical Purchasing Resource"
+   ],
+   "sources": [
+    "https://www.medpurchasing.com/",
+    "https://www.americanmedspa.org/news/medical-purchasing-resource-becomes-platinum-vendor-affiliate-with-the-american-med-spa-association/"
+   ]
+  },
+  {
+   "slug": "mountainside-medical",
+   "name": "Mountainside Medical Equipment",
+   "url": "https://www.mountainside-medical.com/",
+   "model": "Online medical supply distributor with an aesthetic and med spa collection and wholesale ordering",
+   "bestFor": "Practices buying syringes, needles, lidocaine and other clinic disposables online",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "United States",
+   "highlights": [
+    "Free US shipping on orders over $125",
+    "Rx items are marked Medical License Required at checkout",
+    "Aesthetics section lists Hylenex, needles, syringes and HA filler emergency kit supplies",
+    "Shows item prices on its site",
+    "30 day returns"
+   ],
+   "watchOut": "It does not sell the major neurotoxin brands, so you still need manufacturer accounts for Botox, Dysport, Xeomin or Jeuveau.",
+   "claims": [
+    "Over 500,000 customers served, per Mountainside Medical"
+   ],
+   "sources": [
+    "https://www.mountainside-medical.com/",
+    "https://www.mountainside-medical.com/collections/aesthetic-supplies-medspa-supplies"
+   ]
+  },
+  {
+   "slug": "meyerspa",
+   "name": "MeyerSPA",
+   "url": "https://www.meyerspa.com/",
+   "model": "Professional spa and med spa supplier for skincare, backbar, disposables and treatment room furniture",
+   "bestFor": "Med spas stocking facial rooms, backbar and retail skincare",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "Ships across the US; 1 to 2 day ground to 86% of the US",
+   "highlights": [
+    "Sells skincare, backbar, peels, needles and syringes and microneedling supplies",
+    "Also sells linens, tables, chairs, steamers and warmers",
+    "Same-day shipping weekdays with a 6 p.m. ET cutoff",
+    "Serves spas, esthetics, salons, resorts and med spas"
+   ],
+   "watchOut": "Minimums, free shipping thresholds and payment terms are not published, so ask the account team before your first order.",
+   "claims": [],
+   "sources": [
+    "https://www.meyerspa.com/"
+   ]
+  },
+  {
+   "slug": "universal-companies",
+   "name": "Universal Companies",
+   "url": "https://universalcompanies.com/",
+   "model": "Wholesale spa and salon supplier for disposables, backbar, linens and treatment room equipment",
+   "bestFor": "Med spas with facial, waxing or body rooms that need spa disposables",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "United States",
+   "highlights": [
+    "Sells disposables, implements, linens, cleaning and sanitation products",
+    "Carries skincare, lash and brow, waxing and body care lines",
+    "Free shipping at $749; $4.99 shipping on orders from $199",
+    "Pricing shows only after you log in"
+   ],
+   "watchOut": "It is a spa supplier, not a medical one, so it does not cover prescription injectables or clinical supplies.",
+   "claims": [
+    "Has served the spa industry for over 40 years, per Universal Companies"
+   ],
+   "sources": [
+    "https://universalcompanies.com/"
+   ]
+  },
+  {
+   "slug": "image-skincare",
+   "name": "IMAGE Skincare",
+   "url": "https://imageskincare.com/",
+   "model": "Professional skincare brand with business accounts for spas and medical practices, including backbar and peels",
+   "bestFor": "Med spas adding a retail skincare line plus professional peels",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": "Business account needs a minimum first order; amount not published",
+   "coverage": null,
+   "highlights": [
+    "Business accounts for spas, skincare businesses and medical professionals",
+    "Business accounts get wholesale pricing and a dedicated business manager",
+    "Up to 10% back in marketing allowance for samples and trial kits",
+    "Professional-only backbar, peels and facial treatments",
+    "Personal accounts for licensed pros get 40% off SRP"
+   ],
+   "watchOut": "The opening order amount is not published, so ask for the package options and what counts toward the minimum.",
+   "claims": [
+    "Trusted by over 60,000 skincare professionals in 60+ countries, per IMAGE Skincare"
+   ],
+   "sources": [
+    "https://imageskincare.com/pages/the-image-skincare-advantage"
+   ]
+  }
+ ],
+ "costIntro": "None of these suppliers publish wholesale prices for neurotoxins or fillers, since manufacturer pricing comes from your account tier and rewards program, while disposable and spa suppliers either show item prices (Mountainside Medical) or show them after you log in.",
+ "howToChoose": [
+  "Open manufacturer accounts first for the neurotoxins and fillers you plan to offer, since those are the products you reorder most.",
+  "Before buying any prescription injectable from a third party, confirm with the manufacturer that the seller is an authorized source.",
+  "Compare rewards programs by what earns credit, since Merz, for example, counts Xeomin toward your level but gives it no rebate.",
+  "Use one medical supplier for syringes, needles, gloves and emergency supplies so reorders stay simple.",
+  "Pick a spa or skincare supplier for backbar and retail lines based on opening order size and the margin you can keep.",
+  "Check payment terms before the first order, since some manufacturers charge a card on receipt and forfeit rebates if invoices run late.",
+  "Ask each supplier which license goes on the account and whether it can ship to an address other than the one on the license."
+ ],
+ "questions": [
+  "Are you authorized by the manufacturer to sell this brand, and can I confirm that with the manufacturer?",
+  "Whose license goes on the account: the practice owner, the medical director or another prescriber?",
+  "What documents do you need to open the account, such as a state license number, NPI, EIN or resale certificate?",
+  "Can you ship to our clinic address if it differs from the address on the license?",
+  "What are the payment terms, minimum order and shipping fees?",
+  "How do rewards or rebate tiers work, and what makes credits expire or get forfeited?",
+  "How do you ship temperature-sensitive products, and what happens if an order arrives damaged?",
+  "Is there an opening order or introductory offer for new practices?"
+ ],
+ "redFlags": [
+  "A seller offers Botox or other neurotoxins with non-English cartons or labels, which the FDA lists as a sign of counterfeit product.",
+  "The price is far below what manufacturers and authorized sellers charge.",
+  "The seller will ship prescription injectables without checking a license.",
+  "The carton lists Botulinum Toxin Type A instead of OnabotulinumtoxinA, which the FDA flagged on counterfeit Botox.",
+  "The seller cannot or will not say which manufacturer authorized it to sell the product.",
+  "The seller offers unit sizes the manufacturer does not make, like the 150 unit Botox vials the FDA warned about."
+ ],
+ "faq": [
+  {
+   "q": "Where do med spas get their supplies?",
+   "a": "Most med spas buy prescription injectables like Botox, Dysport, Xeomin and Jeuveau through direct accounts with the manufacturers. They buy disposables from medical supply distributors and skincare and backbar from spa suppliers or skincare brands."
+  },
+  {
+   "q": "Can a med spa buy Botox directly from Allergan?",
+   "a": "Yes, a practice can apply for an Allergan Aesthetics account online or through its One Team line. The application asks for a medical practitioner's state license number and a medical business address for shipping, per Allergan."
+  },
+  {
+   "q": "Can an esthetician order Botox?",
+   "a": "No, Botox is a prescription drug, so the account needs a licensed prescriber or a practice ordering under one. Who can order and administer it depends on your state, so check with your state board or a healthcare attorney."
+  },
+  {
+   "q": "Is it legal to buy Botox online?",
+   "a": "The FDA says providers must buy prescription products only from authorized sources, and it has found counterfeit Botox in multiple states. Allergan says AbbVie and Allergan Aesthetics are the only authorized suppliers of Botox in the US, so confirm any other seller with Allergan first."
+  },
+  {
+   "q": "How much does Botox cost wholesale?",
+   "a": "Manufacturers do not publish wholesale prices for Botox or fillers. Your price depends on your account tier, purchase volume and rewards program, so ask your rep for current pricing in writing."
+  },
+  {
+   "q": "What supplies does a new med spa need?",
+   "a": "Beyond injectables, most med spas stock syringes, needles, cannulas, gloves, numbing cream, gauze, sharps containers, skincare backbar and retail products. Your medical director should also set the emergency supplies kept on hand, and rules vary by state."
+  },
+  {
+   "q": "Do I need a medical director to open supplier accounts?",
+   "a": "Manufacturer accounts for prescription products ask for a licensed practitioner's credentials, which for many med spas belong to the medical director. Rules on who can own the practice and order prescription products vary by state, so confirm with your state board or a healthcare attorney."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
 import { getPublishedBlogPosts, getPublishedMoneyPages } from "@/lib/content";
-import guideRoutes from "@/lib/guide-routes.json";
+import { liveGuideRoutes } from "@/lib/guide-live";
 
 // Fixed routes that aren't content-driven.
 const STATIC_ROUTES = ["/blog/", "/medspa-ad-checker/", "/medspa-offer-builder/", "/tools/"]; // "/" and guide pages come from guideEntries
@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Buyer's guide pages (static, served via rewrites in next.config.ts).
-  const guideEntries = guideRoutes
+  const guideEntries = liveGuideRoutes()
     .filter((r) => r.url !== "/")
     .map((r) => ({ url: SITE.url + r.url, changeFrequency: "weekly" as const, priority: 0.9 }));
 

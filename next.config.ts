@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import guideRoutes from "./lib/guide-routes.json";
+import { liveGuideRoutes } from "./lib/guide-live";
 
 const nextConfig: NextConfig = {
   // Every URL in the SEO topical map uses a trailing slash
@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
   // live in public/guide/pages/ and are served at clean URLs. beforeFiles so "/" beats app/page.tsx.
   async rewrites() {
     return {
-      beforeFiles: guideRoutes.map((r) => ({ source: r.url, destination: `/guide/pages/${r.file}` })),
+      beforeFiles: liveGuideRoutes().map((r) => ({ source: r.url, destination: `/guide/pages/${r.file}` })),
       afterFiles: [],
       fallback: [],
     };

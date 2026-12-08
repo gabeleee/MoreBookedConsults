@@ -13,6 +13,7 @@ Build order (run inside the working copy):
 6. `python3 build_about.py` (about page: who we are, how we review, how we make money, vendors, contact)
 6b. `python3 build_partners.py` (partner lists + hub from `data/partner-*.json`)
 6c. `python3 build_stats.py` (stats page; reads ~/mbc-bench, ~/mbc-census, ~/ads-intel)
-7. `python3 export_live.py <repo>` writes `public/guide/` and `lib/guide-routes.json` in this repo.
+7. `python3 export_live.py <repo>` (also pre-exports dated variants for pages in data/schedule.json; lib/guide-live.ts serves the right one each night)
+7a. old: `python3 export_live.py <repo>` writes `public/guide/` and `lib/guide-routes.json` in this repo.
 
 `index.html` (homepage) is hand-edited. Scores, ratings, pros/cons and verdicts are labeled Sample on the pages until real reviews exist.
