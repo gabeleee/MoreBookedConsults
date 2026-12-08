@@ -116,6 +116,30 @@ shutil.copytree('logos', os.path.join(out, 'logos'), ignore=shutil.ignore_patter
 shutil.copytree('img', os.path.join(out, 'img'), ignore=shutil.ignore_patterns('raw', '*.png', '*.jpg', '*.jpeg'))
 open(os.path.join(out, 'track.js'), 'w').write(TRACK_JS)
 routes = [{'url': u, 'file': f} for f, u in URL.items()]
+
+# Scheduled static pages (data/schedule.json): pre-export dated variants so they release with no session open.
+# For each future release date d: rebuild the partner pages as they will look on d (AS_OF=d), export them as
+# <name>@<d>.html, and add routes {url, file, from: d}. next.config.ts + app/sitemap.ts pick, per URL, the
+# newest entry whose `from` is on/before today (Chicago); pipeline1 rebuilds MBC nightly, so links and new
+# pages switch on by themselves.
+import subprocess
+SCHED_ALL = {f: s for f, s in json.load(open('data/schedule.json')).items() if not f.startswith('_')}
+future = sorted({s['liveOn'] for s in SCHED_ALL.values() if s['liveOn'] > _today})
+variant_files = []
+for d in future:
+    built = subprocess.run(['python3', 'build_partners.py'], env=dict(os.environ, AS_OF=d), capture_output=True, text=True, check=True).stdout
+    files = [l.split()[1] for l in built.splitlines() if l.startswith('built ')]
+    url_d = dict(URL)
+    url_d.update({f: s['url'] for f, s in SCHED_ALL.items() if s['liveOn'] <= d})
+    saved = dict(URL); URL.clear(); URL.update(url_d)
+    for f in files:
+        name = f[:-5] + '@' + d + '.html'
+        open(os.path.join(pages, name), 'w').write(fix(open(f).read(), f))
+        routes.append({'url': url_d[f], 'file': name, 'from': d})
+        variant_files.append(name)
+    URL.clear(); URL.update(saved)
+if future:
+    subprocess.run(['python3', 'build_partners.py'], capture_output=True, check=True)   # restore today's build
 json.dump(routes, open(os.path.join(REPO, 'lib/guide-routes.json'), 'w'), indent=1)
 
 # shared chrome for the Next.js pages (blog, old money pages, tools): same note bar, header and footer as the guide
@@ -127,9 +151,9 @@ head = head.replace(' style="color:var(--accent)"', '')
 json.dump({'note': note, 'header': head, 'footer': foot}, open(os.path.join(REPO, 'lib/guide-chrome.json'), 'w'))
 # sanity: any leftover local .html links or relative assets?
 left = set()
-for f in URL:
+for f in list(URL) + variant_files:
     t = open(os.path.join(pages, f)).read()
     left |= set(re.findall(r'href="([a-z0-9][a-z0-9\-]*\.html[^"]*)"', t))
     left |= set(re.findall(r'(?:src|href)="((?:logos|img)/[^"]*)"', t))
-print(f'exported {len(URL)} pages to {pages}; leftover relative refs: {sorted(left)[:10]}')
+print(f'exported {len(URL)} pages + {len(variant_files)} scheduled variants to {pages}; leftover relative refs: {sorted(left)[:10]}')
 assert not left, f'pages link to files that are not exported (preview build? unreleased page?): {sorted(left)[:10]}'

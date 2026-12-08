@@ -1,0 +1,430 @@
+{
+  "category": "website-design",
+  "checked": "2026-12-07",
+  "keyword": "med spa website design",
+  "supportingKeywords": [
+    "aesthetic website design",
+    "medspa web design",
+    "med spa website",
+    "med spa website design company",
+    "med spa website designers",
+    "best medical spa website design",
+    "med spa website cost"
+  ],
+  "companies": [
+    {
+      "slug": "aesthera",
+      "inAgencies": true,
+      "name": "Aesthera Marketing",
+      "url": "https://aestheramarketing.com/",
+      "model": "Custom WordPress builds for med spas, run as a project from research to launch, with optional ongoing management",
+      "bestFor": "Single or multi-location spas that want a custom site they host and own",
+      "price": "Typically $12,000 to $18,000 per build",
+      "priceNum": 12000,
+      "priceUnit": "project",
+      "contract": "Project fee; ongoing management optional (marketing plans are month to month)",
+      "coverage": "Nationwide (US), based in Pasadena, CA",
+      "platform": "WordPress",
+      "ownership": "You own the site outright; it lives on your hosting, under your accounts",
+      "launchTime": "About 12 weeks",
+      "highlights": [
+        "Every site is built on WordPress, with no templates",
+        "Site lives on your own hosting, under your accounts",
+        "About 12 weeks from research to launch",
+        "Walkthrough videos at launch so your team can edit",
+        "Named med spa builds include Curved, Skin Concept and Puresthetique"
+      ],
+      "watchOut": "Booking software integrations are not named on the website page, so confirm your booking platform (Boulevard, Vagaro or other) is covered in the quote.",
+      "claims": [],
+      "sources": [
+        "https://aestheramarketing.com/services/websites",
+        "https://aestheramarketing.com/services",
+        "https://aestheramarketing.com/work/drip-medispa"
+      ]
+    },
+    {
+      "slug": "aesthetix-media",
+      "inAgencies": true,
+      "name": "Aesthetix Media",
+      "url": "https://aesthetixmedia.com/",
+      "model": "One-time custom website project, sold alongside monthly ads and marketing plans",
+      "bestFor": "Spas that want a published starting price and treatment landing pages",
+      "price": "From $5,000 one-time",
+      "priceNum": 5000,
+      "priceUnit": "project",
+      "contract": "One-time project; monthly plans are month to month with 30 days' notice",
+      "coverage": "US and Canada",
+      "platform": "Webflow (named on its partners page)",
+      "ownership": "Not stated in writing",
+      "launchTime": null,
+      "highlights": [
+        "Website build listed from $5,000 one-time",
+        "Includes core pages plus treatment and location landing pages",
+        "Booking system integration and on-page SEO setup included",
+        "Targets load times under 2.5 seconds"
+      ],
+      "watchOut": "Website ownership on exit is not stated in writing, and its case study clients cannot be checked, so get ownership terms and callable references before signing.",
+      "claims": [
+        "200+ med spas served across the US and Canada, per Aesthetix Media"
+      ],
+      "sources": [
+        "https://aesthetixmedia.com/pricing",
+        "https://aesthetixmedia.com/about/partners",
+        "https://aesthetixmedia.com/"
+      ]
+    },
+    {
+      "slug": "doctorlogic",
+      "inAgencies": true,
+      "name": "DoctorLogic",
+      "url": "https://doctorlogic.com/",
+      "model": "Websites run on DoctorLogic's own platform, billed yearly with hosting and site editing included",
+      "bestFor": "Practices that want a hosted, managed site and accept a yearly platform fee",
+      "price": "From $11,000 a year (about $917/mo), hosting included",
+      "priceNum": 917,
+      "priceUnit": "per month",
+      "contract": "1-year term that renews automatically; cancel at least 30 days before renewal",
+      "coverage": "Nationwide (US)",
+      "platform": "DoctorLogic's own platform",
+      "ownership": "You own your domain and get a content export; design and technology stay with DoctorLogic",
+      "launchTime": "About 60 days (about 45 with fast approvals)",
+      "highlights": [
+        "$11,000 a year for one provider and one location",
+        "No separate design or setup fee",
+        "HIPAA-compliant forms with a signed Business Associate Agreement",
+        "Most sites launch in about 60 days",
+        "Med spa page shows sites like Nirvana Med Spa and JEM Medspa"
+      ],
+      "watchOut": "If you leave you keep your domain and a content export but not the design or platform, so plan for a rebuild if you ever switch.",
+      "claims": [
+        "More than 5,000 healthcare providers served since 2014, per DoctorLogic"
+      ],
+      "sources": [
+        "https://doctorlogic.com/healthcare-services/medical-website-design",
+        "https://doctorlogic.com/specialties/medical-spa-marketing"
+      ]
+    },
+    {
+      "slug": "incredible-marketing",
+      "inAgencies": true,
+      "name": "Incredible Marketing",
+      "url": "https://www.incrediblemarketing.com/",
+      "model": "Flat-fee custom or theme-based website builds for aesthetic and plastic surgery practices",
+      "bestFor": "Aesthetic practices with a larger budget who want a WordPress or Webflow site they fully own",
+      "price": "$8,000 to $15,000 per build",
+      "priceNum": 8000,
+      "priceUnit": "project",
+      "contract": "Flat fee per site; no long-term contracts, 60 days' notice to cancel services",
+      "coverage": "Nationwide (US), offices in Lake Forest CA, Minneapolis and Las Vegas",
+      "platform": "WordPress or Webflow",
+      "ownership": "100% owned after you pay, including graphics, content and plugins",
+      "launchTime": "90 to 120 business days",
+      "highlights": [
+        "Websites cost $8,000 to $15,000 depending on scope",
+        "Builds on WordPress or Webflow",
+        "Says the site is 100% yours after you pay",
+        "Launch takes 90 to 120 business days",
+        "Webflow portfolio includes La Beauty Medispa and Vitahl Medical Aesthetics"
+      ],
+      "watchOut": "Its Webflow partner profile says 'Starting at $14,995' while its own site says $8,000 to $15,000, and hosting and maintenance are bundled only for SEO and content clients, so ask what the quote covers.",
+      "claims": [],
+      "sources": [
+        "https://www.incrediblemarketing.com/services/websites/",
+        "https://webflow.com/@incrediblemarketing",
+        "https://www.incrediblemarketing.com/"
+      ]
+    },
+    {
+      "slug": "o360",
+      "inAgencies": false,
+      "name": "O360",
+      "url": "https://o360.com/",
+      "model": "One-time design fee plus a low monthly hosting and support plan, with unlimited content updates",
+      "bestFor": "Spas that want a low monthly fee, no contract and the domain in their own name",
+      "price": "$99/mo hosting and support, plus a design fee that is quoted",
+      "priceNum": 99,
+      "priceUnit": "per month",
+      "contract": "No contract, no minimum term, no cancellation penalty",
+      "coverage": "Nationwide (US), offices in California, Texas and New York",
+      "platform": "Its own editor with a drag-and-drop page builder",
+      "ownership": "You own the design, site, content, images and domain, registered in your name",
+      "launchTime": "'In weeks, not months', per O360",
+      "highlights": [
+        "$99 a month covers hosting, support and unlimited content updates",
+        "Domain registered in your name from day one",
+        "Everything transferred free if you cancel, no exit fees",
+        "Connects booking tools such as Boulevard, Vagaro and Mangomint",
+        "Portfolio names med spa sites like Bella Vida Medspa and The Ocean Aesthetics"
+      ],
+      "watchOut": "The design fee is not published and depends on market, treatments and locations, so get the full one-time quote in writing next to the $99 monthly fee.",
+      "claims": [],
+      "sources": [
+        "https://o360.com/project-category/medical-spa/",
+        "https://o360.com/packages/",
+        "https://o360.com/pricing/"
+      ]
+    },
+    {
+      "slug": "glacial-multimedia",
+      "inAgencies": false,
+      "name": "Glacial Multimedia",
+      "url": "https://www.glacial.com/",
+      "model": "Custom medical website builds in four phases (discovery, design, coding, final edits), with optional ongoing marketing",
+      "bestFor": "Practices that want a fully custom site and can wait several months for it",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": "No long-term contracts; cancel with 90 days' notice",
+      "coverage": "Nationwide (US), based in Portland, Maine",
+      "platform": "Not named ('World's most popular CMS')",
+      "ownership": "You own the website; 'everything we create... is yours forever'",
+      "launchTime": "3 to 6 months",
+      "highlights": [
+        "Lists 'You own the website' for med spa clients",
+        "No long-term contracts, 90 days' notice to cancel",
+        "Typical project takes three to six months",
+        "Says sites are ADA and HIPAA compliant",
+        "Named med spa build: Frantz Cosmetic Center and Med Spa"
+      ],
+      "watchOut": "It only gives a range from 'a few thousand dollars' to 'tens of thousands', and the 90-day notice is longer than most, so ask for a fixed quote and the notice terms in the contract.",
+      "claims": [],
+      "sources": [
+        "https://www.glacial.com/medical-website-design/medspa/",
+        "https://www.glacial.com/"
+      ]
+    },
+    {
+      "slug": "flamingo-agency",
+      "inAgencies": false,
+      "name": "Flamingo Agency",
+      "url": "https://www.flamingoagency.com/",
+      "model": "Custom WordPress (Elementor) site projects for med spas, with an optional support package after launch",
+      "bestFor": "Single-location spas that want a fast, mid-priced WordPress build",
+      "price": "$4,000 to $10,000 for most projects",
+      "priceNum": 4000,
+      "priceUnit": "project",
+      "contract": "Project proposal; ongoing support package optional",
+      "coverage": "US, based in Chicago, IL",
+      "platform": "WordPress with Elementor",
+      "ownership": "Not stated",
+      "launchTime": "3 to 5 weeks",
+      "highlights": [
+        "Most projects cost $4,000 to $10,000",
+        "Built on WordPress with Elementor",
+        "Most projects launch in 3 to 5 weeks",
+        "Connects booking by embed or link to your booking portal"
+      ],
+      "watchOut": "It names no med spa client sites and does not say who owns the site, so ask for live med spa examples and ownership terms in writing.",
+      "claims": [],
+      "sources": [
+        "https://www.flamingoagency.com/medical-spa-website-design/"
+      ]
+    },
+    {
+      "slug": "urge-interactive",
+      "inAgencies": false,
+      "name": "Urge Interactive",
+      "url": "https://www.medspa-web-design.com/",
+      "model": "Med spa website builds paid in full, on a payment plan, or leased monthly with a buyout option",
+      "bestFor": "Spas that want a med spa-specific designer with many live examples, or a lease to spread the cost",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": "Lease program has a 12-month minimum; monthly services are month to month with 30 days' notice",
+      "coverage": "Nationwide (US), based in West Hollywood, CA",
+      "platform": "Its 'own proven framework'",
+      "ownership": "You own files once paid in full; leased sites stay the company's until buyout",
+      "launchTime": null,
+      "highlights": [
+        "Portfolio names 13 med spa sites across 11 states",
+        "Support and maintenance included with every site",
+        "50% retainer on projects over $2,500",
+        "Leased sites cannot move off its hosting before buyout"
+      ],
+      "watchOut": "Under the lease program you do not own the design or code until a buyout, and leaving early makes the rest of the 12-month term due, so compare buying outright first.",
+      "claims": [
+        "Over 1,000 websites launched in 20+ years, per Urge Interactive"
+      ],
+      "sources": [
+        "https://www.medspa-web-design.com/",
+        "https://urgeinteractive.com/terms-of-service/"
+      ]
+    },
+    {
+      "slug": "studio-3-marketing",
+      "inAgencies": true,
+      "name": "Studio 3 Marketing",
+      "url": "https://www.studio3marketing.com/",
+      "model": "Custom sites on DatoCMS, often part of a full marketing program with in-house photo and video",
+      "bestFor": "Multi-location aesthetics brands that want a non-WordPress site and content team",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": null,
+      "coverage": "Nationwide (US), offices in Austin, Los Angeles and Tampa",
+      "platform": "DatoCMS (not WordPress)",
+      "ownership": "Client-owned: design, code, content and custom images",
+      "launchTime": null,
+      "highlights": [
+        "Builds custom sites on DatoCMS, not WordPress",
+        "Says design, code, content and custom images are yours",
+        "Aurora Medical Spa runs five med spas in Missouri",
+        "Built 42 location homepages for Genesis Lifestyle Medicine"
+      ],
+      "watchOut": "No price, contract or hosting terms are published, and DatoCMS is less common than WordPress, so ask how you would host or move the site yourself.",
+      "claims": [
+        "+199% web traffic in 6 months for Aurora Medical Spa, per Studio 3"
+      ],
+      "sources": [
+        "https://www.studio3marketing.com/med-spa/services/website-design/",
+        "https://www.studio3marketing.com/med-spa/services/content-platform/",
+        "https://www.studio3marketing.com/our-work/aurora-medical-spa/",
+        "https://www.studio3marketing.com/our-work/genesis-lifestyle-medicine/"
+      ]
+    },
+    {
+      "slug": "etna-interactive",
+      "inAgencies": true,
+      "name": "Etna Interactive",
+      "url": "https://www.etnainteractive.com/",
+      "model": "Custom responsive sites built in-house, with long-term site management and SEO",
+      "bestFor": "Established aesthetic practices that care more about quality than lowest price",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": null,
+      "coverage": "Nationwide (US), fully remote",
+      "platform": "Custom; offers its SILO for WordPress product",
+      "ownership": "Practice owns the website it pays for and 'all your assets'",
+      "launchTime": null,
+      "highlights": [
+        "Says practices own the website they pay for",
+        "Custom sites built by an in-house team",
+        "Shows eight med spa sites, including Primera Med Spa",
+        "Sends a written proposal within a week of its assessment"
+      ],
+      "watchOut": "No prices or contract terms are published and a deposit is required to start, so get the build fee, term and cancellation rules in the proposal.",
+      "claims": [],
+      "sources": [
+        "https://www.etnainteractive.com/clients/medical-spa-marketing/",
+        "https://www.etnainteractive.com/about/",
+        "https://www.etnainteractive.com/products/"
+      ]
+    },
+    {
+      "slug": "medstar-media",
+      "inAgencies": true,
+      "name": "MedStar Media",
+      "url": "https://medstarmedia.com/",
+      "model": "WordPress sites built as part of an all-inclusive med spa marketing bundle",
+      "bestFor": "Spas that want the website, ads and front desk training from one firm",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": "Ads 4-month and SEO 6-month minimums, then month to month; 30 days' notice",
+      "coverage": "Nationwide (US), based in South Jordan, UT",
+      "platform": "WordPress",
+      "ownership": "You own design, code and content once paid in full, plus your domain",
+      "launchTime": null,
+      "highlights": [
+        "Builds on WordPress",
+        "Terms say you own design, code and content once paid",
+        "You own your domains, even ones it registers",
+        "Names med spa sites like Skinney Medspa and Haus of Aesthetics"
+      ],
+      "watchOut": "Landing pages, funnels and CRM automations stay with MedStar when you leave, and its 'month to month' homepage line conflicts with minimum terms in its terms of use.",
+      "claims": [],
+      "sources": [
+        "https://medstarmedia.com/",
+        "https://medstarmedia.com/terms/",
+        "https://medstarmedia.com/medspa-marketing/"
+      ]
+    },
+    {
+      "slug": "growth99",
+      "inAgencies": true,
+      "name": "Growth99",
+      "url": "https://growth99.com/",
+      "model": "WordPress site with hosting and unlimited edits, included in its software and marketing subscription plans",
+      "bestFor": "Spas that want the site bundled with automation software and accept a yearly contract",
+      "price": null,
+      "priceNum": null,
+      "priceUnit": null,
+      "contract": "1-year term, auto-renews; 60 days' notice; 80% of remaining fee to exit early",
+      "coverage": "Nationwide (US), based in Salt Lake City, UT",
+      "platform": "WordPress, hosted by Growth99",
+      "ownership": "Site front end assigned once paid in full; Growth99 keeps its templates and code",
+      "launchTime": "8 to 12 weeks for a website",
+      "highlights": [
+        "Accelerator plan includes a site of up to 15 pages",
+        "Hosting and unlimited edits included in the plan",
+        "Website takes 8 to 12 weeks, per its AI info page",
+        "Named med spa clients include GFace MD and RUMA Medical"
+      ],
+      "watchOut": "Prices are not published and its terms set a 1-year auto-renewing contract with 80% of the remaining fee due to leave early, so read the Service Order before signing.",
+      "claims": [
+        "1,000+ practices served, per Growth99"
+      ],
+      "sources": [
+        "https://growth99.com/pricing/",
+        "https://growth99.com/terms-and-conditions/",
+        "https://growth99.com/ai-info-page/",
+        "https://growth99.com/success-stories/"
+      ]
+    }
+  ],
+  "costIntro": "Med spa website builds with a published price run from $4,000 (Flamingo) or $5,000 (Aesthetix Media) to about $18,000 (Aesthera), while subscription models charge $99 a month plus a design fee (O360) or $11,000 a year (DoctorLogic).",
+  "howToChoose": [
+    "Get written terms on who owns the site, code, content and domain if you leave.",
+    "Ask whether the price is a one-time build, a yearly platform fee or a lease, and add up three years of cost.",
+    "Check the platform, since WordPress sites are easier to move than a company's own platform.",
+    "Confirm the site connects to your booking software, such as Boulevard, Vagaro, Zenoti or Aesthetic Record.",
+    "Click through live med spa sites the company built and test them on your phone.",
+    "Ask whether hosting is required, for how long and what it costs after launch.",
+    "Get the launch date and number of revision rounds in writing."
+  ],
+  "questions": [
+    "Who owns the website, design files, content and domain if I leave?",
+    "Which platform do you build on, and can I export or move the site?",
+    "Is hosting required, for how long, and at what monthly price?",
+    "Which booking software do you integrate with, and is it an embed or a link?",
+    "How many pages and revision rounds does the price include?",
+    "Which live med spa sites have you built that I can visit?",
+    "What is the launch date, and what happens if it slips?",
+    "Are patient forms HIPAA compliant, and will you sign a Business Associate Agreement?"
+  ],
+  "redFlags": [
+    "The contract says you own the site only after a buyout or full payment, without saying what that costs.",
+    "The domain is registered in the agency's name instead of yours.",
+    "A yearly contract auto-renews with a short cancel window or a large early-exit fee.",
+    "The company cannot show live med spa sites it built.",
+    "Patient forms collect health details with no mention of HIPAA or a Business Associate Agreement.",
+    "You must move your site off their hosting within days of cancelling, with no export promised."
+  ],
+  "faq": [
+    {
+      "q": "How much does a med spa website cost?",
+      "a": "Published med spa website builds on this list run from about $4,000 to $18,000 one-time. Platform and subscription models instead charge monthly or yearly, such as $99 a month plus a design fee at O360 or $11,000 a year at DoctorLogic, per each company."
+    },
+    {
+      "q": "Do I own my med spa website?",
+      "a": "Not always. Some companies say you own everything once paid, some keep their templates or platform, and leased sites stay theirs until a buyout. Get ownership of the site, content and domain in writing before you sign."
+    },
+    {
+      "q": "Is WordPress or Webflow better for a med spa?",
+      "a": "Both can work well for a med spa. WordPress is the most common choice on this list and easy to move between hosts, while Webflow is a hosted builder that some agencies prefer for design. A company's own platform is usually the hardest to leave."
+    },
+    {
+      "q": "How long does a med spa website take to build?",
+      "a": "Published timelines on this list range from 3 to 5 weeks (Flamingo) to about 12 weeks (Aesthera) and 3 to 6 months (Glacial), per each company. Your speed in sending photos, copy approvals and booking access also sets the date."
+    },
+    {
+      "q": "Can I use a website builder instead of a design company?",
+      "a": "Yes, a DIY website builder costs less and can work for a new single-location spa. A design company is worth it when you need many treatment pages, booking integration and someone to maintain the site."
+    },
+    {
+      "q": "Does a med spa website need to be HIPAA compliant?",
+      "a": "If your site forms collect health information, HIPAA rules may apply, and rules on advertising and patient privacy also vary by state. Ask your designer about secure forms and a Business Associate Agreement, and check with a healthcare attorney for your situation."
+    }
+  ]
+}

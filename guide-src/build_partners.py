@@ -46,7 +46,9 @@ PAGES = {
         sub='We compared {n} manufacturers, distributors and skincare brands med spas buy from, on how to open an account, what they require and what to watch for.',
         meta='Compare {n} med spa supply companies: injectable manufacturer accounts, medical distributors and backbar skincare, plus what to ask before you order. Checked December 2026.',
         logos={}),
-    'franchises': dict(file='med-spa-franchises.html', url='/med-spa-franchises/', nav='Franchises',
+    'franchises': dict(sort='units', sortNote='Sorted by clinics open, most first.',
+        note='Costs, fees, royalties and clinic counts come from each brand\'s Franchise Disclosure Document (the year is on each card). We haven\'t scored these franchises, so they are listed, not ranked.',
+        file='med-spa-franchises.html', url='/med-spa-franchises/', nav='Franchises',
         title='Med Spa Franchises: Costs and Terms Compared', h1='Med spa franchises <span>compared</span>',
         noun='med spa franchise', plural='med spa franchises', short='franchises',
         sub='We compared {n} med spa franchise brands on startup cost, franchise fee and royalty, using each brand\'s own franchise disclosure numbers.',
@@ -61,7 +63,7 @@ PAGES = {
 }
 AGLOGO = {a['slug']: a.get('logo') for a in json.load(open('data/agencies.json'))['agencies']}
 import datetime, zoneinfo
-TODAY = datetime.datetime.now(zoneinfo.ZoneInfo('America/Chicago')).strftime('%Y-%m-%d')
+TODAY = os.environ.get('AS_OF') or datetime.datetime.now(zoneinfo.ZoneInfo('America/Chicago')).strftime('%Y-%m-%d')  # AS_OF=YYYY-MM-DD: build the pages as they will look on that day (export_live.py uses it)
 SCHED = json.load(open('data/schedule.json'))
 PREVIEW = os.environ.get('PREVIEW') == '1'   # PREVIEW=1 builds pages before their liveOn date (local review only)
 # a page with a liveOn date (drip schedule) is only built, linked and exported from that day on
@@ -143,6 +145,8 @@ def build(cat, cfg, d):
     # nationwide before regional; within each, published price first (cheapest first), then quote-only in research order
     regional = lambda c: 'regional' in (c.get('coverage') or '').lower() or 'regional' in (c.get('bestFor') or '').lower()
     cos = sorted(cos, key=lambda c: (regional(c), c.get('priceNum') is None, c.get('priceNum') or 0))
+    if cfg.get('sort') == 'units':
+        cos = sorted(d['companies'], key=lambda c: -((c.get('fdd') or {}).get('unitsOpen') or 0))
     n = len(cos)
     rows = ''
     for i, c in enumerate(cos, 1):
@@ -156,7 +160,7 @@ def build(cat, cfg, d):
         cost = f'''<section class="sec" id="cost" style="padding-top:90px">
   <div class="wrap">
     <div class="sec-h"><h2>What {esc(cfg["plural"])} cost</h2><p>{esc(d.get("costIntro") or "")}</p></div>
-    <div class="tbl-wrap"><table class="ptbl"><thead><tr><th>Company</th><th>Published price</th><th>Contract</th></tr></thead><tbody>{price_rows}</tbody></table></div>
+    <div class="tbl-wrap"><table class="ptbl"><thead><tr><th>Company</th><th>{'Initial investment' if cfg.get('sort') == 'units' else 'Published price'}</th><th>{'Fees and term' if cfg.get('sort') == 'units' else 'Contract'}</th></tr></thead><tbody>{price_rows}</tbody></table></div>
     <p class="sec-note">Only companies that publish a price are in the table. {n - len(priced)} of {n} quote after a call.</p>
   </div>
 </section>'''
@@ -201,8 +205,8 @@ def build(cat, cfg, d):
 
 <section class="sec" id="list" style="padding-top:64px">
   <div class="wrap">
-    <div class="sec-h"><h2>All {esc(cfg["plural"])}</h2><p>Nationwide companies first. Within each group, the ones that publish a price come first, cheapest first.</p></div>
-    <p class="sec-note">Prices, terms and coverage come from each company's own website, checked December 2026. We haven't scored these {esc(cfg["short"])} yet, so they are listed, not ranked.</p>
+    <div class="sec-h"><h2>All {esc(cfg["plural"])}</h2><p>{esc(cfg.get('sortNote', 'Nationwide companies first. Within each group, the ones that publish a price come first, cheapest first.'))}</p></div>
+    <p class="sec-note">{esc(cfg.get('note') or f"Prices, terms and coverage come from each company's own website, checked December 2026. We haven't scored these {cfg['short']} yet, so they are listed, not ranked.")}</p>
     <div class="prods">{rows}</div>
   </div>
 </section>
