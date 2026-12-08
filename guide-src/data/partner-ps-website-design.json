@@ -1,0 +1,354 @@
+{
+ "category": "ps-website-design",
+ "checked": "2026-12-07",
+ "keyword": "plastic surgery website design",
+ "supportingKeywords": [
+  "plastic surgeon website design"
+ ],
+ "companies": [
+  {
+   "slug": "rosemont-media",
+   "inAgencies": false,
+   "name": "Rosemont Media",
+   "url": "https://www.rosemontmedia.com/",
+   "model": "Hand-coded custom WordPress sites for plastic surgeons, with SEO setup and ongoing maintenance in the package",
+   "bestFor": "Plastic surgeons who want a fully custom site from a surgery-focused firm",
+   "price": "$10,000 to $40,000 per custom package",
+   "priceNum": 10000,
+   "priceUnit": "project",
+   "contract": null,
+   "coverage": "Nationwide (US), based in San Diego, CA",
+   "platform": "Custom WordPress, hand-coded",
+   "ownership": "You keep full ownership of code and content, with 'no leasing or hidden lock-ins'",
+   "launchTime": null,
+   "gallery": "Galleries by procedure, with comparison sliders and filters by procedure or body area",
+   "highlights": [
+    "Custom packages typically $10,000 to $40,000, with flexible payment options",
+    "Packages include SEO setup, coding, plug-ins and ongoing maintenance",
+    "Before and after galleries with sliders and procedure filters",
+    "Serving plastic surgeons since 2008, per its site",
+    "Named builds include Dauwe Plastic Surgery and Wallace Plastic Surgery Group"
+   ],
+   "watchOut": "It calls its sites 'HIPAA-conscious' rather than compliant and publishes no timeline or contract terms, so ask for a signed BAA, a launch date and the maintenance fee in writing.",
+   "claims": [
+    "Founding Alliance Member of The Aesthetic Society, per Rosemont Media"
+   ],
+   "sources": [
+    "https://www.rosemontmedia.com/website/design-plastic-surgery/"
+   ]
+  },
+  {
+   "slug": "etna-interactive",
+   "inAgencies": true,
+   "name": "Etna Interactive",
+   "url": "https://www.etnainteractive.com/",
+   "model": "Custom responsive sites built in-house, with long-term site management, SEO and its own gallery software",
+   "bestFor": "Established plastic surgery practices that care more about quality than lowest price",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "Nationwide (US), fully remote",
+   "platform": "Custom; offers its SILO for WordPress product",
+   "ownership": "Practice owns the website it pays for and 'all your assets'",
+   "launchTime": null,
+   "gallery": "Curator B&A gallery, with a First Draft tool that writes case descriptions",
+   "highlights": [
+    "Own before and after gallery software called Curator B&A",
+    "First Draft writes SEO case descriptions for gallery entries",
+    "Says practices own the website they pay for",
+    "Named plastic surgery sites include Mountain West and Ford Plastic Surgery",
+    "Sends a written proposal within a week of its assessment"
+   ],
+   "watchOut": "No prices or contract terms are published and a deposit is required to start, so ask whether Curator B&A and your gallery cases move with you if you leave.",
+   "claims": [],
+   "sources": [
+    "https://www.etnainteractive.com/clients/plastic-surgery-marketing/",
+    "https://www.etnainteractive.com/clients/medical-spa-marketing/",
+    "https://www.etnainteractive.com/about/",
+    "https://www.etnainteractive.com/products/"
+   ]
+  },
+  {
+   "slug": "incredible-marketing",
+   "inAgencies": true,
+   "name": "Incredible Marketing",
+   "url": "https://www.incrediblemarketing.com/",
+   "model": "Flat-fee custom or theme-based website builds for plastic surgery and aesthetic practices",
+   "bestFor": "Plastic surgeons with a larger budget who want a WordPress or Webflow site they fully own",
+   "price": "$8,000 to $15,000 per build",
+   "priceNum": 8000,
+   "priceUnit": "project",
+   "contract": "Flat fee per site; no long-term contracts, 60 days' notice to cancel services",
+   "coverage": "Nationwide (US), offices in Lake Forest CA, Minneapolis and Las Vegas",
+   "platform": "WordPress or Webflow",
+   "ownership": "100% owned after you pay, including graphics, content and plugins",
+   "launchTime": "90 to 120 business days",
+   "gallery": "Reviews existing before and after galleries in its content audit; no gallery tool named",
+   "highlights": [
+    "Websites cost $8,000 to $15,000 depending on scope",
+    "Builds on WordPress or Webflow",
+    "Says the site is 100% yours after you pay",
+    "Launch takes 90 to 120 business days",
+    "Testimonials from Montecito and Madnani Plastic Surgery"
+   ],
+   "watchOut": "Its Webflow partner profile says 'Starting at $14,995' while its own site says $8,000 to $15,000, and hosting and maintenance are bundled only for SEO and content clients, so ask what the quote covers.",
+   "claims": [],
+   "sources": [
+    "https://www.incrediblemarketing.com/services/websites/",
+    "https://webflow.com/@incrediblemarketing",
+    "https://www.incrediblemarketing.com/"
+   ]
+  },
+  {
+   "slug": "doctorlogic",
+   "inAgencies": true,
+   "name": "DoctorLogic",
+   "url": "https://doctorlogic.com/",
+   "model": "Websites run on DoctorLogic's own platform, billed yearly with hosting, site editing and galleries included",
+   "bestFor": "Practices that want a hosted, managed site and accept a yearly platform fee",
+   "price": "From $11,000 a year (about $917/mo), hosting included",
+   "priceNum": 917,
+   "priceUnit": "per month",
+   "contract": "1-year term that renews automatically; cancel at least 30 days before renewal",
+   "coverage": "Nationwide (US)",
+   "platform": "DoctorLogic's own platform",
+   "ownership": "You own your domain and get a content export; design and technology stay with DoctorLogic",
+   "launchTime": "About 60 days (about 45 with fast approvals)",
+   "gallery": "Before and after galleries are part of the platform",
+   "highlights": [
+    "$11,000 a year for one provider and one location",
+    "No separate design or setup fee",
+    "HIPAA-compliant forms with a signed Business Associate Agreement",
+    "Platform includes before and after galleries",
+    "Most sites launch in about 60 days"
+   ],
+   "watchOut": "If you leave you keep your domain and a content export but not the design or platform, so ask how your gallery photos and cases are exported.",
+   "claims": [
+    "More than 5,000 healthcare providers served since 2014, per DoctorLogic"
+   ],
+   "sources": [
+    "https://doctorlogic.com/healthcare-services/medical-website-design",
+    "https://doctorlogic.com/specialties/plastic-surgery-marketing"
+   ]
+  },
+  {
+   "slug": "o360",
+   "inAgencies": false,
+   "name": "O360",
+   "url": "https://o360.com/",
+   "model": "One-time design fee plus a low monthly hosting and support plan, with unlimited content updates",
+   "bestFor": "Surgeons who want a low monthly fee, no contract and the domain in their own name",
+   "price": "$99/mo hosting and support, plus a design fee that is quoted",
+   "priceNum": null,
+   "priceUnit": "per month",
+   "contract": "No contract, no minimum term, no cancellation penalty",
+   "coverage": "Nationwide (US), offices in California, Texas and New York",
+   "platform": "Standard HTML hostable on any server, with its own drag-and-drop editor",
+   "ownership": "You own your domain, website and design; domain registered in your name from day one",
+   "launchTime": "'In weeks, not months', per O360",
+   "gallery": "Galleries by procedure; the practice adds or removes cases itself",
+   "highlights": [
+    "$99 a month covers hosting, support and unlimited content updates",
+    "Design fee depends on market, surgeons and procedure pages",
+    "Practice adds or removes gallery cases itself",
+    "Design is exclusive in your area while you are a client",
+    "Cosmetic surgery portfolio includes Face Atlanta and Ace Plastic Surgery"
+   ],
+   "watchOut": "The design fee is not published and can be split into payments, so get the full one-time quote in writing next to the $99 monthly fee.",
+   "claims": [],
+   "sources": [
+    "https://o360.com/project-category/cosmetic-surgery/",
+    "https://o360.com/packages/",
+    "https://o360.com/pricing/"
+   ]
+  },
+  {
+   "slug": "glacial-multimedia",
+   "inAgencies": false,
+   "name": "Glacial Multimedia",
+   "url": "https://www.glacial.com/",
+   "model": "Custom medical website builds in four phases (discovery, design, coding, final edits), with optional ongoing marketing",
+   "bestFor": "Practices that want a fully custom site and can wait several months for it",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": "No long-term contracts; cancel with 90 days' notice",
+   "coverage": "Nationwide (US), based in Portland, Maine",
+   "platform": "Not named ('World's most popular CMS')",
+   "ownership": "You own the website, per its plastic surgery page",
+   "launchTime": "3 to 6 months",
+   "gallery": null,
+   "highlights": [
+    "Lists 'You own the website' on its plastic surgery page",
+    "No long-term contracts, 90 days' notice to cancel",
+    "Typical project takes three to six months",
+    "Says sites are ADA and HIPAA compliant",
+    "Named plastic surgery client: Oklahoma Plastic Surgeons"
+   ],
+   "watchOut": "It only gives a range from 'a few thousand dollars' to 'tens of thousands' and describes no gallery tool, so ask for a fixed quote and a live gallery example.",
+   "claims": [
+    "Over 3,000 websites designed and developed, per Glacial Multimedia"
+   ],
+   "sources": [
+    "https://www.glacial.com/medical-website-design/plastic-surgery/",
+    "https://www.glacial.com/medical-website-design/medspa/"
+   ]
+  },
+  {
+   "slug": "studio-3-marketing",
+   "inAgencies": true,
+   "name": "Studio 3 Marketing",
+   "url": "https://www.studio3marketing.com/",
+   "model": "Custom sites on its S3 Content Platform, built with in-house photo and video, usually inside a full marketing program",
+   "bestFor": "High-volume surgeons and groups that want heavy custom photo and video on the site",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": null,
+   "coverage": "Nationwide (US), offices in Austin, Los Angeles and Tampa",
+   "platform": "S3 Content Platform on DatoCMS (not WordPress)",
+   "ownership": "Client-owned: design, code, content and custom images",
+   "launchTime": null,
+   "gallery": "No gallery tool described; one client site has 2,069 gallery pages",
+   "highlights": [
+    "Builds on its own S3 Content Platform, not WordPress",
+    "Says design, code, content and custom images are yours",
+    "Dr. Rady Rahban site lists 2,069 gallery pages",
+    "Plastic surgery clients include Dr. Garth Fisher and Dr. Amir Karam",
+    "Portland Plastic Surgery Group redesign took 67 project days"
+   ],
+   "watchOut": "No price, contract or hosting terms are published and its platform is less common than WordPress, so ask how you would host or move the site yourself.",
+   "claims": [
+    "7.8x web traffic over 5 years for Dr. Rady Rahban, per Studio 3",
+    "+40% website leads for Portland Plastic Surgery Group, per Studio 3"
+   ],
+   "sources": [
+    "https://www.studio3marketing.com/plastic-surgery/",
+    "https://www.studio3marketing.com/plastic-surgery/services/website-design/",
+    "https://www.studio3marketing.com/med-spa/services/content-platform/"
+   ]
+  },
+  {
+   "slug": "plastix-marketing",
+   "inAgencies": true,
+   "name": "Plastix Marketing",
+   "url": "https://plastixmarketing.com/",
+   "model": "WordPress sites built in the first 90 days of a marketing engagement, with $99/mo hosting",
+   "bestFor": "Practices that want the site tied to SEO, content and lead follow-up",
+   "price": "$99/mo hosting; build fee not published",
+   "priceNum": null,
+   "priceUnit": "per month",
+   "contract": "Hosting is month to month; marketing terms not published",
+   "coverage": "Nationwide (US), based in Greenville, SC",
+   "platform": "Primarily WordPress",
+   "ownership": "'Full ownership of your website and all design assets': domain, content and design files",
+   "launchTime": null,
+   "gallery": null,
+   "highlights": [
+    "Primarily builds on WordPress",
+    "Gives full ownership of site, domain, content and design files",
+    "Hosting is $99 a month, month to month",
+    "Works only with aesthetic practices, per Plastix",
+    "Plastic surgery clients include Buckhead and Zubowicz Plastic Surgery"
+   ],
+   "watchOut": "If you cancel hosting you must move the site off its servers within 48 hours, and its web design page shows no plastic surgery site, so ask for live surgeon examples and a migration plan.",
+   "claims": [
+    "340% average organic traffic growth, per Plastix"
+   ],
+   "sources": [
+    "https://plastixmarketing.com/",
+    "https://plastixmarketing.com/web-design/",
+    "https://plastixmarketing.com/hosting/",
+    "https://plastixmarketing.com/portfolio/buckhead-plastic-surgery-case-study/"
+   ]
+  },
+  {
+   "slug": "digital-limelight-media",
+   "inAgencies": true,
+   "name": "Digital Limelight Media",
+   "url": "https://dlmconversion.com/",
+   "model": "Custom plastic surgery sites scoped after a free audit, with hosting, management and revenue reporting from its EMR links",
+   "bestFor": "Practices on Symplast or ModMed that want site leads tied to booked surgeries",
+   "price": null,
+   "priceNum": null,
+   "priceUnit": null,
+   "contract": "No long-term contract required",
+   "coverage": "Nationwide (US), based in Grand Rapids, MI",
+   "platform": "Not named ('a modern stack')",
+   "ownership": "'You own the site, the content and the data, always'",
+   "launchTime": "8 to 12 weeks from kickoff",
+   "gallery": "Galleries filter by procedure and body type, with phone-friendly lightbox views",
+   "highlights": [
+    "Launches in 8 to 12 weeks from kickoff",
+    "Galleries filter by procedure and body type",
+    "HIPAA-compliant forms and booking, with a signed BAA",
+    "Works with Symplast and ModMed",
+    "Plastic surgery clients include Janiga MDs and CARE Plastic Surgery"
+   ],
+   "watchOut": "Price is scoped per project and the notice period to leave is not published, so get the build fee, hosting fee and exit terms in writing.",
+   "claims": [
+    "200+ medical practice sites built since 2012, per Digital Limelight Media"
+   ],
+   "sources": [
+    "https://dlmconversion.com/aesthetic-marketing/plastic-surgery-website-design/",
+    "https://dlmconversion.com/aesthetic-marketing/",
+    "https://dlmconversion.com/request-pricing/"
+   ]
+  }
+ ],
+ "costIntro": "Published plastic surgery website prices run from about $8,000 to $40,000 for a custom build, or about $917 a month on a hosted platform, while some firms charge a quoted design fee plus about $99 a month for hosting.",
+ "howToChoose": [
+  "Ask to see three live plastic surgery sites the firm built, not just mockups.",
+  "Check how the before and after gallery works on a phone, including filters by procedure.",
+  "Get site, domain and gallery ownership in writing, including what happens to your cases if you leave.",
+  "Compare a one-time build fee with a yearly platform fee over three to five years.",
+  "Confirm forms and booking are HIPAA-ready and that the firm will sign a BAA.",
+  "Ask who writes procedure pages and how long launch takes from kickoff.",
+  "Pick a platform your team or a future agency can edit and host without the builder."
+ ],
+ "questions": [
+  "What is the total build fee, and what monthly hosting or maintenance fee follows it?",
+  "Who owns the domain, design, code and gallery photos if we part ways?",
+  "Can we add and remove before and after cases ourselves?",
+  "Will you sign a Business Associate Agreement for forms and lead data?",
+  "How long is the contract, and how much notice do we need to give to leave?",
+  "How many weeks from kickoff to launch, and what slows it down?",
+  "Which plastic surgery sites have you built that we can visit today?",
+  "Does the site connect to our EMR or consult booking tool?"
+ ],
+ "redFlags": [
+  "The firm leases the site and keeps the design or code if you cancel.",
+  "There is no way to export your before and after cases and their descriptions.",
+  "Gallery photos are published without a signed patient photo release.",
+  "The firm will not sign a BAA but collects patient details through forms.",
+  "It cannot show live plastic surgery sites it built.",
+  "A long auto-renewing term with a large early exit fee."
+ ],
+ "faq": [
+  {
+   "q": "How much does plastic surgery website design cost?",
+   "a": "Published prices on this list run from about $8,000 to $40,000 for a custom build. Hosted platforms like DoctorLogic charge about $11,000 a year instead of a one-time fee."
+  },
+  {
+   "q": "How long does it take to build a plastic surgery website?",
+   "a": "Published timelines range from about 8 weeks to 6 months. Larger sites with many procedure pages and big galleries take longer."
+  },
+  {
+   "q": "Do I own my plastic surgery website?",
+   "a": "It depends on the firm and the contract. Some say you own the code, design and content once paid, while platform vendors keep the design and give you a content export, so get ownership in writing."
+  },
+  {
+   "q": "What makes a good before and after gallery?",
+   "a": "Galleries are usually organized by procedure, with filters, phone-friendly views and a short factual caption for each case. Every photo should have the patient's signed consent for online use."
+  },
+  {
+   "q": "Does a plastic surgery website need to be HIPAA compliant?",
+   "a": "Rules vary by state and by how the site handles patient information. Forms that collect health details often call for secure handling and a BAA with the vendor, so check with a healthcare attorney."
+  },
+  {
+   "q": "Should I pick WordPress or a proprietary platform?",
+   "a": "WordPress sites are easier to move to another agency or host. Proprietary platforms bundle hosting and editing but can mean a rebuild if you leave."
+  }
+ ]
+}

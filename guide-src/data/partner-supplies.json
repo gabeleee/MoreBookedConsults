@@ -105,10 +105,9 @@
     "Sells Xeomin, Radiesse, Belotero and Neocutis; also sells Ultherapy devices",
     "Some products carry a minimum order, or a shipping fee applies",
     "Xperience+ levels are set by purchases in each six-month semester",
-    "Xeomin counts toward level but earns no discounts or rebate credits",
     "Terms ban selling Merz products online, except Neocutis by written agreement"
    ],
-   "watchOut": "Past-due invoices at semester end forfeit rebate credits, so check your payment setup before counting on rebates.",
+   "watchOut": "Past-due invoices at semester end forfeit rebate credits, so check your payment setup before counting on rebates. Xeomin counts toward level but earns no discounts or rebate credits.",
    "claims": [],
    "sources": [
     "https://us.merzaesthetics.com/app/uploads/2026/07/Terms-and-Conditions-Applicable-to-Merz-Aesthetics-Products_01July2026.pdf"

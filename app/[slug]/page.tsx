@@ -7,7 +7,7 @@ import { mdxComponents, FAQ, Related } from "@/components/mdx/MdxComponents";
 import MatchCard from "@/components/guide/MatchCard";
 import "@/app/demo/demo.css";
 import "@/app/free-website/start/fs.css";
-import { getMoneyPage, getAllMoneyPages } from "@/lib/content";
+import { getMoneyPage, getAllMoneyPages, isScheduled, showDrafts } from "@/lib/content";
 import { SITE } from "@/lib/site";
 import PrismBackground from "@/components/PrismBackground";
 
@@ -24,7 +24,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const page = getMoneyPage(slug);
-  if (!page) return {};
+  if (!page || (isScheduled(page) && !showDrafts)) return {};
   const draft = page.frontmatter.status !== "published";
   return {
     title: page.frontmatter.title,
@@ -37,7 +37,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function MoneyPage({ params }: Params) {
   const { slug } = await params;
   const page = getMoneyPage(slug);
-  if (!page) notFound();
+  // scheduled (future publishOn) pages 404 in production until their day, like blog posts
+  if (!page || (isScheduled(page) && !showDrafts)) notFound();
   const { frontmatter, body } = page;
   // Lift the page's leading <AtAGlance> block into the hero, under the lede,
   // so the summary sits beside the audit form instead of below the fold.
