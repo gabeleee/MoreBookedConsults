@@ -644,22 +644,11 @@ h1{color:#333333}h2{color:#333333}
       <li>Ad spend paid by you directly to Meta, never marked up ($3,000 a month minimum)</li>
       <li>A plain-English monthly report on consults booked, not just clicks</li>
     </ul>
-    <a class="cal-btn sm" href="https://cal.com/gabe-lee-42/30min?name=Hydrate%20Me%20Medspa&metadata%5Bproposal%5D=hydrate-me-ads" data-cta="price">Book your 20-minute call <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
 
-<section class="nextstep" aria-label="Next step">
-  <h2>Next step: a 20-minute call</h2>
-  <p>We'll pick the offer, look at your numbers, and I can have the first ads live within two weeks. Pick a time below, or just reply to my message.</p>
-  <a class="cal-btn" href="https://cal.com/gabe-lee-42/30min?name=Hydrate%20Me%20Medspa&metadata%5Bproposal%5D=hydrate-me-ads" data-cta="nextstep">Book your 20-minute call <span aria-hidden="true">→</span></a>
-  <div id="cal-inline" class="cal-inline"></div>
-</section>
 
-<section class="qs" aria-label="Questions for our first call">
-  <h3>Questions for our first call</h3>
-  <div class="qgrid"><div><b>Ads today</b>Your site has a Google Ads tag but no Meta pixel. Have you run Facebook or Instagram ads before?</div><div><b>Speed to lead</b>Who answers new leads across the 4 locations, and how fast can they text back?</div><div><b>The offer</b>Is the free consult the offer to lead with, or a membership like Thrive+?</div><div><b>One DNS record</b>Who controls hydratememedspa.com, so the page can live at offers.hydratememedspa.com?</div></div>
-</section>
 
 <footer>Prepared by Gabriel Meierotto of More Booked Consults, former Director of CRO at LaserAway. Lead-cost range from More Booked Consults' 2026 med spa cost-per-lead benchmarks; all calculator values are examples. The offer shown is from hydratememedspa.com.</footer>
 </div>
@@ -735,5 +724,5 @@ document.querySelectorAll('[data-cta]').forEach(function(a){a.addEventListener('
 });});
 (function(){var sent={};window.addEventListener('scroll',function(){var p=Math.round((scrollY+innerHeight)/document.body.scrollHeight*4)*25;
   if(p>=50&&!sent[p]){sent[p]=1;try{posthog.capture('audit_scroll',{depth:p});}catch(e){}}},{passive:true});})();
-</script><script>(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");var _v=new URLSearchParams(location.search).get("via")||"direct";Cal("init", "growth", {origin: "https://cal.com"});Cal.ns.growth("inline", {elementOrSelector: "#cal-inline", calLink: "gabe-lee-42/30min", config: {layout: "month_view", name: "Hydrate Me Medspa", "metadata[proposal]": "hydrate-me-ads", "metadata[via]": _v}});Cal.ns.growth("ui", {cssVarsPerTheme: {light: {"cal-brand": "#0074BB"}}, layout: "month_view"});Cal.ns.growth("on", {action: "bookingSuccessful", callback: function(){ try{gtag("event","audit_call_booked");}catch(e){} try{posthog.capture("audit_call_booked");}catch(e){} }});document.querySelectorAll("a.cal-btn[href^=http]").forEach(function(a){ a.href += "&metadata%5Bvia%5D=" + encodeURIComponent(_v); });</script>
+</script>
 </body></html>

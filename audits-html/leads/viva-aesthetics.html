@@ -1181,7 +1181,6 @@ dialog.dm[open]{animation:dmin .22s ease-out}
     <h1>More booked consults from the visitors Viva already gets.</h1>
     <p class="lp-lede">A perfect 5.0 rating across 179 reviews. Your booking flow is the fastest win.</p>
     <div class="lp-gpill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.7 12.2l2.3 2.3 4.4-4.6"/></svg><span>Guaranteed: your booking rate goes up in 90 days.</span></div>
-    <a class="cal-btn lp-cta" href="#book" data-cta="hero">Book your 20-minute call <span aria-hidden="true">→</span></a>
     <p class="lp-by">By Gabe Meierotto, More Booked Consults · November 4, 2026</p>
   </div>
 </section>
@@ -1243,7 +1242,6 @@ dialog.dm[open]{animation:dmin .22s ease-out}
       <div class="lp-bigrow"><span class="lp-big">$2,000</span><span class="lp-save">Save $500 on<br>first month</span></div>
       <span class="lp-then">Then $2,500 a month for 2 new tests every month.</span></div>
       <p class="lp-terms">No contract. Cancel anytime.</p>
-      <a class="cal-btn lp-cta" href="#book" data-cta="price">Book your 20-minute call <span aria-hidden="true">→</span></a>
       <div class="lp-deadline" data-deadline="2026-11-15T23:59:59-06:00">
         <p class="lp-dl-h"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>This price ends Nov 15</span></p>
         <div class="lp-count" aria-label="Time left"><div><b data-u="d">--</b><span>days</span></div><div><b data-u="h">--</b><span>hours</span></div><div><b data-u="m">--</b><span>minutes</span></div><div><b data-u="s">--</b><span>seconds</span></div></div>
@@ -1333,10 +1331,8 @@ dialog.dm[open]{animation:dmin .22s ease-out}
     <div class="lp-cap"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19.5c.6-3 2.8-5 5.5-5s4.9 2 5.5 5"/><circle cx="16.8" cy="9.5" r="2.5"/><path d="M15.5 14.6c2.3.1 4.2 1.9 4.8 4.9"/></svg><span>I take on 4 new med spas a month.</span></div>
     <h2>Ready for more booked consults?</h2>
     <p class="lp-urg">Start by Nov 15 and your first month is $2,000.</p>
-    <a class="cal-btn lp-cta" href="#book" data-cta="close">Book your 20-minute call <span aria-hidden="true">→</span></a>
   </div>
 </section>
-<section class="lp-band lp-book" id="book"><div class="lp-in"><h2 class="lp-booktitle">Pick a time for your 20-minute call.</h2><div id="cal-inline" class="cal-inline"></div><p class="lp-calalt">Calendar not loading? <a href="https://cal.com/gabe-lee-42/30min?name=Viva%20Aesthetics%20%26%20Wellness&metadata%5Bproposal%5D=viva-aesthetics" target="_blank" rel="noopener">Open it in a new tab</a>.</p></div></section>
 <dialog class="dm" id="dm-textback" aria-labelledby="dm-textback-t">
   <div class="dm-box">
     <button type="button" class="dm-x" data-close aria-label="Close">&times;</button>
@@ -1682,5 +1678,5 @@ document.querySelectorAll('[data-cta]').forEach(function(a){a.addEventListener('
     });
   }
 })();
-</script><script>(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");var _v=new URLSearchParams(location.search).get("via")||"direct";Cal("init", "growth", {origin: "https://cal.com"});Cal.ns.growth("inline", {elementOrSelector: "#cal-inline", calLink: "gabe-lee-42/30min", config: {layout: "month_view", name: "Viva Aesthetics & Wellness", "metadata[proposal]": "viva-aesthetics", "metadata[via]": _v}});Cal.ns.growth("ui", {cssVarsPerTheme: {light: {"cal-brand": "#13667B"}}, layout: "month_view"});Cal.ns.growth("on", {action: "bookingSuccessful", callback: function(){ try{gtag("event","audit_call_booked");}catch(e){} try{posthog.capture("audit_call_booked");}catch(e){} }});document.querySelectorAll("a.cal-btn[href^=http]").forEach(function(a){ a.href += "&metadata%5Bvia%5D=" + encodeURIComponent(_v); });</script>
+</script>
 </body></html>
