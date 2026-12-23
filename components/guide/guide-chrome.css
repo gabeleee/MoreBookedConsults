@@ -60,7 +60,7 @@
 .gx-match-needs a{border:1.5px solid #EADDE2;border-radius:14px;padding:10px 12px;font-size:14px;font-weight:600;background:#fff}
 .gx-match-needs a:hover{border-color:var(--g-accent);color:var(--g-accent)}
 .gx-match .btn{width:100%}
-.gx-match small{display:block;text-align:center;font-size:12.5px;color:#9A8796;margin-top:8px}
+.gx-match small{display:block;text-align:center;font-size:12.5px;color:#7C6677;margin-top:8px}
 /* neutralize the old site-wide header/footer rules in app/globals.css */
 .gx .nav{padding-top:0;padding-bottom:0;justify-content:flex-start}
 .gx .nav-links a{font-size:15px;color:inherit;font-weight:600}
