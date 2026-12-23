@@ -12,8 +12,8 @@
   "Scheduling only"
  ],
  "score": 3.8,
- "take": "A cheap, tidy scheduler with a BAA on the top plan, but no charting.",
- "takeRest": "Acuity does booking, forms, packages and payments well, and it leaves medical records to another tool.",
+ "take": "A low-cost scheduler with a BAA on the top plan, but no charting.",
+ "takeRest": "Acuity does booking, forms, packages and payments, and it leaves medical records to another tool.",
  "facts": [
   [
    "Starting price",
@@ -78,7 +78,7 @@
  ],
  "shotCredit": "Acuity Scheduling",
  "whoFor": [
-  "Acuity fits solo injectors and estheticians who want clean online booking and forms for a low monthly price.",
+  "Acuity fits solo injectors and estheticians who want online booking and forms for a low monthly price.",
   "Its signed BAA on the Premium plan helps if your intake forms collect health details.",
   "Med spas that need charts, injection tools or a full client record should compare Mangomint, Jane or Aesthetic Record."
  ],
@@ -103,7 +103,7 @@
   "No charting or injection mapping",
   "BAA only on the Premium plan",
   "Starter has one calendar and no text reminders",
-  "Weak reporting for a growing team"
+  "No e-prescribing or photo records"
  ],
  "pricing": {
   "lead": "Three plans priced by how many calendars you need.",

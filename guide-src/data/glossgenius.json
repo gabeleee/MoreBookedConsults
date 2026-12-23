@@ -5,15 +5,15 @@
  "cat": "Booking software",
  "catHref": "software.html",
  "metaDesc": "Our GlossGenius review for med spa owners: real pricing for the med spa plans, EMR features, pros and cons, and alternatives.",
- "badge": "Best budget pick",
+ "badge": "Best for solo injectors",
  "tags": [
   "Booking software",
   "EMR on med spa plans",
   "Free trial"
  ],
  "score": 4.4,
- "take": "The best value for solo injectors and new spas.",
- "takeRest": "A beautiful booking site and simple payments, with med spa plans that add charting and photos.",
+ "take": "Low-cost booking and payments for solo injectors and new spas.",
+ "takeRest": "A custom booking website and card payments, with med spa plans that add charting and photos.",
  "facts": [
   [
    "Starting price",
@@ -82,12 +82,12 @@
  ],
  "shotCredit": "GlossGenius",
  "whoFor": [
-  "GlossGenius fits solo injectors and small new spas that want a gorgeous booking site and simple tools for little money.",
+  "GlossGenius fits solo injectors and small new spas that want a booking website, payments and marketing for a low monthly price.",
   "Spas that need charting should look at the Practice Essentials plan rather than the cheapest beauty plans.",
-  "Busy multi-provider spas will usually want the deeper memberships and reporting in Boulevard or Mangomint."
+  "Spas that need e-prescribing should look at Boulevard or Vagaro, since GlossGenius doesn't list it."
  ],
- "verdict": "For a solo injector, GlossGenius is the easiest yes on this list. Pick a med spa plan if you chart, and check that photo markup covers how you map injections before you commit.",
- "rank": "Ranked #4 of 6",
+ "verdict": "For a solo injector, GlossGenius is a low-cost place to start. Pick a med spa plan if you chart, and check that photo markup covers how you map injections before you commit.",
+ "rank": "",
  "ratings": {
   "Client booking": 4.6,
   "Charting": 4.0,
@@ -97,7 +97,7 @@
   "Reporting": 4.1
  },
  "pros": [
-  "Beautiful booking website out of the box",
+  "Custom booking website included",
   "14-day free trial with no credit card",
   "Simple, published pricing",
   "Medical director sign-off built in",
@@ -106,7 +106,7 @@
  "cons": [
   "The cheapest plans have no charting",
   "E-prescribing is not listed",
-  "Lighter reporting than bigger platforms",
+  "Each extra location is billed, at 15% off the plan price",
   "AI receptionist and payroll cost extra"
  ],
  "pricing": {
@@ -267,7 +267,7 @@
    "mangomint",
    4.6,
    "$120/mo",
-   "More depth for growing teams."
+   "Injection site markup and unlimited reminders."
   ],
   [
    "boulevard",

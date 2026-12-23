@@ -24,35 +24,37 @@ def budget_bucket(a):
 
 
 picks = ''.join(f'''<div class="pick"><span class="badge">{p["badge"]}</span>
-  <div class="pick-top">{lg(a)}<div><b>{esc(a["name"])}</b><span class="score"><i>{a["score"]:.1f}</i>Editor score</span></div></div>
-  <div class="pick-meta"><span>From <b>{esc(a["price"])}</b></span><span>Contract: {esc(a["contract"].lower() if a["contract"]!="Not stated" else "not stated")}</span></div>
+  <div class="pick-top">{lg(a)}<div><b>{esc(a["name"])}</b></div></div>
+  <div class="pick-meta"><span>{"Price by <b>quote</b>" if a["price"] == "Quote" else "From <b>" + esc(a["price"]) + "</b>"}</span><span>Contract: {esc(a["contract"].lower() if a["contract"]!="Not stated" else "not stated")}</span></div>
   <p>{p["why"]}</p>
-  <a class="btn-o" href="{a["slug"]}-review.html">Read review</a></div>''' for p in D['picks'] for a in [next(x for x in A if x['slug'] == p['slug'])])
+  <div class="pick-a"><a class="btn" href="index.html#match" data-need="Marketing agency" data-vendor="{esc(a["name"])}">Request an intro</a><a class="lnk" href="{a["slug"]}-review.html">Read review</a></div></div>''' for p in D['picks'] for a in [next(x for x in A if x['slug'] == p['slug'])])
 
 rows = ''
 for i, a in enumerate(A, 1):
     serv = ''.join(f'<span class="{"y" if s in a["services"] else "n"}">{CK if s in a["services"] else ""}{s}</span>' for s in SERV)
     facts = ''.join(f'<div><dt>{k}</dt><dd>{esc(v)}</dd></div>' for k, v in [
-        ('Starting price', a['price']), ('Contract', a['contract']), ('Focus', a['focus']), ('Based in', a.get('hq') or 'Not stated')])
+        ('Contract', a['contract']), ('Focus', a['focus']), ('Based in', a.get('hq') or 'Not stated')])
     claim = f'<p class="claim"><b>They say:</b> {a["claim"]}</p>' if a.get('claim') else ''
-    rows += f'''<article class="ag2" id="a-{a["slug"]}" data-serv="{"|".join(a["services"])}" data-budget="{budget_bucket(a)}" data-mtm="{1 if a.get("mtm") else 0}" data-rank="{i}" data-score="{a["score"]}" data-price="{a.get("priceNum") if a.get("priceNum") is not None else 999999}">
-  <div class="p-top"><span class="rank">{i}</span>{lg(a)}
+    rows += f'''<article class="ag2" id="a-{a["slug"]}" data-serv="{"|".join(a["services"])}" data-budget="{budget_bucket(a)}" data-mtm="{1 if a.get("mtm") else 0}" data-rank="{i}" data-price="{a.get("priceNum") if a.get("priceNum") is not None else 999999}">
+  <div class="p-top">{lg(a)}
     <div><div class="p-name"><b>{esc(a["name"])}</b>{f'<span class="badge">{a["badge"]}</span>' if a.get("badge") else ''}</div><p class="p-sub">{a["oneLiner"]}</p></div>
-    <div class="p-score"><b>{a["score"]:.1f}</b><span>Editor score</span></div></div>
+    <div class="p-price"><b>{esc(a["price"])}</b><span>{"published start" if a.get("priceNum") is not None else "not published"}</span></div></div>
+  {f'<a class="lead-shot" href="{a["slug"]}-review.html"><img src="img/agencies/{a["slug"]}/home-d.webp" alt="{esc(a["name"])} website homepage" width="1200" height="750"></a>' if i == 1 else ""}
   <div class="ag-body">
     <div>
       <p class="verdict"><b>Best for:</b> {a["bestFor"]}</p>
       {claim}
-      <div class="pc2"><div class="pros"><h4>What we like</h4><ul>{"".join(f"<li>{CK}{x}</li>" for x in a["pros"])}</ul></div>
+      <div class="pc2"><div class="pros"><h4>What stands out</h4><ul>{"".join(f"<li>{CK}{x}</li>" for x in a["pros"])}</ul></div>
       <div class="cons"><h4>Ask about</h4><ul>{"".join(f"<li>{XX}{x}</li>" for x in a["cons"])}</ul></div></div>
     </div>
     <dl class="ag-facts2">{facts}</dl>
   </div>
   <div class="feats">{serv}</div>
-  <div class="p-act"><a class="btn" href="index.html#match">Request an intro</a><a class="btn-o" href="{a["slug"]}-review.html">Read review</a><a class="btn-o" href="{esc(a["url"])}" target="_blank" rel="nofollow noopener">Visit website ↗</a></div>
+  <div class="p-act"><a class="btn" href="index.html#match" data-need="Marketing agency" data-vendor="{esc(a["name"])}">Request an intro</a><a class="btn-o" href="{a["slug"]}-review.html">Read review</a><a class="btn-o" href="{esc(a["url"])}" target="_blank" rel="nofollow noopener">Visit website ↗</a></div>
+  <button class="more-b" type="button" aria-expanded="false" data-t="Services and terms">Services and terms</button>
 </article>'''
     if i == 4:
-        rows += '''<div class="mid-cta"><div><b>Not sure which agency fits?</b><p>Tell us your budget and goals and we'll introduce 3 agencies that work with spas like yours, free.</p></div><a class="btn btn-pink" href="index.html#match">Get matched free</a></div>'''
+        rows += '''<div class="mid-cta"><div><b>Not sure which agency fits?</b><p>Tell us your budget and goals and we'll introduce 3 agencies that work with spas like yours, free.</p></div><a class="btn btn-pink" href="index.html#match" data-need="Marketing agency">Get matched free</a></div>'''
 
 price_rows = ''.join(f'<tr><th><div class="pn2">{lg(a, " sm")}<span>{esc(a["name"])}</span></div></th><td>{esc(a["price"])}</td><td>{esc(a.get("priceNote", ""))}</td></tr>' for a in A if a.get('priceNum') is not None)
 qs = ''.join(f'<div class="g-item"><i>{i}</i><div><b>{q}</b><p>{w}</p></div></div>' for i, (q, w) in enumerate(D['questions'], 1))
@@ -75,12 +77,13 @@ page = f'''<!doctype html>
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="list.css">
 <script type="application/ld+json">{schema}</script>
+<link rel="stylesheet" href="theme-v5.css">
 </head>
 <body>
 {H}
 <div class="wrap crumbs"><a href="index.html">Home</a><span>›</span>Marketing agencies</div>
 
-<section class="ph">
+<section class="ph desk">
   <div class="wrap">
     <div class="ph-box">
       <div class="ph-in">
@@ -93,7 +96,7 @@ page = f'''<!doctype html>
           <b>On this page</b>
           <ol>
             <li><a href="#picks">Our top picks</a></li>
-            <li><a href="#list">All med spa agencies, ranked</a></li>
+            <li><a href="#list">All med spa agencies, compared</a></li>
             <li><a href="#cost">What an agency costs</a></li>
             <li><a href="#questions">Questions to ask before you sign</a></li>
             <li><a href="#flags">Red flags</a></li>
@@ -110,14 +113,13 @@ page = f'''<!doctype html>
 <section class="sec" id="picks" style="padding-top:64px">
   <div class="wrap">
     <div class="sec-h"><h2>Our top picks</h2><p>The short answer, if you only have a minute.</p></div>
-    <p class="sec-note"><span class="sample">Sample scores</span></p>
     <div class="picks">{picks}</div>
   </div>
 </section>
 
 <section class="sec" id="list" style="padding-top:80px">
   <div class="wrap">
-    <div class="sec-h"><h2>All med spa agencies, ranked</h2><p>Filter by the services you need, your budget and how long you're willing to commit.</p></div>
+    <div class="sec-h"><h2>All med spa agencies, compared</h2><p>Filter by the services you need, your budget and how long you're willing to commit.</p></div>
     <div class="lay">
       <aside class="filters" id="filters">
         <h3>Filter</h3>
@@ -138,10 +140,10 @@ page = f'''<!doctype html>
           <p id="count"></p>
           <div style="display:flex;gap:10px">
             <button class="btn-o mfilter" id="mfilter" style="padding:8px 16px;font-size:14px">Filters</button>
-            <select id="sort"><option value="rank">Sort: Our ranking</option><option value="score">Sort: Highest score</option><option value="price">Sort: Lowest published price</option></select>
+            <select id="sort"><option value="rank">Sort: Our picks first</option><option value="price">Sort: Lowest published price</option></select>
           </div>
         </div>
-        <p class="sec-note" style="text-align:left"><span class="sample">Sample scores, pros and cons</span> Prices, contracts and services come from each agency's website, checked December 2026.</p>
+        <p class="sec-note" style="text-align:left">Prices, contracts and services come from each agency's website, checked December 2026.</p>
         <div class="prods" id="prods">{rows}</div>
         <div class="empty" id="empty" hidden>No agencies match those filters. <button class="f-clear" onclick="document.getElementById('fclear').click()">Clear filters</button></div>
         <div class="vend-cta"><div><b>Run a med spa agency?</b><p>Get listed for free, or ask about a labeled Featured spot.</p></div><a class="btn-o" href="about.html#vendors">For agencies</a></div>
@@ -180,10 +182,10 @@ page = f'''<!doctype html>
     <div>
       <h2>How we pick</h2>
       <p>We only list agencies that focus on med spas or aesthetic practices.</p>
-      <p>Every agency gets the same checklist, and the editor score is the weighted total.</p>
-      <p>Agencies can pay to be introduced to owners who ask, but paying never changes a score or a ranking.</p>
+      <p>Every company gets the same checklist, and the facts come from its own website and terms.</p>
+      <p>Agencies can pay to be introduced to owners who ask, but paying never changes a review or where a company appears.</p>
     </div>
-    <div class="weights">{"".join(f'<div class="w"><b>{w}</b><div><strong>{t}</strong><span>{d}</span></div></div>' for w, t, d in D['weights'])}</div>
+    <div class="weights">{"".join(f'<div class="w"><div><strong>{t}</strong><span>{d}</span></div></div>' for w, t, d in D['weights'])}</div>
   </div>
 </section>
 
@@ -202,7 +204,7 @@ function apply(){{
   let n=0; const cards=$$('.ag2');
   cards.forEach(c=>{{const s=c.dataset.serv.split('|');const ok=serv.every(x=>s.includes(x))&&(budget==='any'||c.dataset.budget===budget)&&(!mtm||c.dataset.mtm==='1');c.hidden=!ok;if(ok)n++;}});
   const key=$('#sort').value, box=$('#prods'), mid=box.querySelector('.mid-cta');
-  cards.sort((a,b)=>key==='score'?b.dataset.score-a.dataset.score:key==='price'?a.dataset.price-b.dataset.price:a.dataset.rank-b.dataset.rank).forEach(c=>box.appendChild(c));
+  cards.sort((a,b)=>key==='price'?a.dataset.price-b.dataset.price:a.dataset.rank-b.dataset.rank).forEach(c=>box.appendChild(c));
   const vis=cards.filter(c=>!c.hidden); if(mid){{ if(vis.length>4) vis[3].after(mid); else box.appendChild(mid); }}
   $('#count').innerHTML=`Showing <b>${{n}}</b> of ${{cards.length}} agencies`; $('#empty').hidden=n>0;
 }}

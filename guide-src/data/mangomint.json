@@ -12,8 +12,8 @@
   "No contracts"
  ],
  "score": 4.6,
- "take": "The easiest platform for a small team to learn.",
- "takeRest": "Clean and fast, with memberships, charting and injection markup in one simple plan.",
+ "take": "One plan with no contract, a good fit for small teams.",
+ "takeRest": "Memberships, charting, injection markup and unlimited reminders are all included.",
  "facts": [
   [
    "Starting price",
@@ -82,12 +82,12 @@
  ],
  "shotCredit": "Mangomint",
  "whoFor": [
-  "Mangomint fits small and growing med spas that want software the whole team can learn in a day.",
-  "It handles a few locations well, but large groups may want the deeper controls in Zenoti or Boulevard.",
+  "Mangomint fits small and growing med spas that want one plan, free onboarding and no contract.",
+  "It supports several locations, but large groups may want the franchise tools in Zenoti.",
   "Injectors who prescribe should note that e-prescribing isn't listed."
  ],
- "verdict": "Mangomint is the one I'd hand a small team that hates complicated software. Count your users before you compare prices, since every staff profile adds $10 a month.",
- "rank": "Ranked #2 of 6",
+ "verdict": "Mangomint is the first one I'd look at for a small team, since it has one plan and no contract. Count your users before you compare prices, since every staff profile adds $10 a month.",
+ "rank": "",
  "ratings": {
   "Client booking": 4.6,
   "Charting": 4.3,
@@ -97,7 +97,7 @@
   "Reporting": 4.4
  },
  "pros": [
-  "Very easy to learn",
+  "Free trial account with demo data",
   "One simple plan with no contract",
   "Image markup for injection sites",
   "Unlimited text and email reminders included",
@@ -236,7 +236,7 @@
    "boulevard",
    4.7,
    "$143/mo",
-   "More polish and room to grow past one location."
+   "Adds e-prescribing and a custom plan for large groups."
   ],
   [
    "glossgenius",
@@ -276,7 +276,7 @@
   ],
   [
    "Mangomint or Boulevard?",
-   "Mangomint is easier to learn and costs less for small teams. Boulevard pulls ahead on polish, memberships and growing past one location."
+   "Mangomint has one plan with no contract, and it costs less for 1 or 2 users. Boulevard adds e-prescribing, a loyalty program and a custom plan for large groups."
   ]
  ]
 }

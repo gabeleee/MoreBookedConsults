@@ -51,7 +51,7 @@ for f, s in json.load(open('data/schedule.json')).items():
 missing = [f for f in URL if not os.path.exists(f)]
 assert not missing, missing
 
-ASSETS = ['prism.js', 'site.css', 'review.css', 'list.css', 'compare.css', 'stats.css', 'agency-review.css', 'gabe.webp']
+ASSETS = ['prism.js', 'guide.js', 'theme-v5.css', 'home-v5.css', 'site.css', 'review.css', 'list.css', 'compare.css', 'stats.css', 'agency-review.css', 'gabe.webp']
 import hashlib
 VER = {a: hashlib.md5(open(a, 'rb').read()).hexdigest()[:8] for a in ASSETS if a.endswith(('.css', '.js'))}
 TRACK = '<script src="/guide/track.js" defer></script>'

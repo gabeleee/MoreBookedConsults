@@ -25,27 +25,27 @@ SECTIONS = [
         'The guide is run by Gabe Meierotto, former Director of CRO at LaserAway.',
     )),
     ('how-we-review', 'How we review', ps(
-        'Every product or agency in a category gets the same checklist, and the editor score is the weighted total.',
-        'Each list page shows the checklist and the weights, and each review shows every part of the score.',
+        'Every product or agency in a category gets the same checklist.',
+        'Each list page shows what we check, and we mark anything a company does not publish.',
     ) + ul(
         'We build reviews from public sources: vendor websites, pricing pages, help docs, contracts and terms, and public owner reviews.',
         'We note when we checked each fact, because prices and plans change often.',
         'We have not tested these products hands-on, and we never say we have.',
         'Claims an agency makes about its own results are labeled as their claims, not facts we verified.',
-        'Scores labeled Sample are early and will change as owner reviews come in.',
+        'We do not publish scores yet, because we want owner reviews behind them first.',
         'We only publish owner reviews from verified med spa owners and managers.',
     )),
     ('money', 'How we make money', ps(
         'The guide is free for med spa owners, and it always will be.',
         'We may earn a fee when you visit a vendor through our links or when you ask us for an intro.',
         'Vendors can also pay for a Featured spot, and Featured spots are always labeled.',
-        'Paying never changes a score or a ranking.',
+        'Paying never changes a review or where a company appears.',
     )),
     ('vendors', 'For vendors', ps(
         'Getting listed is free if you serve med spas or aesthetic practices.',
         f'If a fact about you is wrong or out of date, email <a href="mailto:{MAIL}?subject=Fact%20fix">{MAIL}</a> with a link to the source and we\'ll fix it.',
         'You can also ask about paid intros or a labeled Featured spot.',
-        'Neither one changes your score.',
+        'Neither one changes your review.',
     )),
     ('contact', 'Contact', ps(
         f'Email <a href="mailto:{MAIL}">{MAIL}</a> and we\'ll reply within one business day.',
@@ -81,7 +81,7 @@ PRICING = [
         '<b>Intros:</b> you can pay to be introduced to owners who ask for help in your category.',
         '<b>Featured spot:</b> a paid spot on a list page, always labeled Featured.',
     ) + ps(
-        'Paying never changes a score or a ranking.',
+        'Paying never changes a review or where a company appears.',
         f'Email <a href="mailto:{MAIL}?subject=Vendor%20pricing">{MAIL}</a> for current intro and Featured pricing.',
     )),
     ('agency', 'Looking for the old More Booked Consults plans?', ps(
@@ -108,17 +108,18 @@ def build(fname, sections, title, desc, h1, sub, crumb):
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Serif+Display&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="review.css">
-{STYLE}</head>
+{STYLE}<link rel="stylesheet" href="theme-v5.css">
+</head>
 <body>
 {header}
 <main>
-  <div class="wrap ab-wrap">
-    <div class="crumbs"><a href="index.html">Home</a><span>/</span>{crumb}</div>
-    <div class="ab-hero">
+  <div class="wrap crumbs"><a href="index.html">Home</a><span>›</span>{crumb}</div>
+  <div class="pp ab-band"><div class="wrap"><div class="ab-hero">
       <h1>{h1}</h1>
       <p>{sub}</p>
-    </div>
-    <nav class="ab-toc">{toc}</nav>
+      <nav class="ab-toc">{toc}</nav>
+    </div></div></div>
+  <div class="wrap ab-wrap">
     {blocks}
   </div>
 </main>
@@ -131,4 +132,4 @@ def build(fname, sections, title, desc, h1, sub, crumb):
 
 
 build('about.html', SECTIONS, 'About the guide', "Who runs the More Booked Consults med spa buyer's guide, how we review software and agencies, how we make money, and how vendors can get listed.", 'About the guide', 'Free, honest reviews of what med spa owners hire, and how we keep them honest.', 'About')
-build('pricing.html', PRICING, 'Pricing', 'More Booked Consults is free for med spa owners. Vendors can get listed free, or pay for intros and labeled Featured spots that never change a score.', 'Pricing', 'Free for med spa owners, always.', 'Pricing')
+build('pricing.html', PRICING, 'Pricing', 'More Booked Consults is free for med spa owners. Vendors can get listed free, or pay for intros and labeled Featured spots that never change a review.', 'Pricing', 'Free for med spa owners, always.', 'Pricing')

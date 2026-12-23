@@ -5,7 +5,7 @@
  "cat": "Booking software",
  "catHref": "software.html",
  "metaDesc": "Our Vagaro review for med spa owners: real pricing, add-ons, med spa charting features, pros and cons, and alternatives.",
- "badge": "Best value for money",
+ "badge": "Best for tight budgets",
  "tags": [
   "Booking software",
   "Charting",
@@ -13,7 +13,7 @@
  ],
  "score": 4.2,
  "take": "Lots of features for a low monthly price.",
- "takeRest": "Charting, injection site marks and e-prescribing are built in, but many extras are paid add-ons.",
+ "takeRest": "It has charting, injection site marks and e-prescribing, but forms and other extras are paid add-ons.",
  "facts": [
   [
    "Starting price",
@@ -80,10 +80,10 @@
  "whoFor": [
   "Vagaro fits small med spas that want booking, charting and payments for a low monthly price.",
   "It also suits spas that sell retail, since inventory and a shopping cart are available.",
-  "Larger spas that want a polished, med spa first experience may prefer Boulevard or Mangomint."
+  "Spas that want a published price for several locations may prefer Boulevard or Mangomint."
  ],
- "verdict": "Vagaro gives you more med spa tools per dollar than almost anything else. Just add up the add-ons you need, like forms, the online shopping cart and text marketing, before you compare it to all-in-one plans.",
- "rank": "Ranked #5 of 6",
+ "verdict": "Vagaro offers charting, site marks and e-prescribing at a low starting price. Add up the add-ons you need, like forms, the online shopping cart and text marketing, before you compare it to all-in-one plans.",
+ "rank": "",
  "ratings": {
   "Client booking": 4.2,
   "Charting": 4.1,
@@ -101,7 +101,7 @@
  ],
  "cons": [
   "Forms, shopping cart and text marketing cost extra",
-  "Busy interface with a lot of menus",
+  "Payroll and a branded app are paid add-ons too",
   "Your spa also appears on a public marketplace next to competitors",
   "Free card reader requires 12 months on Vagaro payments"
  ],
@@ -230,13 +230,13 @@
    "glossgenius",
    4.4,
    "$24/mo",
-   "Similar price with a prettier booking site."
+   "Similar starting price, with charting on med spa plans."
   ],
   [
    "mangomint",
    4.6,
    "$120/mo",
-   "Easier to use and more med spa focused."
+   "One plan with charting and unlimited reminders."
   ],
   [
    "boulevard",
@@ -247,8 +247,8 @@
   [
    "aesthetic-record",
    4.6,
-   "Quote",
-   "Deeper charting for injectors."
+   "$15/user/mo",
+   "Marks injection points and units on photos."
   ]
  ],
  "faq": [

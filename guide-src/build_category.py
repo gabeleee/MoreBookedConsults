@@ -53,9 +53,9 @@ def build(cfg):
         fm = fitmap(d)
         subs = dict(list(d['ratings'].items())[:4])
         P.append({
-            'k': p['k'], 'rank': i + 1, 'badge': p.get('badge', ''), 'score': d['score'],
+            'k': p['k'], 'shot': cfg.get('leadShot', '') if i == 0 else '', 'rank': i + 1, 'badge': p.get('badge', ''), 
             'price': p.get('price') if p.get('price') is not None else 99999, 'pub': p.get('price') is not None,
-            'priceTxt': p['priceTxt'], 'best': p['best'], 'tags': p.get('tags', []), 'url': d['url'],
+            'priceTxt': p['priceTxt'], 'priceNote': p.get('priceNote', ''), 'best': p['best'], 'tags': p.get('tags', []), 'url': d['url'],
             'verdict': f"<b>{d['take']}</b> {d['takeRest']}",
             'pros': d['pros'][:3], 'cons': d['cons'][:2], 'subs': subs,
             'feats': {f: state(fm.get(f)) for f in cfg['feats']},
@@ -77,9 +77,9 @@ def build(cfg):
     fgroups += '<div class="f-group"><b>Must have</b>' + ''.join(
         f'<label><input type="checkbox" name="feat" value="{f}">{flabel(f)}</label>' for f in cfg['mustHave']) + '</div>'
 
-    sort_opts = '<option value="rank">Sort: Our ranking</option><option value="score">Sort: Highest score</option>' + (
+    sort_opts = '<option value="rank">Sort: Our picks first</option>' + (
         '' if cfg.get('noPrice') else '<option value="price">Sort: Lowest price</option>')
-    weights = ''.join(f'<div class="w"><b>{a}</b><div><strong>{b}</strong><span>{c}</span></div></div>' for a, b, c in cfg['method']['weights'])
+    weights = ''.join(f'<div class="w"><div><strong>{b}</strong><span>{c}</span></div></div>' for a, b, c in cfg['method']['weights'])
     guide = ''.join(f'<div class="g-item"><i>{i + 1}</i><div><b>{t}</b>{"".join(f"<p>{x}</p>" for x in ps)}</div></div>' for i, (t, ps) in enumerate(cfg['guide']))
     faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in cfg['faq'])
     ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -115,6 +115,7 @@ def build(cfg):
 .feats-key{{font-size:13px;color:var(--faint);margin-top:6px}}
 </style>
 <script type="application/ld+json">{ld}</script>
+<link rel="stylesheet" href="theme-v5.css">
 </head>
 <body>
 {HEADER}
@@ -148,7 +149,6 @@ def build(cfg):
 <section class="sec" id="picks" style="padding-top:64px">
   <div class="wrap">
     <div class="sec-h"><h2>Our top picks</h2><p>The short answer, if you only have a minute.</p></div>
-    <p class="sec-note"><span class="sample">Sample scores</span></p>
     <div class="picks" id="picksEl"></div>
   </div>
 </section>
@@ -170,7 +170,7 @@ def build(cfg):
             <select id="sort">{sort_opts}</select>
           </div>
         </div>
-        <p class="sec-note" style="text-align:left"><span class="sample">Sample scores, pros and cons</span> Prices and features are from each company's website, December 2026. A <b style="color:#9A6F22">?</b> means the company doesn't publish it, so ask.</p>
+        <p class="sec-note" style="text-align:left">Prices and features are from each company's website, December 2026. Grey items are not published or need a check with the vendor.</p>
         <div class="prods" id="prods"></div>
       </div>
     </div>
@@ -179,7 +179,7 @@ def build(cfg):
 
 <section class="sec" id="table" style="padding-top:90px">
   <div class="wrap">
-    <div class="sec-h"><h2>Side-by-side</h2><p>Every {cfg['noun'][:-1] if cfg['noun'].endswith('s') and not cfg['noun'].endswith('ies') else 'company'} on the same checklist. Green means yes, amber means check with the vendor.</p></div>
+    <div class="sec-h"><h2>Side-by-side</h2><p>Every {cfg['noun'][:-1] if cfg['noun'].endswith('s') and not cfg['noun'].endswith('ies') else 'company'} on the same checklist. Grey means check with the vendor.</p></div>
     <div class="tbl-wrap"><table id="tbl"></table></div>
   </div>
 </section>
@@ -227,41 +227,40 @@ const P = {json.dumps(P)};
 
 document.getElementById('picksEl').innerHTML = P.slice(0,4).map(p=>`
   <div class="pick"><span class="badge">${{p.badge}}</span>
-    <div class="pick-top">${{lg(p.k)}}<div><b>${{L[p.k].n}}</b><span class="score"><i>${{p.score.toFixed(1)}}</i>Editor score</span></div></div>
-    <div class="pick-meta"><span>${{PL}}: <b>${{p.priceTxt}}</b></span><span>${{p.best}}</span></div>
+    <div class="pick-top">${{lg(p.k)}}<div><b>${{L[p.k].n}}</b></div></div>
+    <div class="pick-meta"><span>${{PL}}: <b>${{p.priceTxt}}</b></span></div>
     <p>${{p.verdict.replace(/<\\/?b>/g,'').split('. ')[0].replace(/\\.$/,'')}}.</p>
-    <a class="btn-o" href="#p-${{p.k}}">Jump to review</a>
+    <div class="pick-a"><a class="btn" href="${{p.url}}" target="_blank" rel="nofollow sponsored noopener">Visit website ↗</a><a class="lnk" href="${{p.k}}.html">Read review</a></div>
   </div>`).join('');
 
 const chosen = new Set();
+const NEED = {json.dumps({"emr.html": "EMR and charting", "software.html": "Booking software"}.get(cfg["out"], "Patient financing"))};
 function card(p){{
   return `<article class="prod" id="p-${{p.k}}">
-    <div class="p-top"><span class="rank">${{p.rank}}</span>${{lg(p.k)}}
-      <div><div class="p-name"><b>${{L[p.k].n}}</b>${{p.badge?`<span class="badge">${{p.badge}}</span>`:''}}</div><p class="p-sub">Best for ${{p.best.charAt(0).toLowerCase()+p.best.slice(1)}} · ${{PL.toLowerCase()}}: ${{p.priceTxt}}</p></div>
-      <div class="p-score"><b>${{p.score.toFixed(1)}}</b><span>Editor score</span></div>
+    <div class="p-top">${{lg(p.k)}}
+      <div><div class="p-name"><b>${{L[p.k].n}}</b></div><p class="p-sub">Best for ${{p.best.charAt(0).toLowerCase()+p.best.slice(1)}}</p></div>
+      <div class="p-price"><b>${{p.priceTxt}}</b><span>${{p.priceNote||PL.toLowerCase()}}</span></div>
     </div>
+    ${{p.shot?`<a class="lead-shot" href="${{p.k}}.html"><img src="${{p.shot}}" alt="${{L[p.k].n}} screenshot"></a>`:''}}
     <div class="p-body">
       <div>
         <p class="verdict">${{p.verdict}}</p>
         <div class="pc2">
-          <div class="pros"><h4>What we like</h4><ul>${{p.pros.map(x=>`<li>${{ck}}${{x}}</li>`).join('')}}</ul></div>
+          <div class="pros"><h4>What stands out</h4><ul>${{p.pros.map(x=>`<li>${{ck}}${{x}}</li>`).join('')}}</ul></div>
           <div class="cons"><h4>Watch out for</h4><ul>${{p.cons.map(x=>`<li>${{xx}}${{x}}</li>`).join('')}}</ul></div>
         </div>
       </div>
-      <div class="subs">
-        ${{Object.entries(p.subs).map(([n,v])=>`<div class="met${{v>=4.6?' top':''}}"><span>${{n}}</span><b>${{v.toFixed(1)}}</b><span class="t"><i style="width:${{v/5*100}}%"></i></span></div>`).join('')}}
-        <div class="p-facts"><span>${{PL}}</span><b>${{p.priceTxt}}</b></div>
-      </div>
+      <ul class="has">${{FEATS.map(f=>{{const v=p.feats[f],c=p.cells[f]||['','Not listed'];return `<li class="${{v===1?'y':'q'}}">${{v===1?ck:''}}<span>${{fl(f)}}${{v===1?'':`<small>${{c[1]}}</small>`}}</span></li>`;}}).join('')}}</ul>
     </div>
-    <div class="feats">${{FEATS.map(f=>{{const v=p.feats[f];return `<span class="${{v===1?'y':v===2?'q':'n'}}"${{v===2?' title="Not published, check with the vendor"':''}}>${{v===1?ck:v===2?'?':''}}${{fl(f)}}</span>`;}}).join('')}}</div>
     <div class="p-act">
       <a class="btn" href="${{p.url}}" target="_blank" rel="nofollow sponsored noopener">Visit website ↗</a>
       <a class="btn-o" href="${{p.k}}.html">Read full review</a>
       <label class="cmpbox"><input type="checkbox" data-k="${{p.k}}" ${{chosen.has(p.k)?'checked':''}}>Compare</label>
     </div>
+    <button class="more-b" type="button" aria-expanded="false" data-t="Features, pros and cons">Features, pros and cons</button>
   </article>`;
 }}
-const MID = `<div class="mid-cta"><div><b>Not sure which one fits?</b><p>Answer 5 quick questions and we'll introduce 3 that fit your spa, free.</p></div><a class="btn btn-pink" href="index.html#match">Get matched free</a></div>`;
+const MID = `<div class="mid-cta"><div><b>Not sure which one fits?</b><p>Answer 5 quick questions and we'll introduce 3 that fit your spa, free.</p></div><a class="btn btn-pink" href="index.html#match" data-need="${{NEED}}">Get matched free</a></div>`;
 function renderList(){{
   const feats=[...document.querySelectorAll('input[name=feat]:checked')].map(i=>i.value);
   let list=P.filter(p=>feats.every(f=>p.feats[f]===1));
@@ -270,7 +269,7 @@ function renderList(){{
     else{{const v=document.querySelector(`input[name=${{g.key}}]:checked`).value;if(v==='pub')list=list.filter(p=>p.pub);else if(v!=='any')list=list.filter(p=>p.price<+v);}}
   }}
   const sort=document.getElementById('sort').value;
-  list.sort((a,b)=>sort==='score'?b.score-a.score:sort==='price'?a.price-b.price:a.rank-b.rank);
+  list.sort((a,b)=>sort==='price'?a.price-b.price:a.rank-b.rank);
   document.getElementById('count').innerHTML=`Showing <b>${{list.length}}</b> of ${{P.length}} {cfg['noun']}`;
   let html=list.map(card);
   if(html.length>2) html.splice(3,0,MID); else html.push(MID);
@@ -289,7 +288,7 @@ document.getElementById('mfilter').onclick=()=>document.getElementById('filters'
 
 function renderTable(){{
   const cols = chosen.size>1 ? P.filter(p=>chosen.has(p.k)) : P;
-  const rows=[["Editor score",p=>`<b>${{p.score.toFixed(1)}}</b>`],[PL,p=>p.priceTxt],...TFACTS.map(f=>[f,p=>p.facts[f]]),...[...FEATS,...TEXTRA].map(f=>[f,p=>p.cells[f]])];
+  const rows=[[PL,p=>p.priceTxt],...TFACTS.map(f=>[f,p=>p.facts[f]]),...[...FEATS,...TEXTRA].map(f=>[f,p=>p.cells[f]])];
   document.getElementById('tbl').innerHTML=`<thead><tr><th></th>${{cols.map(p=>`<th>${{lg(p.k)}}<b>${{L[p.k].n}}</b></th>`).join('')}}</tr></thead><tbody>${{rows.map(([n,f,raw])=>`<tr><th>${{n}}</th>${{cols.map(p=>{{const v=f(p);return Array.isArray(v)?`<td class="${{v[0]}}">${{v[1]}}</td>`:`<td>${{v}}</td>`;}}).join('')}}</tr>`).join('')}}</tbody>`;
 }}
 renderList();
@@ -301,10 +300,6 @@ renderTable();
 
 
 if __name__ == '__main__':
-    sw = SRC.replace('{{HEADER}}', HEADER.rstrip('\n')).replace('{{FOOTER}}', FOOTER.rstrip('\n'))
-    sw = re.sub(r'<div class="subcats">.*?</div>', subcats('software.html'), sw, flags=re.S)
-    open('software.html', 'w').write(sw)
-    print('built software')
     for f in sorted(glob.glob('data/cat-*.json')):
         cfg = json.load(open(f))
         open(cfg['out'], 'w').write(build(cfg))

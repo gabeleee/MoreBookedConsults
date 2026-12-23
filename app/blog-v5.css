@@ -1,0 +1,89 @@
+/* 2026-12-23 look for the guides index, guide posts and older guide pages. Scoped to main.v5 so other pages keep their styles.
+   Matches public/guide/theme-v5.css. */
+main.v5{--rule:#DCC9D2}
+main.v5 h1,main.v5 h2,main.v5 h3{text-wrap:balance}
+main.v5 .he-ic{display:none}
+
+/* guides index */
+main.v5 .page-hero{padding:76px 0 64px;color:#FFF8F6;background:linear-gradient(90deg,rgba(52,18,47,.95),rgba(56,20,50,.84) 42%,rgba(61,24,56,.3) 80%),url(/guide/img/home/room.webp) 50% 62%/cover var(--deep)}
+main.v5 .page-hero .wrap,main.v5 .page-section .wrap,main.v5 .article-hero .wrap,main.v5 .article .wrap{max-width:1180px}
+main.v5 .page-hero h1{font-size:clamp(38px,5vw,66px);line-height:1.04;letter-spacing:-.02em;max-width:12em;margin:0 0 18px}
+main.v5 .page-hero .lede{color:#F0DFE6;font-size:19px;max-width:32em;margin:0}
+main.v5 .g-jump{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:30px;font-size:16px;font-weight:600}
+main.v5 .g-jump a{color:#F0DFE6;text-decoration:none;border-bottom:2px solid transparent;padding:4px 0}
+main.v5 .g-jump a:hover{border-color:#F6B8CF}
+main.v5 .blog-section{margin-bottom:84px;scroll-margin-top:110px}
+main.v5 .blog-section-head{border:0;padding:0;margin-bottom:28px}
+main.v5 .blog-section-head h2{font-size:clamp(28px,3.4vw,42px);line-height:1.12}
+main.v5 .blog-section-head span{font-size:15px;letter-spacing:0}
+main.v5 .blog-grid{gap:40px 36px}
+main.v5 .blog-card{background:none;border:0;border-top:1px solid var(--rule);border-radius:0;box-shadow:none;padding:20px 0 0;gap:8px}
+main.v5 .blog-card:hover{transform:none;box-shadow:none;border-color:var(--violet)}
+main.v5 .blog-card-title{font-family:var(--display);font-weight:400;font-size:22px;line-height:1.22}
+main.v5 .blog-card:hover .blog-card-title{color:var(--violet)}
+main.v5 .blog-card-desc{font-size:15.5px}
+main.v5 .blog-card-more{font-size:15px}
+/* first guide in each section leads */
+main.v5 .blog-card:first-child{grid-column:1/-1;border-top:2px solid var(--deep);padding-top:24px}
+main.v5 .blog-card:first-child .blog-card-title{font-size:clamp(25px,2.8vw,34px);line-height:1.14;max-width:20em}
+main.v5 .blog-card:first-child .blog-card-desc{font-size:17px;max-width:42em}
+
+/* guide posts */
+main.v5 .article-hero{background:#F3E5E9;padding:60px 0 56px}
+main.v5 .article-hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.06;letter-spacing:-.02em;max-width:15em}
+main.v5 .article-byline{font-size:15px;letter-spacing:0}
+main.v5 .hero-glance .at-a-glance{padding:22px 0 0;margin-top:26px;border-top:2px solid var(--deep);font-size:17px}
+main.v5 .aag-ic{display:none}
+main.v5 .hero-glance .at-a-glance{border-radius:0}
+main.v5 .aag-title{font-family:var(--display);font-size:22px;letter-spacing:0;text-transform:none;color:var(--ink)}
+main.v5 .article{padding:64px 0 96px}
+main.v5 .article-body{font-size:18.5px;max-width:720px}
+main.v5 .article-body h2{font-size:clamp(28px,3.2vw,38px);line-height:1.14;margin:60px 0 16px}
+main.v5 .article-body h3{font-size:23px}
+main.v5 .callout{border:0;border-top:2px solid var(--violet);border-radius:0;background:none;padding:20px 0 4px;font-size:18px;margin:32px 0}
+main.v5 .callout-icon{display:none}
+main.v5 .faq-item{background:none;border:0;border-top:1px solid var(--rule);border-radius:0;padding:0;margin:0}
+main.v5 .faq-item:last-child{border-bottom:1px solid var(--rule)}
+main.v5 .faq-item summary{font-size:18px;padding:22px 0}
+main.v5 .faq-item[open] summary{border-bottom:0}
+main.v5 .faq-item p{font-size:16.5px;margin:0 0 22px}
+main.v5 .related{background:none;border:0;border-top:2px solid var(--deep);border-radius:0;padding:24px 0 0;margin-top:60px}
+main.v5 .related-title{font-family:var(--display);font-size:26px;letter-spacing:0;text-transform:none;color:var(--ink)}
+main.v5 .related ul{gap:0}
+main.v5 .related li{border-top:1px solid var(--rule);padding:16px 0}
+main.v5 .related li:first-child{border-top:0}
+main.v5 .article-body th{font-size:15px;letter-spacing:0;text-transform:none}
+main.v5 .article-body th,main.v5 .article-body td{border-width:0 0 1px;border-color:var(--rule)}
+main.v5 .article-body tr:nth-child(even) td{background:none}
+main.v5 .gx-match{box-shadow:0 40px 70px -34px rgba(40,10,35,.45)}
+/* blocks inside posts: flat columns, no icon tiles */
+main.v5 .vk-compare,main.v5 .vk-cards{gap:36px;margin:32px 0}
+main.v5 .vk-side,main.v5 .vk-card{background:none;border:0;border-top:2px solid var(--deep);border-radius:0;box-shadow:none;padding:18px 0 0}
+main.v5 .vk-side-no{border-top-color:#C9AFC0}
+main.v5 .vk-side-badge,main.v5 .vk-card-icon{display:none}
+main.v5 .vk-side-title,main.v5 .vk-card-title{font-size:22px}
+main.v5 .vk-side-body,main.v5 .vk-side li,main.v5 .vk-card-body{font-size:16.5px}
+main.v5 .cta-block{background:var(--deep);border-radius:24px;box-shadow:none;padding:32px 36px;margin:52px 0}
+main.v5 .cta-block .btn{background:#F6B8CF;color:var(--deep)}
+@media (max-width:720px){
+  main.v5 .page-hero{padding:44px 0 38px;background:linear-gradient(90deg,rgba(52,18,47,.93),rgba(56,20,50,.78)),url(/guide/img/home/room-m.webp) 50% 50%/cover var(--deep)}
+  main.v5 .page-hero .lede{font-size:17px}
+  main.v5 .g-jump{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;margin-right:-24px;padding-right:24px}
+  main.v5 .blog-grid{gap:26px}
+  main.v5 .blog-card{display:flex}
+  main.v5 .blog-section{margin-bottom:60px}
+  main.v5 .article-hero{padding:32px 0 40px}
+  main.v5 .article{padding:44px 0 64px}
+  main.v5 .article-body{font-size:17.5px}
+  main.v5 .article-body h2{margin-top:46px}
+}
+/* guide posts: match offer stays beside the text on wide screens */
+main.v5 .post-side{display:none}
+@media (min-width:1080px){
+  main.v5 .article > .wrap:has(.post-side){display:grid;grid-template-columns:minmax(0,720px) 300px;justify-content:space-between}
+  main.v5 .post-side{display:block}
+  main.v5 .post-side > div{position:sticky;top:130px;background:var(--deep);color:#FBF2F5;border-radius:24px;padding:26px}
+  main.v5 .post-side b{display:block;font-family:var(--display);font-weight:400;font-size:24px;line-height:1.15}
+  main.v5 .post-side p{color:#E6D2DD;font-size:16px;margin:10px 0 18px}
+  main.v5 .post-side a{display:block;text-align:center;background:#F6B8CF;color:var(--deep);font-weight:700;border-radius:999px;padding:13px;text-decoration:none}
+}

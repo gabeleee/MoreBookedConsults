@@ -67,7 +67,8 @@ def head(title, desc, extra=''):
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="review.css">
 <link rel="stylesheet" href="compare.css">
-{extra}</head>
+{extra}<link rel="stylesheet" href="theme-v5.css">
+</head>
 <body>
 {HEADER}'''
 
@@ -99,7 +100,7 @@ def page(p):
         best = dict(d['facts']).get('Best for') or d['take'].rstrip('.')
         badge = f'<span class="badge">{d["badge"]}</span>' if d.get('badge') else ''
         return f'''<div class="vs-col">
-          <div class="vs-id">{lg(k)}<div><b>{d['name']}</b><span class="score"><i>{d['score']:.1f}</i>Editor score</span></div></div>
+          <div class="vs-id">{lg(k)}<div><b>{d['name']}</b></div></div>
           {badge}
           <dl class="vs-dl"><div><dt>{price_lbl}</dt><dd>{price}</dd></div><div><dt>{'In short' if fin else 'Best for'}</dt><dd>{best}</dd></div></dl>
           <div class="vs-btns"><a class="btn" href="{d['url']}" rel="nofollow sponsored noopener" target="_blank">Visit website ↗</a><a class="btn-o" href="{k}.html">Read review</a></div>
@@ -127,7 +128,7 @@ def page(p):
 
     def pc(d, k):
         return f'''<div class="vs-pc"><div class="vs-pr-h">{lg(k)}<b>{d['name']}</b></div>
-          <div class="pros"><h3>What we like</h3><ul>{''.join(f'<li>{CK}{x}</li>' for x in d['pros'][:4])}</ul></div>
+          <div class="pros"><h3>What stands out</h3><ul>{''.join(f'<li>{CK}{x}</li>' for x in d['pros'][:4])}</ul></div>
           <div class="cons"><h3>Watch out for</h3><ul>{''.join(f'<li>{XX}{x}</li>' for x in d['cons'][:4])}</ul></div></div>'''
 
     shared = [r for r in a['ratings'] if r in b['ratings']]
@@ -149,7 +150,7 @@ def page(p):
   <div class="wrap">
     <div class="vs-box">
       <h1>{na} <span>vs</span> {nb}</h1>
-      <p class="vs-sub">Which one fits your med spa? We compared {'fees, credit checks, interest and payouts' if fin else 'price, charting, memberships and ease of use'} side by side.</p>
+      <p class="vs-sub">Which one fits your med spa? We compared {'fees, credit checks, interest and payouts' if fin else 'price, charting, memberships and contracts'} side by side.</p>
       <div class="by"><img src="gabe.webp" alt="Gabe Meierotto" width="40" height="40"><span>Reviewed by <b>Gabe Meierotto</b>, former Director of CRO at LaserAway · Updated December 2026</span></div>
       <div class="vs-cols">
         {hero_col(a, ka)}
@@ -157,8 +158,7 @@ def page(p):
         {hero_col(b, kb)}
       </div>
       <div class="verdict-box">
-        <img src="gabe.webp" alt="Gabe Meierotto">
-        <div><b>The short answer</b><p>{p['verdict']}</p><small>Editor scores are {SAMPLE} until our full testing is done.</small></div>
+        <div><b>The short answer</b><p>{p['verdict']}</p></div>
       </div>
     </div>
   </div>
@@ -166,7 +166,7 @@ def page(p):
 
 <nav class="ptabs" id="ptabs">
   <div class="wrap">
-    <a href="#choose" class="on">Which to choose</a><a href="#glance">At a glance</a><a href="#features">Features</a><a href="#pricing">{'Costs' if fin else 'Pricing'}</a><a href="#pros">Pros and cons</a><a href="#ratings">Ratings</a>{'<a href="#' + p["deep"][0]["id"] + '">In depth</a>' if p.get("deep") else ""}<a href="#faq">FAQ</a>
+    <a href="#choose" class="on">Which to choose</a><a href="#glance">At a glance</a><a href="#features">Features</a><a href="#pricing">{'Costs' if fin else 'Pricing'}</a><a href="#pros">Pros and cons</a>{'<a href="#' + p["deep"][0]["id"] + '">In depth</a>' if p.get("deep") else ""}<a href="#faq">FAQ</a>
   </div>
 </nav>
 
@@ -186,7 +186,7 @@ def page(p):
 
     <section class="blk" id="features">
       <h2>{'How they handle the details' if fin else 'Med spa features'}</h2>
-      <p class="lead">The same checklist we use in every review. Green means yes, amber means check with the vendor.</p>
+      <p class="lead">The same checklist we use in every review. Grey means check with the vendor.</p>
       <div class="vs-tw"><table class="vs-t vs-f"><thead><tr><th></th><th>{lg(ka)}{na}</th><th>{lg(kb)}{nb}</th></tr></thead><tbody>{feat}</tbody></table></div>
     </section>
 
@@ -198,16 +198,10 @@ def page(p):
 
     <section class="blk" id="pros">
       <h2>Pros and cons</h2>
-      <p class="lead">What stood out, good and bad. {SAMPLE}</p>
+      <p class="lead">From public sources, checked December 2026.</p>
       <div class="vs-2">{pc(a, ka)}{pc(b, kb)}</div>
     </section>
 
-    <section class="blk" id="ratings">
-      <h2>Ratings head to head</h2>
-      <p class="lead">How each scored on our checklist. <span class="sample">Sample scores</span></p>
-      <div class="duel-h"><span></span><span>{lg(ka)}{na}</span><span>{lg(kb)}{nb}</span></div>
-      <div class="duels">{rbars}</div>
-    </section>
 
     {deep}
     <section class="blk faq2" id="faq">

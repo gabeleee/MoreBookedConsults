@@ -136,7 +136,7 @@ def page(a, r):
 
     # alternatives: closest by service overlap, then score
     others = sorted([x for x in A if x['slug'] != k], key=lambda x: (-len(set(x['services']) & set(a['services'])), -x['score']))[:4]
-    alts = ''.join(f'''<div class="alt"><div class="alt-top">{lg(x)}<div><b>{esc(x["name"])}</b><span class="score"><i>{x["score"]:.1f}</i>from {esc(x["price"])}</span></div></div>
+    alts = ''.join(f'''<div class="alt"><div class="alt-top">{lg(x)}<div><b>{esc(x["name"])}</b><span class="from">{esc(x["price"]) if x["price"] == "Quote" else "from " + esc(x["price"])}</span></div></div>
       <p>{esc(x["bestFor"])}</p><div class="row2"><a class="btn-o" href="{rpath(x["slug"])}">Read review</a></div></div>''' for x in others)
     side_others = ''.join(f'<a href="{rpath(x["slug"])}">{lg(x)}{esc(x["name"])}</a>' for x in others)
 
@@ -150,7 +150,7 @@ def page(a, r):
     verdict = a.get('verdict') or f"{a['bestFor']}"
     take = a.get('take') or a['oneLiner']
     visit = f'<a class="btn-o" href="{esc(a["url"])}" rel="nofollow noopener" target="_blank">Visit website ↗</a>'
-    intro = '<a class="btn" href="index.html#match">Request an intro</a>'
+    intro = '<a class="btn" href="index.html#match" data-need="Marketing agency" data-vendor="' + esc(a["name"]) + '">Request an intro</a>'
     tabs = [('overview', 'Overview'), ('services', 'Services'), ('pricing', 'Pricing')] + ([('claims', 'Results')] if claims else []) + \
            [('working', 'Working with them'), ('pros', 'Pros and cons'), ('ask', 'Questions to ask'), ('alternatives', 'Alternatives'), ('faq', 'FAQ')]
 
@@ -168,6 +168,7 @@ def page(a, r):
 <link rel="stylesheet" href="review.css">
 <link rel="stylesheet" href="agency-review.css">
 <script type="application/ld+json">{ld}</script>
+<link rel="stylesheet" href="theme-v5.css">
 </head>
 <body>
 {HEADER}
@@ -186,8 +187,7 @@ def page(a, r):
           </div>
         </div>
         <div class="pp-score">
-          <div class="big"><b>{a['score']:.1f}</b><span>Editor score</span></div>
-          <p><b>{esc(take)}</b> {SAMPLE}</p>
+          <p><b>{esc(take)}</b></p>
         </div>
         <div class="pp-btns">{intro}{visit}<a class="btn-o" href="#pricing">See pricing</a></div>
       </div>
@@ -212,7 +212,7 @@ def page(a, r):
       <p class="body">{esc(a["bestFor"])}</p>
       <div class="verdict-box">
         <img src="gabe.webp" alt="Gabe Meierotto">
-        <div><b>Our verdict</b><p>{verdict}</p><small>Gabe Meierotto, former Director of CRO at LaserAway · {SAMPLE}</small></div>
+        <div><b>Our verdict</b><p>{verdict}</p><small>Gabe Meierotto, former Director of CRO at LaserAway</small></div>
       </div>
     </section>
 
@@ -239,9 +239,9 @@ def page(a, r):
 
     <section class="blk" id="pros">
       <h2>Pros and cons</h2>
-      <p class="lead">What stood out, good and bad. {SAMPLE}</p>
+      <p class="lead">From public sources, checked December 2026.</p>
       <div class="pcx">
-        <div class="pros"><h3>What we like</h3><ul>{"".join(f"<li>{CK}{x}</li>" for x in a["pros"])}</ul></div>
+        <div class="pros"><h3>What stands out</h3><ul>{"".join(f"<li>{CK}{x}</li>" for x in a["pros"])}</ul></div>
         <div class="cons"><h3>Ask about</h3><ul>{"".join(f"<li>{XX}{x}</li>" for x in a["cons"])}</ul></div>
       </div>
     </section>
@@ -254,7 +254,7 @@ def page(a, r):
 
     <section class="blk" id="alternatives">
       <h2>{esc(n)} alternatives</h2>
-      <p class="lead">Agencies that offer a similar mix of services. <span class="sample">Sample scores</span></p>
+      <p class="lead">Agencies that offer a similar mix of services.</p>
       <div class="alts">{alts}</div>
     </section>
 
@@ -276,14 +276,14 @@ def page(a, r):
 
   <aside class="side">
     <div class="s-card">
-      <div class="row">{lg(a)}<div><b>{esc(n)}</b><span class="score"><i>{a['score']:.1f}</i>Editor score</span></div></div>
+      <div class="row">{lg(a)}<div><b>{esc(n)}</b></div></div>
       {intro}
       {visit}
     </div>
     <div class="s-match">
       <b>Not sure {esc(n)} is right for you?</b>
       <p>Tell us your budget and goals and we'll introduce 3 agencies that work with spas like yours, free.</p>
-      <a class="btn btn-pink" href="index.html#match">Get matched free</a>
+      <a class="btn btn-pink" href="index.html#match" data-need="Marketing agency">Get matched free</a>
     </div>
     <div class="s-vs"><b>Similar agencies</b>{side_others}<a href="agencies.html" style="color:var(--accent)">All med spa agencies →</a></div>
   </aside>

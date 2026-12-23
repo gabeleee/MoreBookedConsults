@@ -8,9 +8,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Serif+Display&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="home-v5.css">
 </head>
-<body>
-
+<body class="v5">
 <div class="note">Free for med spa owners. We may earn a fee when you visit a vendor through our links. <a href="about.html#money">How we make money</a></div>
 
 <header>
@@ -23,6 +23,9 @@
       <a href="compare.html">Compare</a>
       <a href="/blog/">Guides</a>
     </nav>
+    <details class="m-nav"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div>
+      <a href="software.html">Software</a><a href="agencies.html">Agencies</a><a href="partners.html">Partners</a><a href="compare.html">Compare</a><a href="/blog/">Guides</a><a href="about.html#vendors">For vendors</a>
+    </div></details>
     <div class="nav-right">
       <a class="vend" href="about.html#vendors">For vendors</a>
       <a class="btn" href="#match">Get matched<span class="hide-m"> free</span></a>
@@ -30,107 +33,187 @@
   </div>
 </header>
 
-<!-- HERO -->
-<section class="hero">
+
+<main>
+<section class="h5">
+  <picture><source media="(max-width:820px)" srcset="img/home/room-m.webp"><img class="h5-bg" src="img/home/room.webp" alt="" width="2000" height="1125" fetchpriority="high"></picture>
+  <div class="wrap h5-in">
+    <div class="h5-copy">
+      <h1>The right tools and teams for your med spa</h1>
+      <p>Honest reviews of the software, agencies and partners med spa owners hire, plus free matching when you're not sure where to start.</p>
+      <p class="h5-pick">Pick what you need and we'll send 3 matches.</p>
+      <a class="h5-browse" href="#software">Browse the reviews</a>
+    </div>
+    <div class="match" id="match">
+      <div class="m-top"><b>Get 3 vendor matches, free</b><span id="mStep">Step 1 of 5</span></div>
+      <p class="m-lede">We email you options that fit your spa within 1 business day.</p>
+      <div class="m-bar"><i id="mBar"></i></div>
+      <div id="mBody"></div>
+    </div>
+  </div>
+  <div class="h5-strip"><div class="wrap"><span>Reviewed in this guide</span><a href="boulevard.html"><span class="lg full"><img src="logos/boulevard.png" alt="" width="50" height="50" loading="lazy"></span>Boulevard</a><a href="mangomint.html"><span class="lg"><img src="logos/mangomint.png" alt="" width="50" height="50" loading="lazy"></span>Mangomint</a><a href="glossgenius.html"><span class="lg full"><img src="logos/glossgenius.jpg" alt="" width="50" height="50" loading="lazy"></span>GlossGenius</a><a href="zenoti.html"><span class="lg"><img src="logos/zenoti.png" alt="" width="50" height="50" loading="lazy"></span>Zenoti</a><a href="vagaro.html"><span class="lg"><img src="logos/vagaro.png" alt="" width="50" height="50" loading="lazy"></span>Vagaro</a><a href="aesthetic-record.html"><span class="lg full"><img src="logos/aestheticrecord.png" alt="" width="50" height="50" loading="lazy"></span>Aesthetic Record</a><a href="cherry.html"><span class="lg full"><img src="logos/cherry.png" alt="" width="50" height="50" loading="lazy"></span>Cherry</a></div></div>
+</section>
+
+<section class="s5" id="software">
   <div class="wrap">
-    <div class="hero-box">
-      <div class="hero-in">
-        <div>
-          <h1>The right software, agencies and partners for your <span>med spa</span></h1>
-          <p class="hero-sub">Honest reviews of the tools and teams med spa owners hire, and free matching when you're not sure where to start.</p>
-          <ul class="hero-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Booking software, EMR and patient financing</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Marketing agencies and website designers</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Medical directors, insurance and consultants</li>
-          </ul>
-          <div class="hero-ctas">
-            <a class="btn btn-pink" href="#match">Get matched free →</a>
-            <a class="ghost" href="software.html">Browse the reviews</a>
-          </div>
+    <div class="s5-h"><h2>Med spa software worth a look</h2><div class="tabs5" role="tablist" aria-label="Software type"><button role="tab" id="tab0" aria-controls="panel0" aria-selected="true">Booking software</button><button role="tab" id="tab1" aria-controls="panel1" aria-selected="false" tabindex=-1>EMR and charting</button><button role="tab" id="tab2" aria-controls="panel2" aria-selected="false" tabindex=-1>Patient financing</button></div></div>
+    <div role="tabpanel" id="panel0" aria-labelledby="tab0">
+      <article class="feat">
+        <div class="feat-copy">
+          <p class="feat-best">Best for spas with 5+ providers</p>
+          <div class="feat-id"><span class="lg full"><img src="logos/boulevard.png" alt="" width="50" height="50" loading="lazy"></span><h3>Boulevard</h3></div>
+          <p class="feat-line">Boulevard handles memberships, packages, charting and ePrescribe in one system.</p>
+          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Memberships and auto-billing</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Packages and banked credits</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Deposits and no-show fees</li></ul>
+          <p class="feat-price"><b>$143</b> <span>/mo to start, for 1 location</span></p>
+          <div class="feat-act"><a class="btn" href="https://www.joinblvd.com/" target="_blank" rel="nofollow sponsored noopener">Visit Boulevard <span aria-hidden="true">↗</span></a><a class="tlink" href="boulevard.html" aria-label="Read our Boulevard review">Read review</a></div>
         </div>
-        <div class="match" id="match">
-          <div class="m-top"><b>Find 3 vetted vendors for free</b><span id="mStep">Step 1 of 5</span></div>
-          <p class="m-lede">Software, agencies or partners that fit your spa. We email you their info within 1 business day.</p>
-          <div class="m-bar"><i id="mBar"></i></div>
-          <div id="mBody"></div>
+        <div class="feat-shot bleed"><img src="img/home/boulevard-calendar.webp" alt="Boulevard calendar" width="848" height="706" ></div>
+      </article>
+      <div class="picks"><article class="pick">
+        <div class="pick-id"><span class="lg"><img src="logos/mangomint.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>Mangomint</h3><p>Best for small, growing teams</p></div></div>
+        <p class="pick-price"><b>$120</b> <span>/mo + $10 per user</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://www.mangomint.com/" target="_blank" rel="nofollow sponsored noopener">Visit Mangomint <span aria-hidden="true">↗</span></a><a class="tlink" href="mangomint.html" aria-label="Read our Mangomint review">Read review</a></p>
+      </article><article class="pick">
+        <div class="pick-id"><span class="lg full"><img src="logos/glossgenius.jpg" alt="" width="50" height="50" loading="lazy"></span><div><h3>GlossGenius</h3><p>Best for solo injectors and new spas</p></div></div>
+        <p class="pick-price"><b>$148</b> <span>/mo med spa plan, basic from $24</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://glossgenius.com/" target="_blank" rel="nofollow sponsored noopener">Visit GlossGenius <span aria-hidden="true">↗</span></a><a class="tlink" href="glossgenius.html" aria-label="Read our GlossGenius review">Read review</a></p>
+      </article><article class="pick">
+        <div class="pick-id"><span class="lg"><img src="logos/vagaro.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>Vagaro</h3><p>Best for budget-minded small spas</p></div></div>
+        <p class="pick-price"><b>$30</b> <span>/mo after intro price</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://www.vagaro.com/" target="_blank" rel="nofollow sponsored noopener">Visit Vagaro <span aria-hidden="true">↗</span></a><a class="tlink" href="vagaro.html" aria-label="Read our Vagaro review">Read review</a></p>
+      </article><article class="pick">
+        <div class="pick-id"><span class="lg"><img src="logos/zenoti.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>Zenoti</h3><p>Best for 3 or more locations</p></div></div>
+        <p class="pick-price"><b>Quote</b> <span>prices not published</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://www.zenoti.com/" target="_blank" rel="nofollow sponsored noopener">Visit Zenoti <span aria-hidden="true">↗</span></a><a class="tlink" href="zenoti.html" aria-label="Read our Zenoti review">Read review</a></p>
+      </article></div>
+      <p class="sec-more"><a class="tlink" href="software.html">See all booking software</a></p>
+    </div><div role="tabpanel" id="panel1" aria-labelledby="tab1" hidden>
+      <article class="feat">
+        <div class="feat-copy">
+          <p class="feat-best">Best for injector-led spas</p>
+          <div class="feat-id"><span class="lg full"><img src="logos/aestheticrecord.png" alt="" width="50" height="50" loading="lazy"></span><h3>Aesthetic Record</h3></div>
+          <p class="feat-line">Aesthetic Record builds its charting around how injectors actually work.</p>
+          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Injection mapping on iPad and iPhone</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Patient charts with photos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Calendar and payments</li></ul>
+          <p class="feat-price"><b>$15</b> <span>/user/mo to start</span></p>
+          <div class="feat-act"><a class="btn" href="https://www.aestheticrecord.com/" target="_blank" rel="nofollow sponsored noopener">Visit Aesthetic Record <span aria-hidden="true">↗</span></a><a class="tlink" href="aesthetic-record.html" aria-label="Read our Aesthetic Record review">Read review</a></div>
         </div>
-      </div>
-    </div>
-    <div class="pillars">
-      <a href="#software"><span class="stack" id="pSoft"></span><div><b>Software</b><span>Booking, EMR and financing</span></div></a>
-      <a href="#agencies"><span class="stack" id="pAg"></span><div><b>Agencies</b><span>SEO, ads, websites and branding</span></div></a>
-      <a href="#partners"><span class="stack" id="pPart"></span><div><b>Partners</b><span>Medical directors and insurance</span></div></a>
-    </div>
-  </div>
-</section>
-
-<!-- SOFTWARE -->
-<section class="sec" id="software">
-  <div class="wrap">
-    <div class="sec-h"><h2>Explore popular med spa software</h2></div>
-    <div class="tabs" id="tabs"></div>
-    <p class="sec-note"><span class="sample">Sample scores and prices</span></p>
-    <div class="cards" id="cards"></div>
-    <a class="more" id="more" href="software.html">Discover more booking software →</a>
-  </div>
-</section>
-
-<!-- COMPARE -->
-<section class="sec" id="compare">
-  <div class="wrap">
-    <div class="sec-h">
-      <h2>Compare popular choices</h2>
-      <p>See each product's price, features and our scores side by side.</p>
-    </div>
-    <div class="cmp-pick" id="cmpPick"></div>
-    <p class="sec-note"><span class="sample">Sample scores and prices</span></p>
-    <div class="cmp" id="cmp"></div>
-    <div class="build">
-      <div class="stack" id="stack"></div>
-      <p>Pick any products and build your own side-by-side comparison.</p>
-      <a class="btn-o" href="compare.html">See all comparisons</a>
-    </div>
-  </div>
-</section>
-<!-- AGENCIES -->
-<section class="ag-sec" id="agencies">
-  <div class="wrap">
-    <div class="ag-box">
-      <div class="sec-h">
-        <h2>Marketing agencies that know med spas</h2>
-        <p>Every agency here already works with aesthetic practices.</p>
-      </div>
-      <div class="ag-filters" id="agFilters"></div>
-      <p class="sec-note"><span class="sample">Sample scores</span></p>
-      <div class="ag-grid">
-        <div class="ag-list" id="agList"></div>
-        <aside class="ag-cta">
-          <h3>Not sure which agency fits?</h3>
-          <p>Tell us your budget and goals, and we'll introduce 3 agencies that fit.</p>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Matched to your budget and city</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Only the 3 we pick get your details</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Free for owners, always</li>
-          </ul>
-          <a class="btn btn-pink" href="#match">Match me with agencies</a>
-        </aside>
-      </div>
-      <p class="ag-more"><a class="more" href="agencies.html">See all med spa marketing agencies →</a></p>
+        <div class="feat-shot tablet"><img src="img/aesthetic-record/shot-1.webp" alt="Aesthetic Record injection mapping on an iPad" width="1600" height="2135" loading="lazy"></div>
+      </article>
+      <div class="picks"><article class="pick">
+        <div class="pick-id"><span class="lg full"><img src="logos/patientnow.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>PatientNow</h3><p>Best for surgical and multi-provider practices</p></div></div>
+        <p class="pick-price"><b>Quote</b> <span>prices not published</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://www.patientnow.com/" target="_blank" rel="nofollow sponsored noopener">Visit PatientNow <span aria-hidden="true">↗</span></a><a class="tlink" href="patientnow.html" aria-label="Read our PatientNow review">Read review</a></p>
+      </article><article class="pick">
+        <div class="pick-id"><span class="lg"><img src="logos/symplast.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>Symplast</h3><p>Best for plastic surgery plus med spa</p></div></div>
+        <p class="pick-price"><b>Quote</b> <span>prices not published</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://symplast.com/" target="_blank" rel="nofollow sponsored noopener">Visit Symplast <span aria-hidden="true">↗</span></a><a class="tlink" href="symplast.html" aria-label="Read our Symplast review">Read review</a></p>
+      </article><article class="pick">
+        <div class="pick-id"><span class="lg full"><img src="logos/aestheticspro.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>AestheticsPro</h3><p>Best for one system with a published price</p></div></div>
+        <p class="pick-price"><b>$160</b> <span>/mo for 2 users</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://www.aestheticspro.com/" target="_blank" rel="nofollow sponsored noopener">Visit AestheticsPro <span aria-hidden="true">↗</span></a><a class="tlink" href="aestheticspro.html" aria-label="Read our AestheticsPro review">Read review</a></p>
+      </article><article class="pick">
+        <div class="pick-id"><span class="lg full"><img src="logos/pabau.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>Pabau</h3><p>Best for solo clinics that want consent and photos in one place</p></div></div>
+        <p class="pick-price"><b>$104</b> <span>/mo for a solo plan</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://pabau.com/" target="_blank" rel="nofollow sponsored noopener">Visit Pabau <span aria-hidden="true">↗</span></a><a class="tlink" href="pabau.html" aria-label="Read our Pabau review">Read review</a></p>
+      </article></div>
+      <p class="sec-more"><a class="tlink" href="emr.html">See all EMR and charting software</a></p>
+    </div><div role="tabpanel" id="panel2" aria-labelledby="tab2" hidden>
+      <article class="feat">
+        <div class="feat-copy">
+          <p class="feat-best">Best for easy payment plans</p>
+          <div class="feat-id"><span class="lg full"><img src="logos/cherry.png" alt="" width="50" height="50" loading="lazy"></span><h3>Cherry</h3></div>
+          <p class="feat-line">Cherry lets patients pick a payment plan at checkout, with approvals in the provider app.</p>
+          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Patients choose their own plan</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Approvals in the provider app</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No hard credit check to apply</li></ul>
+          <p class="feat-price"><b>$0</b> <span>monthly fee</span></p>
+          <div class="feat-act"><a class="btn" href="https://withcherry.com/" target="_blank" rel="nofollow sponsored noopener">Visit Cherry <span aria-hidden="true">↗</span></a><a class="tlink" href="cherry.html" aria-label="Read our Cherry review">Read review</a></div>
+        </div>
+        <div class="feat-shot phone"><img src="img/cherry/shot-1.webp" alt="Choosing a Cherry payment plan" width="1242" height="2208" loading="lazy"></div>
+      </article>
+      <div class="picks"><article class="pick">
+        <div class="pick-id"><span class="lg"><img src="logos/carecredit.svg" alt="" width="50" height="50" loading="lazy"></span><div><h3>CareCredit</h3><p>Best for a name patients already know</p></div></div>
+        <p class="pick-price"><b>1.9%</b> <span>merchant fee, as low as</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://www.carecredit.com/providers/" target="_blank" rel="nofollow sponsored noopener">Visit CareCredit <span aria-hidden="true">↗</span></a><a class="tlink" href="carecredit.html" aria-label="Read our CareCredit review">Read review</a></p>
+      </article><article class="pick">
+        <div class="pick-id"><span class="lg full"><img src="logos/patientfi.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>PatientFi</h3><p>Best for approvals patients can reuse</p></div></div>
+        <p class="pick-price"><b>None</b> <span>monthly fee published</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://patientfi.com/aesthetics/" target="_blank" rel="nofollow sponsored noopener">Visit PatientFi <span aria-hidden="true">↗</span></a><a class="tlink" href="patientfi.html" aria-label="Read our PatientFi review">Read review</a></p>
+      </article><article class="pick">
+        <div class="pick-id"><span class="lg"><img src="logos/alphaeon.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>Alphaeon Credit</h3><p>Best for an aesthetics credit card</p></div></div>
+        <p class="pick-price"><b>$0</b> <span>sign-up fee, per Alphaeon</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://www.myalphaeoncredit.com/" target="_blank" rel="nofollow sponsored noopener">Visit Alphaeon Credit <span aria-hidden="true">↗</span></a><a class="tlink" href="alphaeon.html" aria-label="Read our Alphaeon Credit review">Read review</a></p>
+      </article><article class="pick">
+        <div class="pick-id"><span class="lg"><img src="logos/sunbit.png" alt="" width="50" height="50" loading="lazy"></span><div><h3>Sunbit</h3><p>Best for simple payment plans</p></div></div>
+        <p class="pick-price"><b>Quote</b> <span>fees not published</span></p>
+        <p class="pick-links"><a class="btn-o" href="https://sunbit.com/merchant-benefits/healthcare/" target="_blank" rel="nofollow sponsored noopener">Visit Sunbit <span aria-hidden="true">↗</span></a><a class="tlink" href="sunbit.html" aria-label="Read our Sunbit review">Read review</a></p>
+      </article></div>
+      <p class="sec-more"><a class="tlink" href="financing.html">See all patient financing</a></p>
     </div>
   </div>
 </section>
 
-<!-- PARTNERS -->
-<section class="sec" id="partners">
+<section class="s5 blush" id="compare">
   <div class="wrap">
-    <div class="sec-h">
-      <h2>Partners that keep your spa running</h2>
-      <p>Medical oversight, insurance and expert help, from companies that work with med spas.</p>
-    </div>
-    <div class="tabs" id="ptabs"></div>
-    <div class="p-grid" id="pgrid"></div>
+    <div class="s5-h"><h2>Compare booking software side by side</h2><p>Prices and features from each company's website, checked December 2026.</p></div>
+    <p class="swipe" aria-hidden="true">Swipe to compare →</p><div class="tbl" tabindex="0" role="region" aria-label="Booking software comparison, scrolls sideways on small screens"><table><thead><tr><td></td><th scope="col"><a href="boulevard.html"><span class="lg full"><img src="logos/boulevard.png" alt="" width="50" height="50" loading="lazy"></span><span>Boulevard</span></a></th><th scope="col"><a href="mangomint.html"><span class="lg"><img src="logos/mangomint.png" alt="" width="50" height="50" loading="lazy"></span><span>Mangomint</span></a></th><th scope="col"><a href="glossgenius.html"><span class="lg full"><img src="logos/glossgenius.jpg" alt="" width="50" height="50" loading="lazy"></span><span>GlossGenius</span></a></th><th scope="col"><a href="zenoti.html"><span class="lg"><img src="logos/zenoti.png" alt="" width="50" height="50" loading="lazy"></span><span>Zenoti</span></a></th></tr></thead><tbody><tr class="price"><th scope="row">Starting price</th><td><b>$143</b><span>a month, 1 location</span></td><td><b>$120</b><span>a month + $10 per user</span></td><td><b>$148</b><span>a month for a med spa plan, billed yearly. Basic plans from $24</span></td><td><b>Quote</b><span>prices not published</span></td></tr><tr><th scope="row">Best for</th><td>Spas with 5+ providers</td><td>Small, growing teams</td><td>Solo injectors and new spas</td><td>3 or more locations</td></tr><tr><th scope="row">Try before you buy</th><td>Demo first</td><td>Yes, with demo data</td><td>14 days, no card</td><td>Demo only</td></tr><tr><th scope="row">Memberships</th><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td></tr><tr><th scope="row">Charting</th><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Practice plans</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td></tr><tr><th scope="row">Injection mapping</th><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Photo and diagram markup</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Image markup</span></span></td><td class="ask">Photo markup only</td><td class="ask">Unit records, check face mapping</td></tr><tr><th scope="row">Before and after photos</th><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td></tr><tr><th scope="row">ePrescribe</th><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td><td class="ask">Not listed</td><td class="ask">Not listed</td><td><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yes</span></span></td></tr><tr class="go"><td></td><td><a class="btn-o" href="https://www.joinblvd.com/" target="_blank" rel="nofollow sponsored noopener">Visit Boulevard <span aria-hidden="true">↗</span></a><a class="tlink" href="boulevard.html" aria-label="Read our Boulevard review">Read review</a></td><td><a class="btn-o" href="https://www.mangomint.com/" target="_blank" rel="nofollow sponsored noopener">Visit Mangomint <span aria-hidden="true">↗</span></a><a class="tlink" href="mangomint.html" aria-label="Read our Mangomint review">Read review</a></td><td><a class="btn-o" href="https://glossgenius.com/" target="_blank" rel="nofollow sponsored noopener">Visit GlossGenius <span aria-hidden="true">↗</span></a><a class="tlink" href="glossgenius.html" aria-label="Read our GlossGenius review">Read review</a></td><td><a class="btn-o" href="https://www.zenoti.com/" target="_blank" rel="nofollow sponsored noopener">Visit Zenoti <span aria-hidden="true">↗</span></a><a class="tlink" href="zenoti.html" aria-label="Read our Zenoti review">Read review</a></td></tr></tbody></table></div>
+    <p class="sec-more"><a class="btn" href="#match" data-need="Booking software">Not sure? Get matched free</a><a class="tlink" href="compare.html">See all comparisons</a></p>
   </div>
 </section>
+
+<section class="s5" id="agencies">
+  <div class="wrap">
+    <div class="s5-h"><h2>Marketing agencies that know med spas</h2><p>Every agency here already works with aesthetic practices.</p></div>
+    <div class="agcs"><article class="agc">
+      <a class="agc-img" href="etna-interactive-review.html" tabindex="-1" aria-hidden="true"><img src="img/agencies/etna-interactive/home-d.webp" alt="" width="1200" height="750" loading="lazy"></a>
+      <h3>Etna Interactive</h3><p>A veteran full-service agency for aesthetic practices.</p>
+      <dl><div><dt>Starts at</dt><dd>Quote</dd></div><div><dt>Contract</dt><dd>Not stated, deposit to start</dd></div></dl>
+      <div class="feat-act"><a class="btn-o" href="#match" data-need="Marketing agency" data-vendor="Etna Interactive">Request intro</a><a class="tlink" href="etna-interactive-review.html" aria-label="Read our Etna Interactive review">Read review</a></div>
+    </article><article class="agc">
+      <a class="agc-img" href="aesthera-review.html" tabindex="-1" aria-hidden="true"><img src="img/agencies/aesthera/home-d.webp" alt="" width="1200" height="750" loading="lazy"></a>
+      <h3>Aesthera Marketing</h3><p>Clear prices and clear ownership, from a brand new name.</p>
+      <dl><div><dt>Starts at</dt><dd>$1,500/mo</dd></div><div><dt>Contract</dt><dd>Month to month</dd></div></dl>
+      <div class="feat-act"><a class="btn-o" href="#match" data-need="Marketing agency" data-vendor="Aesthera Marketing">Request intro</a><a class="tlink" href="aesthera-review.html" aria-label="Read our Aesthera Marketing review">Read review</a></div>
+    </article><article class="agc">
+      <a class="agc-img" href="pronk-review.html" tabindex="-1" aria-hidden="true"><img src="img/agencies/pronk/home-d.webp" alt="" width="1200" height="750" loading="lazy"></a>
+      <h3>Pronk MedSpa Marketing</h3><p>Published prices and short terms for med spas only.</p>
+      <dl><div><dt>Starts at</dt><dd>$997/mo</dd></div><div><dt>Contract</dt><dd>3 to 6 months, then monthly</dd></div></dl>
+      <div class="feat-act"><a class="btn-o" href="#match" data-need="Marketing agency" data-vendor="Pronk MedSpa Marketing">Request intro</a><a class="tlink" href="pronk-review.html" aria-label="Read our Pronk MedSpa Marketing review">Read review</a></div>
+    </article></div>
+    <p class="sec-more"><a class="tlink" href="agencies.html">See all marketing agencies</a><a class="tlink" href="best-med-spa-seo-companies.html">See SEO companies</a></p>
+    <div class="band"><div><h3>Not sure which agency fits?</h3><p>Tell us your budget and goals, and we'll introduce 3 that do.</p></div><a class="btn btn-pink" href="#match" data-need="Marketing agency">Match me with agencies</a></div>
+  </div>
+</section>
+
+<section class="s5 tight" id="partners">
+  <div class="wrap">
+    <div class="s5-h"><h2>Partners that keep your spa running</h2><p>Medical oversight, insurance and expert help, from companies that work with med spas.</p></div>
+    <div class="ptns"><div class="ptn"><h3>Medical directors and exams</h3>
+      <a class="ptn-row" href="med-spa-medical-director.html"><span class="lg"><img src="logos/moxie.png" alt="" width="50" height="50" loading="lazy"></span><span><b>Moxie</b><small>Finds you a director from its physician network</small></span></a><a class="ptn-row" href="med-spa-medical-director.html"><span class="lg"><img src="logos/qualiphy.png" alt="" width="50" height="50" loading="lazy"></span><span><b>Qualiphy</b><small>Good faith exams by video</small></span></a>
+      <div class="feat-act"><a class="btn-o" href="#match" data-need="Medical director">Find a medical director</a><a class="tlink" href="med-spa-medical-director.html">Compare medical directors</a></div></div><div class="ptn"><h3>Insurance</h3>
+      <a class="ptn-row" href="med-spa-insurance.html"><span class="lg full"><img src="logos/cmf.png" alt="" width="50" height="50" loading="lazy"></span><span><b>CM&F Group</b><small>Malpractice coverage for owners and providers</small></span></a><a class="ptn-row" href="med-spa-insurance.html"><span class="lg full"><img src="logos/heffernan.png" alt="" width="50" height="50" loading="lazy"></span><span><b>Heffernan Insurance</b><small>A broker that compares several carriers</small></span></a>
+      <div class="feat-act"><a class="btn-o" href="#match" data-need="Insurance">Get insurance options</a><a class="tlink" href="med-spa-insurance.html">Compare insurance</a></div></div><div class="ptn"><h3>Consultants</h3>
+      <a class="ptn-row" href="best-med-spa-consultants.html"><span class="lg full"><img src="logos/acara.png" alt="" width="50" height="50" loading="lazy"></span><span><b>Acara Partners</b><small>Startup planning, staffing and growth</small></span></a><a class="ptn-row" href="best-med-spa-consultants.html"><span class="lg"><img src="logos/illumination.png" alt="" width="50" height="50" loading="lazy"></span><span><b>Illumination Consulting</b><small>Business reviews, pricing and training</small></span></a>
+      <div class="feat-act"><a class="btn-o" href="#match" data-need="Consultant">Match me with a consultant</a><a class="tlink" href="best-med-spa-consultants.html">Compare consultants</a></div></div></div>
+  </div>
+</section>
+
+<section class="s5 blush" id="how">
+  <div class="wrap how">
+    <div><h2>How we review</h2><p class="how-l"><a class="tlink" href="about.html#how-we-review">Read our full review process</a></p></div>
+    <div>
+      <dl>
+        <div><dt>We read the fine print</dt><dd>Reviews come from pricing pages, help docs, contracts and public owner reviews.</dd></div>
+        <div><dt>We say what we don't know</dt><dd>We haven't tested these products hands-on, and we mark anything a company doesn't publish.</dd></div>
+        <div><dt>Paying never changes a review</dt><dd>We may earn a fee from links and intros, and Featured spots are always labeled.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <picture><source media="(max-width:820px)" srcset="img/home/desk-m.webp"><img src="img/home/desk.webp" alt="" width="2000" height="1125" loading="lazy"></picture>
+  <div class="wrap"><h2>Tell us what your spa needs</h2><p>Answer 5 quick questions and we'll email you 3 vendors that fit.</p><a class="btn btn-pink" href="#match">Get matched free</a><small>Free for owners. Only the 3 we pick get your details.</small></div>
+</section>
+</main>
 <footer class="foot">
   <div class="wrap">
     <div class="f-top">
@@ -140,47 +223,17 @@
         <a class="btn btn-pink" href="#match">Get matched free</a>
       </div>
       <div><b>Software</b><a href="software.html">Booking software</a><a href="emr.html">EMR and charting</a><a href="financing.html">Patient financing</a><a href="compare.html">Comparisons</a><a href="stats.html">Software statistics</a></div>
-      <div><b>Agencies</b><a href="agencies.html">Marketing agencies</a><a href="best-med-spa-seo-companies.html">SEO companies</a><a href="index.html#agencies">Agency picks</a><a href="index.html#match">Match me with an agency</a></div>
+      <div><b>Agencies</b><a href="agencies.html">Marketing agencies</a><a href="best-med-spa-seo-companies.html">SEO companies</a><a href="#agencies">Agency picks</a><a href="#match">Match me with an agency</a></div>
       <div><b>Partners</b><a href="med-spa-medical-director.html">Medical directors</a><a href="good-faith-exam-services.html">Good faith exams</a><a href="med-spa-insurance.html">Insurance</a><a href="best-med-spa-consultants.html">Consultants</a></div>
       <div><b>Company</b><a href="about.html">About</a><a href="/blog/">Guides</a><a href="about.html#how-we-review">How we review</a><a href="about.html#money">How we make money</a><a href="about.html#vendors">For vendors</a><a href="about.html#contact">Contact</a></div>
     </div>
     <div class="f-bot">
       <span>© 2026 More Booked Consults</span>
-      <span>Free for med spa owners. We may earn a fee when you visit a vendor or ask for an intro. Paying never changes a score.</span>
+      <span>Free for med spa owners. We may earn a fee when you visit a vendor or ask for an intro. Paying never changes a review.</span>
     </div>
   </div>
 </footer>
-
-
 <script>
-// Logos are each company's own icon, taken from its website. All scores, prices
-// and sentiment numbers are SAMPLE placeholders until real reviews exist.
-const L = {
-  boulevard:{n:"Boulevard",f:"boulevard.png",full:1}, mangomint:{n:"Mangomint",f:"mangomint.png"},
-  zenoti:{n:"Zenoti",f:"zenoti.png"}, vagaro:{n:"Vagaro",f:"vagaro.png"},
-  glossgenius:{n:"GlossGenius",f:"glossgenius.jpg",full:1}, moxie:{n:"Moxie",f:"moxie.png"},
-  aesthetic:{n:"Aesthetic Record",f:"aestheticrecord.png",full:1}, patientnow:{n:"PatientNow",f:"patientnow.png",full:1},
-  nextech:{n:"Nextech",f:"nextech.png"}, symplast:{n:"Symplast",f:"symplast.png"},
-  cherry:{n:"Cherry",f:"cherry.png",full:1}, carecredit:{n:"CareCredit",f:"carecredit.svg"}, patientfi:{n:"PatientFi",f:"patientfi.png",full:1},
-  jane:{n:"Jane",f:"jane.jpg",full:1}, "square-appointments":{n:"Square Appointments",f:"square-appointments.jpg",full:1}, acuity:{n:"Acuity",f:"acuity.jpg",full:1}, mindbody:{n:"Mindbody",f:"mindbody.jpg",full:1},
-  aestheticspro:{n:"AestheticsPro",f:"aestheticspro.png",full:1}, optimantra:{n:"OptiMantra",f:"optimantra.png",full:1}, pabau:{n:"Pabau",f:"pabau.png",full:1},
-  sunbit:{n:"Sunbit",f:"sunbit.png"}, alphaeon:{n:"Alphaeon Credit",f:"alphaeon.png"}, "united-credit":{n:"United Credit",f:"united-credit.png",full:1}, "prosper-healthcare":{n:"Prosper Healthcare",f:"prosper-healthcare.svg"},
-  rosemont:{n:"Rosemont Media",f:"rosemont.png"}, etna:{n:"Etna Interactive",f:"etna.png"},
-  incredible:{n:"Incredible Marketing",f:"incredible.png"}, patientgain:{n:"PatientGain",f:"patientgain.png"},
-  growth99:{n:"Growth99",f:"growth99.svg"}, society:{n:"The MedSpa Society",f:"medspasociety.png"},
-  plastix:{n:"Plastix Marketing",f:"plastix.png"},
-  qualiphy:{n:"Qualiphy",f:"qualiphy.png"}, cmf:{n:"CM&F Group",f:"cmf.png",full:1}, heffernan:{n:"Heffernan Insurance",f:"heffernan.png",full:1},
-  hiscox:{n:"Hiscox",f:"hiscox.png"}, acara:{n:"Acara Partners",f:"acara.png",full:1}, illumination:{n:"Illumination Consulting",f:"illumination.png"}
-};
-const URLS = {"prosper-healthcare": "https://www.prosper.com/personal-loans/healthcare-financing/providers", "aestheticspro": "https://www.aestheticspro.com/", "zenoti": "https://www.zenoti.com/", "carecredit": "https://www.carecredit.com/providers/", "cherry": "https://withcherry.com/", "moxie": "https://joinmoxie.com/", "glossgenius": "https://glossgenius.com/", "square-appointments": "https://squareup.com/us/en/appointments", "symplast": "https://symplast.com/", "optimantra": "https://optimantra.com/", "pabau": "https://pabau.com/", "sunbit": "https://sunbit.com/merchant-benefits/healthcare/", "mindbody": "https://www.mindbodyonline.com/business", "patientfi": "https://patientfi.com/aesthetics/", "alphaeon": "https://www.myalphaeoncredit.com/", "boulevard": "https://www.joinblvd.com/", "jane": "https://jane.app/", "acuity": "https://acuityscheduling.com/", "aesthetic-record": "https://www.aestheticrecord.com/", "patientnow": "https://www.patientnow.com/", "vagaro": "https://www.vagaro.com/", "united-credit": "https://www.unitedcredit.com/", "mangomint": "https://www.mangomint.com/", "nextech": "https://www.nextech.com/", "aesthetic": "https://www.aestheticrecord.com/"};
-const RV = k => (k==='aesthetic'?'aesthetic-record':k)+'.html';
-const lg = (k, extra="") => `<span class="lg${L[k].full?' full':''} ${extra}"><img src="logos/${L[k].f}" alt="${L[k].n} logo"></span>`;
-
-// pillars
-document.getElementById('pSoft').innerHTML = ['boulevard','mangomint','aesthetic'].map(k=>lg(k)).join('');
-document.getElementById('pAg').innerHTML = ['etna','incredible','patientgain'].map(k=>lg(k)).join('');
-document.getElementById('pPart').innerHTML = ['cmf','acara','qualiphy'].map(k=>lg(k)).join('');
-
 // match widget
 const ic = {
   cal:'<path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="2"/>',
@@ -239,161 +292,26 @@ function renderMatch(){
     return;
   }
   mb.innerHTML = `<p class="m-q">${s.q}</p><div class="m-opts${s.one?' one':''}">${s.o.map(o=>Array.isArray(o)?`<button><i>${svg(o[1])}</i>${o[0]}</button>`:`<button>${o}</button>`).join('')}</div>`
-    + (si ? `<button class="m-back" onclick="si--;renderMatch()">Back</button>` : `<p class="m-note">${lock}100% free for owners. Takes about a minute.</p>`);
+    + (si ? `<button class="m-back" onclick="si--;renderMatch()">Back</button>` : `<p class="m-note">${lock}Free, about a minute. Only the 3 we pick get your details.</p>`);
   mb.querySelectorAll('.m-opts button').forEach(b=>b.onclick=()=>{ans[si]=b.textContent.trim();si++;renderMatch();});
 }
 const STATES=["Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","District of Columbia","Florida","Georgia","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"];
 renderMatch();
 
-// software tabs
-const TABS = [
-  {name:"Booking Software", more:"booking software", items:[
-    ["boulevard",4.7,"Best overall","Memberships and packages","$143/mo",[93,5,2]],
-    ["mangomint",4.6,"Best for small teams","Ease of use","$120/mo",[95,4,1]],
-    ["zenoti",4.3,"Best for chains","Multi-location reporting","Quote",[86,9,5]],
-    ["vagaro",4.2,"Best value for money","Value for money","$30/mo",[88,8,4]],
-    ["glossgenius",4.4,"Best budget pick","Client booking experience","$24/mo",[91,7,2]],
-    ["moxie",4.1,"Best all-in-one","All-in-one for new spas","Quote",[84,11,5]],
-    ["jane",4.0,"","Clinical charting","$59/mo",[86,10,4]],
-    ["square-appointments",4.0,"","Free to start","$0/mo",[84,11,5]],
-    ["mindbody",3.9,"","Client marketplace","$79/mo",[80,13,7]],
-    ["acuity",3.8,"","Simple scheduling","$16/mo",[82,12,6]]]},
-  {name:"EMR & Charting", more:"EMR and charting software", items:[
-    ["aesthetic",4.6,"Best for injectors","Injection mapping","$15/user/mo",[94,5,1]],
-    ["patientnow",4.3,"Best for surgeons","Surgical workflows","Quote",[87,9,4]],
-    ["symplast",4.2,"","Mobile charting","Quote",[88,8,4]],
-    ["nextech",4.1,"","Practice reporting","Quote",[83,12,5]],
-    ["zenoti",4.0,"","Booking plus charting","Quote",[82,12,6]],
-    ["boulevard",4.2,"","Charting built in","$143/mo",[89,8,3]],
-    ["aestheticspro",4.2,"","All-in-one med spa system","$160/mo",[87,9,4]],
-    ["pabau",4.1,"","Every feature on every plan","$104/mo",[85,10,5]],
-    ["optimantra",4.0,"","Wellness and IV clinics","$99/mo",[84,11,5]]]},
-  {name:"Patient Financing", more:"patient financing options", items:[
-    ["cherry",4.6,"Best approvals","Fast approvals","No monthly fee",[93,5,2]],
-    ["carecredit",4.2,"","Brand recognition","No monthly fee",[85,10,5]],
-    ["patientfi",4.3,"","Flexible plans","No monthly fee",[88,8,4]],
-    ["alphaeon",4.0,"","Aesthetics credit card","No sign-up fee",[83,11,6]],
-    ["sunbit",4.0,"","Simple payment plans","Quote",[84,11,5]],
-    ["prosper-healthcare",3.9,"","Fixed-rate loans","No practice fee",[80,13,7]],
-    ["united-credit",3.8,"","Lender network","Quote",[78,14,8]]]}
-];
-let cur = 0;
-function renderTabs(){
-  document.getElementById('tabs').innerHTML = TABS.map((t,i)=>`<button class="${i===cur?'on':''}" data-i="${i}">${t.name}</button>`).join('');
-  document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;renderTabs();renderCards();});
-}
-function renderCards(){
-  const t = TABS[cur];
-  document.getElementById('cards').innerHTML = t.items.map(([k,s,badge,hi,price,[g,m,r]])=>`
-    <div class="card">
-      ${badge?`<span class="badge c-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></svg>${badge}</span>`:''}
-      <div class="c-top">${lg(k)}
-        <div class="c-name"><b>${L[k].n}</b><span class="score"><i>${s.toFixed(1)}</i>Editor score</span></div>
-      </div>
-      <p class="c-hi">Stands out for ${hi.toLowerCase()}</p>
-      <div class="c-price"><span>Starting price</span><b>${price}</b></div>
-      <div class="c-btns"><a class="btn-o" href="${RV(k)}">Read review</a><a class="btn" href="${URLS[k]||'#'}" target="_blank" rel="nofollow sponsored noopener">Visit website ↗</a></div>
-    </div>`).join('');
-  document.getElementById('more').textContent = `Discover more ${t.more} →`;
-}
-renderTabs(); renderCards();
 
-// agencies (from data/agencies.json; scores are SAMPLE)
-const AG = [["etna-interactive", "Etna Interactive", "etna.png", 4.5, "A veteran full-service agency for aesthetic practices.", ["SEO", "Paid ads", "Websites", "Social"], "Quote", "Not stated, deposit to start", "Aesthetics and plastic surgery"], ["aesthera", "Aesthera Marketing", "aesthera.png", 4.4, "Clear prices and clear ownership, from a brand new name.", ["SEO", "Paid ads", "Websites", "Social"], "$1,500/mo", "Month to month", "Med spas and aesthetics"], ["studio-3-marketing", "Studio 3 Marketing", "studio-3-marketing.jpg", 4.4, "A big, polished agency built for multi-location brands.", ["SEO", "Paid ads", "Websites", "Branding", "Social"], "Quote", "Not stated", "Aesthetics and plastic surgery"], ["influx-marketing", "Influx Marketing", "influx-marketing.png", 4.3, "A design-led agency for cash-pay aesthetic practices.", ["SEO", "Paid ads", "Websites", "Social"], "Quote", "Not stated", "Plastic surgery, med spas and cosmetic dentistry"], ["incredible-marketing", "Incredible Marketing", "incredible.png", 4.2, "A long-running aesthetics agency with easy exit terms.", ["SEO", "Websites", "Social"], "Quote", "No long-term contract, 60-day notice", "Aesthetics and plastic surgery"], ["pronk", "Pronk MedSpa Marketing", "pronk.png", 4.2, "Published prices and short terms for med spas only.", ["SEO", "Paid ads"], "$997/mo", "3 to 6 months, then month to month", "Med spas only"], ["medstar-media", "MedStar Media", "medstar-media.png", 4.2, "Med spa ads and SEO plus front desk sales training.", ["SEO", "Paid ads", "Websites", "Social"], "Quote", "4 to 6 month minimum, then monthly", "Med spas and aesthetic practices"], ["plastix-marketing", "Plastix Marketing", "plastix.png", 4.1, "A small aesthetics team that does a bit of everything.", ["SEO", "Paid ads", "Websites", "Branding", "Social"], "Quote", "Not stated; hosting month to month", "Aesthetics and plastic surgery"], ["aesthetix-media", "Aesthetix Media", "aesthetix-media.png", 4.0, "Med spa focused, with prices on every plan.", ["SEO", "Paid ads", "Websites", "Branding", "Social"], "$1,500/mo", "Month to month, 30-day notice", "Med spas only"], ["the-medspa-society", "The MedSpa Society", "medspasociety.png", 4.0, "A young, med spa only studio that starts with your brand.", ["SEO", "Paid ads", "Websites", "Branding", "Social"], "Quote", "30-day notice after 60 days (social)", "Med spas only"], ["diamond-accelerator", "Diamond Accelerator", "diamond-accelerator.png", 4.0, "Med spa coaching and marketing from one firm.", ["SEO", "Paid ads", "Websites", "Branding", "Social"], "Quote", "No long-term contract", "Med spas and aesthetic practices only"], ["growth99", "Growth99", "growth99.svg", 3.9, "Marketing software plus services, on strict terms.", ["SEO", "Paid ads", "Websites", "Social"], "Quote", "1 year, renews automatically", "Aesthetics and wellness"], ["salt-marketing", "Salt Marketing", "salt-marketing.png", 3.9, "Organic marketing and messaging, with no paid ads.", ["SEO", "Websites", "Branding", "Social"], "$2,750/mo", "Not stated", "Med spas and wellness"], ["the-med-spa-agency", "The Med Spa Agency", "the-med-spa-agency.jpg", 3.8, "A newer med spa agency led by a former practice manager.", ["SEO", "Paid ads", "Websites", "Social"], "Quote", "Not stated", "Med spas only"], ["clinicgrower", "ClinicGrower", "clinicgrower.png", 3.8, "Ads plus a call center that books your leads.", ["SEO", "Paid ads", "Websites"], "Quote", "Not stated", "Aesthetics and plastic surgery"], ["medspamarketing", "MedSpaMarketing.com", "medspamarketing.png", 3.8, "Low-cost paid ads with a lead guarantee.", ["Paid ads", "Websites"], "$497/mo", "No contract, per trial page", "Med spas"], ["med-spa-seo-agency", "Med Spa SEO Agency", "med-spa-seo-agency.png", 3.8, "SEO only, for med spas only, at a published price.", ["SEO", "Paid ads", "Websites"], "$950/mo", "Month to month", "SEO for med spas only"], ["patientgain", "PatientGain", "patientgain.png", 3.7, "A low-cost marketing platform built mostly for clinics.", ["SEO", "Paid ads", "Websites", "Social"], "$800/mo", "Unclear, 12-month plan listed", "Medical and dental, with a med spa plan"], ["digital-med-spa", "Digital Med Spa", "digital-med-spa.png", 3.7, "A founder-led shop with an AI receptionist bundle.", ["SEO", "Paid ads", "Websites", "Social"], "Quote", "Not stated", "Med spas and aesthetics"], ["medspa-marketing-guys", "Med Spa Marketing Guys", "medspa-marketing-guys.png", 3.7, "Low published prices for SEO, ads and follow-up.", ["SEO", "Paid ads", "Websites", "Social"], "$487/mo", "Not published", "Med spas and aesthetic clinics"], ["electiv", "Electiv", "electiv.png", 3.6, "High-end SEO for aesthetic practices.", ["SEO", "Websites"], "$8,000+/mo", "Not stated", "SEO only for plastic surgery, med spas and derm"], ["medical-spa-seo-agency", "Medical Spa SEO Agency", "medical-spa-seo-agency.png", 3.6, "One published SEO plan, month to month.", ["SEO"], "$1,499/mo", "Month to month", "SEO for med spas and aesthetic clinics"]];
-const FILTERS = ["All","SEO","Paid ads","Websites","Branding","Social"];
-let af = "All";
-const alg = (f,n) => `<span class="lg"><img src="logos/${f}" alt="${n} logo"></span>`;
-function renderAg(){
-  document.getElementById('agFilters').innerHTML = FILTERS.map(f=>`<button class="${f===af?'on':''}">${f}</button>`).join('');
-  document.querySelectorAll('#agFilters button').forEach(b=>b.onclick=()=>{af=b.textContent;renderAg();});
-  document.getElementById('agList').innerHTML = AG.filter(a=>af==="All"||a[5].includes(af)).slice(0,6).map(([k,n,logo,s,d,tags,price,contract,focus])=>`
-    <div class="ag">
-      <div class="ag-head">${alg(logo,n)}
-        <div class="ag-main">
-          <div class="ag-name"><b>${n}</b><span class="score"><i>${s.toFixed(1)}</i>Editor score</span></div>
-          <p>${d}</p>
-        </div>
-        <div class="ag-act"><a class="btn" href="#match">Request intro</a><a class="btn-o" href="${k}-review.html">Read review</a></div>
-      </div>
-      <dl class="ag-facts">
-        <div><dt>Starting price</dt><dd>${price}</dd></div>
-        <div><dt>Contract</dt><dd>${contract}</dd></div>
-        <div><dt>Focus</dt><dd>${focus}</dd></div>
-      </dl>
-      <div class="tags">${tags.map(t=>`<span>${t}</span>`).join('')}</div>
-      <div class="ag-act ag-act-m"><a class="btn" href="#match">Request intro</a><a class="btn-o" href="${k}-review.html">Read review</a></div>
-    </div>`).join('');
-}
-renderAg();
-
-// partners
-const chk='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
-const PT = [
-  {name:"Medical Directors & GFEs", items:[
-    ["moxie","Medical director matching","Helps new and growing spas find a medical director from its physician network.",["Medical director matching","Help with compliance setup","Bundled with its spa software"]],
-    ["qualiphy","Telehealth good faith exams","Good faith exams by video, so clients can be cleared before treatment.",["Video good faith exams","Works in many states","Pay per exam"]]],
-   cta:["Need a medical director in your state?","Tell us your state and treatments, and we'll introduce options that fit.","Find a medical director"],
-   more:[["med-spa-medical-director.html","Compare medical director services"],["good-faith-exam-services.html","Compare good faith exam services"]]},
-  {name:"Insurance", items:[
-    ["cmf","Malpractice insurance","Malpractice coverage for med spa owners and their providers.",["Owner and provider policies","Built for aesthetic practices","Quotes online"]],
-    ["heffernan","Insurance broker","A broker that shops med spa malpractice and business coverage for you.",["Compares several carriers","Malpractice and business policies","One point of contact"]],],
-   cta:["Shopping for med spa insurance?","Tell us your state and who you need covered, and we'll introduce brokers and carriers that fit.","Get insurance options"],
-   more:[["med-spa-insurance.html","Compare med spa insurance options"]]},
-  {name:"Consultants", items:[
-    ["acara","Med spa business consulting","Help opening a med spa from scratch or growing an existing one.",["Startup planning","Operations and staffing","Growth strategy"]],
-    ["illumination","Med spa business consulting","Consulting for owners who want to fix operations and grow.",["Business reviews","Pricing and menus","Team training"]]],
-   cta:["Opening a new med spa?","Tell us where you are in the process, and we'll introduce consultants who fit.","Match me with a consultant"],
-   more:[["best-med-spa-consultants.html","Compare med spa consultants"]]}
-];
-let pc = 0;
-function renderPartners(){
-  document.getElementById('ptabs').innerHTML = PT.map((t,i)=>`<button class="${i===pc?'on':''}" data-i="${i}">${t.name}</button>`).join('');
-  document.querySelectorAll('#ptabs button').forEach(b=>b.onclick=()=>{pc=+b.dataset.i;renderPartners();});
-  const t = PT[pc];
-  document.getElementById('pgrid').innerHTML = t.items.map(([k,kind,d,pts])=>`
-    <div class="pc">
-      <div class="pc-top">${lg(k)}<div><b>${L[k].n}</b><small>${kind}</small></div></div>
-      <p>${d}</p>
-      <ul>${pts.map(x=>`<li>${chk}${x}</li>`).join('')}</ul>
-      <div class="c-btns"><a class="btn" href="#match">Request intro</a></div>
-    </div>`).join('') + (t.cta ? `<div class="pc cta"><h3>${t.cta[0]}</h3><p>${t.cta[1]}</p><a class="btn btn-pink" href="#match">${t.cta[2]}</a>${(t.more||[]).map(([h,l])=>`<a class="pc-more" href="${h}">${l} →</a>`).join('')}</div>` : '');
-}
-renderPartners();
-
-// compare
-const CMP = [
-  ["boulevard",4.7,"$143","/month",{"Ease of use":4.5,"Memberships":4.8,"Online booking":4.7,"Support":4.4},"Spas with 5+ providers"],
-  ["mangomint",4.6,"$120","/month",{"Ease of use":4.8,"Memberships":4.5,"Online booking":4.6,"Support":4.7},"Small, growing teams"],
-  ["zenoti",4.3,"Quote","",{"Ease of use":3.9,"Memberships":4.4,"Online booking":4.3,"Support":4.0},"3 or more locations"],
-  ["glossgenius",4.4,"$24","/month",{"Ease of use":4.7,"Memberships":3.9,"Online booking":4.5,"Support":4.3},"Solo injectors"]
-];
-document.getElementById('cmpPick').innerHTML = `<span>Comparison:</span>` + CMP.map(c=>`<span class="chip">${lg(c[0])}${L[c[0]].n}</span>`).join('') + `<a class="lnk" href="compare.html">See full comparison →</a>`;
-const keys = Object.keys(CMP[0][4]);
-const best = Object.fromEntries(keys.map(k=>[k,Math.max(...CMP.map(c=>c[4][k]))]));
-document.getElementById('cmp').innerHTML = CMP.map(([k,s,pr,per,m,fit])=>`
-  <div class="cmp-col">
-    <div class="cmp-head">${lg(k)}<div><b>${L[k].n}</b><span class="score"><i>${s.toFixed(1)}</i>Editor score</span></div></div>
-    <div class="cmp-body">
-      <div class="cmp-price"><span style="color:var(--ink);font-weight:700;font-size:14px">Starting price</span><span><b>${pr}</b> ${per}</span></div>
-      ${keys.map(x=>`<div class="met${m[x]===best[x]?' top':''}"><span>${x}</span><b>${m[x].toFixed(1)}</b><span class="t"><i style="width:${(m[x]/5*100).toFixed(0)}%"></i></span></div>`).join('')}
-      <div class="cmp-best">Best for: <b>${fit}</b></div>
-    </div>
-  </div>`).join('');
-document.getElementById('stack').innerHTML = CMP.slice(0,3).map(c=>lg(c[0])).join('');
-
-// "Get matched" links: on wide screens show the whole hero (form sits beside the headline), on phones land on the form below the sticky header
-function goMatch(smooth){
-  const el = window.innerWidth > 1050 ? document.querySelector('.hero') : document.getElementById('match');
-  const top = el.getBoundingClientRect().top + window.scrollY - document.querySelector('header').offsetHeight - (window.innerWidth > 1050 ? 0 : 12);
-  window.scrollTo({top: Math.max(0, top), behavior: smooth ? 'smooth' : 'auto'});
-}
-document.addEventListener('click', e => {
-  const a = e.target.closest('a[href="#match"]');
-  if (!a) return;
-  e.preventDefault(); goMatch(true); history.replaceState(null, '', '#match');
-});
-if (location.hash === '#match') { history.replaceState(null, '', location.pathname + location.search); window.addEventListener('load', () => { goMatch(false); setTimeout(() => goMatch(false), 300); }); }
+// software tabs (all panels are in the HTML; this only switches them)
+const tabsEl=[...document.querySelectorAll('.tabs5 [role=tab]')];
+function pickTab(i,focus){tabsEl.forEach((t,n)=>{const on=n===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById('panel'+n).hidden=!on;});if(focus)tabsEl[i].focus();}
+tabsEl.forEach((t,i)=>{t.onclick=()=>pickTab(i);t.onkeydown=e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();pickTab((i+d+tabsEl.length)%tabsEl.length,true);}};});
+// "Get matched" links scroll to the form; links that already say what the owner needs skip question 1
+function goMatch(smooth){const el=innerWidth>1050?document.querySelector('.h5'):document.getElementById('match');
+  scrollTo({top:Math.max(0,el.getBoundingClientRect().top+scrollY-document.querySelector('header').offsetHeight-(innerWidth>1050?0:12)),behavior:smooth&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'auto'});}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#match"]');if(!a)return;e.preventDefault();
+  if(a.dataset.need&&si<STEPS.length){ans[0]=a.dataset.need+(a.dataset.vendor?' ('+a.dataset.vendor+')':'');if(si===0)si=1;renderMatch();}
+  goMatch(true);history.replaceState(null,'','#match');});
+const qp=new URLSearchParams(location.search),qNeed=qp.get('need'),qVendor=qp.get('vendor');
+if(qNeed){ans[0]=qNeed.slice(0,60)+(qVendor?' ('+qVendor.slice(0,80)+')':'');si=1;renderMatch();if(qVendor)document.querySelector('#match .m-title, #match b, #match h2').textContent='Request an intro to '+qVendor.slice(0,80);}
+if(location.hash==='#match')addEventListener('load',()=>goMatch(false));
 </script>
-<script src="prism.js" defer></script>
 </body>
 </html>
