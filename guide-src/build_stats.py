@@ -104,6 +104,7 @@ page = f'''<!doctype html>
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="stats.css">
 <script type="application/ld+json">{schema}</script>
+<link rel="stylesheet" href="theme-v5.css">
 </head>
 <body>
 {H}

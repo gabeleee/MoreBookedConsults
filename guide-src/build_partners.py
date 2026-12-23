@@ -47,7 +47,7 @@ PAGES = {
         meta='Compare {n} med spa supply companies: injectable manufacturer accounts, medical distributors and backbar skincare, plus what to ask before you order. Checked December 2026.',
         logos={}),
     'franchises': dict(sort='units', sortNote='Sorted by clinics open, most first.',
-        note='Costs, fees, royalties and clinic counts come from each brand\'s Franchise Disclosure Document (the year is on each card). We haven\'t scored these franchises, so they are listed, not ranked.',
+        note='Costs, fees, royalties and clinic counts come from each brand\'s Franchise Disclosure Document (the year is on each card). They are listed, not ranked.',
         file='med-spa-franchises.html', url='/med-spa-franchises/', nav='Franchises',
         title='Med Spa Franchises: Costs and Terms Compared', h1='Med spa franchises <span>compared</span>',
         noun='med spa franchise', plural='med spa franchises', short='franchises',
@@ -131,6 +131,7 @@ def head(title, desc, ld=''):
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="list.css">
 {STYLE}{f'<script type="application/ld+json">{ld}</script>' if ld else ''}
+<link rel="stylesheet" href="theme-v5.css">
 </head>
 <body>
 {H}'''
@@ -144,9 +145,14 @@ def logo(cfg, c):
     return f'<span class="lg ini" aria-hidden="true">{esc(ini)}</span>'
 
 
+NEED = {'med-spa-medical-director.html': 'Medical director', 'best-med-spa-website-design-companies.html': 'New website'}
+
+
 def card(cfg, c):
     facts = [('Price', c.get('price') or 'Quote'), ('Contract', c.get('contract') or 'Not stated'), ('Coverage', c.get('coverage') or 'Not stated')]
-    facts_html = ''.join(f'<div><dt>{k}</dt><dd>{esc(v)}</dd></div>' for k, v in facts)
+    facts = [(k, v) for k, v in facts if not (k == 'Contract' and v == 'Not stated')]
+    if facts[0][1] == 'Quote': facts = facts[1:] + [('Price', 'By quote')]
+    facts_html = ''.join(f'<div{" class=\"big\"" if k == "Price" and v != "By quote" else ""}><dt>{k}</dt><dd>{esc(v)}</dd></div>' for k, v in facts)
     hi = c.get('highlights') or []
     asks = [c['watchOut']] if c.get('watchOut') else []
     claims = ''.join(f'<p class="pt-claim"><b>They say:</b> {esc(x)}</p>' for x in (c.get('claims') or [])[:2])
@@ -160,7 +166,7 @@ def card(cfg, c):
     <div class="cons"><h4>Ask about</h4><ul>{"".join(f"<li>{XX}{esc(x)}</li>" for x in asks)}</ul></div></div>
     {claims}
   </div>
-  <div class="p-act"><a class="btn" href="index.html#match">Request an intro</a>{f'<a class="btn-o" href="{c["slug"]}-review.html">Read our review</a>' if os.path.exists(f'{c["slug"]}-review.html') else ''}<a class="btn-o" href="{esc(c["url"])}" target="_blank" rel="nofollow noopener">Visit website ↗</a></div>
+  <div class="p-act"><a class="btn" href="index.html#match" data-need="{NEED.get(cfg["file"], cfg["noun"][:1].upper() + cfg["noun"][1:])}" data-vendor="{esc(c["name"])}">Request an intro</a>{f'<a class="btn-o" href="{c["slug"]}-review.html">Read our review</a>' if os.path.exists(f'{c["slug"]}-review.html') else ''}<a class="btn-o" href="{esc(c["url"])}" target="_blank" rel="nofollow noopener">Visit website ↗</a></div>
 </article>'''
 
 
@@ -178,7 +184,7 @@ def build(cat, cfg, d):
     for i, c in enumerate(cos, 1):
         rows += card(cfg, c)
         if i == 4:
-            rows += f'''<div class="mid-cta"><div><b>Not sure which one fits?</b><p>Tell us your state and what you need, and we'll introduce 3 {esc(cfg["plural"])} that fit, free.</p></div><a class="btn btn-pink" href="index.html#match">Get matched free</a></div>'''
+            rows += f'''<div class="mid-cta"><div><b>Not sure which one fits?</b><p>Tell us your state and what you need, and we'll introduce 3 {esc(cfg["plural"])} that fit, free.</p></div><a class="btn btn-pink" href="index.html#match" data-need="{NEED.get(cfg["file"], cfg["noun"][:1].upper() + cfg["noun"][1:])}">Get matched free</a></div>'''
     priced = [c for c in cos if c.get('price')]
     price_rows = ''.join(f'<tr><th>{esc(c["name"])}</th><td>{esc(c["price"])}</td><td>{esc(c.get("contract") or "Not stated")}</td></tr>' for c in priced)
     cost = ''
@@ -205,7 +211,7 @@ def build(cat, cfg, d):
     page += f'''
 <div class="wrap crumbs"><a href="index.html">Home</a><span>›</span><a href="{par[0]}">{par[1]}</a><span>›</span>{esc(cfg["nav"])}</div>
 
-<section class="ph">
+<section class="ph desk">
   <div class="wrap">
     <div class="ph-box">
       <div class="ph-in">
@@ -233,7 +239,7 @@ def build(cat, cfg, d):
 <section class="sec" id="list" style="padding-top:64px">
   <div class="wrap">
     <div class="sec-h"><h2>All {esc(cfg["plural"])}</h2><p>{esc(cfg.get('sortNote', 'Nationwide companies first. Within each group, the ones that publish a price come first, cheapest first.'))}</p></div>
-    <p class="sec-note">{esc(cfg.get('note') or f"Prices, terms and coverage come from each company's own website, checked December 2026. We haven't scored these {cfg['short']} yet, so they are listed, not ranked.")}</p>
+    <p class="sec-note">{esc(cfg.get('note') or f"Prices, terms and coverage come from each company's own website, checked December 2026. These {cfg['short']} are listed, not ranked.")}</p>
     <div class="prods">{rows}</div>
   </div>
 </section>
@@ -302,7 +308,7 @@ cards = ''.join(f'<a href="{PAGES[k]["file"]}"><h2>{PAGES[k]["nav"]}</h2><p>{BLU
 hub = head('Med Spa Partners: Medical Directors, Good Faith Exams, Consultants and Insurance',
            'Compare the partners med spa owners hire to run the practice: medical director services, good faith exam services, consultants and insurance.') + f'''
 <div class="wrap crumbs"><a href="index.html">Home</a><span>›</span>Partners</div>
-<section class="ph">
+<section class="ph desk">
   <div class="wrap">
     <div class="ph-box">
       <div class="ph-in" style="grid-template-columns:1fr">
@@ -317,7 +323,7 @@ hub = head('Med Spa Partners: Medical Directors, Good Faith Exams, Consultants a
 <section class="sec" style="padding-top:40px">
   <div class="wrap">
     <div class="hub">{cards}</div>
-    <div class="mid-cta" style="margin-top:28px"><div><b>Not sure where to start?</b><p>Tell us your state and what you need, and we'll introduce 3 options that fit, free.</p></div><a class="btn btn-pink" href="index.html#match">Get matched free</a></div>
+    <div class="mid-cta" style="margin-top:72px"><div><b>Not sure where to start?</b><p>Tell us your state and what you need, and we'll introduce 3 options that fit, free.</p></div><a class="btn btn-pink" href="index.html#match">Get matched free</a></div>
   </div>
 </section>
 {F}

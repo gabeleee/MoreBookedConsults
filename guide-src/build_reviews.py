@@ -105,7 +105,7 @@ def page(d):
     def vsbtn(ak):
         h = vs_href(k, ak)
         return f'<a class="btn-o" href="{h}">{n} vs {L[ak][0]}</a>' if h else ''
-    alts = ''.join(f'''<div class="alt"><div class="alt-top">{lg(ak)}<div><b>{L[ak][0]}</b><span class="score"><i>{s:.1f}</i>from {p}</span></div></div><p>{desc}</p><div class="row2"><a class="btn-o" href="{review_link(ak)}">Read review</a>{vsbtn(ak)}</div></div>'''
+    alts = ''.join(f'''<div class="alt"><div class="alt-top">{lg(ak)}<div><b>{L[ak][0]}</b><span class="from">{p if p == "Quote" else "from " + p}</span></div></div><p>{desc}</p><div class="row2"><a class="btn-o" href="{review_link(ak)}">Read review</a>{vsbtn(ak)}</div></div>'''
                    for ak, s, p, desc in d['alts'])
     svs = ''.join(f'<a href="{vs_href(k, ak)}">{lg(ak)}{n} vs {L[ak][0]}</a>' for ak, *_ in d['alts'] if vs_href(k, ak))
     svs += '<a href="compare.html" style="color:var(--accent)">See all comparisons →</a>'
@@ -128,6 +128,7 @@ def page(d):
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="review.css">
 <style>.plans{{grid-template-columns:repeat({cols},minmax(0,1fr))}}@media (max-width:1050px){{.plans{{grid-template-columns:repeat({min(cols, 2)},minmax(0,1fr))}}}}@media (max-width:640px){{.plans{{grid-template-columns:minmax(0,1fr)}}}}</style>
+<link rel="stylesheet" href="theme-v5.css">
 </head>
 <body>
 {HEADER}
@@ -146,8 +147,7 @@ def page(d):
           </div>
         </div>
         <div class="pp-score">
-          <div class="big"><b>{d['score']:.1f}</b><span>Editor score</span></div>
-          <p><b>{d['take']}</b> {d['takeRest']} {SAMPLE}</p>
+          <p><b>{d['take']}</b> {d['takeRest']}</p>
         </div>
         <div class="pp-btns">
           {visit}
@@ -166,7 +166,7 @@ def page(d):
 
 <nav class="ptabs" id="ptabs">
   <div class="wrap">
-    <a href="#overview" class="on">Overview</a><a href="#ratings">Ratings</a><a href="#pros">Pros and cons</a><a href="#pricing">Pricing</a><a href="#features">Features</a><a href="#alternatives">Alternatives</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
+    <a href="#overview" class="on">Overview</a><a href="#pros">Pros and cons</a><a href="#pricing">Pricing</a><a href="#features">Features</a><a href="#alternatives">Alternatives</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
   </div>
 </nav>
 
@@ -183,25 +183,17 @@ def page(d):
         <div>
           <b>Our verdict</b>
           <p>{d['verdict']}</p>
-          <small>Gabe Meierotto, former Director of CRO at LaserAway · {SAMPLE}</small>
+          <small>Gabe Meierotto, former Director of CRO at LaserAway</small>
         </div>
       </div>
     </section>
 
-    <section class="blk" id="ratings">
-      <h2>Ratings breakdown</h2>
-      <p class="lead">How {n} scored on our med spa checklist. <span class="sample">Sample scores</span></p>
-      <div class="ratings">
-        <div class="r-big"><b>{d['score']:.1f}</b><span>out of 5 · Editor score</span>{rank}</div>
-        <div class="r-bars">{bars}</div>
-      </div>
-    </section>
 
     <section class="blk" id="pros">
       <h2>Pros and cons</h2>
-      <p class="lead">What stood out, good and bad. {SAMPLE}</p>
+      <p class="lead">From public sources, checked December 2026. We have not tested it hands-on.</p>
       <div class="pcx">
-        <div class="pros"><h3>What we like</h3><ul>{ul(d['pros'])}</ul></div>
+        <div class="pros"><h3>What stands out</h3><ul>{ul(d['pros'])}</ul></div>
         <div class="cons"><h3>Watch out for</h3><ul>{ul(d['cons'], XX)}</ul></div>
       </div>
     </section>
@@ -225,7 +217,7 @@ def page(d):
 
     <section class="blk" id="alternatives">
       <h2>{n} alternatives</h2>
-      <p class="lead">Other options worth a look, depending on your size and budget. <span class="sample">Sample scores</span></p>
+      <p class="lead">Other options worth a look, depending on your size and budget.</p>
       <div class="alts">{alts}</div>
     </section>
 
@@ -247,7 +239,7 @@ def page(d):
 
   <aside class="side">
     <div class="s-card">
-      <div class="row">{lg(k)}<div><b>{n}</b><span class="score"><i>{d['score']:.1f}</i>Editor score</span></div></div>
+      <div class="row">{lg(k)}<div><b>{n}</b></div></div>
       {visit}
       <a class="btn-o" href="#pricing">See pricing</a>
     </div>

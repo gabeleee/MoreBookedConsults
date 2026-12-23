@@ -4,12 +4,12 @@ import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import { mdxComponents, FAQ, Related } from "@/components/mdx/MdxComponents";
+import "@/app/blog-v5.css";
 import MatchCard from "@/components/guide/MatchCard";
 import "@/app/demo/demo.css";
 import "@/app/free-website/start/fs.css";
 import { getMoneyPage, getAllMoneyPages, isScheduled, showDrafts } from "@/lib/content";
 import { SITE } from "@/lib/site";
-import PrismBackground from "@/components/PrismBackground";
 
 // Root-level money pages (M1-M8, P1-P7, N1, N2), MDX-backed. Static routes
 // (/results/, /pricing/, /free-audit/, /blog/, metadata files) take precedence
@@ -87,7 +87,7 @@ export default async function MoneyPage({ params }: Params) {
     : null;
 
   return (
-    <main>
+    <main className="v5">
       {serviceLd && serviceLd.length > 0 && (
         <script
           type="application/ld+json"
@@ -107,7 +107,6 @@ export default async function MoneyPage({ params }: Params) {
         />
       )}
       <section className="article-hero">
-        <PrismBackground tone="light" gain={1.3} tilt={0.42} phase={55} />
         <div className="wrap hero-grid">
           <div data-prism-calm="0.6">
             {frontmatter.eyebrow && (

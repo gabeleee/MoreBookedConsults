@@ -12,7 +12,7 @@
   "Free plan"
  ],
  "score": 4.0,
- "take": "The easiest way to start taking bookings and card payments for free.",
+ "take": "A free way to start taking bookings and card payments.",
  "takeRest": "Square is simple and cheap, but it has no charting, so a med spa needs a separate system for medical records.",
  "facts": [
   [
@@ -97,13 +97,13 @@
   "Works with Square card readers and payments",
   "No per-staff fees listed",
   "30-day free trial of paid plans",
-  "Easy to set up in a day"
+  "Multi-location scheduling"
  ],
  "cons": [
   "No charting or injection mapping",
   "No-show fees need the Plus plan",
   "Memberships and intake forms are not listed on the pricing page",
-  "Support can be slow for small accounts"
+  "Card rates are higher on the Free plan"
  ],
  "pricing": {
   "lead": "A free plan, two paid plans per location and custom pricing for larger sellers.",
@@ -246,7 +246,7 @@
    "vagaro",
    4.2,
    "$30/mo",
-   "More marketing tools for the money."
+   "Adds charting, site marks and e-prescribing."
   ],
   [
    "jane",

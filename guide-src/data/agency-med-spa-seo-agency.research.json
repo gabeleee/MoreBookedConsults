@@ -11,7 +11,7 @@
  "overview": [
   "Med Spa SEO Agency is a small, SEO-first shop run by Saif Khan that works only with med spas and aesthetic clinics.",
   "It does local SEO, Google Business Profile work, treatment pages, link building, reviews and AI search work, and also offers paid ads and web design.",
-  "What stands out is the low published price (from $950 a month, month to month) and a detailed Donna Bella Laser case study that labels every figure with its date window."
+  "What stands out is the published price ($999 a month, month to month) and a detailed Donna Bella Laser case study that labels every figure with its date window."
  ],
  "services": [
   {
@@ -55,39 +55,19 @@
   "published": true,
   "plans": [
    {
-    "name": "Gold",
-    "price": "$950/mo",
-    "setup": null,
+    "name": "AIO + SEO + GEO Growth Package",
+    "price": "$999/mo",
     "includes": [
      "Google and Apple Maps optimization",
-     "Website SEO plus AI optimization",
-     "2 backlinks a month",
-     "4 Business Profile posts a month",
-     "Basic citations and listings",
-     "Basic web maintenance",
-     "4 blogs a month",
-     "1 press release a month"
-    ],
-    "adSpend": null
-   },
-   {
-    "name": "Platinum",
-    "price": "$1,499/mo",
-    "setup": null,
-    "includes": [
-     "Google and Apple Maps optimization",
-     "Website SEO plus AI optimization",
-     "3 backlinks a month",
-     "8 Business Profile posts a month",
-     "Manual citations",
-     "Basic web maintenance",
-     "6 blogs a month",
-     "1 press release a month"
-    ],
-    "adSpend": null
+     "Website SEO and treatment pages",
+     "AI search optimization",
+     "Blogs, backlinks and a press release",
+     "Citations, profile posts and review support",
+     "Basic web maintenance"
+    ]
    }
   ],
-  "notes": "The homepage lists Gold at $950 a month (shown as down from a $1,200 regular price) and Platinum at $1,499 a month (down from $1,800). The homepage FAQ says all plans are month to month with no long-term contracts and mentions an Enterprise plan for multi-location spas, but no Enterprise price is shown. Other pages disagree: the web design page shows plans at $749, $1,337, $2,449 and $5,000+ a month, and its FAQ says Starter $500, Growth $1,500 and Enterprise $3,000. Ask for the current price in writing.",
+  "notes": "The pricing page lists one package at $999 a month, month to month, with no long-term contract. Very competitive locations cost 50% more. The homepage also shows ranges from $500 to $6,000+ a month. Ask which rate applies to your city.",
   "source": "https://www.medspaseoagency.com/ ; https://www.medspaseoagency.com/med-spa-web-design/"
  },
  "contract": "Month to month. The homepage FAQ says no long-term contracts, and the terms of service say website prices are month to month unless the written proposal says otherwise.",
@@ -135,7 +115,7 @@
   "Appears in three of the listicles we read (Web Tonic, SEO Link Building Mastery and KKV Labs)."
  ],
  "caveats": [
-  "Prices conflict across pages ($950 and $1,499 on the homepage, $749 to $5,000+ on the web design page, $500 to $3,000 in another FAQ). Get the price in writing.",
+  "The fee is 50% higher in very competitive locations, so ask which rate applies to your city before you start.",
   "Experience claims do not line up: the homepage says 15+ years, the about page says 7 years on Upwork, and the PPC page says 8 years.",
   "No address, founding year or team list. It reads as a one-person or very small operation.",
   "The 200+ client count includes clients Saif Khan served while employed by other agencies, per his own about page.",
@@ -145,7 +125,7 @@
  "faq": [
   [
    "How much does Med Spa SEO Agency cost?",
-   "Its homepage lists Gold at $950 a month and Platinum at $1,499 a month. Other pages on the same site show different numbers, so confirm the price in your proposal."
+   "One package at $999 a month, month to month. Very competitive locations cost 50% more, and the agency says it confirms the fee before you start."
   ],
   [
    "Is there a contract?",
@@ -181,8 +161,8 @@
   "url": "https://www.medspaseoagency.com/",
   "logo": "med-spa-seo-agency.png",
   "score": null,
-  "price": "$950/mo",
-  "priceNum": 950,
+  "price": "$999/mo",
+  "priceNum": 999,
   "contract": "Month to month",
   "mtm": true,
   "focus": "SEO for med spas only",
@@ -194,7 +174,7 @@
    "Meta ads",
    "Websites"
   ],
-  "oneLiner": "A small, founder-led SEO shop for med spas with published prices from $950 a month and no contract.",
+  "oneLiner": "A small, founder-led SEO shop for med spas with one published package at $999 a month and no contract.",
   "bestFor": "Single-location med spas that want affordable local SEO without a long contract.",
   "pros": [
    "Published prices, month to month",
@@ -207,14 +187,14 @@
    "Account ownership is not spelled out"
   ],
   "claim": "Donna Bella Laser went from #6 to #1 for \"laser hair removal\" in Rockville, per the agency.",
-  "priceNote": "Homepage price. Other pages show $500 to $5,000+.",
+  "priceNote": "One package. Very competitive locations cost 50% more. Its homepage also lists ranges from $500 to $6,000+.",
   "badge": ""
  },
  "seo": {
   "seoPage": "https://www.medspaseoagency.com/med-spa-seo-services/",
   "seoOnly": true,
-  "price": "$950 to $1,499/mo",
-  "priceNum": 950,
+  "price": "$999/mo",
+  "priceNum": 999,
   "minTerm": "Month to month",
   "includes": {
    "localSeo": true,

@@ -1,0 +1,300 @@
+{
+ "out": "software.html",
+ "title": "Best Med Spa Software",
+ "metaDesc": "The best med spa software for 2026: memberships, charting, injection mapping, deposits and real prices compared.",
+ "crumb": "Booking software",
+ "h1": "Best med spa software",
+ "h1span": "for 2026",
+ "sub": "We compared the booking platforms med spas use most on memberships, deposits, charting, injection mapping and price.",
+ "listTitle": "All med spa software, compared",
+ "listSub": "Filter by your team size, budget and the features you can't live without.",
+ "noun": "products",
+ "products": [
+  {
+   "k": "boulevard",
+   "badge": "Best for 5+ providers",
+   "price": 143,
+   "priceTxt": "$143/mo",
+   "best": "Spas with 5+ providers",
+   "tags": [
+    "small",
+    "multi"
+   ],
+   "priceNote": "1 location"
+  },
+  {
+   "k": "mangomint",
+   "badge": "Best for small teams",
+   "price": 120,
+   "priceTxt": "$120/mo",
+   "best": "Small, growing teams",
+   "tags": [
+    "solo",
+    "small"
+   ],
+   "priceNote": "plus $10 per user"
+  },
+  {
+   "k": "zenoti",
+   "badge": "Best for chains",
+   "price": null,
+   "priceTxt": "Quote",
+   "best": "3 or more locations",
+   "tags": [
+    "multi"
+   ]
+  },
+  {
+   "k": "glossgenius",
+   "badge": "Best for solo injectors",
+   "price": 148,
+   "priceTxt": "$148/mo",
+   "best": "Solo injectors and new spas",
+   "tags": [
+    "solo"
+   ],
+   "priceNote": "med spa plan, basic from $24"
+  },
+  {
+   "k": "vagaro",
+   "badge": "Best for small budgets",
+   "price": 30,
+   "priceTxt": "$30/mo",
+   "best": "Budget-minded small spas",
+   "tags": [
+    "solo",
+    "small"
+   ],
+   "priceNote": "after intro price"
+  },
+  {
+   "k": "moxie",
+   "badge": "Best for first-time owners",
+   "price": null,
+   "priceTxt": "Quote",
+   "best": "New and first-time owners",
+   "tags": [
+    "solo",
+    "small"
+   ]
+  },
+  {
+   "k": "jane",
+   "badge": "Best for clinical charting",
+   "price": 59,
+   "priceTxt": "$59/mo",
+   "best": "Clinics that chart a lot",
+   "tags": [
+    "solo",
+    "small"
+   ],
+   "priceNote": "per practitioner"
+  },
+  {
+   "k": "square-appointments",
+   "badge": "Free plan",
+   "price": 0,
+   "priceTxt": "$0/mo",
+   "best": "Solo and small spas",
+   "tags": [
+    "solo",
+    "small"
+   ],
+   "priceNote": "paid plans add no-show fees"
+  },
+  {
+   "k": "mindbody",
+   "badge": "",
+   "price": 79,
+   "priceTxt": "$79/mo",
+   "best": "Multi-service wellness spas",
+   "tags": [
+    "small",
+    "multi"
+   ],
+   "priceNote": "per location"
+  },
+  {
+   "k": "acuity",
+   "badge": "",
+   "price": 16,
+   "priceTxt": "$16/mo",
+   "best": "Solo providers",
+   "tags": [
+    "solo"
+   ],
+   "priceNote": "billed annually"
+  }
+ ],
+ "filters": [
+  {
+   "name": "Team size",
+   "key": "size",
+   "type": "any",
+   "opts": [
+    [
+     "solo",
+     "Just me"
+    ],
+    [
+     "small",
+     "2 to 10 providers"
+    ],
+    [
+     "multi",
+     "Multiple locations"
+    ]
+   ]
+  },
+  {
+   "name": "Starting price",
+   "key": "price",
+   "type": "max",
+   "opts": [
+    [
+     "any",
+     "Any price"
+    ],
+    [
+     "pub",
+     "Published price only"
+    ],
+    [
+     "100",
+     "Under $100/mo"
+    ],
+    [
+     "150",
+     "Under $150/mo"
+    ]
+   ]
+  }
+ ],
+ "feats": [
+  "Memberships and packages",
+  "Deposits and no-show fees",
+  "Charting",
+  "Injection mapping",
+  "Before and after photos",
+  "ePrescribe",
+  "Multiple locations"
+ ],
+ "mustHave": [
+  "Memberships and packages",
+  "Deposits and no-show fees",
+  "Charting",
+  "Injection mapping",
+  "Before and after photos",
+  "ePrescribe"
+ ],
+ "tableFacts": [
+  [
+   "Free trial",
+   [
+    "Free trial"
+   ]
+  ],
+  [
+   "HIPAA",
+   [
+    "HIPAA"
+   ]
+  ]
+ ],
+ "tableExtra": [],
+ "method": {
+  "intro": [
+   "Every product gets the same checklist, built around how a med spa actually runs.",
+   "The facts come from each company's own website, and we mark anything it doesn't publish.",
+   "Vendors can pay to be introduced to owners who ask, but paying never changes a review or where a product appears."
+  ],
+  "weights": [
+   [
+    "",
+    "Memberships and packages",
+    "Whether it sells and tracks memberships, packages and credits."
+   ],
+   [
+    "",
+    "Deposits and no-shows",
+    "Whether it can take deposits and charge no-show fees."
+   ],
+   [
+    "",
+    "Charting and photos",
+    "Whether notes, injection maps and before and after photos live in the same place."
+   ],
+   [
+    "",
+    "Fit",
+    "Which team sizes and locations the plans are built for."
+   ],
+   [
+    "",
+    "Price",
+    "The published starting price, plus the add-ons that raise the bill."
+   ]
+  ]
+ },
+ "guideTitle": "How to choose med spa software",
+ "guide": [
+  [
+   "Start with how clients book",
+   [
+    "Most of your new clients will book on a phone, so try each booking page on yours first.",
+    "If it takes more than a minute, you will lose bookings."
+   ]
+  ],
+  [
+   "Make sure it handles memberships and packages",
+   [
+    "Memberships are where med spas make steady money.",
+    "Check that the software can auto-bill members and track banked credits without a spreadsheet."
+   ]
+  ],
+  [
+   "Decide if you need charting in the same place",
+   [
+    "Some spas want booking and charting in one system.",
+    "Others keep a separate EMR, so check that the two connect."
+   ]
+  ],
+  [
+   "Ask what switching costs",
+   [
+    "Ask every vendor who moves your client list, history and memberships, and what it costs.",
+    "A free trial means little if moving your data takes a month."
+   ]
+  ],
+  [
+   "Price the whole bill, not the starting price",
+   [
+    "Add per-provider fees, text message fees and payment processing.",
+    "The cheapest starting price is often not the cheapest bill."
+   ]
+  ]
+ ],
+ "faq": [
+  [
+   "What is the best software for a med spa?",
+   "It depends on your size. Boulevard fits spas with 5 or more providers, Mangomint fits small teams, GlossGenius fits solo injectors and Zenoti fits groups with 3 or more locations. Use the filters above to match your size and budget."
+  ],
+  [
+   "How much does med spa software cost?",
+   "Published starting prices run from $0 a month for Square Appointments to $148 a month for a GlossGenius med spa plan. Zenoti and Moxie price by quote. Per-user fees, text fees and payment processing add to the bill."
+  ],
+  [
+   "Do I need a separate EMR?",
+   "Not always. Boulevard, Mangomint, Zenoti, Vagaro and GlossGenius med spa plans include charting. Spas that do a lot of injectables often want a dedicated EMR for injection mapping and photos."
+  ],
+  [
+   "How do you make money?",
+   "Reading reviews and getting matched is free for owners. We may earn a fee when you visit a vendor through our links or ask for an intro. None of it changes a review."
+  ],
+  [
+   "Can you help me choose?",
+   "Yes. Answer 5 quick questions and we'll introduce 3 options that fit your spa, for free."
+  ]
+ ],
+ "leadShot": "img/home/boulevard-calendar.webp"
+}

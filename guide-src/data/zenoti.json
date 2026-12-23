@@ -79,10 +79,10 @@
  "shotCredit": "Zenoti",
  "whoFor": [
   "Zenoti fits med spa groups and franchises with 3 or more locations that need central reporting and controls.",
-  "Single-location spas will usually find it more than they need, and quicker to set up tools like Boulevard or Mangomint."
+  "Single-location spas will usually find it more than they need, and should compare Boulevard or Mangomint."
  ],
  "verdict": "If you run several locations, Zenoti belongs on your shortlist. If you run one, the setup time and quote-based pricing probably aren't worth it.",
- "rank": "Ranked #3 of 6",
+ "rank": "",
  "ratings": {
   "Client booking": 4.3,
   "Charting": 4.4,
@@ -92,7 +92,7 @@
   "Reporting": 4.7
  },
  "pros": [
-  "Strong multi-location and franchise tools",
+  "Multi-location and franchise tools",
   "Charting, injectable records and e-prescribing built in",
   "Guided photo capture with side-by-side comparisons",
   "AI receptionist and lead tools",
@@ -100,8 +100,8 @@
  ],
  "cons": [
   "No published pricing",
-  "Longer setup than simpler apps",
-  "Harder for new staff to learn",
+  "Setup can take 4 to 12 weeks, per Zenoti's review page",
+  "A Zenoti review page lists a 12-month minimum contract",
   "Texts and calls are billed by usage",
   "AI agents need the AI Plus package"
  ],
@@ -192,7 +192,7 @@
    "boulevard",
    4.7,
    "$143/mo",
-   "Easier to run, with published pricing."
+   "Published pricing, for one location or many."
   ],
   [
    "mangomint",
@@ -232,7 +232,7 @@
   ],
   [
    "Zenoti or Boulevard?",
-   "Zenoti is better for large groups that need central controls. Boulevard is easier to learn and better for one to a few locations."
+   "Zenoti is better for large groups that need central controls. Boulevard publishes its prices and suits one to a few locations."
   ]
  ]
 }

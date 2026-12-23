@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
-import { HeadIcon } from "@/components/LineIcon";
 import Link from "next/link";
 import { getVisibleBlogPosts } from "@/lib/content";
-import { blogEmoji } from "@/lib/blog-emoji";
-import PrismBackground from "@/components/PrismBackground";
+import "@/app/blog-v5.css";
 
 export const metadata: Metadata = {
   title: "Guides for Med Spa Owners",
@@ -34,6 +32,8 @@ const SECTIONS: { code: string; label: string }[] = [
   { code: "F-P", label: "Plastic Surgery: Economics" },
 ];
 
+const topicId = (label: string) => label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "");
+
 export default function BlogIndex() {
   const posts = getVisibleBlogPosts();
   const clusters = new Map<string, typeof posts>();
@@ -55,14 +55,18 @@ export default function BlogIndex() {
   }
 
   return (
-    <main>
+    <main className="v5">
       <section className="page-hero">
-        <PrismBackground tone="light" gain={1.3} tilt={0.38} phase={85} />
         <div className="wrap" data-prism-calm="0.5">
           <h1>Guides for med spa owners</h1>
           <p className="lede">
             Plain-English playbooks on marketing, local SEO, ads, booking and running the practice.
           </p>
+          <nav className="g-jump" aria-label="Guide topics">
+            {ordered.filter(({ label }) => !/^(Plastic Surgery|More)/.test(label)).map(({ label }) => (
+              <a key={label} href={`#${topicId(label)}`}>{label}</a>
+            ))}
+          </nav>
         </div>
       </section>
       <section className="page-section">
@@ -71,7 +75,7 @@ export default function BlogIndex() {
             <p className="lede">Posts are on the way.</p>
           ) : (
             ordered.map(({ label, items }) => (
-              <div key={label} className="blog-section">
+              <div key={label} id={label === "More Guides" ? undefined : topicId(label)} className="blog-section">
                 <div className="blog-section-head">
                   <h2>{label}</h2>
                   <span>
@@ -85,7 +89,6 @@ export default function BlogIndex() {
                       href={`/blog/${p.slug}/`}
                       className="blog-card"
                     >
-                      <HeadIcon e={blogEmoji(p.slug)} />
                       <span className="blog-card-title">
                         {p.frontmatter.title}
                         {p.frontmatter.status !== "published" && " (draft)"}

@@ -5,7 +5,7 @@
  "cat": "Booking software",
  "catHref": "software.html",
  "metaDesc": "Our Boulevard review for med spa owners: pricing, features, pros and cons, and the best alternatives.",
- "badge": "Best overall",
+ "badge": "Best for 5+ providers",
  "tags": [
   "Booking software",
   "Memberships",
@@ -13,7 +13,7 @@
  ],
  "score": 4.7,
  "take": "Our top pick for growing med spas.",
- "takeRest": "The best client booking experience and memberships we reviewed, at a higher price than simple apps.",
+ "takeRest": "Booking, memberships, charting and e-prescribing in one place, at a higher price than simple apps.",
  "facts": [
   [
    "Starting price",
@@ -52,7 +52,7 @@
  ],
  "shots": [
   {
-   "src": "img/boulevard/shot-1.webp",
+   "src": "img/home/boulevard-calendar.webp",
    "cap": "Calendar"
   },
   {
@@ -77,11 +77,11 @@
   }
  ],
  "whoFor": [
-  "Boulevard fits med spas with several providers that sell memberships and packages and care about a polished booking experience.",
+  "Boulevard fits med spas with several providers that sell memberships and packages and want booking, forms and marketing in one place.",
   "Solo injectors and brand new spas can usually get by with something simpler and cheaper."
  ],
- "verdict": "If your spa is growing and memberships matter to you, Boulevard is the one to beat. If you are a team of one or two, start with Mangomint or GlossGenius instead.",
- "rank": "Ranked #1 of 6",
+ "verdict": "If your spa is growing and memberships matter to you, put Boulevard on your shortlist. If you are a team of one or two, start with Mangomint or GlossGenius instead.",
+ "rank": "",
  "ratings": {
   "Client booking": 4.8,
   "Memberships": 4.8,
@@ -91,8 +91,8 @@
   "Reporting": 4.6
  },
  "pros": [
-  "A beautiful, fast booking flow for clients",
-  "Strong memberships, packages and credits",
+  "Online self-booking and an AI receptionist that answers calls",
+  "Memberships, packages and a loyalty program",
   "Payments, forms and marketing in one place",
   "Grows from one location to many"
  ],
@@ -100,7 +100,7 @@
   "Costs more than simple booking apps",
   "Text and email limits on lower plans",
   "Demo first, so you can't just sign up and try it",
-  "Charting is lighter than a dedicated EMR"
+  "Forms cost extra below the Prestige plan"
  ],
  "pricing": {
   "lead": "Four plans, priced per location. Prices below are what Boulevard lists for new customers.",
@@ -219,18 +219,23 @@
   ],
   [
    "Injection mapping",
-   "ask",
-   "Check in demo"
+   "yes",
+   "Yes, photo and diagram markup"
   ],
   [
    "Before and after photos",
-   "ask",
-   "Check in demo"
+   "yes",
+   "Yes"
   ],
   [
    "Multiple locations",
    "yes",
    "Yes"
+  ],
+  [
+   "HIPAA",
+   "yes",
+   "Yes, per Boulevard"
   ]
  ],
  "alts": [
@@ -238,7 +243,7 @@
    "mangomint",
    4.6,
    "$120/mo",
-   "Easier for small teams and a little cheaper."
+   "One plan, no contract, cheaper for 1 or 2 users."
   ],
   [
    "zenoti",
@@ -270,7 +275,7 @@
   ],
   [
    "Does Boulevard have charting?",
-   "Yes. Boulevard includes forms and charts, and lists ePrescribe as a feature. Injector-heavy spas should check injection mapping and photo tools in a demo."
+   "Yes. Boulevard includes forms and charts, and lists ePrescribe as a feature. It also includes before and after photos and photo markup for treatment points."
   ],
   [
    "Does Boulevard offer a free trial?",
@@ -278,7 +283,7 @@
   ],
   [
    "Boulevard or Mangomint?",
-   "Mangomint is easier for small teams and costs a bit less. Boulevard pulls ahead on memberships, polish and growing past one location."
+   "Mangomint has one plan with no contract, and it costs less for 1 or 2 users. Boulevard adds e-prescribing, a loyalty program and a custom plan for large groups."
   ]
  ],
  "shotCredit": "Boulevard"

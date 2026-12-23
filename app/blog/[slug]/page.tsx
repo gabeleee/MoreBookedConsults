@@ -5,12 +5,12 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { mdxComponents, FAQ, Related } from "@/components/mdx/MdxComponents";
+import "@/app/blog-v5.css";
 import MatchCard from "@/components/guide/MatchCard";
 import "@/app/demo/demo.css";
 import "@/app/free-website/start/fs.css";
 import { getBlogPost, getAllBlogPosts, isScheduled, showDrafts } from "@/lib/content";
 import { SITE } from "@/lib/site";
-import PrismBackground from "@/components/PrismBackground";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -76,9 +76,8 @@ export default async function BlogPost({ params }: Params) {
   };
 
   return (
-    <main>
+    <main className="v5">
       <section className="article-hero">
-        <PrismBackground tone="light" gain={1.3} tilt={0.3} phase={120} />
         <div className="wrap hero-grid">
           <div data-prism-calm="0.6">
             <Breadcrumbs
@@ -130,6 +129,13 @@ export default async function BlogPost({ params }: Params) {
               <Related items={frontmatter.related} />
             )}
           </div>
+          <aside className="post-side">
+            <div>
+              <b>Need a vendor for this?</b>
+              <p>Answer 5 quick questions and we&apos;ll email you 3 that fit your spa, free.</p>
+              <a href="/#match">Get matched free</a>
+            </div>
+          </aside>
         </div>
       </article>
     </main>

@@ -12,8 +12,8 @@
   "Clinic focus"
  ],
  "score": 4.0,
- "take": "Strong clinical charting at a low price, but built for clinics, not med spas.",
- "takeRest": "Jane is easy to learn and has real charts, forms and billing, though it has no med spa tools like injection mapping or e-prescribing yet.",
+ "take": "Clinical charting at a low starting price, but built for clinics, not med spas.",
+ "takeRest": "Jane has charts, forms and billing, though it has no med spa tools like injection mapping or e-prescribing yet.",
  "facts": [
   [
    "Starting price",
@@ -47,7 +47,7 @@
  "factsNote": "Prices from Jane's pricing page, checked December 2026. Per-practitioner rates beyond the first are not shown on the page.",
  "overview": [
   "Jane is practice management software for health and wellness clinics, with online booking, charting, intake forms, payments and billing in one system.",
-  "Jane's site lists physiotherapy, chiropractic, massage, mental health, acupuncture and naturopathy, and med spas also use it for booking and charts.",
+  "Jane's site lists physiotherapy, chiropractic, massage, mental health, acupuncture and naturopathy.",
   "Jane does not list med spa features like injection mapping or before and after photo tools, and e-prescribing is shown as coming soon for US clinics."
  ],
  "shots": [
@@ -78,7 +78,7 @@
  ],
  "shotCredit": "Jane App",
  "whoFor": [
-  "Jane fits med spas with a medical director or nurse practitioner who wants proper charts and a simple, steady system.",
+  "Jane fits med spas with a medical director or nurse practitioner who wants charts, forms and billing in one system.",
   "Practices that sell memberships and packages need the Thrive plan, since those tools are not in Practice.",
   "Med spas that want injection maps, photo comparisons or built-in marketing flows should compare Mangomint, Aesthetic Record or Boulevard."
  ],
@@ -235,13 +235,13 @@
    "mangomint",
    4.6,
    "$120/mo",
-   "Made for med spas, with injection markup."
+   "Salon and med spa software with injection markup."
   ],
   [
    "aesthetic-record",
    4.6,
    "$15/user/mo",
-   "Med spa charting with a deeper EMR."
+   "Med spa EMR with injection points on photos."
   ],
   [
    "vagaro",

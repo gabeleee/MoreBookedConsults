@@ -79,10 +79,10 @@
  "shotCredit": "Aesthetic Record (App Store)",
  "whoFor": [
   "Aesthetic Record fits injector-led spas that want serious charting and photos at the center of the business.",
-  "Spas that care most about a polished client booking experience may prefer Boulevard and connect a charting tool."
+  "Spas that put booking and marketing first may prefer Boulevard, which also has forms and charts."
  ],
- "verdict": "For injectors, this is the charting tool to beat. Budget for the $399 onboarding fee and the eRx add-on if you prescribe.",
- "rank": "Ranked #1 for charting",
+ "verdict": "For injectors, this is the charting tool I'd look at first. Budget for the $399 onboarding fee and the eRx add-on if you prescribe.",
+ "rank": "",
  "ratings": {
   "Charting": 4.8,
   "Injection mapping": 4.9,
@@ -102,7 +102,7 @@
   "$399 onboarding fee per plan",
   "E-prescribing and AI charting cost extra",
   "Charting happens mainly in the iOS app",
-  "Booking feels less polished than Boulevard"
+  "Two-way texting and eFax cost extra"
  ],
  "pricing": {
   "lead": "Two plans priced per user each month, plus Enterprise for groups.",
@@ -242,13 +242,13 @@
    "boulevard",
    4.7,
    "$143/mo",
-   "Better booking, lighter charting."
+   "Booking-first, with forms, charts and eRx."
   ],
   [
    "vagaro",
    4.2,
    "$30/mo",
-   "Cheaper, with site marks and eRx."
+   "One flat plan, with site marks and eRx."
   ]
  ],
  "faq": [
