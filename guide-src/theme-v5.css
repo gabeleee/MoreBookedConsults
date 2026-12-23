@@ -306,3 +306,7 @@ h1,h2,.p-name b,.alt-top b{overflow-wrap:anywhere}
   .ab-band .ab-hero{padding:34px 0}
 }
 @media (max-width:640px){.ag2:not(:has(.ag-body)) .p-act{margin-top:22px}}
+
+/* "wrap guide" sections line up with the rest of the page; only the text is narrow */
+.wrap.guide{max-width:1180px;margin:0 auto}
+.wrap.guide>*{max-width:820px}
