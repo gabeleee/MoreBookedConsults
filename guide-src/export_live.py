@@ -72,6 +72,8 @@ def fix(html, file):
     html = re.sub(r'"([a-z0-9][a-z0-9\-]*\.html)(#[^"]*)?"', lambda m: f'"{URL[m.group(1)]}{m.group(2) or ""}"' if m.group(1) in URL else m.group(0), html)
     # homepage software cards build review links in JS: RV(k) -> clean review URL
     html = html.replace("const RV = k => (k==='aesthetic'?'aesthetic-record':k)+'.html';", "const RV = k => '/'+(k==='aesthetic'?'aesthetic-record':k)+'-review/';")
+    # image paths inside the embedded product data (lead screenshot on the software lists)
+    html = html.replace('"shot": "img/', '"shot": "/guide/img/')
     # assets
     for a in ASSETS:
         v = f'?v={VER[a]}' if a in VER else ''   # cache-bust css/js: browsers keep /guide/* for 4 hours
