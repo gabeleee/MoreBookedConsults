@@ -78,7 +78,7 @@ def fix(html, file):
     for a in ASSETS:
         v = f'?v={VER[a]}' if a in VER else ''   # cache-bust css/js: browsers keep /guide/* for 4 hours
         html = html.replace(f'href="{a}"', f'href="/guide/{a}{v}"').replace(f'src="{a}"', f'src="/guide/{a}{v}"')
-    html = re.sub(r'(src|href|data-src)="(logos|img)/', r'\1="/guide/\2/', html)
+    html = re.sub(r'(srcset|src|href|data-src)="(logos|img)/', r'\1="/guide/\2/', html)
     html = html.replace('`logos/', '`/guide/logos/').replace("'logos/", "'/guide/logos/").replace('"logos/', '"/guide/logos/')
     html = html.replace('src="gabe.webp"', 'src="/guide/gabe.webp"')
     # head: canonical, title suffix, tracking
@@ -156,6 +156,6 @@ left = set()
 for f in list(URL) + variant_files:
     t = open(os.path.join(pages, f)).read()
     left |= set(re.findall(r'href="([a-z0-9][a-z0-9\-]*\.html[^"]*)"', t))
-    left |= set(re.findall(r'(?:src|href)="((?:logos|img)/[^"]*)"', t))
+    left |= set(re.findall(r'(?:srcset|src|href)="((?:logos|img)/[^"]*)"', t))
 print(f'exported {len(URL)} pages + {len(variant_files)} scheduled variants to {pages}; leftover relative refs: {sorted(left)[:10]}')
 assert not left, f'pages link to files that are not exported (preview build? unreleased page?): {sorted(left)[:10]}'
